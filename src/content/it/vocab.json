@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "it-v001",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "hallo, tschüss (unter Freunden)",
+  "target": "ciao",
+  "example": "Ciao Marco, come stai?",
+  "exampleDe": "Hallo Marco, wie geht's dir?"
+ },
+ {
+  "id": "it-v002",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "guten Morgen, guten Tag",
+  "target": "buongiorno",
+  "example": "Buongiorno, signora!",
+  "exampleDe": "Guten Tag, meine Dame!"
+ },
+ {
+  "id": "it-v003",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "guten Abend",
+  "target": "buonasera",
+  "example": "Buonasera, un tavolo per due?",
+  "exampleDe": "Guten Abend, ein Tisch für zwei?"
+ },
+ {
+  "id": "it-v004",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "gute Nacht",
+  "target": "buonanotte",
+  "example": "Buonanotte, a domani!",
+  "exampleDe": "Gute Nacht, bis morgen!"
+ },
+ {
+  "id": "it-v005",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "auf Wiedersehen",
+  "target": "arrivederci",
+  "example": "Grazie e arrivederci!",
+  "exampleDe": "Danke und auf Wiedersehen!"
+ },
+ {
+  "id": "it-v006",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "bis bald",
+  "target": "a presto",
+  "example": "Ciao, a presto!",
+  "exampleDe": "Tschüss, bis bald!"
+ },
+ {
+  "id": "it-v007",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "bitte (wenn man etwas möchte)",
+  "target": "per favore",
+  "example": "Un caffè, per favore.",
+  "exampleDe": "Einen Kaffee, bitte."
+ },
+ {
+  "id": "it-v008",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "danke",
+  "target": "grazie",
+  "example": "Grazie mille!",
+  "exampleDe": "Vielen Dank!"
+ },
+ {
+  "id": "it-v009",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "bitte, gern geschehen",
+  "target": "prego",
+  "example": "„Grazie!\" – „Prego!\"",
+  "exampleDe": "„Danke!\" – „Gern geschehen!\""
+ },
+ {
+  "id": "it-v010",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "Entschuldigung (Sie)",
+  "target": "scusi",
+  "example": "Scusi, dov'è la stazione?",
+  "exampleDe": "Entschuldigung, wo ist der Bahnhof?"
+ },
+ {
+  "id": "it-v011",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "Es tut mir leid",
+  "target": "mi dispiace",
+  "example": "Mi dispiace, non lo so.",
+  "exampleDe": "Es tut mir leid, ich weiß es nicht."
+ },
+ {
+  "id": "it-v012",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "ja",
+  "target": "sì",
+  "example": "Sì, certo!",
+  "exampleDe": "Ja, natürlich!"
+ },
+ {
+  "id": "it-v013",
+  "topic": "Begrüßung & Höflichkeit",
+  "level": "A1",
+  "de": "nein",
+  "target": "no",
+  "example": "No, grazie.",
+  "exampleDe": "Nein, danke."
+ },
+ {
+  "id": "it-v014",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Wie geht es dir?",
+  "target": "Come stai?",
+  "example": "Ciao Anna, come stai?",
+  "exampleDe": "Hallo Anna, wie geht es dir?"
+ },
+ {
+  "id": "it-v015",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Wie geht es Ihnen?",
+  "target": "Come sta?",
+  "example": "Buongiorno, come sta?",
+  "exampleDe": "Guten Tag, wie geht es Ihnen?"
+ },
+ {
+  "id": "it-v016",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "gut",
+  "target": "bene",
+  "example": "Sto bene, grazie.",
+  "exampleDe": "Mir geht's gut, danke."
+ },
+ {
+  "id": "it-v017",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Wie heißt du?",
+  "target": "Come ti chiami?",
+  "example": "Come ti chiami?",
+  "exampleDe": "Wie heißt du?"
+ },
+ {
+  "id": "it-v018",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Ich heiße …",
+  "target": "Mi chiamo …",
+  "example": "Mi chiamo Alex.",
+  "exampleDe": "Ich heiße Alex."
+ },
+ {
+  "id": "it-v019",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Freut mich",
+  "target": "Piacere",
+  "example": "Piacere, Giulia.",
+  "exampleDe": "Freut mich, Giulia."
+ },
+ {
+  "id": "it-v020",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Woher kommst du?",
+  "target": "Di dove sei?",
+  "example": "Di dove sei?",
+  "exampleDe": "Woher kommst du?"
+ },
+ {
+  "id": "it-v021",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Ich komme aus Deutschland",
+  "target": "Vengo dalla Germania",
+  "example": "Sono Alex e vengo dalla Germania.",
+  "exampleDe": "Ich bin Alex und komme aus Deutschland."
+ },
+ {
+  "id": "it-v022",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Ich spreche ein bisschen Italienisch",
+  "target": "Parlo un po' d'italiano",
+  "example": "Scusa, parlo solo un po' d'italiano.",
+  "exampleDe": "Entschuldige, ich spreche nur ein bisschen Italienisch."
+ },
+ {
+  "id": "it-v023",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Ich verstehe nicht",
+  "target": "Non capisco",
+  "example": "Scusi, non capisco.",
+  "exampleDe": "Entschuldigung, ich verstehe nicht."
+ },
+ {
+  "id": "it-v024",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "Kannst du das wiederholen?",
+  "target": "Puoi ripetere?",
+  "example": "Puoi ripetere, per favore?",
+  "exampleDe": "Kannst du das bitte wiederholen?"
+ },
+ {
+  "id": "it-v025",
+  "topic": "Smalltalk",
+  "level": "A1",
+  "de": "langsamer, bitte",
+  "target": "più piano, per favore",
+  "example": "Più piano, per favore!",
+  "exampleDe": "Langsamer, bitte!"
+ },
+ {
+  "id": "it-v026",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "eins",
+  "target": "uno",
+  "example": "Un caffè e una birra.",
+  "exampleDe": "Ein Kaffee und ein Bier."
+ },
+ {
+  "id": "it-v027",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "zwei",
+  "target": "due",
+  "example": "Due biglietti, per favore.",
+  "exampleDe": "Zwei Fahrkarten, bitte."
+ },
+ {
+  "id": "it-v028",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "drei",
+  "target": "tre",
+  "example": "Tre euro.",
+  "exampleDe": "Drei Euro."
+ },
+ {
+  "id": "it-v029",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "vier",
+  "target": "quattro",
+  "example": "Siamo in quattro.",
+  "exampleDe": "Wir sind zu viert."
+ },
+ {
+  "id": "it-v030",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "fünf",
+  "target": "cinque",
+  "example": "Cinque minuti.",
+  "exampleDe": "Fünf Minuten."
+ },
+ {
+  "id": "it-v031",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "sechs",
+  "target": "sei",
+  "example": "Alle sei.",
+  "exampleDe": "Um sechs."
+ },
+ {
+  "id": "it-v032",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "sieben",
+  "target": "sette",
+  "example": "Sette giorni.",
+  "exampleDe": "Sieben Tage."
+ },
+ {
+  "id": "it-v033",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "acht",
+  "target": "otto",
+  "example": "Alle otto di sera.",
+  "exampleDe": "Um acht Uhr abends."
+ },
+ {
+  "id": "it-v034",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "neun",
+  "target": "nove",
+  "example": "Nove euro.",
+  "exampleDe": "Neun Euro."
+ },
+ {
+  "id": "it-v035",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "zehn",
+  "target": "dieci",
+  "example": "Dieci minuti a piedi.",
+  "exampleDe": "Zehn Minuten zu Fuß."
+ },
+ {
+  "id": "it-v036",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "zwanzig",
+  "target": "venti",
+  "example": "Venti euro.",
+  "exampleDe": "Zwanzig Euro."
+ },
+ {
+  "id": "it-v037",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "hundert",
+  "target": "cento",
+  "example": "Cento metri.",
+  "exampleDe": "Hundert Meter."
+ },
+ {
+  "id": "it-v038",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "heute",
+  "target": "oggi",
+  "example": "Oggi fa caldo.",
+  "exampleDe": "Heute ist es heiß."
+ },
+ {
+  "id": "it-v039",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "morgen",
+  "target": "domani",
+  "example": "A domani!",
+  "exampleDe": "Bis morgen!"
+ },
+ {
+  "id": "it-v040",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "gestern",
+  "target": "ieri",
+  "example": "Ieri ero a Roma.",
+  "exampleDe": "Gestern war ich in Rom."
+ },
+ {
+  "id": "it-v041",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "jetzt",
+  "target": "adesso",
+  "example": "Adesso non posso.",
+  "exampleDe": "Jetzt kann ich nicht."
+ },
+ {
+  "id": "it-v042",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "Wie spät ist es?",
+  "target": "Che ore sono?",
+  "example": "Scusi, che ore sono?",
+  "exampleDe": "Entschuldigung, wie spät ist es?"
+ },
+ {
+  "id": "it-v043",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "die Woche",
+  "target": "la settimana",
+  "example": "La settimana prossima.",
+  "exampleDe": "Nächste Woche."
+ },
+ {
+  "id": "it-v044",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "der Tag",
+  "target": "il giorno",
+  "example": "Buon giorno!",
+  "exampleDe": "Guten Tag!"
+ },
+ {
+  "id": "it-v045",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "der Morgen, Vormittag",
+  "target": "la mattina",
+  "example": "Di mattina bevo un caffè.",
+  "exampleDe": "Morgens trinke ich einen Kaffee."
+ },
+ {
+  "id": "it-v046",
+  "topic": "Zahlen & Zeit",
+  "level": "A1",
+  "de": "der Abend",
+  "target": "la sera",
+  "example": "Stasera usciamo.",
+  "exampleDe": "Heute Abend gehen wir aus."
+ },
+ {
+  "id": "it-v047",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "der Kaffee (Espresso)",
+  "target": "il caffè",
+  "example": "Un caffè, per favore.",
+  "exampleDe": "Einen Espresso, bitte."
+ },
+ {
+  "id": "it-v048",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "das Wasser",
+  "target": "l'acqua",
+  "example": "Una bottiglia d'acqua.",
+  "exampleDe": "Eine Flasche Wasser."
+ },
+ {
+  "id": "it-v049",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "Wasser mit Kohlensäure",
+  "target": "acqua frizzante",
+  "example": "Acqua frizzante o naturale?",
+  "exampleDe": "Mit oder ohne Kohlensäure?"
+ },
+ {
+  "id": "it-v050",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "der Wein",
+  "target": "il vino",
+  "example": "Un bicchiere di vino rosso.",
+  "exampleDe": "Ein Glas Rotwein."
+ },
+ {
+  "id": "it-v051",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "das Bier",
+  "target": "la birra",
+  "example": "Una birra piccola.",
+  "exampleDe": "Ein kleines Bier."
+ },
+ {
+  "id": "it-v052",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "das Brot",
+  "target": "il pane",
+  "example": "Il pane è fresco.",
+  "exampleDe": "Das Brot ist frisch."
+ },
+ {
+  "id": "it-v053",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "der Käse",
+  "target": "il formaggio",
+  "example": "Mi piace il formaggio.",
+  "exampleDe": "Ich mag Käse."
+ },
+ {
+  "id": "it-v054",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "das Frühstück",
+  "target": "la colazione",
+  "example": "La colazione è alle otto.",
+  "exampleDe": "Das Frühstück ist um acht."
+ },
+ {
+  "id": "it-v055",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "das Mittagessen",
+  "target": "il pranzo",
+  "example": "Il pranzo è pronto!",
+  "exampleDe": "Das Mittagessen ist fertig!"
+ },
+ {
+  "id": "it-v056",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "das Abendessen",
+  "target": "la cena",
+  "example": "A cena mangiamo la pizza.",
+  "exampleDe": "Zum Abendessen essen wir Pizza."
+ },
+ {
+  "id": "it-v057",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "Die Rechnung, bitte",
+  "target": "Il conto, per favore",
+  "example": "Scusi, il conto, per favore.",
+  "exampleDe": "Entschuldigung, die Rechnung, bitte."
+ },
+ {
+  "id": "it-v058",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "Ich hätte gern …",
+  "target": "Vorrei …",
+  "example": "Vorrei un cappuccino.",
+  "exampleDe": "Ich hätte gern einen Cappuccino."
+ },
+ {
+  "id": "it-v059",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "sehr lecker",
+  "target": "buonissimo",
+  "example": "La pizza è buonissima!",
+  "exampleDe": "Die Pizza ist sehr lecker!"
+ },
+ {
+  "id": "it-v060",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "die Speisekarte",
+  "target": "il menù",
+  "example": "Posso vedere il menù?",
+  "exampleDe": "Kann ich die Speisekarte sehen?"
+ },
+ {
+  "id": "it-v061",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "ein Tisch für zwei",
+  "target": "un tavolo per due",
+  "example": "Avete un tavolo per due?",
+  "exampleDe": "Haben Sie einen Tisch für zwei?"
+ },
+ {
+  "id": "it-v062",
+  "topic": "Essen & Trinken",
+  "level": "A1",
+  "de": "Ich bin Vegetarier",
+  "target": "Sono vegetariano",
+  "example": "Sono vegetariano, cosa mi consiglia?",
+  "exampleDe": "Ich bin Vegetarier, was empfehlen Sie mir?"
+ },
+ {
+  "id": "it-v063",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "der Bahnhof",
+  "target": "la stazione",
+  "example": "La stazione è lontana?",
+  "exampleDe": "Ist der Bahnhof weit weg?"
+ },
+ {
+  "id": "it-v064",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "der Zug",
+  "target": "il treno",
+  "example": "Il treno parte alle dieci.",
+  "exampleDe": "Der Zug fährt um zehn ab."
+ },
+ {
+  "id": "it-v065",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "die Fahrkarte, das Ticket",
+  "target": "il biglietto",
+  "example": "Un biglietto per Firenze.",
+  "exampleDe": "Eine Fahrkarte nach Florenz."
+ },
+ {
+  "id": "it-v066",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "Wo ist …?",
+  "target": "Dov'è …?",
+  "example": "Dov'è il bagno?",
+  "exampleDe": "Wo ist die Toilette?"
+ },
+ {
+  "id": "it-v067",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "rechts",
+  "target": "a destra",
+  "example": "Giri a destra.",
+  "exampleDe": "Biegen Sie rechts ab."
+ },
+ {
+  "id": "it-v068",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "links",
+  "target": "a sinistra",
+  "example": "La farmacia è a sinistra.",
+  "exampleDe": "Die Apotheke ist links."
+ },
+ {
+  "id": "it-v069",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "geradeaus",
+  "target": "dritto",
+  "example": "Vada sempre dritto.",
+  "exampleDe": "Gehen Sie immer geradeaus."
+ },
+ {
+  "id": "it-v070",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "nah",
+  "target": "vicino",
+  "example": "È vicino?",
+  "exampleDe": "Ist es nah?"
+ },
+ {
+  "id": "it-v071",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "weit",
+  "target": "lontano",
+  "example": "Non è lontano.",
+  "exampleDe": "Es ist nicht weit."
+ },
+ {
+  "id": "it-v072",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "der Strand",
+  "target": "la spiaggia",
+  "example": "Andiamo in spiaggia!",
+  "exampleDe": "Gehen wir an den Strand!"
+ },
+ {
+  "id": "it-v073",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "das Hotel",
+  "target": "l'albergo",
+  "example": "L'albergo è in centro.",
+  "exampleDe": "Das Hotel ist im Zentrum."
+ },
+ {
+  "id": "it-v074",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "der Schlüssel",
+  "target": "la chiave",
+  "example": "Ecco la chiave.",
+  "exampleDe": "Hier ist der Schlüssel."
+ },
+ {
+  "id": "it-v075",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "Wie viel kostet das?",
+  "target": "Quanto costa?",
+  "example": "Quanto costa questo?",
+  "exampleDe": "Wie viel kostet das hier?"
+ },
+ {
+  "id": "it-v076",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "teuer",
+  "target": "caro",
+  "example": "È troppo caro.",
+  "exampleDe": "Das ist zu teuer."
+ },
+ {
+  "id": "it-v077",
+  "topic": "Unterwegs",
+  "level": "A1",
+  "de": "günstig",
+  "target": "economico",
+  "example": "Questo è più economico.",
+  "exampleDe": "Das ist günstiger."
+ },
+ {
+  "id": "it-v078",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "sein",
+  "target": "essere",
+  "example": "Io sono tedesco.",
+  "exampleDe": "Ich bin Deutscher."
+ },
+ {
+  "id": "it-v079",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "haben",
+  "target": "avere",
+  "example": "Ho due fratelli.",
+  "exampleDe": "Ich habe zwei Brüder."
+ },
+ {
+  "id": "it-v080",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "sprechen",
+  "target": "parlare",
+  "example": "Parli inglese?",
+  "exampleDe": "Sprichst du Englisch?"
+ },
+ {
+  "id": "it-v081",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "essen",
+  "target": "mangiare",
+  "example": "Mangiamo insieme?",
+  "exampleDe": "Essen wir zusammen?"
+ },
+ {
+  "id": "it-v082",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "trinken",
+  "target": "bere",
+  "example": "Cosa bevi?",
+  "exampleDe": "Was trinkst du?"
+ },
+ {
+  "id": "it-v083",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "gehen, fahren",
+  "target": "andare",
+  "example": "Vado a Roma.",
+  "exampleDe": "Ich fahre nach Rom."
+ },
+ {
+  "id": "it-v084",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "machen, tun",
+  "target": "fare",
+  "example": "Cosa fai stasera?",
+  "exampleDe": "Was machst du heute Abend?"
+ },
+ {
+  "id": "it-v085",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "wollen",
+  "target": "volere",
+  "example": "Vuoi un caffè?",
+  "exampleDe": "Willst du einen Kaffee?"
+ },
+ {
+  "id": "it-v086",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "können",
+  "target": "potere",
+  "example": "Posso pagare con la carta?",
+  "exampleDe": "Kann ich mit Karte zahlen?"
+ },
+ {
+  "id": "it-v087",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "arbeiten",
+  "target": "lavorare",
+  "example": "Lavoro a Monaco.",
+  "exampleDe": "Ich arbeite in München."
+ },
+ {
+  "id": "it-v088",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "wohnen",
+  "target": "abitare",
+  "example": "Dove abiti?",
+  "exampleDe": "Wo wohnst du?"
+ },
+ {
+  "id": "it-v089",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "verstehen",
+  "target": "capire",
+  "example": "Capisci?",
+  "exampleDe": "Verstehst du?"
+ },
+ {
+  "id": "it-v090",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "kaufen",
+  "target": "comprare",
+  "example": "Voglio comprare un regalo.",
+  "exampleDe": "Ich will ein Geschenk kaufen."
+ },
+ {
+  "id": "it-v091",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "sehen",
+  "target": "vedere",
+  "example": "Ci vediamo domani!",
+  "exampleDe": "Wir sehen uns morgen!"
+ },
+ {
+  "id": "it-v092",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "kommen",
+  "target": "venire",
+  "example": "Vieni con noi?",
+  "exampleDe": "Kommst du mit uns?"
+ },
+ {
+  "id": "it-v093",
+  "topic": "Verben",
+  "level": "A1",
+  "de": "Ich mag … / mir gefällt …",
+  "target": "Mi piace …",
+  "example": "Mi piace l'Italia.",
+  "exampleDe": "Mir gefällt Italien."
+ },
+ {
+  "id": "it-v094",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "die Familie",
+  "target": "la famiglia",
+  "example": "La mia famiglia è grande.",
+  "exampleDe": "Meine Familie ist groß."
+ },
+ {
+  "id": "it-v095",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "die Mutter",
+  "target": "la madre",
+  "example": "Mia madre si chiama Anna.",
+  "exampleDe": "Meine Mutter heißt Anna."
+ },
+ {
+  "id": "it-v096",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "der Vater",
+  "target": "il padre",
+  "example": "Mio padre lavora molto.",
+  "exampleDe": "Mein Vater arbeitet viel."
+ },
+ {
+  "id": "it-v097",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "der Bruder",
+  "target": "il fratello",
+  "example": "Ho un fratello.",
+  "exampleDe": "Ich habe einen Bruder."
+ },
+ {
+  "id": "it-v098",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "die Schwester",
+  "target": "la sorella",
+  "example": "Mia sorella vive a Berlino.",
+  "exampleDe": "Meine Schwester lebt in Berlin."
+ },
+ {
+  "id": "it-v099",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "der Freund (Kumpel)",
+  "target": "l'amico",
+  "example": "È un mio amico.",
+  "exampleDe": "Er ist ein Freund von mir."
+ },
+ {
+  "id": "it-v100",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "die Freundin (Kumpel)",
+  "target": "l'amica",
+  "example": "La mia amica Sara.",
+  "exampleDe": "Meine Freundin Sara."
+ },
+ {
+  "id": "it-v101",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "der Sohn",
+  "target": "il figlio",
+  "example": "Mio figlio ha cinque anni.",
+  "exampleDe": "Mein Sohn ist fünf Jahre alt."
+ },
+ {
+  "id": "it-v102",
+  "topic": "Menschen & Familie",
+  "level": "A1",
+  "de": "die Tochter",
+  "target": "la figlia",
+  "example": "Sua figlia studia a Bologna.",
+  "exampleDe": "Seine Tochter studiert in Bologna."
+ },
+ {
+  "id": "it-v103",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "groß",
+  "target": "grande",
+  "example": "Una casa grande.",
+  "exampleDe": "Ein großes Haus."
+ },
+ {
+  "id": "it-v104",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "klein",
+  "target": "piccolo",
+  "example": "Un paese piccolo.",
+  "exampleDe": "Ein kleines Dorf."
+ },
+ {
+  "id": "it-v105",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "schön",
+  "target": "bello",
+  "example": "Che bella giornata!",
+  "exampleDe": "Was für ein schöner Tag!"
+ },
+ {
+  "id": "it-v106",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "neu",
+  "target": "nuovo",
+  "example": "È un ristorante nuovo.",
+  "exampleDe": "Das ist ein neues Restaurant."
+ },
+ {
+  "id": "it-v107",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "alt (Dinge)",
+  "target": "vecchio",
+  "example": "Una città vecchia.",
+  "exampleDe": "Eine alte Stadt."
+ },
+ {
+  "id": "it-v108",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "müde",
+  "target": "stanco",
+  "example": "Sono molto stanco.",
+  "exampleDe": "Ich bin sehr müde."
+ },
+ {
+  "id": "it-v109",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "zufrieden, froh",
+  "target": "contento",
+  "example": "Sono contento di essere qui.",
+  "exampleDe": "Ich bin froh, hier zu sein."
+ },
+ {
+  "id": "it-v110",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "Hunger haben",
+  "target": "avere fame",
+  "example": "Ho fame!",
+  "exampleDe": "Ich habe Hunger!"
+ },
+ {
+  "id": "it-v111",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "Durst haben",
+  "target": "avere sete",
+  "example": "Hai sete?",
+  "exampleDe": "Hast du Durst?"
+ },
+ {
+  "id": "it-v112",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "Es ist heiß",
+  "target": "Fa caldo",
+  "example": "Oggi fa molto caldo.",
+  "exampleDe": "Heute ist es sehr heiß."
+ },
+ {
+  "id": "it-v113",
+  "topic": "Eigenschaften & Zustände",
+  "level": "A1",
+  "de": "Es ist kalt",
+  "target": "Fa freddo",
+  "example": "Fa freddo stasera.",
+  "exampleDe": "Heute Abend ist es kalt."
+ }
+]

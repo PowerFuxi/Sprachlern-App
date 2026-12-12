@@ -1,0 +1,643 @@
+[
+ {
+  "id": "it-g-articoli",
+  "title": "Bestimmte Artikel: il, lo, la, l'",
+  "level": "A1",
+  "summary": "Der, die, das auf Italienisch – es gibt nur männlich und weiblich.",
+  "explanation": [
+   "Italienisch hat nur zwei Geschlechter. Wörter auf -o sind meist männlich (il vino), Wörter auf -a meist weiblich (la pizza). Wörter auf -e können beides sein (il pane, la chiave) – die lernst du mit Artikel.",
+   "Männlich Einzahl: il (il treno), vor Vokal l' (l'amico), vor s+Konsonant, z, gn, ps, y: lo (lo zaino, lo studente).",
+   "Weiblich Einzahl: la (la casa), vor Vokal l' (l'acqua).",
+   "Mehrzahl: il → i (i treni), lo/l' (männl.) → gli (gli amici, gli studenti), la/l' (weibl.) → le (le case, le amiche)."
+  ],
+  "examples": [
+   {
+    "target": "il caffè – i caffè",
+    "de": "der Kaffee – die Kaffees"
+   },
+   {
+    "target": "lo zucchero",
+    "de": "der Zucker"
+   },
+   {
+    "target": "l'albergo – gli alberghi",
+    "de": "das Hotel – die Hotels"
+   },
+   {
+    "target": "la stazione – le stazioni",
+    "de": "der Bahnhof – die Bahnhöfe"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ pizza",
+    "options": [
+     "il",
+     "la",
+     "lo"
+    ],
+    "answer": "la",
+    "explain": "Endung -a, weiblich → la."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ vino",
+    "options": [
+     "il",
+     "lo",
+     "la"
+    ],
+    "answer": "il",
+    "explain": "Endung -o, normaler Konsonant → il."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "___ studente",
+    "options": [
+     "il",
+     "lo",
+     "l'"
+    ],
+    "answer": "lo",
+    "explain": "s + Konsonant → lo."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "___ acqua",
+    "options": [
+     "la",
+     "l'",
+     "lo"
+    ],
+    "answer": "l'",
+    "explain": "Vor Vokal → l'."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "___ amici (die Freunde)",
+    "options": [
+     "i",
+     "gli",
+     "le"
+    ],
+    "answer": "gli",
+    "explain": "Männlich Plural vor Vokal → gli."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "___ case (die Häuser)",
+    "options": [
+     "le",
+     "la",
+     "i"
+    ],
+    "answer": "le",
+    "explain": "Weiblich Plural → le."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "___ treni (die Züge)",
+    "answer": [
+     "i"
+    ],
+    "explain": "il → i im Plural."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "___ zio (der Onkel)",
+    "answer": [
+     "lo"
+    ],
+    "explain": "Vor z → lo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-essere-avere",
+  "title": "essere (sein) und avere (haben)",
+  "level": "A1",
+  "summary": "Die zwei wichtigsten Verben – und Ausdrücke wie „ho fame“.",
+  "explanation": [
+   "Das Subjekt (io, tu, …) lässt man meistens weg, weil die Verbform schon zeigt, wer gemeint ist: „Sono stanco“ = Ich bin müde.",
+   "essere: io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono.",
+   "avere: io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno. Das h wird nie gesprochen.",
+   "Wo Deutsch „sein“ sagt, nimmt Italienisch oft „avere“: Ho fame (ich habe Hunger), ho sete (Durst), ho freddo (mir ist kalt), ho 30 anni (ich bin 30 Jahre alt).",
+   "Achtung: è (ist, mit Akzent) ist etwas anderes als e (und)."
+  ],
+  "examples": [
+   {
+    "target": "Sono di Monaco.",
+    "de": "Ich bin aus München."
+   },
+   {
+    "target": "Siamo in vacanza.",
+    "de": "Wir sind im Urlaub."
+   },
+   {
+    "target": "Hai tempo stasera?",
+    "de": "Hast du heute Abend Zeit?"
+   },
+   {
+    "target": "Ho trentatré anni.",
+    "de": "Ich bin dreiunddreißig Jahre alt."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Io ___ tedesco.",
+    "options": [
+     "sono",
+     "ho",
+     "è"
+    ],
+    "answer": "sono",
+    "explain": "Ich bin → io sono."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Tu ___ fame?",
+    "options": [
+     "sei",
+     "hai",
+     "ha"
+    ],
+    "answer": "hai",
+    "explain": "Hunger haben → avere fame; tu hai."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Noi ___ (sein) in Italia.",
+    "answer": [
+     "siamo"
+    ],
+    "explain": "noi siamo."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Marco ___ (haben) due sorelle.",
+    "answer": [
+     "ha"
+    ],
+    "explain": "lui/lei ha – ohne gesprochenes h."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Quanti anni ___? (Wie alt bist du?)",
+    "options": [
+     "sei",
+     "hai",
+     "hanno"
+    ],
+    "answer": "hai",
+    "explain": "Alter mit avere: Quanti anni hai?"
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Loro ___ (sein) molto simpatici.",
+    "answer": [
+     "sono"
+    ],
+    "explain": "loro sono (gleich wie io sono)."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "La pizza ___ buonissima!",
+    "options": [
+     "e",
+     "è",
+     "ha"
+    ],
+    "answer": "è",
+    "explain": "„ist“ = è mit Akzent. „e“ ohne Akzent heißt „und“."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Voi ___ (haben) una macchina?",
+    "answer": [
+     "avete"
+    ],
+    "explain": "voi avete."
+   }
+  ]
+ },
+ {
+  "id": "it-g-are",
+  "title": "Präsens: Verben auf -are",
+  "level": "A1",
+  "summary": "parlare, mangiare, lavorare – die größte Verbgruppe.",
+  "explanation": [
+   "Stamm + Endung. parlare → parl-: io parlo, tu parli, lui/lei parla, noi parliamo, voi parlate, loro parlano.",
+   "Betonung bei „loro“: PAR-la-no (nicht par-LA-no).",
+   "Verben auf -care/-gare behalten den harten Laut mit h: pagare → tu paghi, noi paghiamo.",
+   "Verben auf -iare haben nur ein i: mangiare → tu mangi, noi mangiamo."
+  ],
+  "examples": [
+   {
+    "target": "Parlo un po' d'italiano.",
+    "de": "Ich spreche ein bisschen Italienisch."
+   },
+   {
+    "target": "Dove lavori?",
+    "de": "Wo arbeitest du?"
+   },
+   {
+    "target": "Mangiamo alle otto.",
+    "de": "Wir essen um acht."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "input",
+    "prompt": "Io ___ (parlare) inglese.",
+    "answer": [
+     "parlo"
+    ],
+    "explain": "io → -o."
+   },
+   {
+    "id": "2",
+    "type": "input",
+    "prompt": "Tu ___ (lavorare) a Milano?",
+    "answer": [
+     "lavori"
+    ],
+    "explain": "tu → -i."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Noi ___ la pizza.",
+    "options": [
+     "mangiano",
+     "mangiamo",
+     "mangiate"
+    ],
+    "answer": "mangiamo",
+    "explain": "noi → -iamo (mangi- + amo, nur ein i)."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Lei ___ (abitare) a Roma.",
+    "answer": [
+     "abita"
+    ],
+    "explain": "lui/lei → -a."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Voi ___ italiano?",
+    "options": [
+     "parlate",
+     "parlano",
+     "parli"
+    ],
+    "answer": "parlate",
+    "explain": "voi → -ate."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Loro ___ (comprare) il pane.",
+    "answer": [
+     "comprano"
+    ],
+    "explain": "loro → -ano."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Tu ___ con la carta? (pagare)",
+    "options": [
+     "pagi",
+     "paghi",
+     "paga"
+    ],
+    "answer": "paghi",
+    "explain": "-gare: h bleibt den harten Laut → paghi."
+   }
+  ]
+ },
+ {
+  "id": "it-g-ere-ire",
+  "title": "Präsens: Verben auf -ere und -ire",
+  "level": "A1",
+  "summary": "vedere, dormire, capire – inklusive der -isc-Verben.",
+  "explanation": [
+   "-ere (vedere): vedo, vedi, vede, vediamo, vedete, vedono.",
+   "-ire (dormire): dormo, dormi, dorme, dormiamo, dormite, dormono. Fast wie -ere, nur voi: -ite.",
+   "Viele -ire-Verben schieben -isc- ein (außer bei noi/voi): capire → capisco, capisci, capisce, capiamo, capite, capiscono. Genauso: finire, preferire, pulire.",
+   "Aussprache: capisco = „ka-PIS-ko“, capisci = „ka-PI-schi“."
+  ],
+  "examples": [
+   {
+    "target": "Non capisco.",
+    "de": "Ich verstehe nicht."
+   },
+   {
+    "target": "Prendo un caffè.",
+    "de": "Ich nehme einen Kaffee."
+   },
+   {
+    "target": "Dormi bene?",
+    "de": "Schläfst du gut?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "input",
+    "prompt": "Io ___ (prendere) un cappuccino.",
+    "answer": [
+     "prendo"
+    ],
+    "explain": "io → -o."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Tu ___ il mare? (vedere)",
+    "options": [
+     "vedi",
+     "vede",
+     "vedo"
+    ],
+    "answer": "vedi",
+    "explain": "tu → -i."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Io non ___ . (capire)",
+    "options": [
+     "capo",
+     "capisco",
+     "capiamo"
+    ],
+    "answer": "capisco",
+    "explain": "capire ist ein -isc-Verb: capisco."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Lui ___ (dormire) fino alle dieci.",
+    "answer": [
+     "dorme"
+    ],
+    "explain": "lui/lei → -e."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Voi ___ il vino rosso? (preferire)",
+    "options": [
+     "preferiscete",
+     "preferite",
+     "preferisci"
+    ],
+    "answer": "preferite",
+    "explain": "Bei voi kein -isc-: preferite."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Loro ___ (scrivere) una lettera.",
+    "answer": [
+     "scrivono"
+    ],
+    "explain": "-ere, loro → -ono."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "A che ora ___ (finire) il film? (es = il film)",
+    "answer": [
+     "finisce"
+    ],
+    "explain": "finire mit -isc-: finisce."
+   }
+  ]
+ },
+ {
+  "id": "it-g-irregolari",
+  "title": "Wichtige unregelmäßige Verben",
+  "level": "A1",
+  "summary": "andare, fare, volere, potere – damit sagst du fast alles.",
+  "explanation": [
+   "andare (gehen/fahren): vado, vai, va, andiamo, andate, vanno.",
+   "fare (machen): faccio, fai, fa, facciamo, fate, fanno.",
+   "volere (wollen): voglio, vuoi, vuole, vogliamo, volete, vogliono. Höflich: vorrei (ich hätte gern).",
+   "potere (können/dürfen): posso, puoi, può, possiamo, potete, possono. „Posso …?“ ist die einfachste Art, höflich zu fragen."
+  ],
+  "examples": [
+   {
+    "target": "Vado al mare.",
+    "de": "Ich fahre ans Meer."
+   },
+   {
+    "target": "Cosa fai?",
+    "de": "Was machst du?"
+   },
+   {
+    "target": "Posso entrare?",
+    "de": "Darf ich reinkommen?"
+   },
+   {
+    "target": "Vuoi venire?",
+    "de": "Willst du mitkommen?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Io ___ a Firenze domani.",
+    "options": [
+     "ando",
+     "vado",
+     "va"
+    ],
+    "answer": "vado",
+    "explain": "andare: io vado."
+   },
+   {
+    "id": "2",
+    "type": "input",
+    "prompt": "Cosa ___ (fare, tu) stasera?",
+    "answer": [
+     "fai"
+    ],
+    "explain": "fare: tu fai."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "___ pagare con la carta? (Darf ich …)",
+    "options": [
+     "Posso",
+     "Puoi",
+     "Voglio"
+    ],
+    "answer": "Posso",
+    "explain": "potere: io posso."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Noi ___ (andare) in spiaggia.",
+    "answer": [
+     "andiamo"
+    ],
+    "explain": "andare: noi andiamo (regelmäßig bei noi)."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Loro ___ un gelato. (volere)",
+    "options": [
+     "vogliono",
+     "volono",
+     "vuole"
+    ],
+    "answer": "vogliono",
+    "explain": "volere: loro vogliono."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Che tempo ___ ? (fare, es)",
+    "answer": [
+     "fa"
+    ],
+    "explain": "Wetter mit fare: Che tempo fa? Fa caldo."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Ich hätte gern ein Wasser: ___ un'acqua.",
+    "options": [
+     "Voglio",
+     "Vorrei",
+     "Vuoi"
+    ],
+    "answer": "Vorrei",
+    "explain": "Höflich bestellen: vorrei."
+   }
+  ]
+ },
+ {
+  "id": "it-g-domande",
+  "title": "Fragewörter",
+  "level": "A1",
+  "summary": "Wer, was, wo, wann, wie, wie viel, warum.",
+  "explanation": [
+   "chi = wer · che cosa / cosa = was · dove = wo / wohin · quando = wann · come = wie · quanto/quanta = wie viel · perché = warum (und auch: weil).",
+   "Bei Ja/Nein-Fragen ändert sich nur die Satzmelodie, nicht die Wortstellung: „Sei stanco.“ (Du bist müde.) → „Sei stanco?“ (Bist du müde?)",
+   "dov'è = dove + è (wo ist). „Dov'è il bagno?“",
+   "quanto passt sich an: quanto costa? (wie viel kostet es), quanti anni? (wie viele Jahre)."
+  ],
+  "examples": [
+   {
+    "target": "Dove abiti?",
+    "de": "Wo wohnst du?"
+   },
+   {
+    "target": "Quando parte il treno?",
+    "de": "Wann fährt der Zug ab?"
+   },
+   {
+    "target": "Perché no?",
+    "de": "Warum nicht?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ costa il biglietto?",
+    "options": [
+     "Quanto",
+     "Quando",
+     "Come"
+    ],
+    "answer": "Quanto",
+    "explain": "Wie viel → quanto."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ ti chiami?",
+    "options": [
+     "Come",
+     "Chi",
+     "Cosa"
+    ],
+    "answer": "Come",
+    "explain": "Wie heißt du? → Come ti chiami?"
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "___ è la stazione? (Wo)",
+    "answer": [
+     "dove",
+     "dov'"
+    ],
+    "explain": "Wo → dove (zusammen: dov'è)."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "___ arriva Marco? – Domani.",
+    "options": [
+     "Quando",
+     "Dove",
+     "Perché"
+    ],
+    "answer": "Quando",
+    "explain": "Antwort ist eine Zeit → quando."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "___ è? – È mio fratello. (Wer)",
+    "answer": [
+     "chi"
+    ],
+    "explain": "Wer → chi (gesprochen „ki“)."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "___ studi l'italiano? – Perché amo l'Italia!",
+    "options": [
+     "Come",
+     "Perché",
+     "Che"
+    ],
+    "answer": "Perché",
+    "explain": "Warum → perché."
+   }
+  ]
+ }
+]

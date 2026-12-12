@@ -1,0 +1,740 @@
+[
+ {
+  "id": "en-v001",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Wie läuft's?",
+  "target": "How's it going?",
+  "example": "Hey Tom, how's it going?",
+  "exampleDe": "Hey Tom, wie läuft's?"
+ },
+ {
+  "id": "en-v002",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Was machst du beruflich?",
+  "target": "What do you do for a living?",
+  "example": "So, what do you do for a living?",
+  "exampleDe": "Und, was machst du beruflich?"
+ },
+ {
+  "id": "en-v003",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Lange nicht gesehen!",
+  "target": "Long time no see!",
+  "example": "Long time no see! How have you been?",
+  "exampleDe": "Lange nicht gesehen! Wie ist es dir ergangen?"
+ },
+ {
+  "id": "en-v004",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Schön, dich kennenzulernen",
+  "target": "Nice to meet you",
+  "example": "Nice to meet you, I'm Alex.",
+  "exampleDe": "Schön, dich kennenzulernen, ich bin Alex."
+ },
+ {
+  "id": "en-v005",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Ich bin mir nicht sicher",
+  "target": "I'm not sure",
+  "example": "I'm not sure what time it starts.",
+  "exampleDe": "Ich bin mir nicht sicher, wann es anfängt."
+ },
+ {
+  "id": "en-v006",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Das klingt gut",
+  "target": "That sounds good",
+  "example": "Pizza tonight? That sounds good!",
+  "exampleDe": "Heute Abend Pizza? Das klingt gut!"
+ },
+ {
+  "id": "en-v007",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Kein Problem (auf Dank)",
+  "target": "No worries",
+  "example": "\"Thanks for your help!\" – \"No worries.\"",
+  "exampleDe": "„Danke für deine Hilfe!\" – „Kein Problem.\""
+ },
+ {
+  "id": "en-v008",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Wie bitte? (höflich)",
+  "target": "Sorry, could you say that again?",
+  "example": "Sorry, could you say that again? It's quite loud here.",
+  "exampleDe": "Wie bitte? Es ist ziemlich laut hier."
+ },
+ {
+  "id": "en-v009",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "übrigens",
+  "target": "by the way",
+  "example": "By the way, did you watch the match?",
+  "exampleDe": "Übrigens, hast du das Spiel gesehen?"
+ },
+ {
+  "id": "en-v010",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "eigentlich, tatsächlich",
+  "target": "actually",
+  "example": "Actually, I've never been to London.",
+  "exampleDe": "Eigentlich war ich noch nie in London."
+ },
+ {
+  "id": "en-v011",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Es kommt darauf an",
+  "target": "It depends",
+  "example": "\"Do you like hiking?\" – \"It depends on the weather.\"",
+  "exampleDe": "„Wanderst du gern?\" – „Es kommt aufs Wetter an.\""
+ },
+ {
+  "id": "en-v012",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Ich freue mich darauf",
+  "target": "I'm looking forward to it",
+  "example": "We're going to Italy next week – I'm really looking forward to it.",
+  "exampleDe": "Wir fahren nächste Woche nach Italien – ich freue mich sehr darauf."
+ },
+ {
+  "id": "en-v013",
+  "topic": "Smalltalk",
+  "level": "B1",
+  "de": "Was hast du am Wochenende vor?",
+  "target": "What are you up to this weekend?",
+  "example": "What are you up to this weekend? Any plans?",
+  "exampleDe": "Was hast du am Wochenende vor? Schon Pläne?"
+ },
+ {
+  "id": "en-v014",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "meiner Meinung nach",
+  "target": "in my opinion",
+  "example": "In my opinion, the film was too long.",
+  "exampleDe": "Meiner Meinung nach war der Film zu lang."
+ },
+ {
+  "id": "en-v015",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "Ich stimme dir zu",
+  "target": "I agree with you",
+  "example": "I agree with you, it's a great idea.",
+  "exampleDe": "Ich stimme dir zu, das ist eine tolle Idee."
+ },
+ {
+  "id": "en-v016",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "Das sehe ich anders",
+  "target": "I see it differently",
+  "example": "Hmm, I see it differently.",
+  "exampleDe": "Hm, das sehe ich anders."
+ },
+ {
+  "id": "en-v017",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "ehrlich gesagt",
+  "target": "to be honest",
+  "example": "To be honest, I didn't like it.",
+  "exampleDe": "Ehrlich gesagt hat es mir nicht gefallen."
+ },
+ {
+  "id": "en-v018",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "Das ergibt Sinn",
+  "target": "That makes sense",
+  "example": "Oh, that makes sense now.",
+  "exampleDe": "Ah, jetzt ergibt das Sinn."
+ },
+ {
+  "id": "en-v019",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "enttäuscht",
+  "target": "disappointed",
+  "example": "I was disappointed with the hotel.",
+  "exampleDe": "Ich war vom Hotel enttäuscht."
+ },
+ {
+  "id": "en-v020",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "erleichtert",
+  "target": "relieved",
+  "example": "I was relieved when I found my keys.",
+  "exampleDe": "Ich war erleichtert, als ich meine Schlüssel fand."
+ },
+ {
+  "id": "en-v021",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "begeistert, aufgeregt",
+  "target": "excited",
+  "example": "I'm so excited about the trip!",
+  "exampleDe": "Ich freue mich so auf die Reise!"
+ },
+ {
+  "id": "en-v022",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "genervt",
+  "target": "annoyed",
+  "example": "I get annoyed when people are late.",
+  "exampleDe": "Ich bin genervt, wenn Leute zu spät kommen."
+ },
+ {
+  "id": "en-v023",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "stolz auf",
+  "target": "proud of",
+  "example": "You should be proud of yourself.",
+  "exampleDe": "Du solltest stolz auf dich sein."
+ },
+ {
+  "id": "en-v024",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "sich Sorgen machen um",
+  "target": "to worry about",
+  "example": "Don't worry about it.",
+  "exampleDe": "Mach dir keine Sorgen darüber."
+ },
+ {
+  "id": "en-v025",
+  "topic": "Meinung & Gefühle",
+  "level": "B1",
+  "de": "überrascht",
+  "target": "surprised",
+  "example": "I was surprised that she called.",
+  "exampleDe": "Ich war überrascht, dass sie angerufen hat."
+ },
+ {
+  "id": "en-v026",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Abflug",
+  "target": "departure",
+  "example": "The departure is at 7 a.m.",
+  "exampleDe": "Der Abflug ist um 7 Uhr."
+ },
+ {
+  "id": "en-v027",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Ankunft",
+  "target": "arrival",
+  "example": "Our arrival time is 10:30.",
+  "exampleDe": "Unsere Ankunftszeit ist 10:30 Uhr."
+ },
+ {
+  "id": "en-v028",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Gepäck",
+  "target": "luggage",
+  "example": "I only have hand luggage.",
+  "exampleDe": "Ich habe nur Handgepäck."
+ },
+ {
+  "id": "en-v029",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Bordkarte",
+  "target": "boarding pass",
+  "example": "Can I see your boarding pass, please?",
+  "exampleDe": "Darf ich Ihre Bordkarte sehen?"
+ },
+ {
+  "id": "en-v030",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "verpassen (Zug, Flug)",
+  "target": "to miss",
+  "example": "Hurry up, or we'll miss the train!",
+  "exampleDe": "Beeil dich, sonst verpassen wir den Zug!"
+ },
+ {
+  "id": "en-v031",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Verspätung haben",
+  "target": "to be delayed",
+  "example": "Our flight was delayed by two hours.",
+  "exampleDe": "Unser Flug hatte zwei Stunden Verspätung."
+ },
+ {
+  "id": "en-v032",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Unterkunft",
+  "target": "accommodation",
+  "example": "We still need to book accommodation.",
+  "exampleDe": "Wir müssen noch eine Unterkunft buchen."
+ },
+ {
+  "id": "en-v033",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "einchecken",
+  "target": "to check in",
+  "example": "We can check in after 3 p.m.",
+  "exampleDe": "Wir können ab 15 Uhr einchecken."
+ },
+ {
+  "id": "en-v034",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Hin- und Rückfahrkarte",
+  "target": "return ticket",
+  "example": "A return ticket to Oxford, please.",
+  "exampleDe": "Eine Hin- und Rückfahrkarte nach Oxford, bitte."
+ },
+ {
+  "id": "en-v035",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Sehenswürdigkeiten",
+  "target": "sights",
+  "example": "We saw all the sights in one day.",
+  "exampleDe": "Wir haben alle Sehenswürdigkeiten an einem Tag gesehen."
+ },
+ {
+  "id": "en-v036",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "Wegbeschreibung",
+  "target": "directions",
+  "example": "Could you give me directions to the station?",
+  "exampleDe": "Könnten Sie mir den Weg zum Bahnhof beschreiben?"
+ },
+ {
+  "id": "en-v037",
+  "topic": "Reisen",
+  "level": "B1",
+  "de": "in der Nähe",
+  "target": "nearby",
+  "example": "Is there a pharmacy nearby?",
+  "exampleDe": "Gibt es eine Apotheke in der Nähe?"
+ },
+ {
+  "id": "en-v038",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Besprechung",
+  "target": "meeting",
+  "example": "I'm in a meeting until 3.",
+  "exampleDe": "Ich bin bis 3 in einer Besprechung."
+ },
+ {
+  "id": "en-v039",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Frist, Abgabetermin",
+  "target": "deadline",
+  "example": "The deadline is next Friday.",
+  "exampleDe": "Die Frist ist nächsten Freitag."
+ },
+ {
+  "id": "en-v040",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Kollege, Kollegin",
+  "target": "colleague",
+  "example": "My colleagues are really nice.",
+  "exampleDe": "Meine Kollegen sind wirklich nett."
+ },
+ {
+  "id": "en-v041",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "sich bewerben um",
+  "target": "to apply for",
+  "example": "I applied for a new job.",
+  "exampleDe": "Ich habe mich um eine neue Stelle beworben."
+ },
+ {
+  "id": "en-v042",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Erfahrung",
+  "target": "experience",
+  "example": "I have five years of experience.",
+  "exampleDe": "Ich habe fünf Jahre Erfahrung."
+ },
+ {
+  "id": "en-v043",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "verantwortlich für",
+  "target": "responsible for",
+  "example": "I'm responsible for the budget.",
+  "exampleDe": "Ich bin für das Budget verantwortlich."
+ },
+ {
+  "id": "en-v044",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Vorstellungsgespräch",
+  "target": "job interview",
+  "example": "I have a job interview tomorrow.",
+  "exampleDe": "Ich habe morgen ein Vorstellungsgespräch."
+ },
+ {
+  "id": "en-v045",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "befördert werden",
+  "target": "to get promoted",
+  "example": "She got promoted last year.",
+  "exampleDe": "Sie wurde letztes Jahr befördert."
+ },
+ {
+  "id": "en-v046",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "kündigen (Job)",
+  "target": "to quit",
+  "example": "He quit his job to travel.",
+  "exampleDe": "Er hat seinen Job gekündigt, um zu reisen."
+ },
+ {
+  "id": "en-v047",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Gehalt",
+  "target": "salary",
+  "example": "The salary is quite good.",
+  "exampleDe": "Das Gehalt ist ziemlich gut."
+ },
+ {
+  "id": "en-v048",
+  "topic": "Arbeit",
+  "level": "B1",
+  "de": "Überstunden machen",
+  "target": "to work overtime",
+  "example": "I had to work overtime all week.",
+  "exampleDe": "Ich musste die ganze Woche Überstunden machen."
+ },
+ {
+  "id": "en-v049",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Ich hätte gern …",
+  "target": "I'd like …",
+  "example": "I'd like the chicken, please.",
+  "exampleDe": "Ich hätte gern das Hähnchen, bitte."
+ },
+ {
+  "id": "en-v050",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "die Rechnung",
+  "target": "the bill",
+  "example": "Could we have the bill, please?",
+  "exampleDe": "Könnten wir bitte die Rechnung haben?"
+ },
+ {
+  "id": "en-v051",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Trinkgeld",
+  "target": "tip",
+  "example": "Should we leave a tip?",
+  "exampleDe": "Sollen wir Trinkgeld geben?"
+ },
+ {
+  "id": "en-v052",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "einen Tisch reservieren",
+  "target": "to book a table",
+  "example": "I'd like to book a table for two.",
+  "exampleDe": "Ich möchte einen Tisch für zwei reservieren."
+ },
+ {
+  "id": "en-v053",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Vorspeise",
+  "target": "starter",
+  "example": "Shall we share a starter?",
+  "exampleDe": "Sollen wir uns eine Vorspeise teilen?"
+ },
+ {
+  "id": "en-v054",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Hauptgericht",
+  "target": "main course",
+  "example": "For the main course, I'll have the fish.",
+  "exampleDe": "Als Hauptgericht nehme ich den Fisch."
+ },
+ {
+  "id": "en-v055",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Nachtisch",
+  "target": "dessert",
+  "example": "I'm too full for dessert.",
+  "exampleDe": "Ich bin zu satt für Nachtisch."
+ },
+ {
+  "id": "en-v056",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "zum Mitnehmen",
+  "target": "to take away",
+  "example": "Is that to eat in or to take away?",
+  "exampleDe": "Zum hier Essen oder zum Mitnehmen?"
+ },
+ {
+  "id": "en-v057",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "anprobieren",
+  "target": "to try on",
+  "example": "Can I try this on?",
+  "exampleDe": "Kann ich das anprobieren?"
+ },
+ {
+  "id": "en-v058",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Umkleidekabine",
+  "target": "changing room",
+  "example": "Where are the changing rooms?",
+  "exampleDe": "Wo sind die Umkleidekabinen?"
+ },
+ {
+  "id": "en-v059",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "im Angebot",
+  "target": "on sale",
+  "example": "These shoes are on sale.",
+  "exampleDe": "Diese Schuhe sind im Angebot."
+ },
+ {
+  "id": "en-v060",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Kassenbon, Quittung",
+  "target": "receipt",
+  "example": "Do you need the receipt?",
+  "exampleDe": "Brauchen Sie den Kassenbon?"
+ },
+ {
+  "id": "en-v061",
+  "topic": "Restaurant & Einkaufen",
+  "level": "B1",
+  "de": "Geld zurückbekommen",
+  "target": "to get a refund",
+  "example": "Can I get a refund for this?",
+  "exampleDe": "Kann ich dafür mein Geld zurückbekommen?"
+ },
+ {
+  "id": "en-v062",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "herausfinden",
+  "target": "to find out",
+  "example": "I need to find out when the shop opens.",
+  "exampleDe": "Ich muss herausfinden, wann der Laden öffnet."
+ },
+ {
+  "id": "en-v063",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "aufgeben",
+  "target": "to give up",
+  "example": "Don't give up!",
+  "exampleDe": "Gib nicht auf!"
+ },
+ {
+  "id": "en-v064",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "sich kümmern um",
+  "target": "to look after",
+  "example": "Can you look after my dog?",
+  "exampleDe": "Kannst du dich um meinen Hund kümmern?"
+ },
+ {
+  "id": "en-v065",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "nachschlagen",
+  "target": "to look up",
+  "example": "Look it up in the dictionary.",
+  "exampleDe": "Schlag es im Wörterbuch nach."
+ },
+ {
+  "id": "en-v066",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "absagen",
+  "target": "to call off",
+  "example": "They called off the meeting.",
+  "exampleDe": "Sie haben die Besprechung abgesagt."
+ },
+ {
+  "id": "en-v067",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "aufschieben",
+  "target": "to put off",
+  "example": "Stop putting it off!",
+  "exampleDe": "Hör auf, es aufzuschieben!"
+ },
+ {
+  "id": "en-v068",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "sich gut verstehen mit",
+  "target": "to get on with",
+  "example": "I get on well with my boss.",
+  "exampleDe": "Ich verstehe mich gut mit meinem Chef."
+ },
+ {
+  "id": "en-v069",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "abholen",
+  "target": "to pick up",
+  "example": "I'll pick you up at eight.",
+  "exampleDe": "Ich hole dich um acht ab."
+ },
+ {
+  "id": "en-v070",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "jdn. enttäuschen",
+  "target": "to let someone down",
+  "example": "I won't let you down.",
+  "exampleDe": "Ich werde dich nicht enttäuschen."
+ },
+ {
+  "id": "en-v071",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "sich etwas ausdenken",
+  "target": "to come up with",
+  "example": "She came up with a great idea.",
+  "exampleDe": "Sie hat sich eine tolle Idee ausgedacht."
+ },
+ {
+  "id": "en-v072",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "etwas ertragen, hinnehmen",
+  "target": "to put up with",
+  "example": "I can't put up with this noise.",
+  "exampleDe": "Ich kann diesen Lärm nicht ertragen."
+ },
+ {
+  "id": "en-v073",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "mit etwas anfangen (Hobby)",
+  "target": "to take up",
+  "example": "I've taken up running.",
+  "exampleDe": "Ich habe mit dem Laufen angefangen."
+ },
+ {
+  "id": "en-v074",
+  "topic": "Phrasal Verbs",
+  "level": "B1",
+  "de": "zurückrufen",
+  "target": "to call back",
+  "example": "I'll call you back later.",
+  "exampleDe": "Ich rufe dich später zurück."
+ },
+ {
+  "id": "en-v075",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "Ich fühle mich nicht gut",
+  "target": "I don't feel well",
+  "example": "I don't feel well today.",
+  "exampleDe": "Ich fühle mich heute nicht gut."
+ },
+ {
+  "id": "en-v076",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "Kopfschmerzen",
+  "target": "headache",
+  "example": "I've got a terrible headache.",
+  "exampleDe": "Ich habe schreckliche Kopfschmerzen."
+ },
+ {
+  "id": "en-v077",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "Halsschmerzen",
+  "target": "sore throat",
+  "example": "I have a sore throat and a cough.",
+  "exampleDe": "Ich habe Halsschmerzen und Husten."
+ },
+ {
+  "id": "en-v078",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "sich erkälten",
+  "target": "to catch a cold",
+  "example": "I think I've caught a cold.",
+  "exampleDe": "Ich glaube, ich habe mich erkältet."
+ },
+ {
+  "id": "en-v079",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "Termin (Arzt)",
+  "target": "appointment",
+  "example": "I'd like to make an appointment.",
+  "exampleDe": "Ich möchte einen Termin vereinbaren."
+ },
+ {
+  "id": "en-v080",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "Rezept (vom Arzt)",
+  "target": "prescription",
+  "example": "You need a prescription for this.",
+  "exampleDe": "Dafür brauchen Sie ein Rezept."
+ },
+ {
+  "id": "en-v081",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "sich erholen",
+  "target": "to recover",
+  "example": "I hope you recover soon.",
+  "exampleDe": "Ich hoffe, du erholst dich bald."
+ },
+ {
+  "id": "en-v082",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "verletzt",
+  "target": "injured",
+  "example": "He was injured playing football.",
+  "exampleDe": "Er hat sich beim Fußball verletzt."
+ }
+]
