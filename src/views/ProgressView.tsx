@@ -99,7 +99,7 @@ export function ProgressView({ progress, setSettings, replace }: Props) {
         </label>
         <div className="actions">
           <button type="button" className="btn small" onClick={() => speak('Nice to meet you!', 'en-GB', progress.settings.speechRate)}>🔊 Test 🇬🇧</button>
-          <button type="button" className="btn small" onClick={() => speak('Piacere, mi chiamo Stefan.', 'it-IT', progress.settings.speechRate)}>🔊 Test 🇮🇹</button>
+          <button type="button" className="btn small" onClick={() => speak('Piacere, mi chiamo Alex.', 'it-IT', progress.settings.speechRate)}>🔊 Test 🇮🇹</button>
         </div>
         <p className="muted small">
           Vorlesen: {canSpeak ? 'verfügbar' : 'nicht verfügbar'} · Nachsprechen (Mikrofon): {canListen ? 'verfügbar' : 'in diesem Browser nicht verfügbar (am besten Chrome auf Android)'}

@@ -33,7 +33,7 @@ export function Today({ content, progress }: { content: LangContent; progress: P
   return (
     <div className="page">
       <section className="hero">
-        <h1>{hello}, Stefan!</h1>
+        <h1>{hello}!</h1>
         <p>
           {done === plan.steps.length
             ? `Tagesplan ${content.name} geschafft. Stark! 🎉`

@@ -158,8 +158,8 @@
   "level": "A1",
   "de": "Ich heiße …",
   "target": "Mi chiamo …",
-  "example": "Mi chiamo Stefan.",
-  "exampleDe": "Ich heiße Stefan."
+  "example": "Mi chiamo Alex.",
+  "exampleDe": "Ich heiße Alex."
  },
  {
   "id": "it-v019",
@@ -185,8 +185,8 @@
   "level": "A1",
   "de": "Ich komme aus Deutschland",
   "target": "Vengo dalla Germania",
-  "example": "Sono Stefan e vengo dalla Germania.",
-  "exampleDe": "Ich bin Stefan und komme aus Deutschland."
+  "example": "Sono Alex e vengo dalla Germania.",
+  "exampleDe": "Ich bin Alex und komme aus Deutschland."
  },
  {
   "id": "it-v022",
