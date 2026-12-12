@@ -135,8 +135,8 @@
    {
     "speaker": "Du",
     "you": true,
-    "text": "Ciao Giulia! Mi chiamo Stefan. Piacere!",
-    "de": "Hallo Giulia! Ich heiße Stefan. Freut mich!"
+    "text": "Ciao Giulia! Mi chiamo Alex. Piacere!",
+    "de": "Hallo Giulia! Ich heiße Alex. Freut mich!"
    },
    {
     "speaker": "Giulia",
@@ -618,8 +618,8 @@
    {
     "speaker": "Du",
     "you": true,
-    "text": "Sì, a nome Fuchs. Per tre notti.",
-    "de": "Ja, auf den Namen Fuchs. Für drei Nächte."
+    "text": "Sì, a nome Weber. Per tre notti.",
+    "de": "Ja, auf den Namen Weber. Für drei Nächte."
    },
    {
     "speaker": "Receptionist",
