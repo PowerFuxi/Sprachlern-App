@@ -1,0 +1,606 @@
+[
+ {
+  "id": "en-s-smalltalk",
+  "title": "Smalltalk mit einer neuen Kollegin",
+  "level": "B1",
+  "setting": "In der Kaffeeküche triffst du Emma, die neu im Team ist.",
+  "goal": "Dich vorstellen, Fragen stellen und das Gespräch am Laufen halten.",
+  "lines": [
+   {
+    "speaker": "Emma",
+    "you": false,
+    "text": "Hi! I don't think we've met. I'm Emma, I just started in marketing.",
+    "de": "Hi! Ich glaube, wir kennen uns noch nicht. Ich bin Emma, ich habe gerade im Marketing angefangen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Nice to meet you, Emma. I'm Stefan. How are you settling in?",
+    "de": "Schön, dich kennenzulernen, Emma. Ich bin Stefan. Wie lebst du dich ein?"
+   },
+   {
+    "speaker": "Emma",
+    "you": false,
+    "text": "Pretty well, thanks. Everyone's been really friendly. How long have you been here?",
+    "de": "Ziemlich gut, danke. Alle waren sehr freundlich. Wie lange bist du schon hier?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "About three years now. Where were you working before?",
+    "de": "Jetzt etwa drei Jahre. Wo hast du vorher gearbeitet?"
+   },
+   {
+    "speaker": "Emma",
+    "you": false,
+    "text": "At a small agency in Manchester. It was fun, but I wanted a change.",
+    "de": "Bei einer kleinen Agentur in Manchester. Es hat Spaß gemacht, aber ich wollte etwas Neues."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That makes sense. By the way, a few of us go for lunch on Fridays. Would you like to join us?",
+    "de": "Das ergibt Sinn. Übrigens, ein paar von uns gehen freitags zusammen Mittagessen. Möchtest du mitkommen?"
+   },
+   {
+    "speaker": "Emma",
+    "you": false,
+    "text": "I'd love to! Thanks for asking.",
+    "de": "Sehr gern! Danke, dass du fragst."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No worries. See you on Friday, then!",
+    "de": "Kein Problem. Dann bis Freitag!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I don't think we've met.",
+    "de": "Ich glaube, wir kennen uns noch nicht."
+   },
+   {
+    "target": "How are you settling in?",
+    "de": "Wie lebst du dich ein?"
+   },
+   {
+    "target": "How long have you been here?",
+    "de": "Wie lange bist du schon hier?"
+   },
+   {
+    "target": "Would you like to join us?",
+    "de": "Möchtest du mitkommen / dich uns anschließen?"
+   },
+   {
+    "target": "I'd love to!",
+    "de": "Sehr gern!"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst fragen, wie lange sie schon in der Stadt wohnt.",
+    "options": [
+     "How long do you live here?",
+     "How long have you lived here?",
+     "How long you are living here?"
+    ],
+    "answer": 1,
+    "explain": "Seit wann bis jetzt → Present Perfect: How long have you lived here?"
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst höflich eine Einladung annehmen.",
+    "options": [
+     "I'd love to!",
+     "I want it.",
+     "Yes, I must."
+    ],
+    "answer": 0,
+    "explain": "„I'd love to“ ist die natürlichste Zusage."
+   },
+   {
+    "id": "3",
+    "prompt": "Du hast etwas nicht verstanden.",
+    "options": [
+     "What?",
+     "Sorry, could you say that again?",
+     "Repeat!"
+    ],
+    "answer": 1,
+    "explain": "Höflich nachfragen: „Sorry, could you say that again?“"
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst das Gespräch beenden und gehen.",
+    "options": [
+     "Anyway, I'd better get back to work. Nice talking to you!",
+     "Goodbye, I go now.",
+     "Stop, I have work."
+    ],
+    "answer": 0,
+    "explain": "„I'd better get back to …“ ist eine freundliche Art, ein Gespräch zu beenden."
+   }
+  ]
+ },
+ {
+  "id": "en-s-restaurant",
+  "title": "Im Restaurant bestellen",
+  "level": "B1",
+  "setting": "Du bist mit einem Freund in einem Pub in London.",
+  "goal": "Einen Tisch bekommen, bestellen, nachfragen und bezahlen.",
+  "lines": [
+   {
+    "speaker": "Waiter",
+    "you": false,
+    "text": "Good evening! Do you have a reservation?",
+    "de": "Guten Abend! Haben Sie reserviert?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, we don't. Have you got a table for two?",
+    "de": "Nein. Haben Sie einen Tisch für zwei?"
+   },
+   {
+    "speaker": "Waiter",
+    "you": false,
+    "text": "Sure, follow me. Can I get you something to drink?",
+    "de": "Klar, folgen Sie mir. Darf ich Ihnen etwas zu trinken bringen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Could we have two pints of the local ale, please? And what would you recommend to eat?",
+    "de": "Könnten wir bitte zwei Pints vom lokalen Bier haben? Und was würden Sie zum Essen empfehlen?"
+   },
+   {
+    "speaker": "Waiter",
+    "you": false,
+    "text": "The fish and chips is very popular, and the pie of the day is steak and mushroom.",
+    "de": "Fish and Chips ist sehr beliebt, und die Pastete des Tages ist mit Rindfleisch und Pilzen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'll have the pie, please. Does it come with vegetables?",
+    "de": "Ich nehme die Pastete, bitte. Ist da Gemüse dabei?"
+   },
+   {
+    "speaker": "Waiter",
+    "you": false,
+    "text": "Yes, with peas and mashed potatoes.",
+    "de": "Ja, mit Erbsen und Kartoffelbrei."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfect. … Excuse me, could we have the bill, please? Can I pay by card?",
+    "de": "Perfekt. … Entschuldigung, könnten wir bitte die Rechnung haben? Kann ich mit Karte zahlen?"
+   },
+   {
+    "speaker": "Waiter",
+    "you": false,
+    "text": "Of course. Would you like to pay together or separately?",
+    "de": "Natürlich. Zusammen oder getrennt?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Together, please.",
+    "de": "Zusammen, bitte."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Have you got a table for two?",
+    "de": "Haben Sie einen Tisch für zwei?"
+   },
+   {
+    "target": "What would you recommend?",
+    "de": "Was würden Sie empfehlen?"
+   },
+   {
+    "target": "I'll have the …",
+    "de": "Ich nehme den/die/das …"
+   },
+   {
+    "target": "Does it come with …?",
+    "de": "Ist … dabei?"
+   },
+   {
+    "target": "Could we have the bill, please?",
+    "de": "Könnten wir bitte die Rechnung haben?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du möchtest bestellen.",
+    "options": [
+     "I'll have the burger, please.",
+     "I become the burger.",
+     "Give me burger."
+    ],
+    "answer": 0,
+    "explain": "„I become“ ist ein typischer Fehler (bekommen ≠ become). Besser: „I'll have …“"
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst wissen, was der Kellner empfiehlt.",
+    "options": [
+     "What do you recommend me?",
+     "What would you recommend?",
+     "What is your recommend?"
+    ],
+    "answer": 1,
+    "explain": "„What would you recommend?“ ist korrekt und höflich."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst zahlen (britisches Englisch).",
+    "options": [
+     "The calculation, please.",
+     "Could we have the bill, please?",
+     "I want to pay the check now."
+    ],
+    "answer": 1,
+    "explain": "In Großbritannien: the bill. In den USA: the check."
+   },
+   {
+    "id": "4",
+    "prompt": "Das Essen ist kalt. Du beschwerst dich höflich.",
+    "options": [
+     "This is cold. Bad!",
+     "I'm sorry, but my food is a bit cold. Could you warm it up?",
+     "You must make it hot."
+    ],
+    "answer": 1,
+    "explain": "Mit „I'm sorry, but …“ und einer Frage klingt eine Beschwerde höflich."
+   }
+  ]
+ },
+ {
+  "id": "en-s-airport",
+  "title": "Check-in am Flughafen",
+  "level": "B1",
+  "setting": "Du checkst am Flughafen Dublin für deinen Rückflug ein.",
+  "goal": "Gepäck aufgeben, Sitzplatz wählen und nach dem Gate fragen.",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Good morning. Where are you flying to today?",
+    "de": "Guten Morgen. Wohin fliegen Sie heute?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "To Munich. Here's my passport.",
+    "de": "Nach München. Hier ist mein Pass."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Thank you. Are you checking in any bags?",
+    "de": "Danke. Geben Sie Gepäck auf?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, just this suitcase. I've also got hand luggage.",
+    "de": "Ja, nur diesen Koffer. Ich habe auch Handgepäck."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Would you prefer a window or an aisle seat?",
+    "de": "Möchten Sie lieber einen Fenster- oder einen Gangplatz?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "An aisle seat, please. Is the flight on time?",
+    "de": "Einen Gangplatz, bitte. Ist der Flug pünktlich?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "I'm afraid it's delayed by about forty minutes. Boarding starts at 11:20 at gate B14.",
+    "de": "Leider hat er etwa vierzig Minuten Verspätung. Das Boarding beginnt um 11:20 Uhr an Gate B14."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Okay, thanks for letting me know. Have a nice day!",
+    "de": "Okay, danke für die Info. Schönen Tag noch!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Are you checking in any bags?",
+    "de": "Geben Sie Gepäck auf?"
+   },
+   {
+    "target": "A window / an aisle seat",
+    "de": "Ein Fenster- / Gangplatz"
+   },
+   {
+    "target": "Is the flight on time?",
+    "de": "Ist der Flug pünktlich?"
+   },
+   {
+    "target": "It's delayed by forty minutes.",
+    "de": "Er hat vierzig Minuten Verspätung."
+   },
+   {
+    "target": "Thanks for letting me know.",
+    "de": "Danke für die Info."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst einen Platz am Gang.",
+    "options": [
+     "A corridor place, please.",
+     "An aisle seat, please.",
+     "A seat on the way, please."
+    ],
+    "answer": 1,
+    "explain": "Gangplatz = aisle seat (das s wird nicht gesprochen: „ail“)."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst, ob der Flug Verspätung hat.",
+    "options": [
+     "Is the flight delayed?",
+     "Has the flight late?",
+     "Is the flight too late?"
+    ],
+    "answer": 0,
+    "explain": "„Is the flight delayed?“ oder „Is the flight on time?“"
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst, wo das Gate ist.",
+    "options": [
+     "Where is the gate B14, please?",
+     "Could you tell me where gate B14 is?",
+     "Where gate B14 is?"
+    ],
+    "answer": 1,
+    "explain": "Indirekte Frage: Wortstellung wie im Aussagesatz (where gate B14 is)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-doctor",
+  "title": "Beim Arzt",
+  "level": "B1",
+  "setting": "Du bist im Urlaub krank geworden und gehst zu einer Arztpraxis.",
+  "goal": "Beschwerden beschreiben und Anweisungen verstehen.",
+  "lines": [
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Hello, take a seat. What seems to be the problem?",
+    "de": "Hallo, setzen Sie sich. Was fehlt Ihnen denn?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've had a sore throat and a headache since Tuesday.",
+    "de": "Ich habe seit Dienstag Halsschmerzen und Kopfschmerzen."
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Have you got a temperature?",
+    "de": "Haben Sie Fieber?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, I think so. I felt really hot last night.",
+    "de": "Ja, ich glaube schon. Letzte Nacht war mir richtig heiß."
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Let me have a look. … It's a throat infection. I'll give you a prescription for some antibiotics.",
+    "de": "Lassen Sie mich mal sehen. … Es ist eine Halsentzündung. Ich gebe Ihnen ein Rezept für ein Antibiotikum."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "How often should I take them?",
+    "de": "Wie oft soll ich sie nehmen?"
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Three times a day after meals, for seven days. And drink plenty of water.",
+    "de": "Dreimal täglich nach dem Essen, sieben Tage lang. Und trinken Sie viel Wasser."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thank you, doctor.",
+    "de": "Danke, Herr Doktor / Frau Doktor."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "What seems to be the problem?",
+    "de": "Was fehlt Ihnen?"
+   },
+   {
+    "target": "I've had … since Tuesday.",
+    "de": "Ich habe seit Dienstag …"
+   },
+   {
+    "target": "Have you got a temperature?",
+    "de": "Haben Sie Fieber?"
+   },
+   {
+    "target": "How often should I take them?",
+    "de": "Wie oft soll ich sie nehmen?"
+   },
+   {
+    "target": "three times a day",
+    "de": "dreimal täglich"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du hast seit drei Tagen Husten.",
+    "options": [
+     "I have a cough since three days.",
+     "I've had a cough for three days.",
+     "I had a cough since three days."
+    ],
+    "answer": 1,
+    "explain": "Seit (bis jetzt) → Present Perfect + for (Zeitraum)."
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst sagen, dass du Fieber hast.",
+    "options": [
+     "I have fever.",
+     "I've got a temperature.",
+     "I am hot of fever."
+    ],
+    "answer": 1,
+    "explain": "Im britischen Englisch: „I've got a temperature“ (auch: „I have a fever“)."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst, ob du in der Apotheke ein Rezept brauchst.",
+    "options": [
+     "Do I need a prescription for this?",
+     "Do I need a recipe for this?",
+     "Must I have a receipt?"
+    ],
+    "answer": 0,
+    "explain": "Rezept vom Arzt = prescription. recipe = Kochrezept, receipt = Kassenbon."
+   }
+  ]
+ },
+ {
+  "id": "en-s-hotel",
+  "title": "Problem im Hotel",
+  "level": "B1",
+  "setting": "Die Klimaanlage in deinem Hotelzimmer funktioniert nicht. Du gehst zur Rezeption.",
+  "goal": "Ein Problem höflich, aber bestimmt schildern und eine Lösung bekommen.",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Hi there, how can I help?",
+    "de": "Hallo, wie kann ich helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi, I'm in room 312. I'm afraid the air conditioning isn't working.",
+    "de": "Hallo, ich bin in Zimmer 312. Leider funktioniert die Klimaanlage nicht."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Oh, I'm sorry about that. Have you tried the remote control on the wall?",
+    "de": "Oh, das tut mir leid. Haben Sie die Fernbedienung an der Wand probiert?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, I have, but nothing happens. It's really hot in the room.",
+    "de": "Ja, aber es passiert nichts. Es ist wirklich heiß im Zimmer."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "I'll send someone up to fix it straight away.",
+    "de": "Ich schicke sofort jemanden hoch, der das repariert."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thanks. If it can't be fixed today, would it be possible to change rooms?",
+    "de": "Danke. Falls es heute nicht repariert werden kann, wäre ein Zimmerwechsel möglich?"
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Of course. Let me know in an hour if it's still not working.",
+    "de": "Natürlich. Geben Sie mir in einer Stunde Bescheid, falls es dann noch nicht geht."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great, I really appreciate it.",
+    "de": "Super, das weiß ich wirklich zu schätzen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'm afraid … isn't working.",
+    "de": "Leider funktioniert … nicht."
+   },
+   {
+    "target": "Nothing happens.",
+    "de": "Es passiert nichts."
+   },
+   {
+    "target": "Would it be possible to …?",
+    "de": "Wäre es möglich, …?"
+   },
+   {
+    "target": "straight away",
+    "de": "sofort"
+   },
+   {
+    "target": "I really appreciate it.",
+    "de": "Das weiß ich sehr zu schätzen."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Die Dusche ist kaputt. Du sagst es höflich.",
+    "options": [
+     "The shower is broken, fix it.",
+     "I'm afraid the shower isn't working.",
+     "Your shower is bad."
+    ],
+    "answer": 1,
+    "explain": "„I'm afraid …“ macht schlechte Nachrichten höflich."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst, ob ein Zimmerwechsel möglich ist.",
+    "options": [
+     "Would it be possible to change rooms?",
+     "Can I change the room please now?",
+     "I want other room."
+    ],
+    "answer": 0,
+    "explain": "„Would it be possible to …?“ ist sehr höflich."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst dich für die Hilfe bedanken.",
+    "options": [
+     "I appreciate it.",
+     "I value it.",
+     "Thank you for your help me."
+    ],
+    "answer": 0,
+    "explain": "„I (really) appreciate it“ ist eine natürliche Dankesformel."
+   }
+  ]
+ }
+]
