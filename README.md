@@ -26,6 +26,9 @@ npm test         # Tests
 npm run build    # Produktionsbuild
 ```
 
-## Veröffentlichung
-Jeder Push auf `main` baut die App und veröffentlicht sie über GitHub Actions auf GitHub Pages
-(`.github/workflows/deploy.yml`). Einmalig nötig: Repository → Settings → Pages → Source: **GitHub Actions**.
+## Branches & Veröffentlichung
+- `dev` – Entwicklungsstand. Neue Funktionen und Inhalte kommen per Pull Request hierher. Tests laufen automatisch.
+- `prod` – die Live-Version. Ein Pull Request `dev → prod` veröffentlicht die App über GitHub Actions auf GitHub Pages
+  (`.github/workflows/deploy.yml`).
+
+Einmalig nötig: Repository → Settings → Pages → Source: **GitHub Actions**.
