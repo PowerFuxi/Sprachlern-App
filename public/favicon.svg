@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1f6f5c"/>
+  <path d="M96 150c0-30 24-54 54-54h150c30 0 54 24 54 54v90c0 30-24 54-54 54h-80l-62 52v-52h-8c-30 0-54-24-54-54z" fill="#ffffff"/>
+  <path d="M232 266c0-26 21-46 46-46h132c26 0 46 20 46 46v80c0 26-20 46-46 46h-6v46l-54-46h-72c-25 0-46-20-46-46z" fill="#f3c86b"/>
+  <rect x="140" y="152" width="30" height="86" rx="6" fill="#009246"/>
+  <rect x="176" y="152" width="30" height="86" rx="6" fill="#d9d9d9"/>
+  <rect x="212" y="152" width="30" height="86" rx="6" fill="#ce2b37"/>
+  <text x="344" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="78" fill="#1f3a6e">EN</text>
+</svg>

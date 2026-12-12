@@ -1,0 +1,632 @@
+[
+ {
+  "id": "en-g-presperf",
+  "title": "Present Perfect oder Simple Past?",
+  "level": "B1",
+  "summary": "Wann sagt man „I have done“ und wann „I did“?",
+  "explanation": [
+   "Simple Past (I went, I saw): abgeschlossene Handlung zu einem bestimmten Zeitpunkt in der Vergangenheit. Signalwörter: yesterday, last week, in 2019, two days ago, when I was a child.",
+   "Present Perfect (I have gone, I have seen): Die Zeit ist nicht genannt oder noch nicht vorbei, oder es geht um Erfahrung bzw. das Ergebnis jetzt. Signalwörter: ever, never, already, yet, just, so far, since, for.",
+   "Achtung, typischer Fehler für Deutsche: „Ich habe ihn gestern gesehen“ heißt NICHT „I have seen him yesterday“, sondern „I saw him yesterday“. Sobald ein Zeitpunkt in der Vergangenheit genannt wird, nimmst du Simple Past.",
+   "since + Zeitpunkt (since 2020, since Monday), for + Zeitraum (for three years). „Ich wohne seit drei Jahren hier“ = „I have lived here for three years“."
+  ],
+  "examples": [
+   {
+    "target": "Have you ever been to Scotland?",
+    "de": "Warst du schon mal in Schottland?"
+   },
+   {
+    "target": "I went to Scotland last summer.",
+    "de": "Ich war letzten Sommer in Schottland."
+   },
+   {
+    "target": "I've just finished my work.",
+    "de": "Ich bin gerade mit der Arbeit fertig geworden."
+   },
+   {
+    "target": "We have known each other since 2015.",
+    "de": "Wir kennen uns seit 2015."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "I ___ him yesterday.",
+    "options": [
+     "have seen",
+     "saw",
+     "see"
+    ],
+    "answer": "saw",
+    "explain": "„yesterday“ ist ein Zeitpunkt in der Vergangenheit → Simple Past."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ sushi?",
+    "options": [
+     "Did you ever eat",
+     "Have you ever eaten",
+     "Do you ever ate"
+    ],
+    "answer": "Have you ever eaten",
+    "explain": "„ever“ = Erfahrung bis jetzt → Present Perfect."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "We have lived here ___ ten years.",
+    "options": [
+     "since",
+     "for",
+     "ago"
+    ],
+    "answer": "for",
+    "explain": "Zeitraum (ten years) → for."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "She has worked here ___ 2021.",
+    "options": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": "since",
+    "explain": "Zeitpunkt (2021) → since."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "I ___ (not finish) my report yet.",
+    "answer": [
+     "haven't finished",
+     "have not finished"
+    ],
+    "explain": "„yet“ → Present Perfect, verneint: haven't + 3. Form."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Two weeks ago we ___ (go) to Rome.",
+    "answer": [
+     "went"
+    ],
+    "explain": "„two weeks ago“ → Simple Past von go = went."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Oh no! I ___ my keys. I can't open the door.",
+    "options": [
+     "lost",
+     "have lost"
+    ],
+    "answer": "have lost",
+    "explain": "Das Ergebnis ist jetzt wichtig (Tür geht nicht auf) → Present Perfect."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "When ___ ? – At 6 o'clock.",
+    "options": [
+     "have you arrived",
+     "did you arrive",
+     "you arrived"
+    ],
+    "answer": "did you arrive",
+    "explain": "Frage nach dem Zeitpunkt (When?) → Simple Past: did you arrive."
+   }
+  ]
+ },
+ {
+  "id": "en-g-cond",
+  "title": "If-Sätze (Conditionals)",
+  "level": "B1",
+  "summary": "Wenn …, dann …: real, unwahrscheinlich und vergangen.",
+  "explanation": [
+   "Typ 1 – reale Möglichkeit: If + Present, will + Infinitiv. „If it rains, I'll stay at home.“",
+   "Typ 2 – unwahrscheinlich oder ausgedacht: If + Past, would + Infinitiv. „If I had more time, I would learn Italian.“ Bei „to be“ sagt man oft „If I were you …“ (= An deiner Stelle …).",
+   "Typ 3 – verpasste Vergangenheit: If + had + 3. Form, would have + 3. Form. „If I had left earlier, I would have caught the train.“",
+   "Wichtig: Im if-Teil steht nie „will“ oder „would“! Also nicht „If I would have time …“."
+  ],
+  "examples": [
+   {
+    "target": "If you call me, I'll pick you up.",
+    "de": "Wenn du mich anrufst, hole ich dich ab."
+   },
+   {
+    "target": "If I won the lottery, I would travel the world.",
+    "de": "Wenn ich im Lotto gewinnen würde, würde ich um die Welt reisen."
+   },
+   {
+    "target": "If I were you, I'd take the job.",
+    "de": "An deiner Stelle würde ich den Job annehmen."
+   },
+   {
+    "target": "If we had booked earlier, it would have been cheaper.",
+    "de": "Wenn wir früher gebucht hätten, wäre es billiger gewesen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "If it ___ tomorrow, we'll go to the beach.",
+    "options": [
+     "will be sunny",
+     "is sunny",
+     "would be sunny"
+    ],
+    "answer": "is sunny",
+    "explain": "Typ 1: im if-Teil Present, kein will."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "If I ___ rich, I would buy a house in Tuscany.",
+    "options": [
+     "am",
+     "were",
+     "would be"
+    ],
+    "answer": "were",
+    "explain": "Typ 2: If + Past (bei be oft „were“)."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "If I had more time, I ___ (learn) to play the guitar.",
+    "answer": [
+     "would learn",
+     "'d learn"
+    ],
+    "explain": "Typ 2: would + Infinitiv."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "If you ___ harder, you would have passed the exam.",
+    "options": [
+     "studied",
+     "had studied",
+     "would study"
+    ],
+    "answer": "had studied",
+    "explain": "Typ 3: If + had + 3. Form."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "If you heat ice, it ___ (melt).",
+    "answer": [
+     "melts"
+    ],
+    "explain": "Allgemeingültige Tatsache (Typ 0): beide Teile im Present."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "___ you, I'd talk to her.",
+    "options": [
+     "If I am",
+     "If I were",
+     "If I would be"
+    ],
+    "answer": "If I were",
+    "explain": "Feste Wendung für Ratschläge: If I were you … = An deiner Stelle …"
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "If we had left earlier, we ___ (not miss) the flight.",
+    "answer": [
+     "wouldn't have missed",
+     "would not have missed"
+    ],
+    "explain": "Typ 3: would have + 3. Form, verneint."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "I'll call you if I ___ any news.",
+    "options": [
+     "will get",
+     "get",
+     "got"
+    ],
+    "answer": "get",
+    "explain": "Typ 1: if-Teil im Present."
+   }
+  ]
+ },
+ {
+  "id": "en-g-usedto",
+  "title": "used to, be used to, get used to",
+  "level": "B1",
+  "summary": "Früher-Gewohnheiten und sich an etwas gewöhnen.",
+  "explanation": [
+   "used to + Infinitiv = früher (heute nicht mehr). „I used to smoke.“ = Ich habe früher geraucht. Frage/Verneinung: „Did you use to …?“, „I didn't use to …“.",
+   "be used to + -ing/Nomen = an etwas gewöhnt sein. „I'm used to getting up early.“",
+   "get used to + -ing/Nomen = sich an etwas gewöhnen (Prozess). „I'm getting used to driving on the left.“",
+   "Merke: Nach „be/get used to“ kommt -ing, weil „to“ hier eine Präposition ist."
+  ],
+  "examples": [
+   {
+    "target": "I used to live in Hamburg.",
+    "de": "Ich habe früher in Hamburg gewohnt."
+   },
+   {
+    "target": "She isn't used to the cold weather.",
+    "de": "Sie ist das kalte Wetter nicht gewohnt."
+   },
+   {
+    "target": "You'll get used to it.",
+    "de": "Du wirst dich daran gewöhnen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "When I was a kid, I ___ play football every day.",
+    "options": [
+     "used to",
+     "am used to",
+     "get used to"
+    ],
+    "answer": "used to",
+    "explain": "Gewohnheit früher → used to + Infinitiv."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "I'm used to ___ in a big city.",
+    "options": [
+     "live",
+     "living",
+     "lived"
+    ],
+    "answer": "living",
+    "explain": "be used to + -ing."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "It took me months to get used to ___ (work) at night.",
+    "answer": [
+     "working"
+    ],
+    "explain": "get used to + -ing."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "___ you use to have long hair?",
+    "options": [
+     "Were",
+     "Did",
+     "Have"
+    ],
+    "answer": "Did",
+    "explain": "Frage: Did you use to …?"
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Don't worry, you'll soon ___ the new job.",
+    "options": [
+     "used to",
+     "get used to",
+     "use to"
+    ],
+    "answer": "get used to",
+    "explain": "Sich gewöhnen (Prozess) → get used to."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "We ___ (früher) go camping every summer.",
+    "answer": [
+     "used to"
+    ],
+    "explain": "„früher“ → used to."
+   }
+  ]
+ },
+ {
+  "id": "en-g-modals",
+  "title": "Ratschläge & Pflichten: should, must, have to",
+  "level": "B1",
+  "summary": "Der Unterschied zwischen mustn't und don't have to.",
+  "explanation": [
+   "should = sollte (Ratschlag). „You should see a doctor.“",
+   "must = muss (eigene Überzeugung, Regel). have to = muss (äußere Notwendigkeit). Im Alltag hört man „have to“ viel häufiger.",
+   "Vorsicht, Falle: mustn't = darf nicht (Verbot)! „You mustn't smoke here.“ – don't have to = muss nicht (nicht nötig). „You don't have to come.“",
+   "Vergangenheit von must/have to: had to. „I had to work late yesterday.“"
+  ],
+  "examples": [
+   {
+    "target": "You should try the lasagne.",
+    "de": "Du solltest die Lasagne probieren."
+   },
+   {
+    "target": "I have to get up at six tomorrow.",
+    "de": "Ich muss morgen um sechs aufstehen."
+   },
+   {
+    "target": "You don't have to pay, it's free.",
+    "de": "Du musst nicht zahlen, es ist kostenlos."
+   },
+   {
+    "target": "You mustn't park here.",
+    "de": "Du darfst hier nicht parken."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "You look tired. You ___ go to bed earlier.",
+    "options": [
+     "should",
+     "mustn't",
+     "don't have to"
+    ],
+    "answer": "should",
+    "explain": "Ratschlag → should."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "It's Sunday, so I ___ get up early.",
+    "options": [
+     "mustn't",
+     "don't have to",
+     "should"
+    ],
+    "answer": "don't have to",
+    "explain": "Nicht nötig → don't have to (muss nicht)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "You ___ use your phone during the exam.",
+    "options": [
+     "don't have to",
+     "mustn't",
+     "shouldn't have"
+    ],
+    "answer": "mustn't",
+    "explain": "Verbot → mustn't (darf nicht)."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Yesterday I ___ (musste) work until 9 p.m.",
+    "answer": [
+     "had to"
+    ],
+    "explain": "Vergangenheit von have to/must → had to."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Does she ___ wear a uniform at work?",
+    "options": [
+     "must",
+     "have to",
+     "has to"
+    ],
+    "answer": "have to",
+    "explain": "Frage mit does → Grundform: have to."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "You ___ (solltest nicht) eat so much sugar.",
+    "answer": [
+     "shouldn't",
+     "should not"
+    ],
+    "explain": "Negativer Ratschlag → shouldn't."
+   }
+  ]
+ },
+ {
+  "id": "en-g-gerund",
+  "title": "-ing oder to? (Gerund & Infinitive)",
+  "level": "B1",
+  "summary": "enjoy doing, want to do, stop doing vs. stop to do.",
+  "explanation": [
+   "Nach manchen Verben folgt -ing: enjoy, mind, finish, avoid, suggest, can't stand, keep, give up. „I enjoy cooking.“",
+   "Nach anderen folgt to + Infinitiv: want, decide, hope, plan, agree, promise, need, would like. „I decided to stay.“",
+   "Nach Präpositionen immer -ing: „I'm interested in learning Italian.“, „before leaving“, „thanks for coming“.",
+   "Bedeutungsunterschied: „I stopped smoking“ (ich habe aufgehört zu rauchen) vs. „I stopped to smoke“ (ich habe angehalten, um zu rauchen). „Remember to call“ (denk dran anzurufen) vs. „I remember calling“ (ich erinnere mich, angerufen zu haben)."
+  ],
+  "examples": [
+   {
+    "target": "Do you mind opening the window?",
+    "de": "Würdest du bitte das Fenster öffnen?"
+   },
+   {
+    "target": "We're planning to visit Naples.",
+    "de": "Wir planen, Neapel zu besuchen."
+   },
+   {
+    "target": "I'm looking forward to seeing you.",
+    "de": "Ich freue mich darauf, dich zu sehen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "I really enjoy ___ new languages.",
+    "options": [
+     "to learn",
+     "learning",
+     "learn"
+    ],
+    "answer": "learning",
+    "explain": "enjoy + -ing."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "We decided ___ the train.",
+    "options": [
+     "taking",
+     "to take",
+     "take"
+    ],
+    "answer": "to take",
+    "explain": "decide + to."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "I'm looking forward to ___ (meet) you.",
+    "answer": [
+     "meeting"
+    ],
+    "explain": "look forward to: „to“ ist Präposition → -ing."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Would you mind ___ a bit quieter?",
+    "options": [
+     "to be",
+     "being",
+     "be"
+    ],
+    "answer": "being",
+    "explain": "mind + -ing."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "Don't forget ___ (buy) some milk.",
+    "answer": [
+     "to buy"
+    ],
+    "explain": "forget/remember + to = an etwas Zukünftiges denken."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "He gave up ___ last year.",
+    "options": [
+     "to smoke",
+     "smoking",
+     "smoke"
+    ],
+    "answer": "smoking",
+    "explain": "give up + -ing."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "She is good at ___ (cook).",
+    "answer": [
+     "cooking"
+    ],
+    "explain": "Nach Präposition (at) → -ing."
+   }
+  ]
+ },
+ {
+  "id": "en-g-passive",
+  "title": "Passiv",
+  "level": "B1",
+  "summary": "It was built … – wenn die Handlung wichtiger ist als wer sie macht.",
+  "explanation": [
+   "Bildung: Form von „be“ + 3. Form (past participle). Die Zeit steckt im „be“.",
+   "Present: „English is spoken here.“ – Past: „The bridge was built in 1890.“ – Present Perfect: „My bike has been stolen.“ – Zukunft: „It will be finished tomorrow.“",
+   "Wer es gemacht hat, kommt mit „by“: „The book was written by Agatha Christie.“",
+   "Im Alltag oft mit „get“: „He got fired.“, „We got invited.“"
+  ],
+  "examples": [
+   {
+    "target": "The museum is closed on Mondays.",
+    "de": "Das Museum ist montags geschlossen."
+   },
+   {
+    "target": "My wallet was stolen.",
+    "de": "Mein Geldbeutel wurde gestohlen."
+   },
+   {
+    "target": "The meeting has been cancelled.",
+    "de": "Die Besprechung wurde abgesagt."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Pizza ___ in Naples.",
+    "options": [
+     "invented",
+     "was invented",
+     "has invent"
+    ],
+    "answer": "was invented",
+    "explain": "Passiv Vergangenheit: was + 3. Form."
+   },
+   {
+    "id": "2",
+    "type": "input",
+    "prompt": "Italian ___ (speak) in Switzerland too.",
+    "answer": [
+     "is spoken"
+    ],
+    "explain": "Passiv Präsens: is + spoken."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "My car ___ . I have to take the bus.",
+    "options": [
+     "has been stolen",
+     "has stolen",
+     "stole"
+    ],
+    "answer": "has been stolen",
+    "explain": "Passiv Present Perfect: has been + 3. Form."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "The results ___ (announce) tomorrow.",
+    "answer": [
+     "will be announced"
+    ],
+    "explain": "Passiv Zukunft: will be + 3. Form."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "The Mona Lisa was painted ___ Leonardo da Vinci.",
+    "options": [
+     "from",
+     "by",
+     "of"
+    ],
+    "answer": "by",
+    "explain": "Der Handelnde kommt mit „by“."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "The windows ___ (clean) every week.",
+    "answer": [
+     "are cleaned"
+    ],
+    "explain": "Plural, Präsens: are + 3. Form."
+   }
+  ]
+ }
+]
