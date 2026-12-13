@@ -9241,5 +9241,1670 @@
   "target": "trigger",
   "example": "Stress can be a trigger.",
   "exampleDe": "Stress kann ein Auslöser sein."
+ },
+ {
+  "id": "en-v1028",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Mannschaft",
+  "target": "team",
+  "example": "Which team do you support?",
+  "exampleDe": "Für welche Mannschaft bist du?"
+ },
+ {
+  "id": "en-v1029",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Spiel (Sport)",
+  "target": "match",
+  "example": "Did you watch the match?",
+  "exampleDe": "Hast du das Spiel gesehen?"
+ },
+ {
+  "id": "en-v1030",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Unentschieden",
+  "target": "draw",
+  "example": "It ended in a draw.",
+  "exampleDe": "Es endete unentschieden."
+ },
+ {
+  "id": "en-v1031",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "gewinnen",
+  "target": "to win",
+  "example": "We won 2–1.",
+  "exampleDe": "Wir haben 2:1 gewonnen."
+ },
+ {
+  "id": "en-v1032",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "verlieren",
+  "target": "to lose",
+  "example": "They lost again.",
+  "exampleDe": "Sie haben wieder verloren."
+ },
+ {
+  "id": "en-v1033",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Schiedsrichter",
+  "target": "referee",
+  "example": "The referee was terrible.",
+  "exampleDe": "Der Schiedsrichter war schrecklich."
+ },
+ {
+  "id": "en-v1034",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Trainer(in)",
+  "target": "coach",
+  "example": "Our coach is very strict.",
+  "exampleDe": "Unser Trainer ist sehr streng."
+ },
+ {
+  "id": "en-v1035",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Wettbewerb",
+  "target": "competition",
+  "example": "She entered a photo competition.",
+  "exampleDe": "Sie hat an einem Fotowettbewerb teilgenommen."
+ },
+ {
+  "id": "en-v1036",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Schwimmbad",
+  "target": "swimming pool",
+  "example": "Is there a swimming pool?",
+  "exampleDe": "Gibt es ein Schwimmbad?"
+ },
+ {
+  "id": "en-v1037",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Fitnessstudio",
+  "target": "gym",
+  "example": "I go to the gym after work.",
+  "exampleDe": "Ich gehe nach der Arbeit ins Fitnessstudio."
+ },
+ {
+  "id": "en-v1038",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Rad fahren",
+  "target": "cycling",
+  "example": "Cycling is good for you.",
+  "exampleDe": "Radfahren ist gesund."
+ },
+ {
+  "id": "en-v1039",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Wandern",
+  "target": "hiking",
+  "example": "We love hiking in the mountains.",
+  "exampleDe": "Wir lieben Wandern in den Bergen."
+ },
+ {
+  "id": "en-v1040",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "angeln gehen",
+  "target": "to go fishing",
+  "example": "My dad goes fishing on Sundays.",
+  "exampleDe": "Mein Vater geht sonntags angeln."
+ },
+ {
+  "id": "en-v1041",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Hobby",
+  "target": "hobby",
+  "example": "Do you have any hobbies?",
+  "exampleDe": "Hast du Hobbys?"
+ },
+ {
+  "id": "en-v1042",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "malen",
+  "target": "to paint",
+  "example": "She paints in her free time.",
+  "exampleDe": "Sie malt in ihrer Freizeit."
+ },
+ {
+  "id": "en-v1043",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "zeichnen",
+  "target": "to draw",
+  "example": "I can't draw at all.",
+  "exampleDe": "Ich kann überhaupt nicht zeichnen."
+ },
+ {
+  "id": "en-v1044",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "ein Instrument spielen",
+  "target": "to play an instrument",
+  "example": "Do you play an instrument?",
+  "exampleDe": "Spielst du ein Instrument?"
+ },
+ {
+  "id": "en-v1045",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Brettspiel",
+  "target": "board game",
+  "example": "Let's play a board game.",
+  "exampleDe": "Lass uns ein Brettspiel spielen."
+ },
+ {
+  "id": "en-v1046",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Konzert",
+  "target": "gig",
+  "example": "We went to a gig last night.",
+  "exampleDe": "Wir waren gestern Abend auf einem Konzert."
+ },
+ {
+  "id": "en-v1047",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Ausstellung",
+  "target": "exhibition",
+  "example": "There's a new exhibition at the museum.",
+  "exampleDe": "Es gibt eine neue Ausstellung im Museum."
+ },
+ {
+  "id": "en-v1048",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Theaterstück",
+  "target": "play",
+  "example": "We saw a play in the West End.",
+  "exampleDe": "Wir haben ein Theaterstück im West End gesehen."
+ },
+ {
+  "id": "en-v1049",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Kneipe",
+  "target": "pub",
+  "example": "Fancy a drink at the pub?",
+  "exampleDe": "Lust auf einen Drink im Pub?"
+ },
+ {
+  "id": "en-v1050",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "eine Runde ausgeben",
+  "target": "to buy a round",
+  "example": "It's my turn to buy a round.",
+  "exampleDe": "Ich bin dran mit der Runde."
+ },
+ {
+  "id": "en-v1051",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "Lust haben auf",
+  "target": "to fancy",
+  "example": "Do you fancy a coffee?",
+  "exampleDe": "Hast du Lust auf einen Kaffee?"
+ },
+ {
+  "id": "en-v1052",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "sich entspannen",
+  "target": "to unwind",
+  "example": "I read to unwind.",
+  "exampleDe": "Ich lese, um abzuschalten."
+ },
+ {
+  "id": "en-v1053",
+  "topic": "Freizeit & Sport (2)",
+  "level": "B1",
+  "de": "ausschlafen",
+  "target": "to have a lie-in",
+  "example": "I had a lie-in on Sunday.",
+  "exampleDe": "Ich habe am Sonntag ausgeschlafen."
+ },
+ {
+  "id": "en-v1054",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Note",
+  "target": "mark / grade",
+  "example": "I got a good mark.",
+  "exampleDe": "Ich habe eine gute Note bekommen."
+ },
+ {
+  "id": "en-v1055",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Prüfung",
+  "target": "exam",
+  "example": "When is your exam?",
+  "exampleDe": "Wann ist deine Prüfung?"
+ },
+ {
+  "id": "en-v1056",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "eine Prüfung ablegen",
+  "target": "to take an exam",
+  "example": "I'm taking my exam in May.",
+  "exampleDe": "Ich lege meine Prüfung im Mai ab."
+ },
+ {
+  "id": "en-v1057",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "bestehen",
+  "target": "to pass",
+  "example": "Did you pass?",
+  "exampleDe": "Hast du bestanden?"
+ },
+ {
+  "id": "en-v1058",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "durchfallen",
+  "target": "to fail",
+  "example": "I failed my driving test.",
+  "exampleDe": "Ich bin durch die Fahrprüfung gefallen."
+ },
+ {
+  "id": "en-v1059",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "wiederholen (Stoff)",
+  "target": "to revise",
+  "example": "I need to revise for the test.",
+  "exampleDe": "Ich muss für den Test lernen."
+ },
+ {
+  "id": "en-v1060",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Hausaufgaben",
+  "target": "homework",
+  "example": "Have you done your homework?",
+  "exampleDe": "Hast du deine Hausaufgaben gemacht?"
+ },
+ {
+  "id": "en-v1061",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Fach",
+  "target": "subject",
+  "example": "What's your favourite subject?",
+  "exampleDe": "Was ist dein Lieblingsfach?"
+ },
+ {
+  "id": "en-v1062",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Universität",
+  "target": "university",
+  "example": "She's at university in Bristol.",
+  "exampleDe": "Sie studiert in Bristol."
+ },
+ {
+  "id": "en-v1063",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Abschluss (Uni)",
+  "target": "degree",
+  "example": "He has a degree in history.",
+  "exampleDe": "Er hat einen Abschluss in Geschichte."
+ },
+ {
+  "id": "en-v1064",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Kurs",
+  "target": "course",
+  "example": "I'm doing an English course.",
+  "exampleDe": "Ich mache einen Englischkurs."
+ },
+ {
+  "id": "en-v1065",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Lehrer(in)",
+  "target": "teacher",
+  "example": "My teacher is from Scotland.",
+  "exampleDe": "Meine Lehrerin ist aus Schottland."
+ },
+ {
+  "id": "en-v1066",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Unterricht, Stunde",
+  "target": "lesson",
+  "example": "The lesson starts at nine.",
+  "exampleDe": "Der Unterricht beginnt um neun."
+ },
+ {
+  "id": "en-v1067",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Wörterbuch",
+  "target": "dictionary",
+  "example": "Look it up in the dictionary.",
+  "exampleDe": "Schlag es im Wörterbuch nach."
+ },
+ {
+  "id": "en-v1068",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Aussprache",
+  "target": "pronunciation",
+  "example": "Your pronunciation is very good.",
+  "exampleDe": "Deine Aussprache ist sehr gut."
+ },
+ {
+  "id": "en-v1069",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Wortschatz",
+  "target": "vocabulary",
+  "example": "I want to improve my vocabulary.",
+  "exampleDe": "Ich will meinen Wortschatz verbessern."
+ },
+ {
+  "id": "en-v1070",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "fließend",
+  "target": "fluent",
+  "example": "She's fluent in three languages.",
+  "exampleDe": "Sie spricht drei Sprachen fließend."
+ },
+ {
+  "id": "en-v1071",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Muttersprachler(in)",
+  "target": "native speaker",
+  "example": "He's a native speaker of English.",
+  "exampleDe": "Er ist englischer Muttersprachler."
+ },
+ {
+  "id": "en-v1072",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "Akzent",
+  "target": "accent",
+  "example": "You have a nice accent.",
+  "exampleDe": "Du hast einen schönen Akzent."
+ },
+ {
+  "id": "en-v1073",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "übersetzen",
+  "target": "to translate",
+  "example": "Can you translate this?",
+  "exampleDe": "Kannst du das übersetzen?"
+ },
+ {
+  "id": "en-v1074",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "auswendig lernen",
+  "target": "to learn by heart",
+  "example": "I learnt the poem by heart.",
+  "exampleDe": "Ich habe das Gedicht auswendig gelernt."
+ },
+ {
+  "id": "en-v1075",
+  "topic": "Schule & Lernen (2)",
+  "level": "B1",
+  "de": "üben",
+  "target": "to practise",
+  "example": "Practise every day.",
+  "exampleDe": "Übe jeden Tag."
+ },
+ {
+  "id": "en-v1076",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Akku",
+  "target": "battery",
+  "example": "My battery is low.",
+  "exampleDe": "Mein Akku ist fast leer."
+ },
+ {
+  "id": "en-v1077",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "aufladen",
+  "target": "to charge",
+  "example": "I need to charge my phone.",
+  "exampleDe": "Ich muss mein Handy aufladen."
+ },
+ {
+  "id": "en-v1078",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Ladegerät",
+  "target": "charger",
+  "example": "Have you got a charger?",
+  "exampleDe": "Hast du ein Ladegerät?"
+ },
+ {
+  "id": "en-v1079",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Empfang (Handy)",
+  "target": "signal",
+  "example": "There's no signal here.",
+  "exampleDe": "Hier gibt es keinen Empfang."
+ },
+ {
+  "id": "en-v1080",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "SMS schreiben",
+  "target": "to text",
+  "example": "Text me when you arrive.",
+  "exampleDe": "Schreib mir, wenn du ankommst."
+ },
+ {
+  "id": "en-v1081",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "eine Nachricht hinterlassen",
+  "target": "to leave a message",
+  "example": "Please leave a message.",
+  "exampleDe": "Bitte hinterlassen Sie eine Nachricht."
+ },
+ {
+  "id": "en-v1082",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "auflegen",
+  "target": "to hang up",
+  "example": "Don't hang up!",
+  "exampleDe": "Leg nicht auf!"
+ },
+ {
+  "id": "en-v1083",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "einloggen",
+  "target": "to log in",
+  "example": "I can't log in.",
+  "exampleDe": "Ich kann mich nicht einloggen."
+ },
+ {
+  "id": "en-v1084",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "ausloggen",
+  "target": "to log out",
+  "example": "Remember to log out.",
+  "exampleDe": "Denk daran, dich auszuloggen."
+ },
+ {
+  "id": "en-v1085",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "speichern",
+  "target": "to save a file",
+  "example": "Did you save the file?",
+  "exampleDe": "Hast du die Datei gespeichert?"
+ },
+ {
+  "id": "en-v1086",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "löschen",
+  "target": "to delete",
+  "example": "I deleted the photo by mistake.",
+  "exampleDe": "Ich habe das Foto aus Versehen gelöscht."
+ },
+ {
+  "id": "en-v1087",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Datei",
+  "target": "file",
+  "example": "The file is too big.",
+  "exampleDe": "Die Datei ist zu groß."
+ },
+ {
+  "id": "en-v1088",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Anhang",
+  "target": "attachment (email)",
+  "example": "Open the attachment.",
+  "exampleDe": "Öffne den Anhang."
+ },
+ {
+  "id": "en-v1089",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Drucker",
+  "target": "printer",
+  "example": "The printer is out of paper.",
+  "exampleDe": "Der Drucker hat kein Papier mehr."
+ },
+ {
+  "id": "en-v1090",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Tastatur",
+  "target": "keyboard",
+  "example": "My keyboard isn't working.",
+  "exampleDe": "Meine Tastatur funktioniert nicht."
+ },
+ {
+  "id": "en-v1091",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "neu starten",
+  "target": "to restart",
+  "example": "Try restarting your computer.",
+  "exampleDe": "Versuch, den Computer neu zu starten."
+ },
+ {
+  "id": "en-v1092",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "abstürzen (Programm)",
+  "target": "to freeze",
+  "example": "My laptop keeps freezing.",
+  "exampleDe": "Mein Laptop hängt sich ständig auf."
+ },
+ {
+  "id": "en-v1093",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "WLAN",
+  "target": "Wi-Fi",
+  "example": "What's the Wi-Fi password?",
+  "exampleDe": "Wie ist das WLAN-Passwort?"
+ },
+ {
+  "id": "en-v1094",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Webseite",
+  "target": "website",
+  "example": "Check the website.",
+  "exampleDe": "Schau auf der Webseite nach."
+ },
+ {
+  "id": "en-v1095",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "online bestellen",
+  "target": "to order online",
+  "example": "I ordered it online.",
+  "exampleDe": "Ich habe es online bestellt."
+ },
+ {
+  "id": "en-v1096",
+  "topic": "Technik (2)",
+  "level": "B1",
+  "de": "Lieferung",
+  "target": "delivery",
+  "example": "Delivery is free.",
+  "exampleDe": "Die Lieferung ist kostenlos."
+ },
+ {
+  "id": "en-v1097",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Arbeitskräfte",
+  "target": "workforce",
+  "example": "Half of the workforce works from home.",
+  "exampleDe": "Die Hälfte der Belegschaft arbeitet von zu Hause."
+ },
+ {
+  "id": "en-v1098",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Personalabteilung",
+  "target": "HR (human resources)",
+  "example": "Talk to HR about it.",
+  "exampleDe": "Sprich mit der Personalabteilung darüber."
+ },
+ {
+  "id": "en-v1099",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Abteilung",
+  "target": "department",
+  "example": "Which department do you work in?",
+  "exampleDe": "In welcher Abteilung arbeitest du?"
+ },
+ {
+  "id": "en-v1100",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Hauptsitz",
+  "target": "headquarters",
+  "example": "The headquarters are in London.",
+  "exampleDe": "Der Hauptsitz ist in London."
+ },
+ {
+  "id": "en-v1101",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Filiale",
+  "target": "branch",
+  "example": "The bank has a branch in town.",
+  "exampleDe": "Die Bank hat eine Filiale in der Stadt."
+ },
+ {
+  "id": "en-v1102",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Praktikum",
+  "target": "internship",
+  "example": "She's doing an internship.",
+  "exampleDe": "Sie macht ein Praktikum."
+ },
+ {
+  "id": "en-v1103",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Ausbildung (Lehre)",
+  "target": "apprenticeship",
+  "example": "He's doing an apprenticeship as a plumber.",
+  "exampleDe": "Er macht eine Ausbildung zum Klempner."
+ },
+ {
+  "id": "en-v1104",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Qualifikation",
+  "target": "qualification",
+  "example": "What qualifications do you need?",
+  "exampleDe": "Welche Qualifikationen braucht man?"
+ },
+ {
+  "id": "en-v1105",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Bewerber(in)",
+  "target": "applicant",
+  "example": "There were 200 applicants.",
+  "exampleDe": "Es gab 200 Bewerber."
+ },
+ {
+  "id": "en-v1106",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Stelle (frei)",
+  "target": "vacancy",
+  "example": "Are there any vacancies?",
+  "exampleDe": "Gibt es freie Stellen?"
+ },
+ {
+  "id": "en-v1107",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Vorstellungsgespräch führen",
+  "target": "to interview",
+  "example": "They interviewed five people.",
+  "exampleDe": "Sie haben fünf Leute interviewt."
+ },
+ {
+  "id": "en-v1108",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "in die engere Wahl kommen",
+  "target": "to be shortlisted",
+  "example": "I've been shortlisted!",
+  "exampleDe": "Ich bin in die engere Wahl gekommen!"
+ },
+ {
+  "id": "en-v1109",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Gehaltserhöhung",
+  "target": "pay rise",
+  "example": "I asked for a pay rise.",
+  "exampleDe": "Ich habe um eine Gehaltserhöhung gebeten."
+ },
+ {
+  "id": "en-v1110",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Sozialleistungen",
+  "target": "benefits",
+  "example": "The job has good benefits.",
+  "exampleDe": "Die Stelle hat gute Zusatzleistungen."
+ },
+ {
+  "id": "en-v1111",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "flexible Arbeitszeiten",
+  "target": "flexible hours",
+  "example": "We have flexible hours.",
+  "exampleDe": "Wir haben flexible Arbeitszeiten."
+ },
+ {
+  "id": "en-v1112",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "pendeln (Strecke)",
+  "target": "commute",
+  "example": "My commute takes an hour.",
+  "exampleDe": "Mein Arbeitsweg dauert eine Stunde."
+ },
+ {
+  "id": "en-v1113",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Besprechungsprotokoll",
+  "target": "minutes",
+  "example": "Who's taking the minutes?",
+  "exampleDe": "Wer schreibt das Protokoll?"
+ },
+ {
+  "id": "en-v1114",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Präsentation",
+  "target": "presentation",
+  "example": "I have to give a presentation.",
+  "exampleDe": "Ich muss eine Präsentation halten."
+ },
+ {
+  "id": "en-v1115",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Bericht",
+  "target": "report",
+  "example": "The report is due on Monday.",
+  "exampleDe": "Der Bericht ist am Montag fällig."
+ },
+ {
+  "id": "en-v1116",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Ziel (Vorgabe)",
+  "target": "target",
+  "example": "We hit our sales target.",
+  "exampleDe": "Wir haben unser Umsatzziel erreicht."
+ },
+ {
+  "id": "en-v1117",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Budget",
+  "target": "budget",
+  "example": "We're over budget.",
+  "exampleDe": "Wir haben das Budget überschritten."
+ },
+ {
+  "id": "en-v1118",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Strategie",
+  "target": "strategy",
+  "example": "We need a new strategy.",
+  "exampleDe": "Wir brauchen eine neue Strategie."
+ },
+ {
+  "id": "en-v1119",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Konkurrent(in)",
+  "target": "competitor",
+  "example": "Our competitors are cheaper.",
+  "exampleDe": "Unsere Konkurrenten sind günstiger."
+ },
+ {
+  "id": "en-v1120",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Marke",
+  "target": "brand",
+  "example": "It's a well-known brand.",
+  "exampleDe": "Das ist eine bekannte Marke."
+ },
+ {
+  "id": "en-v1121",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Produkt",
+  "target": "product",
+  "example": "We launched a new product.",
+  "exampleDe": "Wir haben ein neues Produkt eingeführt."
+ },
+ {
+  "id": "en-v1122",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "auf den Markt bringen",
+  "target": "to launch",
+  "example": "The app launches next week.",
+  "exampleDe": "Die App kommt nächste Woche heraus."
+ },
+ {
+  "id": "en-v1123",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "die Beschwerde",
+  "target": "complaint",
+  "example": "We received a complaint.",
+  "exampleDe": "Wir haben eine Beschwerde erhalten."
+ },
+ {
+  "id": "en-v1124",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "zuständig sein für",
+  "target": "to be responsible for",
+  "example": "Who is responsible for this?",
+  "exampleDe": "Wer ist dafür zuständig?"
+ },
+ {
+  "id": "en-v1125",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Ruhestand",
+  "target": "retirement",
+  "example": "He's looking forward to retirement.",
+  "exampleDe": "Er freut sich auf den Ruhestand."
+ },
+ {
+  "id": "en-v1126",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "in Rente gehen",
+  "target": "to retire",
+  "example": "She retired at 63.",
+  "exampleDe": "Sie ging mit 63 in Rente."
+ },
+ {
+  "id": "en-v1127",
+  "topic": "Arbeit & Karriere (2)",
+  "level": "B2",
+  "de": "Arbeit-Leben-Balance",
+  "target": "work-life balance",
+  "example": "I want a better work-life balance.",
+  "exampleDe": "Ich will mehr Ausgewogenheit zwischen Arbeit und Leben."
+ },
+ {
+  "id": "en-v1128",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "herausfinden, klären",
+  "target": "to sort out",
+  "example": "I'll sort it out.",
+  "exampleDe": "Ich kläre das."
+ },
+ {
+  "id": "en-v1129",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "ausgehen (Vorrat)",
+  "target": "to run out of",
+  "example": "We've run out of milk.",
+  "exampleDe": "Uns ist die Milch ausgegangen."
+ },
+ {
+  "id": "en-v1130",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "aufschreiben",
+  "target": "to write down",
+  "example": "Write it down so you don't forget.",
+  "exampleDe": "Schreib es auf, damit du es nicht vergisst."
+ },
+ {
+  "id": "en-v1131",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "ausfüllen",
+  "target": "to fill in",
+  "example": "Fill in this form, please.",
+  "exampleDe": "Füllen Sie bitte dieses Formular aus."
+ },
+ {
+  "id": "en-v1132",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "anrufen",
+  "target": "to ring up",
+  "example": "I'll ring you up later.",
+  "exampleDe": "Ich rufe dich später an."
+ },
+ {
+  "id": "en-v1133",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "zurückrufen",
+  "target": "to ring back",
+  "example": "Can you ring me back?",
+  "exampleDe": "Kannst du mich zurückrufen?"
+ },
+ {
+  "id": "en-v1134",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "warten (am Telefon)",
+  "target": "to hold on",
+  "example": "Hold on a second.",
+  "exampleDe": "Moment mal."
+ },
+ {
+  "id": "en-v1135",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "vorbeigehen an, verstreichen",
+  "target": "to go by",
+  "example": "Time goes by so fast.",
+  "exampleDe": "Die Zeit vergeht so schnell."
+ },
+ {
+  "id": "en-v1136",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "weitermachen",
+  "target": "to carry on",
+  "example": "Carry on, I'm listening.",
+  "exampleDe": "Mach weiter, ich höre zu."
+ },
+ {
+  "id": "en-v1137",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "aufhören (Gewohnheit)",
+  "target": "to give up smoking",
+  "example": "He gave up smoking.",
+  "exampleDe": "Er hat mit dem Rauchen aufgehört."
+ },
+ {
+  "id": "en-v1138",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "aufpassen",
+  "target": "to watch out",
+  "example": "Watch out! There's a car.",
+  "exampleDe": "Pass auf! Da kommt ein Auto."
+ },
+ {
+  "id": "en-v1139",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "ankommen bei",
+  "target": "to get to",
+  "example": "What time did you get to the station?",
+  "exampleDe": "Wann bist du am Bahnhof angekommen?"
+ },
+ {
+  "id": "en-v1140",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "aussteigen",
+  "target": "to get off",
+  "example": "Get off at the next stop.",
+  "exampleDe": "Steig an der nächsten Haltestelle aus."
+ },
+ {
+  "id": "en-v1141",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "einsteigen",
+  "target": "to get on",
+  "example": "Get on the bus.",
+  "exampleDe": "Steig in den Bus ein."
+ },
+ {
+  "id": "en-v1142",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "abholen (jemanden)",
+  "target": "to collect",
+  "example": "I'll collect you at six.",
+  "exampleDe": "Ich hole dich um sechs ab."
+ },
+ {
+  "id": "en-v1143",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "vorbeikommen",
+  "target": "to pop in",
+  "example": "Pop in for a coffee.",
+  "exampleDe": "Komm auf einen Kaffee vorbei."
+ },
+ {
+  "id": "en-v1144",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "wegwerfen",
+  "target": "to throw away",
+  "example": "Don't throw it away.",
+  "exampleDe": "Wirf es nicht weg."
+ },
+ {
+  "id": "en-v1145",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "aufräumen (wegräumen)",
+  "target": "to put away",
+  "example": "Put your toys away.",
+  "exampleDe": "Räum deine Spielsachen weg."
+ },
+ {
+  "id": "en-v1146",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "anprobieren, ausprobieren",
+  "target": "to try out",
+  "example": "Try out the new app.",
+  "exampleDe": "Probier die neue App aus."
+ },
+ {
+  "id": "en-v1147",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "sich herausstellen",
+  "target": "to come out",
+  "example": "The truth came out.",
+  "exampleDe": "Die Wahrheit kam heraus."
+ },
+ {
+  "id": "en-v1148",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "nachgeben, zusammenbrechen",
+  "target": "to give way",
+  "example": "The bridge gave way.",
+  "exampleDe": "Die Brücke gab nach."
+ },
+ {
+  "id": "en-v1149",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "durchkommen (Telefon)",
+  "target": "to get through",
+  "example": "I couldn't get through to the doctor.",
+  "exampleDe": "Ich bin beim Arzt nicht durchgekommen."
+ },
+ {
+  "id": "en-v1150",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "aufholen",
+  "target": "to make up for",
+  "example": "I'll make up for it.",
+  "exampleDe": "Ich mache es wieder gut."
+ },
+ {
+  "id": "en-v1151",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "ausverkauft sein",
+  "target": "to sell out",
+  "example": "The tickets sold out in minutes.",
+  "exampleDe": "Die Karten waren in Minuten ausverkauft."
+ },
+ {
+  "id": "en-v1152",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "hochfahren (PC)",
+  "target": "to boot up",
+  "example": "The computer takes ages to boot up.",
+  "exampleDe": "Der Computer braucht ewig zum Hochfahren."
+ },
+ {
+  "id": "en-v1153",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "sich melden (bei)",
+  "target": "to get back to",
+  "example": "I'll get back to you tomorrow.",
+  "exampleDe": "Ich melde mich morgen bei dir."
+ },
+ {
+  "id": "en-v1154",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "zusammenstellen",
+  "target": "to put together",
+  "example": "We put together a team.",
+  "exampleDe": "Wir haben ein Team zusammengestellt."
+ },
+ {
+  "id": "en-v1155",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "reinfallen auf",
+  "target": "to fall for",
+  "example": "Don't fall for it!",
+  "exampleDe": "Fall nicht darauf rein!"
+ },
+ {
+  "id": "en-v1156",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "verpassen, auslassen",
+  "target": "to miss out",
+  "example": "You missed out on a great party.",
+  "exampleDe": "Du hast eine tolle Party verpasst."
+ },
+ {
+  "id": "en-v1157",
+  "topic": "Phrasal Verbs (2)",
+  "level": "B2",
+  "de": "sich niederlassen",
+  "target": "to settle down",
+  "example": "They settled down in Wales.",
+  "exampleDe": "Sie haben sich in Wales niedergelassen."
+ },
+ {
+  "id": "en-v1158",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "sich ins Zeug legen",
+  "target": "to go the extra mile",
+  "example": "She always goes the extra mile.",
+  "exampleDe": "Sie legt sich immer besonders ins Zeug."
+ },
+ {
+  "id": "en-v1159",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "aus dem Stegreif",
+  "target": "off the top of my head",
+  "example": "Off the top of my head, I'd say 50.",
+  "exampleDe": "Aus dem Stegreif würde ich 50 sagen."
+ },
+ {
+  "id": "en-v1160",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "auf dem Laufenden halten",
+  "target": "to keep someone in the loop",
+  "example": "Keep me in the loop.",
+  "exampleDe": "Halt mich auf dem Laufenden."
+ },
+ {
+  "id": "en-v1161",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "auf derselben Seite stehen",
+  "target": "to be on the same page",
+  "example": "Are we on the same page?",
+  "exampleDe": "Sind wir uns einig?"
+ },
+ {
+  "id": "en-v1162",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "mit dem Strom schwimmen",
+  "target": "to go with the flow",
+  "example": "Just go with the flow.",
+  "exampleDe": "Lass es einfach laufen."
+ },
+ {
+  "id": "en-v1163",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "den Ball ins Rollen bringen",
+  "target": "to get the ball rolling",
+  "example": "Let's get the ball rolling.",
+  "exampleDe": "Lass uns loslegen."
+ },
+ {
+  "id": "en-v1164",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "das Eis brechen",
+  "target": "to break the ice",
+  "example": "A joke helped to break the ice.",
+  "exampleDe": "Ein Witz half, das Eis zu brechen."
+ },
+ {
+  "id": "en-v1165",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "über etwas schlafen",
+  "target": "to sleep on it",
+  "example": "Let me sleep on it.",
+  "exampleDe": "Lass mich drüber schlafen."
+ },
+ {
+  "id": "en-v1166",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "ins kalte Wasser springen",
+  "target": "to jump in at the deep end",
+  "example": "I had to jump in at the deep end.",
+  "exampleDe": "Ich musste ins kalte Wasser springen."
+ },
+ {
+  "id": "en-v1167",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "aus einer Mücke einen Elefanten machen",
+  "target": "to make a mountain out of a molehill",
+  "example": "Don't make a mountain out of a molehill.",
+  "exampleDe": "Mach aus einer Mücke keinen Elefanten."
+ },
+ {
+  "id": "en-v1168",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "die Katze aus dem Sack lassen",
+  "target": "to let the cat out of the bag",
+  "example": "Who let the cat out of the bag?",
+  "exampleDe": "Wer hat das Geheimnis verraten?"
+ },
+ {
+  "id": "en-v1169",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "ein Auge zudrücken",
+  "target": "to let it slide",
+  "example": "I'll let it slide this time.",
+  "exampleDe": "Diesmal drücke ich ein Auge zu."
+ },
+ {
+  "id": "en-v1170",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "unter Zeitdruck",
+  "target": "pressed for time",
+  "example": "I'm a bit pressed for time.",
+  "exampleDe": "Ich bin etwas unter Zeitdruck."
+ },
+ {
+  "id": "en-v1171",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "sich kurz fassen",
+  "target": "to cut a long story short",
+  "example": "To cut a long story short, we missed the flight.",
+  "exampleDe": "Kurz gesagt: Wir haben den Flug verpasst."
+ },
+ {
+  "id": "en-v1172",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "von Grund auf",
+  "target": "from scratch",
+  "example": "We built it from scratch.",
+  "exampleDe": "Wir haben es von Grund auf aufgebaut."
+ },
+ {
+  "id": "en-v1173",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "zurück zum Anfang",
+  "target": "back to square one",
+  "example": "We're back to square one.",
+  "exampleDe": "Wir stehen wieder am Anfang."
+ },
+ {
+  "id": "en-v1174",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "Schlag auf Schlag",
+  "target": "in quick succession",
+  "example": "Three emails arrived in quick succession.",
+  "exampleDe": "Drei Mails kamen Schlag auf Schlag."
+ },
+ {
+  "id": "en-v1175",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "im Großen und Ganzen",
+  "target": "on the whole",
+  "example": "On the whole, it went well.",
+  "exampleDe": "Im Großen und Ganzen lief es gut."
+ },
+ {
+  "id": "en-v1176",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "auf Anhieb",
+  "target": "straight away",
+  "example": "I liked her straight away.",
+  "exampleDe": "Ich mochte sie auf Anhieb."
+ },
+ {
+  "id": "en-v1177",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "in den sauren Apfel beißen",
+  "target": "to grin and bear it",
+  "example": "You'll just have to grin and bear it.",
+  "exampleDe": "Da musst du in den sauren Apfel beißen."
+ },
+ {
+  "id": "en-v1178",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "sein Bestes geben",
+  "target": "to do your utmost",
+  "example": "We'll do our utmost.",
+  "exampleDe": "Wir geben unser Bestes."
+ },
+ {
+  "id": "en-v1179",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "kurz gesagt",
+  "target": "in a nutshell",
+  "example": "In a nutshell, it's too expensive.",
+  "exampleDe": "Kurz gesagt: Es ist zu teuer."
+ },
+ {
+  "id": "en-v1180",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "eine Kehrtwende machen",
+  "target": "to do a U-turn",
+  "example": "The government did a U-turn.",
+  "exampleDe": "Die Regierung machte eine Kehrtwende."
+ },
+ {
+  "id": "en-v1181",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "aus der Reihe tanzen",
+  "target": "to step out of line",
+  "example": "Anyone who steps out of line gets fired.",
+  "exampleDe": "Wer aus der Reihe tanzt, fliegt."
+ },
+ {
+  "id": "en-v1182",
+  "topic": "Redewendungen (2)",
+  "level": "C1",
+  "de": "grünes Licht geben",
+  "target": "to give the green light",
+  "example": "The boss gave us the green light.",
+  "exampleDe": "Der Chef gab uns grünes Licht."
+ },
+ {
+  "id": "en-v1183",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "heimtückisch",
+  "target": "insidious",
+  "example": "Stress can be insidious.",
+  "exampleDe": "Stress kann heimtückisch sein."
+ },
+ {
+  "id": "en-v1184",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "vergänglich",
+  "target": "ephemeral",
+  "example": "Fame is ephemeral.",
+  "exampleDe": "Ruhm ist vergänglich."
+ },
+ {
+  "id": "en-v1185",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "scharfsinnig",
+  "target": "astute",
+  "example": "That's an astute observation.",
+  "exampleDe": "Das ist eine scharfsinnige Beobachtung."
+ },
+ {
+  "id": "en-v1186",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "unnachgiebig",
+  "target": "intransigent",
+  "example": "Both sides remained intransigent.",
+  "exampleDe": "Beide Seiten blieben unnachgiebig."
+ },
+ {
+  "id": "en-v1187",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "beredt, wortgewandt",
+  "target": "eloquent",
+  "example": "She gave an eloquent speech.",
+  "exampleDe": "Sie hielt eine wortgewandte Rede."
+ },
+ {
+  "id": "en-v1188",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "weitschweifig",
+  "target": "long-winded",
+  "example": "His answer was rather long-winded.",
+  "exampleDe": "Seine Antwort war ziemlich weitschweifig."
+ },
+ {
+  "id": "en-v1189",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "knapp, prägnant",
+  "target": "succinct",
+  "example": "Give a succinct summary.",
+  "exampleDe": "Gib eine knappe Zusammenfassung."
+ },
+ {
+  "id": "en-v1190",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "schonungslos ehrlich",
+  "target": "candid",
+  "example": "Thank you for being so candid.",
+  "exampleDe": "Danke für deine Offenheit."
+ },
+ {
+  "id": "en-v1191",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "verschleiern",
+  "target": "to obfuscate",
+  "example": "The report obfuscates the facts.",
+  "exampleDe": "Der Bericht verschleiert die Fakten."
+ },
+ {
+  "id": "en-v1192",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "beschönigen",
+  "target": "to whitewash",
+  "example": "They tried to whitewash the scandal.",
+  "exampleDe": "Sie versuchten, den Skandal zu beschönigen."
+ },
+ {
+  "id": "en-v1193",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "herabsetzen",
+  "target": "to belittle",
+  "example": "Don't belittle her achievements.",
+  "exampleDe": "Mach ihre Leistungen nicht klein."
+ },
+ {
+  "id": "en-v1194",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "anprangern",
+  "target": "to denounce",
+  "example": "They denounced the decision.",
+  "exampleDe": "Sie prangerten die Entscheidung an."
+ },
+ {
+  "id": "en-v1195",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "beschwichtigen",
+  "target": "to placate",
+  "example": "He tried to placate the customer.",
+  "exampleDe": "Er versuchte, den Kunden zu beschwichtigen."
+ },
+ {
+  "id": "en-v1196",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "verschlimmern (Lage)",
+  "target": "to compound",
+  "example": "The delay compounded the problem.",
+  "exampleDe": "Die Verzögerung verschärfte das Problem."
+ },
+ {
+  "id": "en-v1197",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "eindämmen",
+  "target": "to curb",
+  "example": "Measures to curb inflation.",
+  "exampleDe": "Maßnahmen zur Eindämmung der Inflation."
+ },
+ {
+  "id": "en-v1198",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "einläuten",
+  "target": "to herald",
+  "example": "This heralds a new era.",
+  "exampleDe": "Das läutet eine neue Ära ein."
+ },
+ {
+  "id": "en-v1199",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "verkörpern",
+  "target": "to epitomise",
+  "example": "She epitomises British understatement.",
+  "exampleDe": "Sie verkörpert britisches Understatement."
+ },
+ {
+  "id": "en-v1200",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "untermauern",
+  "target": "to bolster",
+  "example": "New data bolsters the theory.",
+  "exampleDe": "Neue Daten untermauern die Theorie."
+ },
+ {
+  "id": "en-v1201",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "abwägen, grübeln",
+  "target": "to ponder",
+  "example": "I pondered the question for days.",
+  "exampleDe": "Ich grübelte tagelang über die Frage."
+ },
+ {
+  "id": "en-v1202",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "zusammenzucken",
+  "target": "to wince",
+  "example": "He winced at the price.",
+  "exampleDe": "Er zuckte beim Preis zusammen."
+ },
+ {
+  "id": "en-v1203",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Allheilmittel",
+  "target": "panacea",
+  "example": "Technology is not a panacea.",
+  "exampleDe": "Technik ist kein Allheilmittel."
+ },
+ {
+  "id": "en-v1204",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Rätsel",
+  "target": "conundrum",
+  "example": "It's a real conundrum.",
+  "exampleDe": "Das ist ein echtes Rätsel."
+ },
+ {
+  "id": "en-v1205",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Vorliebe",
+  "target": "penchant",
+  "example": "He has a penchant for old cars.",
+  "exampleDe": "Er hat eine Vorliebe für alte Autos."
+ },
+ {
+  "id": "en-v1206",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Wahrzeichen, Kennzeichen",
+  "target": "hallmark",
+  "example": "Quality is the hallmark of the brand.",
+  "exampleDe": "Qualität ist das Markenzeichen der Firma."
+ },
+ {
+  "id": "en-v1207",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Zögern, Bedenken",
+  "target": "qualm",
+  "example": "I have no qualms about it.",
+  "exampleDe": "Ich habe keine Bedenken."
+ },
+ {
+  "id": "en-v1208",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Höhepunkt",
+  "target": "culmination",
+  "example": "It was the culmination of years of work.",
+  "exampleDe": "Es war der Höhepunkt jahrelanger Arbeit."
+ },
+ {
+  "id": "en-v1209",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "Abschweifung",
+  "target": "digression",
+  "example": "Forgive the digression.",
+  "exampleDe": "Verzeih den Exkurs."
+ },
+ {
+  "id": "en-v1210",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "überholt, hinfällig",
+  "target": "obsolete",
+  "example": "The law is now obsolete.",
+  "exampleDe": "Das Gesetz ist inzwischen überholt."
+ },
+ {
+  "id": "en-v1211",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "zaghaft, schüchtern",
+  "target": "diffident",
+  "example": "He's diffident about his talent.",
+  "exampleDe": "Er ist zurückhaltend, was sein Talent angeht."
+ },
+ {
+  "id": "en-v1212",
+  "topic": "Gehobener Wortschatz C2 (2)",
+  "level": "C2",
+  "de": "unbeirrbar",
+  "target": "unwavering",
+  "example": "She has unwavering support.",
+  "exampleDe": "Sie hat unerschütterliche Unterstützung."
  }
 ]
