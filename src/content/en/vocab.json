@@ -16495,5 +16495,1130 @@
   "target": "to talk down",
   "example": "Don't talk down your achievements.",
   "exampleDe": "Red deine Leistungen nicht klein."
+ },
+ {
+  "id": "en-v1834",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Speisekarte",
+  "target": "menu",
+  "example": "Can we see the menu?",
+  "exampleDe": "Können wir die Speisekarte sehen?"
+ },
+ {
+  "id": "en-v1835",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Kellner rufen",
+  "target": "to call the waiter",
+  "example": "Let's call the waiter.",
+  "exampleDe": "Lass uns den Kellner rufen."
+ },
+ {
+  "id": "en-v1836",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Tagesgericht",
+  "target": "dish of the day",
+  "example": "What's the dish of the day?",
+  "exampleDe": "Was ist das Tagesgericht?"
+ },
+ {
+  "id": "en-v1837",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Beilage",
+  "target": "side dish",
+  "example": "Chips as a side dish.",
+  "exampleDe": "Pommes als Beilage."
+ },
+ {
+  "id": "en-v1838",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Salatdressing",
+  "target": "dressing",
+  "example": "Dressing on the side, please.",
+  "exampleDe": "Das Dressing bitte extra."
+ },
+ {
+  "id": "en-v1839",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "zum Hieressen",
+  "target": "to eat in",
+  "example": "We'd like to eat in.",
+  "exampleDe": "Wir möchten hier essen."
+ },
+ {
+  "id": "en-v1840",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Getränk",
+  "target": "drink",
+  "example": "Would you like a drink?",
+  "exampleDe": "Möchtest du etwas trinken?"
+ },
+ {
+  "id": "en-v1841",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Glas Wein",
+  "target": "a glass of wine",
+  "example": "A glass of red wine, please.",
+  "exampleDe": "Ein Glas Rotwein, bitte."
+ },
+ {
+  "id": "en-v1842",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Bier vom Fass",
+  "target": "draught beer",
+  "example": "A pint of draught beer.",
+  "exampleDe": "Ein Pint Bier vom Fass."
+ },
+ {
+  "id": "en-v1843",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "ein Pint",
+  "target": "a pint",
+  "example": "Fancy a pint?",
+  "exampleDe": "Lust auf ein Bier?"
+ },
+ {
+  "id": "en-v1844",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Frühstück (englisch)",
+  "target": "full English breakfast",
+  "example": "I'd love a full English breakfast.",
+  "exampleDe": "Ich hätte gern ein englisches Frühstück."
+ },
+ {
+  "id": "en-v1845",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Bohnen in Tomatensoße",
+  "target": "baked beans",
+  "example": "Beans on toast.",
+  "exampleDe": "Bohnen auf Toast."
+ },
+ {
+  "id": "en-v1846",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Rührei",
+  "target": "scrambled eggs",
+  "example": "Scrambled eggs on toast.",
+  "exampleDe": "Rührei auf Toast."
+ },
+ {
+  "id": "en-v1847",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Spiegelei",
+  "target": "fried egg",
+  "example": "A fried egg, please.",
+  "exampleDe": "Ein Spiegelei, bitte."
+ },
+ {
+  "id": "en-v1848",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "gekochtes Ei",
+  "target": "boiled egg",
+  "example": "A soft-boiled egg.",
+  "exampleDe": "Ein weichgekochtes Ei."
+ },
+ {
+  "id": "en-v1849",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Speck",
+  "target": "bacon",
+  "example": "Bacon and eggs.",
+  "exampleDe": "Speck mit Ei."
+ },
+ {
+  "id": "en-v1850",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Würstchen",
+  "target": "sausage",
+  "example": "Sausage and mash.",
+  "exampleDe": "Würstchen mit Kartoffelbrei."
+ },
+ {
+  "id": "en-v1851",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Kartoffelbrei",
+  "target": "mashed potatoes",
+  "example": "I love mashed potatoes.",
+  "exampleDe": "Ich liebe Kartoffelbrei."
+ },
+ {
+  "id": "en-v1852",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Pommes (UK)",
+  "target": "chips",
+  "example": "Fish and chips.",
+  "exampleDe": "Fisch und Pommes."
+ },
+ {
+  "id": "en-v1853",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Chips (UK)",
+  "target": "crisps",
+  "example": "A packet of crisps.",
+  "exampleDe": "Eine Tüte Chips."
+ },
+ {
+  "id": "en-v1854",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Sonntagsbraten",
+  "target": "Sunday roast",
+  "example": "We have a Sunday roast every week.",
+  "exampleDe": "Wir essen jede Woche einen Sonntagsbraten."
+ },
+ {
+  "id": "en-v1855",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Soße (Braten)",
+  "target": "gravy",
+  "example": "More gravy, please.",
+  "exampleDe": "Mehr Soße, bitte."
+ },
+ {
+  "id": "en-v1856",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Pastete, Pie",
+  "target": "pie",
+  "example": "Chicken pie.",
+  "exampleDe": "Hähnchenpastete."
+ },
+ {
+  "id": "en-v1857",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Kuchen",
+  "target": "cake",
+  "example": "A piece of cake.",
+  "exampleDe": "Ein Stück Kuchen."
+ },
+ {
+  "id": "en-v1858",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Scone",
+  "target": "scone",
+  "example": "Scones with jam and cream.",
+  "exampleDe": "Scones mit Marmelade und Sahne."
+ },
+ {
+  "id": "en-v1859",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Marmelade (Orangen)",
+  "target": "marmalade",
+  "example": "Toast and marmalade.",
+  "exampleDe": "Toast mit Orangenmarmelade."
+ },
+ {
+  "id": "en-v1860",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Marmelade",
+  "target": "jam",
+  "example": "Strawberry jam.",
+  "exampleDe": "Erdbeermarmelade."
+ },
+ {
+  "id": "en-v1861",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Haferbrei",
+  "target": "porridge",
+  "example": "I have porridge for breakfast.",
+  "exampleDe": "Ich esse Haferbrei zum Frühstück."
+ },
+ {
+  "id": "en-v1862",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Müsli",
+  "target": "cereal",
+  "example": "A bowl of cereal.",
+  "exampleDe": "Eine Schüssel Müsli."
+ },
+ {
+  "id": "en-v1863",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Nachschlag",
+  "target": "second helping",
+  "example": "Would you like a second helping?",
+  "exampleDe": "Möchtest du einen Nachschlag?"
+ },
+ {
+  "id": "en-v1864",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Reste einpacken",
+  "target": "doggy bag",
+  "example": "Can I have a doggy bag?",
+  "exampleDe": "Können Sie mir die Reste einpacken?"
+ },
+ {
+  "id": "en-v1865",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Allergiker(in) sein",
+  "target": "to be allergic to",
+  "example": "I'm allergic to nuts.",
+  "exampleDe": "Ich bin allergisch gegen Nüsse."
+ },
+ {
+  "id": "en-v1866",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "laktosefrei",
+  "target": "lactose-free",
+  "example": "Do you have lactose-free milk?",
+  "exampleDe": "Haben Sie laktosefreie Milch?"
+ },
+ {
+  "id": "en-v1867",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "Service inklusive",
+  "target": "service included",
+  "example": "Is service included?",
+  "exampleDe": "Ist der Service inklusive?"
+ },
+ {
+  "id": "en-v1868",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "getrennt zahlen",
+  "target": "to pay separately",
+  "example": "Can we pay separately?",
+  "exampleDe": "Können wir getrennt zahlen?"
+ },
+ {
+  "id": "en-v1869",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "die Rechnung teilen",
+  "target": "to split the bill",
+  "example": "Let's split the bill.",
+  "exampleDe": "Lass uns die Rechnung teilen."
+ },
+ {
+  "id": "en-v1870",
+  "topic": "Essen & Restaurant (B1)",
+  "level": "B1",
+  "de": "einladen (bezahlen)",
+  "target": "It's on me.",
+  "example": "Put your wallet away – it's on me.",
+  "exampleDe": "Steck deinen Geldbeutel weg – ich lade dich ein."
+ },
+ {
+  "id": "en-v1871",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Wohnung",
+  "target": "flat (UK) / apartment (US)",
+  "example": "We rent a small flat.",
+  "exampleDe": "Wir mieten eine kleine Wohnung."
+ },
+ {
+  "id": "en-v1872",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Reihenhaus",
+  "target": "terraced house",
+  "example": "They live in a terraced house.",
+  "exampleDe": "Sie wohnen in einem Reihenhaus."
+ },
+ {
+  "id": "en-v1873",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Doppelhaushälfte",
+  "target": "semi-detached house",
+  "example": "It's a semi-detached house.",
+  "exampleDe": "Es ist eine Doppelhaushälfte."
+ },
+ {
+  "id": "en-v1874",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Einfamilienhaus",
+  "target": "detached house",
+  "example": "A big detached house.",
+  "exampleDe": "Ein großes freistehendes Haus."
+ },
+ {
+  "id": "en-v1875",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Wohnzimmer",
+  "target": "living room",
+  "example": "We watch TV in the living room.",
+  "exampleDe": "Wir sehen im Wohnzimmer fern."
+ },
+ {
+  "id": "en-v1876",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Schlafzimmer",
+  "target": "bedroom",
+  "example": "It has three bedrooms.",
+  "exampleDe": "Es hat drei Schlafzimmer."
+ },
+ {
+  "id": "en-v1877",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Badezimmer",
+  "target": "bathroom",
+  "example": "Where's the bathroom?",
+  "exampleDe": "Wo ist das Badezimmer?"
+ },
+ {
+  "id": "en-v1878",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Toilette (UK)",
+  "target": "loo",
+  "example": "Can I use your loo?",
+  "exampleDe": "Darf ich deine Toilette benutzen?"
+ },
+ {
+  "id": "en-v1879",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Küche",
+  "target": "kitchen",
+  "example": "Come into the kitchen.",
+  "exampleDe": "Komm in die Küche."
+ },
+ {
+  "id": "en-v1880",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Esszimmer",
+  "target": "dining room",
+  "example": "We eat in the dining room.",
+  "exampleDe": "Wir essen im Esszimmer."
+ },
+ {
+  "id": "en-v1881",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Gästezimmer",
+  "target": "spare room",
+  "example": "You can sleep in the spare room.",
+  "exampleDe": "Du kannst im Gästezimmer schlafen."
+ },
+ {
+  "id": "en-v1882",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Garten",
+  "target": "garden",
+  "example": "We have a small garden.",
+  "exampleDe": "Wir haben einen kleinen Garten."
+ },
+ {
+  "id": "en-v1883",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Garage",
+  "target": "garage",
+  "example": "The car is in the garage.",
+  "exampleDe": "Das Auto ist in der Garage."
+ },
+ {
+  "id": "en-v1884",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Dach",
+  "target": "roof",
+  "example": "The roof needs repairing.",
+  "exampleDe": "Das Dach muss repariert werden."
+ },
+ {
+  "id": "en-v1885",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Wand",
+  "target": "wall",
+  "example": "Hang the picture on the wall.",
+  "exampleDe": "Häng das Bild an die Wand."
+ },
+ {
+  "id": "en-v1886",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Boden",
+  "target": "floor",
+  "example": "Don't leave your clothes on the floor.",
+  "exampleDe": "Lass deine Kleider nicht auf dem Boden liegen."
+ },
+ {
+  "id": "en-v1887",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Decke (Zimmer)",
+  "target": "ceiling",
+  "example": "The ceilings are very high.",
+  "exampleDe": "Die Decken sind sehr hoch."
+ },
+ {
+  "id": "en-v1888",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Fenster",
+  "target": "window",
+  "example": "Open the window.",
+  "exampleDe": "Mach das Fenster auf."
+ },
+ {
+  "id": "en-v1889",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Tür",
+  "target": "door",
+  "example": "Close the door, please.",
+  "exampleDe": "Mach bitte die Tür zu."
+ },
+ {
+  "id": "en-v1890",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Haustür",
+  "target": "front door",
+  "example": "Lock the front door.",
+  "exampleDe": "Schließ die Haustür ab."
+ },
+ {
+  "id": "en-v1891",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Türklingel",
+  "target": "doorbell",
+  "example": "The doorbell rang.",
+  "exampleDe": "Es hat geklingelt."
+ },
+ {
+  "id": "en-v1892",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Briefkasten",
+  "target": "letterbox",
+  "example": "There's a letter in the letterbox.",
+  "exampleDe": "Im Briefkasten ist ein Brief."
+ },
+ {
+  "id": "en-v1893",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Sofa",
+  "target": "sofa",
+  "example": "Sit on the sofa.",
+  "exampleDe": "Setz dich aufs Sofa."
+ },
+ {
+  "id": "en-v1894",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Sessel",
+  "target": "armchair",
+  "example": "He fell asleep in the armchair.",
+  "exampleDe": "Er schlief im Sessel ein."
+ },
+ {
+  "id": "en-v1895",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Spiegel",
+  "target": "mirror",
+  "example": "Look in the mirror.",
+  "exampleDe": "Schau in den Spiegel."
+ },
+ {
+  "id": "en-v1896",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Lampe",
+  "target": "lamp",
+  "example": "Turn on the lamp.",
+  "exampleDe": "Mach die Lampe an."
+ },
+ {
+  "id": "en-v1897",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Heizkörper",
+  "target": "radiator",
+  "example": "The radiator is cold.",
+  "exampleDe": "Der Heizkörper ist kalt."
+ },
+ {
+  "id": "en-v1898",
+  "topic": "Haus & Wohnung (B1)",
+  "level": "B1",
+  "de": "Klimaanlage",
+  "target": "air conditioning",
+  "example": "Is there air conditioning?",
+  "exampleDe": "Gibt es eine Klimaanlage?"
+ },
+ {
+  "id": "en-v1899",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Rundfunk, Sendung",
+  "target": "broadcast",
+  "example": "The match will be broadcast live.",
+  "exampleDe": "Das Spiel wird live übertragen."
+ },
+ {
+  "id": "en-v1900",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Nachrichtensprecher(in)",
+  "target": "newsreader",
+  "example": "She's a newsreader on the BBC.",
+  "exampleDe": "Sie ist Nachrichtensprecherin bei der BBC."
+ },
+ {
+  "id": "en-v1901",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Dokumentarfilm",
+  "target": "documentary",
+  "example": "I watched a documentary about whales.",
+  "exampleDe": "Ich habe eine Doku über Wale gesehen."
+ },
+ {
+  "id": "en-v1902",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Seifenoper",
+  "target": "soap opera",
+  "example": "My gran loves soap operas.",
+  "exampleDe": "Meine Oma liebt Seifenopern."
+ },
+ {
+  "id": "en-v1903",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Quizsendung",
+  "target": "quiz show",
+  "example": "He was on a quiz show.",
+  "exampleDe": "Er war in einer Quizsendung."
+ },
+ {
+  "id": "en-v1904",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Fernbedienung",
+  "target": "remote control",
+  "example": "Where's the remote control?",
+  "exampleDe": "Wo ist die Fernbedienung?"
+ },
+ {
+  "id": "en-v1905",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Untertitel",
+  "target": "subtitles",
+  "example": "I watch films with subtitles.",
+  "exampleDe": "Ich schaue Filme mit Untertiteln."
+ },
+ {
+  "id": "en-v1906",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "synchronisiert",
+  "target": "dubbed",
+  "example": "I hate dubbed films.",
+  "exampleDe": "Ich hasse synchronisierte Filme."
+ },
+ {
+  "id": "en-v1907",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Fortsetzung",
+  "target": "sequel",
+  "example": "The sequel is better.",
+  "exampleDe": "Die Fortsetzung ist besser."
+ },
+ {
+  "id": "en-v1908",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Handlung",
+  "target": "plot",
+  "example": "The plot is confusing.",
+  "exampleDe": "Die Handlung ist verwirrend."
+ },
+ {
+  "id": "en-v1909",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Figur (Roman)",
+  "target": "character",
+  "example": "The main character is a detective.",
+  "exampleDe": "Die Hauptfigur ist ein Detektiv."
+ },
+ {
+  "id": "en-v1910",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Spoiler",
+  "target": "spoiler",
+  "example": "No spoilers, please!",
+  "exampleDe": "Bitte keine Spoiler!"
+ },
+ {
+  "id": "en-v1911",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Bestseller",
+  "target": "bestseller",
+  "example": "It's a bestseller.",
+  "exampleDe": "Es ist ein Bestseller."
+ },
+ {
+  "id": "en-v1912",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Roman",
+  "target": "novel",
+  "example": "I'm reading a novel.",
+  "exampleDe": "Ich lese einen Roman."
+ },
+ {
+  "id": "en-v1913",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Kurzgeschichte",
+  "target": "short story",
+  "example": "She writes short stories.",
+  "exampleDe": "Sie schreibt Kurzgeschichten."
+ },
+ {
+  "id": "en-v1914",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Autor(in)",
+  "target": "author",
+  "example": "Who's the author?",
+  "exampleDe": "Wer ist der Autor?"
+ },
+ {
+  "id": "en-v1915",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Verlag",
+  "target": "publisher",
+  "example": "The publisher rejected it.",
+  "exampleDe": "Der Verlag lehnte es ab."
+ },
+ {
+  "id": "en-v1916",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "veröffentlichen",
+  "target": "to publish",
+  "example": "The book was published in 2020.",
+  "exampleDe": "Das Buch erschien 2020."
+ },
+ {
+  "id": "en-v1917",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Zeitschrift",
+  "target": "magazine",
+  "example": "I read it in a magazine.",
+  "exampleDe": "Ich habe es in einer Zeitschrift gelesen."
+ },
+ {
+  "id": "en-v1918",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Zeitung",
+  "target": "newspaper",
+  "example": "Which newspaper do you read?",
+  "exampleDe": "Welche Zeitung liest du?"
+ },
+ {
+  "id": "en-v1919",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Boulevardzeitung",
+  "target": "tabloid",
+  "example": "Don't believe the tabloids.",
+  "exampleDe": "Glaub den Boulevardblättern nicht."
+ },
+ {
+  "id": "en-v1920",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Leserbrief",
+  "target": "letter to the editor",
+  "example": "He wrote a letter to the editor.",
+  "exampleDe": "Er schrieb einen Leserbrief."
+ },
+ {
+  "id": "en-v1921",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Kolumne",
+  "target": "column",
+  "example": "She writes a weekly column.",
+  "exampleDe": "Sie schreibt eine wöchentliche Kolumne."
+ },
+ {
+  "id": "en-v1922",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Podcast",
+  "target": "podcast",
+  "example": "I listen to podcasts on the train.",
+  "exampleDe": "Ich höre im Zug Podcasts."
+ },
+ {
+  "id": "en-v1923",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Influencer(in)",
+  "target": "influencer",
+  "example": "She's a fashion influencer.",
+  "exampleDe": "Sie ist Mode-Influencerin."
+ },
+ {
+  "id": "en-v1924",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "viral gehen",
+  "target": "to go viral",
+  "example": "The video went viral.",
+  "exampleDe": "Das Video ging viral."
+ },
+ {
+  "id": "en-v1925",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Kommentar (online)",
+  "target": "comment",
+  "example": "Don't read the comments.",
+  "exampleDe": "Lies die Kommentare nicht."
+ },
+ {
+  "id": "en-v1926",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "teilen (online)",
+  "target": "to share a post",
+  "example": "She shared my post.",
+  "exampleDe": "Sie hat meinen Beitrag geteilt."
+ },
+ {
+  "id": "en-v1927",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "blockieren",
+  "target": "to block",
+  "example": "I blocked him.",
+  "exampleDe": "Ich habe ihn blockiert."
+ },
+ {
+  "id": "en-v1928",
+  "topic": "Sprache & Medien (B2)",
+  "level": "B2",
+  "de": "Benachrichtigung",
+  "target": "notification",
+  "example": "Turn off notifications.",
+  "exampleDe": "Schalt die Benachrichtigungen aus."
+ },
+ {
+  "id": "en-v1929",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Vorstand",
+  "target": "board of directors",
+  "example": "The board of directors met today.",
+  "exampleDe": "Der Vorstand hat heute getagt."
+ },
+ {
+  "id": "en-v1930",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Geschäftsführer(in)",
+  "target": "CEO",
+  "example": "The CEO resigned.",
+  "exampleDe": "Die Geschäftsführerin trat zurück."
+ },
+ {
+  "id": "en-v1931",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Interessengruppe",
+  "target": "stakeholder",
+  "example": "We need to involve all stakeholders.",
+  "exampleDe": "Wir müssen alle Beteiligten einbeziehen."
+ },
+ {
+  "id": "en-v1932",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Fusion",
+  "target": "merger",
+  "example": "The merger was announced today.",
+  "exampleDe": "Die Fusion wurde heute bekannt gegeben."
+ },
+ {
+  "id": "en-v1933",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Übernahme",
+  "target": "takeover",
+  "example": "It was a hostile takeover.",
+  "exampleDe": "Es war eine feindliche Übernahme."
+ },
+ {
+  "id": "en-v1934",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Umstrukturierung",
+  "target": "restructuring",
+  "example": "The restructuring cost 200 jobs.",
+  "exampleDe": "Die Umstrukturierung kostete 200 Stellen."
+ },
+ {
+  "id": "en-v1935",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Stellenabbau",
+  "target": "job cuts",
+  "example": "They announced job cuts.",
+  "exampleDe": "Sie kündigten Stellenabbau an."
+ },
+ {
+  "id": "en-v1936",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Auslagerung",
+  "target": "outsourcing",
+  "example": "Outsourcing saves money.",
+  "exampleDe": "Auslagerung spart Geld."
+ },
+ {
+  "id": "en-v1937",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Produktivität",
+  "target": "productivity",
+  "example": "Productivity has increased.",
+  "exampleDe": "Die Produktivität ist gestiegen."
+ },
+ {
+  "id": "en-v1938",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Effizienz",
+  "target": "efficiency",
+  "example": "We must improve efficiency.",
+  "exampleDe": "Wir müssen die Effizienz steigern."
+ },
+ {
+  "id": "en-v1939",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Kennzahl",
+  "target": "KPI (key performance indicator)",
+  "example": "Our KPIs look good.",
+  "exampleDe": "Unsere Kennzahlen sehen gut aus."
+ },
+ {
+  "id": "en-v1940",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Prognose",
+  "target": "forecast",
+  "example": "The sales forecast is positive.",
+  "exampleDe": "Die Umsatzprognose ist positiv."
+ },
+ {
+  "id": "en-v1941",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Rendite",
+  "target": "return on investment",
+  "example": "What's the return on investment?",
+  "exampleDe": "Wie hoch ist die Rendite?"
+ },
+ {
+  "id": "en-v1942",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Startkapital",
+  "target": "seed funding",
+  "example": "They raised seed funding.",
+  "exampleDe": "Sie sammelten Startkapital ein."
+ },
+ {
+  "id": "en-v1943",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Unternehmer(in)",
+  "target": "entrepreneur",
+  "example": "She's a successful entrepreneur.",
+  "exampleDe": "Sie ist eine erfolgreiche Unternehmerin."
+ },
+ {
+  "id": "en-v1944",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Marktanteil",
+  "target": "market share",
+  "example": "We gained market share.",
+  "exampleDe": "Wir haben Marktanteile gewonnen."
+ },
+ {
+  "id": "en-v1945",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Zielgruppe",
+  "target": "target audience",
+  "example": "Who's the target audience?",
+  "exampleDe": "Wer ist die Zielgruppe?"
+ },
+ {
+  "id": "en-v1946",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Nische",
+  "target": "niche",
+  "example": "They found a niche in the market.",
+  "exampleDe": "Sie fanden eine Marktnische."
+ },
+ {
+  "id": "en-v1947",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Mehrwert",
+  "target": "added value",
+  "example": "What's the added value for customers?",
+  "exampleDe": "Was ist der Mehrwert für die Kunden?"
+ },
+ {
+  "id": "en-v1948",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Nachfrage",
+  "target": "demand (market)",
+  "example": "Demand is growing.",
+  "exampleDe": "Die Nachfrage wächst."
+ },
+ {
+  "id": "en-v1949",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Angebot (Markt)",
+  "target": "supply",
+  "example": "Supply can't keep up with demand.",
+  "exampleDe": "Das Angebot hält mit der Nachfrage nicht Schritt."
+ },
+ {
+  "id": "en-v1950",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Lieferkette",
+  "target": "supply chain",
+  "example": "There are problems in the supply chain.",
+  "exampleDe": "Es gibt Probleme in der Lieferkette."
+ },
+ {
+  "id": "en-v1951",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Engpass",
+  "target": "bottleneck (supply)",
+  "example": "We have a bottleneck in production.",
+  "exampleDe": "Wir haben einen Engpass in der Produktion."
+ },
+ {
+  "id": "en-v1952",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Arbeitsmoral",
+  "target": "morale",
+  "example": "Staff morale is low.",
+  "exampleDe": "Die Moral der Belegschaft ist niedrig."
+ },
+ {
+  "id": "en-v1953",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Fluktuation",
+  "target": "staff turnover",
+  "example": "Staff turnover is high.",
+  "exampleDe": "Die Fluktuation ist hoch."
+ },
+ {
+  "id": "en-v1954",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Mitarbeiterbindung",
+  "target": "retention",
+  "example": "We need to improve retention.",
+  "exampleDe": "Wir müssen die Mitarbeiterbindung verbessern."
+ },
+ {
+  "id": "en-v1955",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Einarbeitung",
+  "target": "onboarding",
+  "example": "The onboarding takes two weeks.",
+  "exampleDe": "Die Einarbeitung dauert zwei Wochen."
+ },
+ {
+  "id": "en-v1956",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Beurteilung",
+  "target": "appraisal",
+  "example": "My annual appraisal is next week.",
+  "exampleDe": "Mein Jahresgespräch ist nächste Woche."
+ },
+ {
+  "id": "en-v1957",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Abfindung",
+  "target": "severance pay",
+  "example": "He got generous severance pay.",
+  "exampleDe": "Er bekam eine großzügige Abfindung."
+ },
+ {
+  "id": "en-v1958",
+  "topic": "Arbeit & Management C1",
+  "level": "C1",
+  "de": "Firmenwagen",
+  "target": "company car",
+  "example": "The job comes with a company car.",
+  "exampleDe": "Zur Stelle gehört ein Firmenwagen."
  }
 ]

@@ -19699,5 +19699,1328 @@
   "target": "la conferenza stampa",
   "example": "Ha indetto una conferenza stampa.",
   "exampleDe": "Er hat eine Pressekonferenz einberufen."
+ },
+ {
+  "id": "it-v2190",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Brötchen",
+  "target": "la rosetta",
+  "example": "Due rosette, per favore.",
+  "exampleDe": "Zwei Brötchen, bitte."
+ },
+ {
+  "id": "it-v2191",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Vollkornbrot",
+  "target": "il pane integrale",
+  "example": "Preferisco il pane integrale.",
+  "exampleDe": "Ich mag lieber Vollkornbrot."
+ },
+ {
+  "id": "it-v2192",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Rührkuchen",
+  "target": "il ciambellone",
+  "example": "La nonna fa il ciambellone.",
+  "exampleDe": "Oma backt einen Rührkuchen."
+ },
+ {
+  "id": "it-v2193",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Kekse",
+  "target": "i biscotti",
+  "example": "Biscotti per la colazione.",
+  "exampleDe": "Kekse zum Frühstück."
+ },
+ {
+  "id": "it-v2194",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Saft (Orange)",
+  "target": "il succo d'arancia",
+  "example": "Un succo d'arancia, grazie.",
+  "exampleDe": "Einen Orangensaft, danke."
+ },
+ {
+  "id": "it-v2195",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Milch (fettarm)",
+  "target": "il latte scremato",
+  "example": "Latte scremato o intero?",
+  "exampleDe": "Fettarme oder Vollmilch?"
+ },
+ {
+  "id": "it-v2196",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Käse (frisch)",
+  "target": "la mozzarella",
+  "example": "Pomodoro e mozzarella.",
+  "exampleDe": "Tomate und Mozzarella."
+ },
+ {
+  "id": "it-v2197",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Schinken (roh)",
+  "target": "il prosciutto crudo",
+  "example": "Un etto di prosciutto crudo.",
+  "exampleDe": "Hundert Gramm rohen Schinken."
+ },
+ {
+  "id": "it-v2198",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Schinken (gekocht)",
+  "target": "il prosciutto cotto",
+  "example": "Panino con prosciutto cotto.",
+  "exampleDe": "Brötchen mit gekochtem Schinken."
+ },
+ {
+  "id": "it-v2199",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "100 Gramm",
+  "target": "un etto",
+  "example": "Due etti di formaggio.",
+  "exampleDe": "200 Gramm Käse."
+ },
+ {
+  "id": "it-v2200",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Kilo",
+  "target": "il chilo",
+  "example": "Un chilo di mele.",
+  "exampleDe": "Ein Kilo Äpfel."
+ },
+ {
+  "id": "it-v2201",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Liter",
+  "target": "il litro",
+  "example": "Un litro di latte.",
+  "exampleDe": "Ein Liter Milch."
+ },
+ {
+  "id": "it-v2202",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Packung",
+  "target": "la confezione",
+  "example": "Una confezione di pasta.",
+  "exampleDe": "Eine Packung Nudeln."
+ },
+ {
+  "id": "it-v2203",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Dose",
+  "target": "la scatola (latta)",
+  "example": "Una scatola di pomodori.",
+  "exampleDe": "Eine Dose Tomaten."
+ },
+ {
+  "id": "it-v2204",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Glas (Behälter)",
+  "target": "il barattolo",
+  "example": "Un barattolo di miele.",
+  "exampleDe": "Ein Glas Honig."
+ },
+ {
+  "id": "it-v2205",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Tüte",
+  "target": "il sacchetto",
+  "example": "Vuole un sacchetto?",
+  "exampleDe": "Möchten Sie eine Tüte?"
+ },
+ {
+  "id": "it-v2206",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Einkaufswagen",
+  "target": "il carrello",
+  "example": "Prendo un carrello.",
+  "exampleDe": "Ich nehme einen Einkaufswagen."
+ },
+ {
+  "id": "it-v2207",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Korb",
+  "target": "il cestino",
+  "example": "Basta un cestino.",
+  "exampleDe": "Ein Korb reicht."
+ },
+ {
+  "id": "it-v2208",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Einkaufsliste",
+  "target": "la lista della spesa",
+  "example": "Hai la lista della spesa?",
+  "exampleDe": "Hast du die Einkaufsliste?"
+ },
+ {
+  "id": "it-v2209",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "einkaufen (Lebensmittel)",
+  "target": "fare la spesa",
+  "example": "Vado a fare la spesa.",
+  "exampleDe": "Ich gehe einkaufen."
+ },
+ {
+  "id": "it-v2210",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "shoppen gehen",
+  "target": "fare shopping",
+  "example": "Sabato facciamo shopping.",
+  "exampleDe": "Am Samstag gehen wir shoppen."
+ },
+ {
+  "id": "it-v2211",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "Was darf es sein?",
+  "target": "Desidera?",
+  "example": "Buongiorno, desidera?",
+  "exampleDe": "Guten Tag, was darf es sein?"
+ },
+ {
+  "id": "it-v2212",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "Sonst noch etwas?",
+  "target": "Altro?",
+  "example": "Altro? – No, basta così.",
+  "exampleDe": "Sonst noch etwas? – Nein, das ist alles."
+ },
+ {
+  "id": "it-v2213",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "Das ist alles.",
+  "target": "Basta così.",
+  "example": "Basta così, grazie.",
+  "exampleDe": "Das ist alles, danke."
+ },
+ {
+  "id": "it-v2214",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "reif",
+  "target": "maturo",
+  "example": "Queste pesche sono mature.",
+  "exampleDe": "Diese Pfirsiche sind reif."
+ },
+ {
+  "id": "it-v2215",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "Bio-, biologisch",
+  "target": "biologico",
+  "example": "Compro solo frutta biologica.",
+  "exampleDe": "Ich kaufe nur Bio-Obst."
+ },
+ {
+  "id": "it-v2216",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "tiefgekühlt",
+  "target": "surgelato",
+  "example": "Pizza surgelata.",
+  "exampleDe": "Tiefkühlpizza."
+ },
+ {
+  "id": "it-v2217",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Haltbarkeitsdatum",
+  "target": "la data di scadenza",
+  "example": "Controlla la data di scadenza.",
+  "exampleDe": "Prüf das Haltbarkeitsdatum."
+ },
+ {
+  "id": "it-v2218",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "pro Kilo",
+  "target": "al chilo",
+  "example": "Quanto costano al chilo?",
+  "exampleDe": "Was kosten sie pro Kilo?"
+ },
+ {
+  "id": "it-v2219",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Zucchiniblüten",
+  "target": "i fiori di zucca",
+  "example": "I fiori di zucca fritti.",
+  "exampleDe": "Frittierte Zucchiniblüten."
+ },
+ {
+  "id": "it-v2220",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Olive",
+  "target": "l'oliva",
+  "example": "Olive verdi o nere?",
+  "exampleDe": "Grüne oder schwarze Oliven?"
+ },
+ {
+  "id": "it-v2221",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Mais",
+  "target": "il mais",
+  "example": "Insalata con mais.",
+  "exampleDe": "Salat mit Mais."
+ },
+ {
+  "id": "it-v2222",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Brokkoli",
+  "target": "i broccoli",
+  "example": "Pasta con i broccoli.",
+  "exampleDe": "Nudeln mit Brokkoli."
+ },
+ {
+  "id": "it-v2223",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Blumenkohl",
+  "target": "il cavolfiore",
+  "example": "Il cavolfiore al forno.",
+  "exampleDe": "Gebackener Blumenkohl."
+ },
+ {
+  "id": "it-v2224",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Bohnen (grüne)",
+  "target": "i fagiolini",
+  "example": "Fagiolini con le patate.",
+  "exampleDe": "Grüne Bohnen mit Kartoffeln."
+ },
+ {
+  "id": "it-v2225",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "der Sellerie",
+  "target": "il sedano",
+  "example": "Sedano, carota e cipolla.",
+  "exampleDe": "Sellerie, Karotte und Zwiebel."
+ },
+ {
+  "id": "it-v2226",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Ananas",
+  "target": "l'ananas",
+  "example": "Un pezzo di ananas.",
+  "exampleDe": "Ein Stück Ananas."
+ },
+ {
+  "id": "it-v2227",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Mandarine",
+  "target": "il mandarino",
+  "example": "I mandarini siciliani.",
+  "exampleDe": "Sizilianische Mandarinen."
+ },
+ {
+  "id": "it-v2228",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Pflaume",
+  "target": "la prugna",
+  "example": "Le prugne sono dolci.",
+  "exampleDe": "Die Pflaumen sind süß."
+ },
+ {
+  "id": "it-v2229",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Himbeere",
+  "target": "il lampone",
+  "example": "Torta ai lamponi.",
+  "exampleDe": "Himbeerkuchen."
+ },
+ {
+  "id": "it-v2230",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Melone",
+  "target": "il melone",
+  "example": "Prosciutto e melone.",
+  "exampleDe": "Schinken mit Melone."
+ },
+ {
+  "id": "it-v2231",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Schokolade (Tafel)",
+  "target": "la tavoletta di cioccolato",
+  "example": "Una tavoletta di cioccolato fondente.",
+  "exampleDe": "Eine Tafel Zartbitterschokolade."
+ },
+ {
+  "id": "it-v2232",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Bonbon",
+  "target": "la caramella",
+  "example": "Vuoi una caramella?",
+  "exampleDe": "Willst du ein Bonbon?"
+ },
+ {
+  "id": "it-v2233",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "das Mineralwasser",
+  "target": "l'acqua minerale",
+  "example": "Una bottiglia d'acqua minerale.",
+  "exampleDe": "Eine Flasche Mineralwasser."
+ },
+ {
+  "id": "it-v2234",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Cola",
+  "target": "la Coca-Cola",
+  "example": "Una Coca-Cola senza ghiaccio.",
+  "exampleDe": "Eine Cola ohne Eis."
+ },
+ {
+  "id": "it-v2235",
+  "topic": "Lebensmittel & Einkauf",
+  "level": "A2",
+  "de": "die Eiswürfel",
+  "target": "i cubetti di ghiaccio",
+  "example": "Con i cubetti di ghiaccio, per favore.",
+  "exampleDe": "Mit Eis, bitte."
+ },
+ {
+  "id": "it-v2236",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Fahrkarte (einfach)",
+  "target": "il biglietto di sola andata",
+  "example": "Un biglietto di sola andata per Roma.",
+  "exampleDe": "Eine einfache Fahrkarte nach Rom."
+ },
+ {
+  "id": "it-v2237",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Fahrkartenautomat",
+  "target": "la biglietteria automatica",
+  "example": "Compra il biglietto alla biglietteria automatica.",
+  "exampleDe": "Kauf die Fahrkarte am Automaten."
+ },
+ {
+  "id": "it-v2238",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Schalter (Fahrkarten)",
+  "target": "la biglietteria",
+  "example": "La biglietteria è chiusa.",
+  "exampleDe": "Der Fahrkartenschalter ist geschlossen."
+ },
+ {
+  "id": "it-v2239",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Abfahrt",
+  "target": "la partenza",
+  "example": "La partenza è alle otto.",
+  "exampleDe": "Die Abfahrt ist um acht."
+ },
+ {
+  "id": "it-v2240",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Ankunft",
+  "target": "l'arrivo",
+  "example": "L'arrivo è previsto alle dieci.",
+  "exampleDe": "Die Ankunft ist für zehn Uhr geplant."
+ },
+ {
+  "id": "it-v2241",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "verspätet",
+  "target": "in ritardo (treno)",
+  "example": "Il treno è in ritardo di venti minuti.",
+  "exampleDe": "Der Zug hat zwanzig Minuten Verspätung."
+ },
+ {
+  "id": "it-v2242",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "pünktlich (Zug)",
+  "target": "in orario",
+  "example": "Il treno è in orario.",
+  "exampleDe": "Der Zug ist pünktlich."
+ },
+ {
+  "id": "it-v2243",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Wagen (Zug)",
+  "target": "la carrozza",
+  "example": "Siamo nella carrozza 5.",
+  "exampleDe": "Wir sind in Wagen 5."
+ },
+ {
+  "id": "it-v2244",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Platz (reserviert)",
+  "target": "il posto prenotato",
+  "example": "Questo è il mio posto prenotato.",
+  "exampleDe": "Das ist mein reservierter Platz."
+ },
+ {
+  "id": "it-v2245",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Fenster (Platz)",
+  "target": "il finestrino",
+  "example": "Preferisco il posto al finestrino.",
+  "exampleDe": "Ich hätte lieber einen Fensterplatz."
+ },
+ {
+  "id": "it-v2246",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Gang (Platz)",
+  "target": "il corridoio",
+  "example": "Posto corridoio, per favore.",
+  "exampleDe": "Einen Gangplatz, bitte."
+ },
+ {
+  "id": "it-v2247",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "umsteigen",
+  "target": "cambiare treno",
+  "example": "Devi cambiare treno a Bologna.",
+  "exampleDe": "Du musst in Bologna umsteigen."
+ },
+ {
+  "id": "it-v2248",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Schnellzug",
+  "target": "il treno ad alta velocità",
+  "example": "Prendiamo il treno ad alta velocità.",
+  "exampleDe": "Wir nehmen den Hochgeschwindigkeitszug."
+ },
+ {
+  "id": "it-v2249",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Regionalzug",
+  "target": "il treno regionale",
+  "example": "Il treno regionale è più economico.",
+  "exampleDe": "Der Regionalzug ist billiger."
+ },
+ {
+  "id": "it-v2250",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Bus (Überland)",
+  "target": "il pullman",
+  "example": "Il pullman per l'aeroporto.",
+  "exampleDe": "Der Bus zum Flughafen."
+ },
+ {
+  "id": "it-v2251",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Endhaltestelle",
+  "target": "il capolinea",
+  "example": "Scendo al capolinea.",
+  "exampleDe": "Ich steige an der Endhaltestelle aus."
+ },
+ {
+  "id": "it-v2252",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Fahrrad",
+  "target": "la bicicletta",
+  "example": "Ho una bicicletta nuova.",
+  "exampleDe": "Ich habe ein neues Fahrrad."
+ },
+ {
+  "id": "it-v2253",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Roller",
+  "target": "il motorino",
+  "example": "Va a scuola in motorino.",
+  "exampleDe": "Er fährt mit dem Roller zur Schule."
+ },
+ {
+  "id": "it-v2254",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Motorrad",
+  "target": "la moto",
+  "example": "Ha una moto rossa.",
+  "exampleDe": "Er hat ein rotes Motorrad."
+ },
+ {
+  "id": "it-v2255",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Lastwagen",
+  "target": "il camion",
+  "example": "C'è un camion in mezzo alla strada.",
+  "exampleDe": "Mitten auf der Straße steht ein Lkw."
+ },
+ {
+  "id": "it-v2256",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Schiff",
+  "target": "la nave",
+  "example": "La nave parte per la Sardegna.",
+  "exampleDe": "Das Schiff fährt nach Sardinien."
+ },
+ {
+  "id": "it-v2257",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Boot",
+  "target": "la barca",
+  "example": "Facciamo un giro in barca.",
+  "exampleDe": "Machen wir eine Bootsfahrt."
+ },
+ {
+  "id": "it-v2258",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "der Flug",
+  "target": "il volo",
+  "example": "Il volo dura due ore.",
+  "exampleDe": "Der Flug dauert zwei Stunden."
+ },
+ {
+  "id": "it-v2259",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "einchecken",
+  "target": "fare il check-in",
+  "example": "Ho già fatto il check-in online.",
+  "exampleDe": "Ich habe schon online eingecheckt."
+ },
+ {
+  "id": "it-v2260",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Tankstelle",
+  "target": "la stazione di servizio",
+  "example": "Fermiamoci alla stazione di servizio.",
+  "exampleDe": "Halten wir an der Tankstelle."
+ },
+ {
+  "id": "it-v2261",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Benzin",
+  "target": "la benzina",
+  "example": "Il pieno di benzina, per favore.",
+  "exampleDe": "Einmal volltanken mit Benzin, bitte."
+ },
+ {
+  "id": "it-v2262",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "volltanken",
+  "target": "fare il pieno",
+  "example": "Devo fare il pieno.",
+  "exampleDe": "Ich muss volltanken."
+ },
+ {
+  "id": "it-v2263",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Karte (Stadtplan)",
+  "target": "la piantina",
+  "example": "Hai una piantina della città?",
+  "exampleDe": "Hast du einen Stadtplan?"
+ },
+ {
+  "id": "it-v2264",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "das Navi",
+  "target": "il navigatore",
+  "example": "Segui il navigatore.",
+  "exampleDe": "Folge dem Navi."
+ },
+ {
+  "id": "it-v2265",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "den Koffer packen",
+  "target": "fare la valigia",
+  "example": "Devo ancora fare la valigia.",
+  "exampleDe": "Ich muss noch den Koffer packen."
+ },
+ {
+  "id": "it-v2266",
+  "topic": "Reisen & Verkehr A2",
+  "level": "A2",
+  "de": "die Hin- und Rückfahrt",
+  "target": "l'andata e il ritorno",
+  "example": "Il viaggio di andata è lungo.",
+  "exampleDe": "Die Hinreise ist lang."
+ },
+ {
+  "id": "it-v2267",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "sich trennen",
+  "target": "separarsi",
+  "example": "Si sono separati l'anno scorso.",
+  "exampleDe": "Sie haben sich letztes Jahr getrennt."
+ },
+ {
+  "id": "it-v2268",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "sich scheiden lassen",
+  "target": "divorziare",
+  "example": "Hanno divorziato dopo vent'anni.",
+  "exampleDe": "Sie haben sich nach zwanzig Jahren scheiden lassen."
+ },
+ {
+  "id": "it-v2269",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "sich verloben",
+  "target": "fidanzarsi",
+  "example": "Si sono fidanzati a Natale.",
+  "exampleDe": "Sie haben sich an Weihnachten verlobt."
+ },
+ {
+  "id": "it-v2270",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "betrügen (Partner)",
+  "target": "tradire",
+  "example": "L'ha tradita.",
+  "exampleDe": "Er hat sie betrogen."
+ },
+ {
+  "id": "it-v2271",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Treue",
+  "target": "la fedeltà",
+  "example": "La fedeltà è importante.",
+  "exampleDe": "Treue ist wichtig."
+ },
+ {
+  "id": "it-v2272",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Eifersucht",
+  "target": "la gelosia",
+  "example": "La gelosia rovina le relazioni.",
+  "exampleDe": "Eifersucht zerstört Beziehungen."
+ },
+ {
+  "id": "it-v2273",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Beziehung (Paar)",
+  "target": "la relazione",
+  "example": "Hanno una relazione da tre anni.",
+  "exampleDe": "Sie sind seit drei Jahren zusammen."
+ },
+ {
+  "id": "it-v2274",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Fernbeziehung",
+  "target": "la relazione a distanza",
+  "example": "È difficile una relazione a distanza.",
+  "exampleDe": "Eine Fernbeziehung ist schwierig."
+ },
+ {
+  "id": "it-v2275",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "der Liebeskummer",
+  "target": "la delusione d'amore",
+  "example": "Ha avuto una delusione d'amore.",
+  "exampleDe": "Sie hatte Liebeskummer."
+ },
+ {
+  "id": "it-v2276",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "sich versöhnen",
+  "target": "fare pace",
+  "example": "Avete fatto pace?",
+  "exampleDe": "Habt ihr euch versöhnt?"
+ },
+ {
+  "id": "it-v2277",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "verzeihen",
+  "target": "perdonare qualcuno",
+  "example": "Non riesco a perdonarlo.",
+  "exampleDe": "Ich kann ihm nicht verzeihen."
+ },
+ {
+  "id": "it-v2278",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "enttäuschen",
+  "target": "deludere",
+  "example": "Non volevo deluderti.",
+  "exampleDe": "Ich wollte dich nicht enttäuschen."
+ },
+ {
+  "id": "it-v2279",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "beleidigen",
+  "target": "offendere",
+  "example": "Non volevo offenderti.",
+  "exampleDe": "Ich wollte dich nicht beleidigen."
+ },
+ {
+  "id": "it-v2280",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "beleidigt",
+  "target": "offeso",
+  "example": "È offeso con me.",
+  "exampleDe": "Er ist beleidigt auf mich."
+ },
+ {
+  "id": "it-v2281",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "trösten",
+  "target": "consolare",
+  "example": "Ha cercato di consolarla.",
+  "exampleDe": "Er versuchte, sie zu trösten."
+ },
+ {
+  "id": "it-v2282",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "ermutigen",
+  "target": "incoraggiare",
+  "example": "Mi ha sempre incoraggiato.",
+  "exampleDe": "Er hat mich immer ermutigt."
+ },
+ {
+  "id": "it-v2283",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "bewundern",
+  "target": "ammirare",
+  "example": "Ammiro il tuo coraggio.",
+  "exampleDe": "Ich bewundere deinen Mut."
+ },
+ {
+  "id": "it-v2284",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "vertrauen",
+  "target": "avere fiducia in",
+  "example": "Ho fiducia in te.",
+  "exampleDe": "Ich vertraue dir."
+ },
+ {
+  "id": "it-v2285",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "sich schämen für",
+  "target": "vergognarsi di",
+  "example": "Non devi vergognarti di niente.",
+  "exampleDe": "Du musst dich für nichts schämen."
+ },
+ {
+  "id": "it-v2286",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "bereuen",
+  "target": "pentirsi di",
+  "example": "Mi pento di non essere andato.",
+  "exampleDe": "Ich bereue, nicht hingegangen zu sein."
+ },
+ {
+  "id": "it-v2287",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Reue",
+  "target": "il rimpianto",
+  "example": "Non ho rimpianti.",
+  "exampleDe": "Ich bereue nichts."
+ },
+ {
+  "id": "it-v2288",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Sehnsucht",
+  "target": "la nostalgia",
+  "example": "Ho nostalgia dell'Italia.",
+  "exampleDe": "Ich habe Sehnsucht nach Italien."
+ },
+ {
+  "id": "it-v2289",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "das Heimweh",
+  "target": "la nostalgia di casa",
+  "example": "All'inizio avevo nostalgia di casa.",
+  "exampleDe": "Am Anfang hatte ich Heimweh."
+ },
+ {
+  "id": "it-v2290",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Dankbarkeit",
+  "target": "la gratitudine",
+  "example": "Esprimo la mia gratitudine.",
+  "exampleDe": "Ich drücke meine Dankbarkeit aus."
+ },
+ {
+  "id": "it-v2291",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "das Mitgefühl",
+  "target": "la compassione",
+  "example": "Prova compassione per gli altri.",
+  "exampleDe": "Er empfindet Mitgefühl für andere."
+ },
+ {
+  "id": "it-v2292",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Enttäuschung",
+  "target": "la delusione",
+  "example": "Che delusione!",
+  "exampleDe": "Was für eine Enttäuschung!"
+ },
+ {
+  "id": "it-v2293",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Erleichterung",
+  "target": "il sollievo",
+  "example": "Che sollievo!",
+  "exampleDe": "Was für eine Erleichterung!"
+ },
+ {
+  "id": "it-v2294",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Begeisterung",
+  "target": "l'entusiasmo",
+  "example": "Lavora con entusiasmo.",
+  "exampleDe": "Er arbeitet mit Begeisterung."
+ },
+ {
+  "id": "it-v2295",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "die Scham",
+  "target": "la vergogna",
+  "example": "Che vergogna!",
+  "exampleDe": "Wie peinlich!"
+ },
+ {
+  "id": "it-v2296",
+  "topic": "Beziehungen & Gefühle B2",
+  "level": "B2",
+  "de": "der Stolz",
+  "target": "l'orgoglio",
+  "example": "Lo dico con orgoglio.",
+  "exampleDe": "Ich sage es mit Stolz."
+ },
+ {
+  "id": "it-v2297",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Wohnungssuche",
+  "target": "la ricerca di casa",
+  "example": "La ricerca di casa è difficile.",
+  "exampleDe": "Die Wohnungssuche ist schwierig."
+ },
+ {
+  "id": "it-v2298",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Anzeige",
+  "target": "l'annuncio",
+  "example": "Ho visto un annuncio interessante.",
+  "exampleDe": "Ich habe eine interessante Anzeige gesehen."
+ },
+ {
+  "id": "it-v2299",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "der Makler",
+  "target": "l'agenzia immobiliare",
+  "example": "Ci siamo rivolti a un'agenzia immobiliare.",
+  "exampleDe": "Wir haben uns an einen Makler gewandt."
+ },
+ {
+  "id": "it-v2300",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Besichtigung",
+  "target": "la visita dell'appartamento",
+  "example": "La visita dell'appartamento è domani.",
+  "exampleDe": "Die Wohnungsbesichtigung ist morgen."
+ },
+ {
+  "id": "it-v2301",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Kaution",
+  "target": "la caparra",
+  "example": "La caparra è di due mensilità.",
+  "exampleDe": "Die Kaution beträgt zwei Monatsmieten."
+ },
+ {
+  "id": "it-v2302",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Nebenkosten",
+  "target": "le spese",
+  "example": "Le spese sono incluse?",
+  "exampleDe": "Sind die Nebenkosten inklusive?"
+ },
+ {
+  "id": "it-v2303",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "der Quadratmeter",
+  "target": "il metro quadro",
+  "example": "Sono ottanta metri quadri.",
+  "exampleDe": "Es sind achtzig Quadratmeter."
+ },
+ {
+  "id": "it-v2304",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "das Zimmer (Anzahl)",
+  "target": "il locale",
+  "example": "È un trilocale.",
+  "exampleDe": "Es ist eine Dreizimmerwohnung."
+ },
+ {
+  "id": "it-v2305",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Einzimmerwohnung",
+  "target": "il monolocale",
+  "example": "Abito in un monolocale.",
+  "exampleDe": "Ich wohne in einer Einzimmerwohnung."
+ },
+ {
+  "id": "it-v2306",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "renoviert",
+  "target": "ristrutturato",
+  "example": "L'appartamento è ristrutturato.",
+  "exampleDe": "Die Wohnung ist renoviert."
+ },
+ {
+  "id": "it-v2307",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "renovieren",
+  "target": "ristrutturare",
+  "example": "Vogliamo ristrutturare il bagno.",
+  "exampleDe": "Wir wollen das Bad renovieren."
+ },
+ {
+  "id": "it-v2308",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Lage",
+  "target": "la posizione",
+  "example": "La posizione è ottima.",
+  "exampleDe": "Die Lage ist sehr gut."
+ },
+ {
+  "id": "it-v2309",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "ruhig gelegen",
+  "target": "in una zona tranquilla",
+  "example": "È in una zona tranquilla.",
+  "exampleDe": "Es liegt ruhig."
+ },
+ {
+  "id": "it-v2310",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "gut angebunden",
+  "target": "ben collegato",
+  "example": "È ben collegato con il centro.",
+  "exampleDe": "Es ist gut ans Zentrum angebunden."
+ },
+ {
+  "id": "it-v2311",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "das oberste Stockwerk",
+  "target": "l'ultimo piano",
+  "example": "Abitiamo all'ultimo piano.",
+  "exampleDe": "Wir wohnen im obersten Stock."
+ },
+ {
+  "id": "it-v2312",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "ohne Aufzug",
+  "target": "senza ascensore",
+  "example": "È al quarto piano senza ascensore.",
+  "exampleDe": "Es ist im vierten Stock ohne Aufzug."
+ },
+ {
+  "id": "it-v2313",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "der Vermieter",
+  "target": "il proprietario",
+  "example": "Il proprietario è gentile.",
+  "exampleDe": "Der Vermieter ist nett."
+ },
+ {
+  "id": "it-v2314",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "kündigen (Wohnung)",
+  "target": "disdire il contratto",
+  "example": "Ho disdetto il contratto d'affitto.",
+  "exampleDe": "Ich habe den Mietvertrag gekündigt."
+ },
+ {
+  "id": "it-v2315",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "die Hausordnung",
+  "target": "il regolamento condominiale",
+  "example": "Leggi il regolamento condominiale.",
+  "exampleDe": "Lies die Hausordnung."
+ },
+ {
+  "id": "it-v2316",
+  "topic": "Wohnungssuche",
+  "level": "B2",
+  "de": "das Mehrfamilienhaus",
+  "target": "il condominio",
+  "example": "Viviamo in un condominio.",
+  "exampleDe": "Wir leben in einem Mehrfamilienhaus."
+ },
+ {
+  "id": "it-v2317",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "offensichtlich",
+  "target": "evidentemente",
+  "example": "Evidentemente non ha capito.",
+  "exampleDe": "Offensichtlich hat er es nicht verstanden."
+ },
+ {
+  "id": "it-v2318",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "angeblich",
+  "target": "presumibilmente",
+  "example": "Presumibilmente arriverà domani.",
+  "exampleDe": "Angeblich kommt er morgen."
+ },
+ {
+  "id": "it-v2319",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "zweifellos",
+  "target": "indubbiamente",
+  "example": "È indubbiamente il migliore.",
+  "exampleDe": "Er ist zweifellos der Beste."
+ },
+ {
+  "id": "it-v2320",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "ausnahmsweise",
+  "target": "eccezionalmente",
+  "example": "Eccezionalmente siamo aperti domenica.",
+  "exampleDe": "Ausnahmsweise haben wir Sonntag offen."
+ },
+ {
+  "id": "it-v2321",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "absichtlich",
+  "target": "apposta",
+  "example": "L'ha fatto apposta.",
+  "exampleDe": "Er hat es absichtlich gemacht."
+ },
+ {
+  "id": "it-v2322",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "versehentlich",
+  "target": "per sbaglio",
+  "example": "Ho cancellato il file per sbaglio.",
+  "exampleDe": "Ich habe die Datei versehentlich gelöscht."
+ },
+ {
+  "id": "it-v2323",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "allmählich",
+  "target": "gradualmente",
+  "example": "La situazione migliora gradualmente.",
+  "exampleDe": "Die Lage verbessert sich allmählich."
+ },
+ {
+  "id": "it-v2324",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "keineswegs",
+  "target": "affatto",
+  "example": "Non sono affatto d'accordo.",
+  "exampleDe": "Ich bin keineswegs einverstanden."
+ },
+ {
+  "id": "it-v2325",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "ohnehin",
+  "target": "comunque sia",
+  "example": "Comunque sia, è tardi.",
+  "exampleDe": "Wie auch immer, es ist spät."
+ },
+ {
+  "id": "it-v2326",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "immerhin",
+  "target": "in ogni modo",
+  "example": "In ogni modo ci abbiamo provato.",
+  "exampleDe": "Immerhin haben wir es versucht."
+ },
+ {
+  "id": "it-v2327",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "womöglich",
+  "target": "magari",
+  "example": "Magari ha ragione lui.",
+  "exampleDe": "Womöglich hat er recht."
+ },
+ {
+  "id": "it-v2328",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "hoffentlich",
+  "target": "speriamo che",
+  "example": "Speriamo che non piova.",
+  "exampleDe": "Hoffentlich regnet es nicht."
+ },
+ {
+  "id": "it-v2329",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "bestenfalls",
+  "target": "nel migliore dei casi",
+  "example": "Nel migliore dei casi arriviamo alle otto.",
+  "exampleDe": "Bestenfalls kommen wir um acht an."
+ },
+ {
+  "id": "it-v2330",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "schlimmstenfalls",
+  "target": "nel peggiore dei casi",
+  "example": "Nel peggiore dei casi torniamo a casa.",
+  "exampleDe": "Schlimmstenfalls fahren wir nach Hause."
+ },
+ {
+  "id": "it-v2331",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "im Grunde",
+  "target": "in sostanza",
+  "example": "In sostanza, siamo d'accordo.",
+  "exampleDe": "Im Grunde sind wir uns einig."
+ },
+ {
+  "id": "it-v2332",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "im Nachhinein",
+  "target": "col senno di poi",
+  "example": "Col senno di poi, avevi ragione.",
+  "exampleDe": "Im Nachhinein hattest du recht."
+ },
+ {
+  "id": "it-v2333",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "von vornherein",
+  "target": "fin dall'inizio",
+  "example": "L'ho capito fin dall'inizio.",
+  "exampleDe": "Ich habe es von vornherein gewusst."
+ },
+ {
+  "id": "it-v2334",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "nach und nach",
+  "target": "a poco a poco",
+  "example": "A poco a poco ci siamo abituati.",
+  "exampleDe": "Nach und nach haben wir uns daran gewöhnt."
+ },
+ {
+  "id": "it-v2335",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "auf jeden Fall",
+  "target": "senz'altro",
+  "example": "Verrò senz'altro.",
+  "exampleDe": "Ich komme auf jeden Fall."
+ },
+ {
+  "id": "it-v2336",
+  "topic": "Adverbien C1",
+  "level": "C1",
+  "de": "bei weitem",
+  "target": "di gran lunga",
+  "example": "È di gran lunga il migliore.",
+  "exampleDe": "Er ist bei weitem der Beste."
  }
 ]
