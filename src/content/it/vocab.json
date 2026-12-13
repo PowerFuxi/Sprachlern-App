@@ -18466,5 +18466,1238 @@
   "target": "a seconda di",
   "example": "A seconda del tempo, andiamo al mare.",
   "exampleDe": "Je nach Wetter fahren wir ans Meer."
+ },
+ {
+  "id": "it-v2053",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "ändern (sich)",
+  "target": "cambiare idea",
+  "example": "Ho cambiato idea.",
+  "exampleDe": "Ich habe es mir anders überlegt."
+ },
+ {
+  "id": "it-v2054",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "reichen (genügen)",
+  "target": "essere sufficiente",
+  "example": "Non è sufficiente.",
+  "exampleDe": "Das reicht nicht."
+ },
+ {
+  "id": "it-v2055",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "gehören",
+  "target": "appartenere",
+  "example": "A chi appartiene questa borsa?",
+  "exampleDe": "Wem gehört diese Tasche?"
+ },
+ {
+  "id": "it-v2056",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "fehlen (vermissen)",
+  "target": "mancare a qualcuno",
+  "example": "Mi manchi.",
+  "exampleDe": "Du fehlst mir."
+ },
+ {
+  "id": "it-v2057",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "vorbeikommen",
+  "target": "passare da",
+  "example": "Passo da te stasera.",
+  "exampleDe": "Ich komme heute Abend bei dir vorbei."
+ },
+ {
+  "id": "it-v2058",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "zurückgeben",
+  "target": "ridare",
+  "example": "Ridammi il libro.",
+  "exampleDe": "Gib mir das Buch zurück."
+ },
+ {
+  "id": "it-v2059",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "herunterfallen",
+  "target": "cascare",
+  "example": "Mi è cascato il telefono.",
+  "exampleDe": "Mir ist das Handy runtergefallen."
+ },
+ {
+  "id": "it-v2060",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "aufheben",
+  "target": "raccogliere da terra",
+  "example": "Raccogli la carta da terra.",
+  "exampleDe": "Heb das Papier vom Boden auf."
+ },
+ {
+  "id": "it-v2061",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "bewegen",
+  "target": "spostare",
+  "example": "Puoi spostare la macchina?",
+  "exampleDe": "Kannst du das Auto wegfahren?"
+ },
+ {
+  "id": "it-v2062",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "drehen",
+  "target": "girare (la chiave)",
+  "example": "Gira la chiave a destra.",
+  "exampleDe": "Dreh den Schlüssel nach rechts."
+ },
+ {
+  "id": "it-v2063",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "drücken (Knopf)",
+  "target": "premere",
+  "example": "Premi il pulsante.",
+  "exampleDe": "Drück den Knopf."
+ },
+ {
+  "id": "it-v2064",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "ziehen (Tür)",
+  "target": "tirare la porta",
+  "example": "Tira la porta, non spingere.",
+  "exampleDe": "Zieh die Tür, nicht drücken."
+ },
+ {
+  "id": "it-v2065",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "schieben",
+  "target": "spingere la porta",
+  "example": "Spingi la porta.",
+  "exampleDe": "Drück die Tür auf."
+ },
+ {
+  "id": "it-v2066",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "halten (festhalten)",
+  "target": "tenere stretto",
+  "example": "Tienimi la mano stretta.",
+  "exampleDe": "Halt meine Hand fest."
+ },
+ {
+  "id": "it-v2067",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "tragen (bringen)",
+  "target": "trasportare",
+  "example": "Come trasportiamo il divano?",
+  "exampleDe": "Wie transportieren wir das Sofa?"
+ },
+ {
+  "id": "it-v2068",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "füllen",
+  "target": "colmare",
+  "example": "Colma il bicchiere.",
+  "exampleDe": "Füll das Glas."
+ },
+ {
+  "id": "it-v2069",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "leeren",
+  "target": "vuotare",
+  "example": "Vuota il cestino.",
+  "exampleDe": "Leer den Papierkorb."
+ },
+ {
+  "id": "it-v2070",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "kochen (Wasser)",
+  "target": "bollire l'acqua",
+  "example": "L'acqua bolle.",
+  "exampleDe": "Das Wasser kocht."
+ },
+ {
+  "id": "it-v2071",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "brennen",
+  "target": "bruciare",
+  "example": "Si è bruciato il sugo!",
+  "exampleDe": "Die Soße ist angebrannt!"
+ },
+ {
+  "id": "it-v2072",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "schmelzen",
+  "target": "sciogliersi",
+  "example": "Il gelato si scioglie.",
+  "exampleDe": "Das Eis schmilzt."
+ },
+ {
+  "id": "it-v2073",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "frieren (gefrieren)",
+  "target": "gelare",
+  "example": "Il lago è gelato.",
+  "exampleDe": "Der See ist zugefroren."
+ },
+ {
+  "id": "it-v2074",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "trocknen",
+  "target": "asciugare",
+  "example": "Asciuga i piatti.",
+  "exampleDe": "Trockne das Geschirr ab."
+ },
+ {
+  "id": "it-v2075",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "nass werden",
+  "target": "bagnarsi",
+  "example": "Mi sono bagnato tutto.",
+  "exampleDe": "Ich bin ganz nass geworden."
+ },
+ {
+  "id": "it-v2076",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "aufhören (Regen)",
+  "target": "smettere di piovere",
+  "example": "Ha smesso di piovere.",
+  "exampleDe": "Es hat aufgehört zu regnen."
+ },
+ {
+  "id": "it-v2077",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "weitermachen",
+  "target": "andare avanti",
+  "example": "Andiamo avanti.",
+  "exampleDe": "Machen wir weiter."
+ },
+ {
+  "id": "it-v2078",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "zurückkehren",
+  "target": "rientrare",
+  "example": "A che ora rientri?",
+  "exampleDe": "Wann kommst du nach Hause?"
+ },
+ {
+  "id": "it-v2079",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "überqueren",
+  "target": "passare dall'altra parte",
+  "example": "Passiamo dall'altra parte della strada.",
+  "exampleDe": "Gehen wir auf die andere Straßenseite."
+ },
+ {
+  "id": "it-v2080",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "verpassen",
+  "target": "perdere il treno",
+  "example": "Ho perso il treno.",
+  "exampleDe": "Ich habe den Zug verpasst."
+ },
+ {
+  "id": "it-v2081",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "erwischen",
+  "target": "prendere al volo",
+  "example": "Ho preso il bus al volo.",
+  "exampleDe": "Ich habe den Bus gerade noch erwischt."
+ },
+ {
+  "id": "it-v2082",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "zahlen (Rechnung)",
+  "target": "saldare",
+  "example": "Devo saldare il conto.",
+  "exampleDe": "Ich muss die Rechnung begleichen."
+ },
+ {
+  "id": "it-v2083",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "Geld zurücklegen",
+  "target": "mettere da parte",
+  "example": "Metto da parte un po' di soldi.",
+  "exampleDe": "Ich lege etwas Geld zurück."
+ },
+ {
+  "id": "it-v2084",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "leihen (von)",
+  "target": "farsi prestare",
+  "example": "Mi sono fatto prestare la macchina.",
+  "exampleDe": "Ich habe mir das Auto geliehen."
+ },
+ {
+  "id": "it-v2085",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "mieten (Wohnung)",
+  "target": "prendere in affitto",
+  "example": "Abbiamo preso in affitto una casa.",
+  "exampleDe": "Wir haben ein Haus gemietet."
+ },
+ {
+  "id": "it-v2086",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "vermieten",
+  "target": "dare in affitto",
+  "example": "Danno in affitto l'appartamento.",
+  "exampleDe": "Sie vermieten die Wohnung."
+ },
+ {
+  "id": "it-v2087",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "bestellen (Essen nach Hause)",
+  "target": "ordinare a domicilio",
+  "example": "Ordiniamo una pizza a domicilio?",
+  "exampleDe": "Bestellen wir eine Pizza nach Hause?"
+ },
+ {
+  "id": "it-v2088",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "probieren (anprobieren)",
+  "target": "provarsi",
+  "example": "Provati queste scarpe.",
+  "exampleDe": "Probier diese Schuhe an."
+ },
+ {
+  "id": "it-v2089",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "gratulieren",
+  "target": "fare gli auguri",
+  "example": "Ti faccio tanti auguri!",
+  "exampleDe": "Ich gratuliere dir herzlich!"
+ },
+ {
+  "id": "it-v2090",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "feiern",
+  "target": "festeggiare",
+  "example": "Festeggiamo il tuo compleanno!",
+  "exampleDe": "Feiern wir deinen Geburtstag!"
+ },
+ {
+  "id": "it-v2091",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "anstoßen",
+  "target": "brindare",
+  "example": "Brindiamo agli sposi!",
+  "exampleDe": "Stoßen wir auf das Brautpaar an!"
+ },
+ {
+  "id": "it-v2092",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "küssen",
+  "target": "baciare",
+  "example": "L'ha baciata.",
+  "exampleDe": "Er hat sie geküsst."
+ },
+ {
+  "id": "it-v2093",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "umarmen",
+  "target": "stringere",
+  "example": "L'ha stretta forte.",
+  "exampleDe": "Er hat sie fest umarmt."
+ },
+ {
+  "id": "it-v2094",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "sich kennenlernen",
+  "target": "fare amicizia",
+  "example": "Abbiamo fatto amicizia in vacanza.",
+  "exampleDe": "Wir haben uns im Urlaub angefreundet."
+ },
+ {
+  "id": "it-v2095",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "sich verabreden",
+  "target": "darsi appuntamento",
+  "example": "Ci siamo dati appuntamento alle otto.",
+  "exampleDe": "Wir haben uns für acht Uhr verabredet."
+ },
+ {
+  "id": "it-v2096",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "absagen (Treffen)",
+  "target": "disdire un appuntamento",
+  "example": "Ho dovuto disdire l'appuntamento.",
+  "exampleDe": "Ich musste den Termin absagen."
+ },
+ {
+  "id": "it-v2097",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "sich verspäten",
+  "target": "fare tardi",
+  "example": "Scusa, ho fatto tardi.",
+  "exampleDe": "Entschuldige, ich bin spät dran."
+ },
+ {
+  "id": "it-v2098",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "genug haben, die Nase voll haben",
+  "target": "stufarsi",
+  "example": "Mi sono stufato.",
+  "exampleDe": "Ich hab keine Lust mehr."
+ },
+ {
+  "id": "it-v2099",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "sich kümmern um",
+  "target": "badare a",
+  "example": "Badi tu ai bambini?",
+  "exampleDe": "Passt du auf die Kinder auf?"
+ },
+ {
+  "id": "it-v2100",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "aufpassen",
+  "target": "stare attento",
+  "example": "Stai attento!",
+  "exampleDe": "Pass auf!"
+ },
+ {
+  "id": "it-v2101",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "merken (sich)",
+  "target": "tenere a mente",
+  "example": "Tieni a mente questo numero.",
+  "exampleDe": "Merk dir diese Nummer."
+ },
+ {
+  "id": "it-v2102",
+  "topic": "Verben B1 (3)",
+  "level": "B1",
+  "de": "wiedererkennen",
+  "target": "riconoscere qualcuno",
+  "example": "Non ti avevo riconosciuto!",
+  "exampleDe": "Ich hatte dich nicht erkannt!"
+ },
+ {
+  "id": "it-v2103",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Schrank",
+  "target": "l'armadio",
+  "example": "Metti i vestiti nell'armadio.",
+  "exampleDe": "Leg die Kleider in den Schrank."
+ },
+ {
+  "id": "it-v2104",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Kommode",
+  "target": "il cassettone",
+  "example": "I calzini sono nel cassettone.",
+  "exampleDe": "Die Socken sind in der Kommode."
+ },
+ {
+  "id": "it-v2105",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Schublade",
+  "target": "il cassetto",
+  "example": "Guarda nel primo cassetto.",
+  "exampleDe": "Schau in der ersten Schublade."
+ },
+ {
+  "id": "it-v2106",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Regal",
+  "target": "lo scaffale",
+  "example": "Lo scaffale è pieno di libri.",
+  "exampleDe": "Das Regal ist voller Bücher."
+ },
+ {
+  "id": "it-v2107",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Nachttisch",
+  "target": "il comodino",
+  "example": "Il telefono è sul comodino.",
+  "exampleDe": "Das Handy liegt auf dem Nachttisch."
+ },
+ {
+  "id": "it-v2108",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Lampe",
+  "target": "la lampada",
+  "example": "Accendi la lampada.",
+  "exampleDe": "Mach die Lampe an."
+ },
+ {
+  "id": "it-v2109",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Glühbirne",
+  "target": "la lampadina",
+  "example": "Si è bruciata la lampadina.",
+  "exampleDe": "Die Glühbirne ist durchgebrannt."
+ },
+ {
+  "id": "it-v2110",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Bild (Wand)",
+  "target": "il quadro",
+  "example": "Appendiamo il quadro qui.",
+  "exampleDe": "Hängen wir das Bild hier auf."
+ },
+ {
+  "id": "it-v2111",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Vorhang",
+  "target": "la tenda (finestra)",
+  "example": "Chiudi le tende.",
+  "exampleDe": "Zieh die Vorhänge zu."
+ },
+ {
+  "id": "it-v2112",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Matratze",
+  "target": "il materasso",
+  "example": "Il materasso è troppo duro.",
+  "exampleDe": "Die Matratze ist zu hart."
+ },
+ {
+  "id": "it-v2113",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Wäschetrockner",
+  "target": "l'asciugatrice",
+  "example": "Metti i vestiti nell'asciugatrice.",
+  "exampleDe": "Tu die Kleider in den Trockner."
+ },
+ {
+  "id": "it-v2114",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Bügeleisen",
+  "target": "il ferro da stiro",
+  "example": "Dov'è il ferro da stiro?",
+  "exampleDe": "Wo ist das Bügeleisen?"
+ },
+ {
+  "id": "it-v2115",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Staubsauger",
+  "target": "l'aspirapolvere",
+  "example": "L'aspirapolvere non funziona.",
+  "exampleDe": "Der Staubsauger funktioniert nicht."
+ },
+ {
+  "id": "it-v2116",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Besen",
+  "target": "la scopa",
+  "example": "Passami la scopa.",
+  "exampleDe": "Gib mir den Besen."
+ },
+ {
+  "id": "it-v2117",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Eimer",
+  "target": "il secchio",
+  "example": "Riempi il secchio d'acqua.",
+  "exampleDe": "Füll den Eimer mit Wasser."
+ },
+ {
+  "id": "it-v2118",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Mülleimer",
+  "target": "il bidone",
+  "example": "Butta tutto nel bidone.",
+  "exampleDe": "Wirf alles in die Mülltonne."
+ },
+ {
+  "id": "it-v2119",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Wasserkocher",
+  "target": "il bollitore",
+  "example": "Accendi il bollitore.",
+  "exampleDe": "Schalt den Wasserkocher an."
+ },
+ {
+  "id": "it-v2120",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Espressokanne",
+  "target": "la moka",
+  "example": "Preparo il caffè con la moka.",
+  "exampleDe": "Ich mache den Kaffee mit der Mokkakanne."
+ },
+ {
+  "id": "it-v2121",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Toaster",
+  "target": "il tostapane",
+  "example": "Il pane è nel tostapane.",
+  "exampleDe": "Das Brot ist im Toaster."
+ },
+ {
+  "id": "it-v2122",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Mikrowelle",
+  "target": "il microonde",
+  "example": "Scaldalo nel microonde.",
+  "exampleDe": "Wärm es in der Mikrowelle auf."
+ },
+ {
+  "id": "it-v2123",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Waschbecken",
+  "target": "il lavandino",
+  "example": "Il lavandino è intasato.",
+  "exampleDe": "Das Waschbecken ist verstopft."
+ },
+ {
+  "id": "it-v2124",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Badewanne",
+  "target": "la vasca da bagno",
+  "example": "Faccio un bagno nella vasca.",
+  "exampleDe": "Ich nehme ein Bad in der Wanne."
+ },
+ {
+  "id": "it-v2125",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Dusche",
+  "target": "la doccia",
+  "example": "La doccia è rotta.",
+  "exampleDe": "Die Dusche ist kaputt."
+ },
+ {
+  "id": "it-v2126",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Toilette",
+  "target": "il gabinetto",
+  "example": "Il gabinetto è in fondo a destra.",
+  "exampleDe": "Die Toilette ist hinten rechts."
+ },
+ {
+  "id": "it-v2127",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Toilettenpapier",
+  "target": "la carta igienica",
+  "example": "Manca la carta igienica.",
+  "exampleDe": "Das Klopapier ist alle."
+ },
+ {
+  "id": "it-v2128",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Seife",
+  "target": "il sapone",
+  "example": "Lavati le mani con il sapone.",
+  "exampleDe": "Wasch dir die Hände mit Seife."
+ },
+ {
+  "id": "it-v2129",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Shampoo",
+  "target": "lo shampoo",
+  "example": "Ho finito lo shampoo.",
+  "exampleDe": "Mein Shampoo ist leer."
+ },
+ {
+  "id": "it-v2130",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Zahnbürste",
+  "target": "lo spazzolino",
+  "example": "Ho dimenticato lo spazzolino.",
+  "exampleDe": "Ich habe meine Zahnbürste vergessen."
+ },
+ {
+  "id": "it-v2131",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Zahnpasta",
+  "target": "il dentifricio",
+  "example": "Compra il dentifricio.",
+  "exampleDe": "Kauf Zahnpasta."
+ },
+ {
+  "id": "it-v2132",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Föhn",
+  "target": "il phon",
+  "example": "Posso usare il phon?",
+  "exampleDe": "Kann ich den Föhn benutzen?"
+ },
+ {
+  "id": "it-v2133",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Heizkörper",
+  "target": "il termosifone",
+  "example": "Il termosifone è freddo.",
+  "exampleDe": "Der Heizkörper ist kalt."
+ },
+ {
+  "id": "it-v2134",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Schlüsselbund",
+  "target": "il mazzo di chiavi",
+  "example": "Ho perso il mazzo di chiavi.",
+  "exampleDe": "Ich habe meinen Schlüsselbund verloren."
+ },
+ {
+  "id": "it-v2135",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "das Schloss (Tür)",
+  "target": "la serratura",
+  "example": "La serratura è rotta.",
+  "exampleDe": "Das Schloss ist kaputt."
+ },
+ {
+  "id": "it-v2136",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "die Gegensprechanlage",
+  "target": "il citofono",
+  "example": "Suona al citofono.",
+  "exampleDe": "Klingel an der Gegensprechanlage."
+ },
+ {
+  "id": "it-v2137",
+  "topic": "Haus & Möbel",
+  "level": "B1",
+  "de": "der Hausmeister",
+  "target": "il portiere",
+  "example": "Chiedi al portiere.",
+  "exampleDe": "Frag den Hausmeister."
+ },
+ {
+  "id": "it-v2138",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "trainieren",
+  "target": "allenarsi",
+  "example": "Mi alleno tre volte a settimana.",
+  "exampleDe": "Ich trainiere dreimal pro Woche."
+ },
+ {
+  "id": "it-v2139",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Training",
+  "target": "l'allenamento",
+  "example": "L'allenamento è alle sei.",
+  "exampleDe": "Das Training ist um sechs."
+ },
+ {
+  "id": "it-v2140",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Trainer",
+  "target": "l'allenatore",
+  "example": "L'allenatore è molto severo.",
+  "exampleDe": "Der Trainer ist sehr streng."
+ },
+ {
+  "id": "it-v2141",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Spieler",
+  "target": "il giocatore",
+  "example": "È il miglior giocatore della squadra.",
+  "exampleDe": "Er ist der beste Spieler der Mannschaft."
+ },
+ {
+  "id": "it-v2142",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Schiedsrichter",
+  "target": "l'arbitro",
+  "example": "L'arbitro ha fischiato.",
+  "exampleDe": "Der Schiedsrichter hat gepfiffen."
+ },
+ {
+  "id": "it-v2143",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "die Meisterschaft",
+  "target": "il campionato",
+  "example": "Chi vincerà il campionato?",
+  "exampleDe": "Wer wird die Meisterschaft gewinnen?"
+ },
+ {
+  "id": "it-v2144",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Pokal",
+  "target": "la coppa",
+  "example": "Hanno vinto la coppa.",
+  "exampleDe": "Sie haben den Pokal gewonnen."
+ },
+ {
+  "id": "it-v2145",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "die Niederlage",
+  "target": "la sconfitta",
+  "example": "È stata una brutta sconfitta.",
+  "exampleDe": "Es war eine bittere Niederlage."
+ },
+ {
+  "id": "it-v2146",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Sieg",
+  "target": "la vittoria",
+  "example": "Che vittoria!",
+  "exampleDe": "Was für ein Sieg!"
+ },
+ {
+  "id": "it-v2147",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "schlagen (besiegen)",
+  "target": "battere",
+  "example": "L'Italia ha battuto la Francia.",
+  "exampleDe": "Italien hat Frankreich geschlagen."
+ },
+ {
+  "id": "it-v2148",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Ergebnis (Spiel)",
+  "target": "il punteggio",
+  "example": "Qual è il punteggio?",
+  "exampleDe": "Wie steht es?"
+ },
+ {
+  "id": "it-v2149",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Rekord",
+  "target": "il record",
+  "example": "Ha battuto il record.",
+  "exampleDe": "Sie hat den Rekord gebrochen."
+ },
+ {
+  "id": "it-v2150",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Marathon",
+  "target": "la maratona",
+  "example": "Ha corso la maratona.",
+  "exampleDe": "Er ist den Marathon gelaufen."
+ },
+ {
+  "id": "it-v2151",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Radrennen",
+  "target": "la corsa ciclistica",
+  "example": "Il Giro d'Italia è una corsa ciclistica.",
+  "exampleDe": "Der Giro d'Italia ist ein Radrennen."
+ },
+ {
+  "id": "it-v2152",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Tennisplatz",
+  "target": "il campo da tennis",
+  "example": "Prenotiamo il campo da tennis.",
+  "exampleDe": "Buchen wir den Tennisplatz."
+ },
+ {
+  "id": "it-v2153",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Helm",
+  "target": "il casco",
+  "example": "Metti il casco!",
+  "exampleDe": "Setz den Helm auf!"
+ },
+ {
+  "id": "it-v2154",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "die Ausdauer",
+  "target": "la resistenza",
+  "example": "Devo migliorare la resistenza.",
+  "exampleDe": "Ich muss meine Ausdauer verbessern."
+ },
+ {
+  "id": "it-v2155",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "die Kraft",
+  "target": "la forza",
+  "example": "Ha molta forza.",
+  "exampleDe": "Er hat viel Kraft."
+ },
+ {
+  "id": "it-v2156",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "sich dehnen",
+  "target": "fare stretching",
+  "example": "Fai stretching dopo la corsa.",
+  "exampleDe": "Dehn dich nach dem Laufen."
+ },
+ {
+  "id": "it-v2157",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "schwitzen",
+  "target": "sudare",
+  "example": "Ho sudato tantissimo.",
+  "exampleDe": "Ich habe wahnsinnig geschwitzt."
+ },
+ {
+  "id": "it-v2158",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Muskelkater",
+  "target": "i dolori muscolari",
+  "example": "Ho i dolori muscolari.",
+  "exampleDe": "Ich habe Muskelkater."
+ },
+ {
+  "id": "it-v2159",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "in Form sein",
+  "target": "essere in forma",
+  "example": "Sei in forma!",
+  "exampleDe": "Du bist gut in Form!"
+ },
+ {
+  "id": "it-v2160",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "aus der Puste",
+  "target": "senza fiato",
+  "example": "Sono senza fiato.",
+  "exampleDe": "Ich bin außer Atem."
+ },
+ {
+  "id": "it-v2161",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Segeln",
+  "target": "la vela",
+  "example": "Fa vela d'estate.",
+  "exampleDe": "Im Sommer segelt er."
+ },
+ {
+  "id": "it-v2162",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Tauchen",
+  "target": "le immersioni",
+  "example": "Facciamo immersioni in Sardegna.",
+  "exampleDe": "Wir tauchen auf Sardinien."
+ },
+ {
+  "id": "it-v2163",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Bergsteigen",
+  "target": "l'alpinismo",
+  "example": "L'alpinismo è pericoloso.",
+  "exampleDe": "Bergsteigen ist gefährlich."
+ },
+ {
+  "id": "it-v2164",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "das Turnier",
+  "target": "il torneo",
+  "example": "Partecipa a un torneo.",
+  "exampleDe": "Er nimmt an einem Turnier teil."
+ },
+ {
+  "id": "it-v2165",
+  "topic": "Sport & Fitness",
+  "level": "B2",
+  "de": "der Lieblingsverein",
+  "target": "la squadra del cuore",
+  "example": "Qual è la tua squadra del cuore?",
+  "exampleDe": "Was ist dein Lieblingsverein?"
+ },
+ {
+  "id": "it-v2166",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Konjunktur",
+  "target": "la congiuntura",
+  "example": "La congiuntura è favorevole.",
+  "exampleDe": "Die Konjunktur ist günstig."
+ },
+ {
+  "id": "it-v2167",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Rezession",
+  "target": "la recessione",
+  "example": "Il paese è in recessione.",
+  "exampleDe": "Das Land ist in einer Rezession."
+ },
+ {
+  "id": "it-v2168",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "das Wachstum",
+  "target": "la crescita",
+  "example": "La crescita è stata debole.",
+  "exampleDe": "Das Wachstum war schwach."
+ },
+ {
+  "id": "it-v2169",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Haushalt (Staat)",
+  "target": "il bilancio",
+  "example": "Il bilancio dello Stato.",
+  "exampleDe": "Der Staatshaushalt."
+ },
+ {
+  "id": "it-v2170",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Staatsverschuldung",
+  "target": "il debito pubblico",
+  "example": "Il debito pubblico è alto.",
+  "exampleDe": "Die Staatsverschuldung ist hoch."
+ },
+ {
+  "id": "it-v2171",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Steuerhinterziehung",
+  "target": "l'evasione fiscale",
+  "example": "Lottare contro l'evasione fiscale.",
+  "exampleDe": "Steuerhinterziehung bekämpfen."
+ },
+ {
+  "id": "it-v2172",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Schwarzarbeit",
+  "target": "il lavoro nero",
+  "example": "Il lavoro nero è diffuso.",
+  "exampleDe": "Schwarzarbeit ist verbreitet."
+ },
+ {
+  "id": "it-v2173",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Kaufkraft",
+  "target": "il potere d'acquisto",
+  "example": "Il potere d'acquisto è calato.",
+  "exampleDe": "Die Kaufkraft ist gesunken."
+ },
+ {
+  "id": "it-v2174",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Lebenshaltungskosten",
+  "target": "il costo della vita",
+  "example": "Il costo della vita è aumentato.",
+  "exampleDe": "Die Lebenshaltungskosten sind gestiegen."
+ },
+ {
+  "id": "it-v2175",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Export",
+  "target": "l'esportazione",
+  "example": "Le esportazioni sono cresciute.",
+  "exampleDe": "Die Exporte sind gestiegen."
+ },
+ {
+  "id": "it-v2176",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Import",
+  "target": "l'importazione",
+  "example": "Dipendiamo dalle importazioni.",
+  "exampleDe": "Wir sind von Importen abhängig."
+ },
+ {
+  "id": "it-v2177",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Wettbewerb (Wirtschaft)",
+  "target": "la competitività",
+  "example": "La competitività delle imprese.",
+  "exampleDe": "Die Wettbewerbsfähigkeit der Unternehmen."
+ },
+ {
+  "id": "it-v2178",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Konzern",
+  "target": "la multinazionale",
+  "example": "Lavora per una multinazionale.",
+  "exampleDe": "Er arbeitet für einen Konzern."
+ },
+ {
+  "id": "it-v2179",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Aktionär",
+  "target": "l'azionista",
+  "example": "Gli azionisti sono soddisfatti.",
+  "exampleDe": "Die Aktionäre sind zufrieden."
+ },
+ {
+  "id": "it-v2180",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Pressefreiheit",
+  "target": "la libertà di stampa",
+  "example": "Difendere la libertà di stampa.",
+  "exampleDe": "Die Pressefreiheit verteidigen."
+ },
+ {
+  "id": "it-v2181",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Berichterstattung",
+  "target": "la copertura mediatica",
+  "example": "C'è stata molta copertura mediatica.",
+  "exampleDe": "Es gab viel Berichterstattung."
+ },
+ {
+  "id": "it-v2182",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Leitartikel",
+  "target": "l'editoriale",
+  "example": "Hai letto l'editoriale?",
+  "exampleDe": "Hast du den Leitartikel gelesen?"
+ },
+ {
+  "id": "it-v2183",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "der Korrespondent",
+  "target": "il corrispondente",
+  "example": "Il corrispondente da Bruxelles.",
+  "exampleDe": "Der Korrespondent aus Brüssel."
+ },
+ {
+  "id": "it-v2184",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Einschaltquote",
+  "target": "l'audience",
+  "example": "Il programma ha un'audience alta.",
+  "exampleDe": "Die Sendung hat hohe Einschaltquoten."
+ },
+ {
+  "id": "it-v2185",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Desinformation",
+  "target": "la disinformazione",
+  "example": "Combattere la disinformazione.",
+  "exampleDe": "Desinformation bekämpfen."
+ },
+ {
+  "id": "it-v2186",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Zensur",
+  "target": "la censura",
+  "example": "La censura è inaccettabile.",
+  "exampleDe": "Zensur ist inakzeptabel."
+ },
+ {
+  "id": "it-v2187",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Glaubwürdigkeit",
+  "target": "la credibilità",
+  "example": "Ha perso credibilità.",
+  "exampleDe": "Er hat an Glaubwürdigkeit verloren."
+ },
+ {
+  "id": "it-v2188",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Meinungsumfrage",
+  "target": "il sondaggio",
+  "example": "Secondo l'ultimo sondaggio…",
+  "exampleDe": "Laut der letzten Umfrage …"
+ },
+ {
+  "id": "it-v2189",
+  "topic": "Wirtschaft & Medien C1",
+  "level": "C1",
+  "de": "die Pressekonferenz",
+  "target": "la conferenza stampa",
+  "example": "Ha indetto una conferenza stampa.",
+  "exampleDe": "Er hat eine Pressekonferenz einberufen."
  }
 ]
