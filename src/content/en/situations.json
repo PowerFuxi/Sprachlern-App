@@ -747,6 +747,1536 @@
   ]
  },
  {
+  "id": "en-s-shop-return",
+  "title": "Etwas im Laden umtauschen",
+  "level": "B1",
+  "setting": "Du hast in einem Kaufhaus in Liverpool einen Pullover gekauft. Er ist zu klein.",
+  "goal": "Den Pullover umtauschen oder dein Geld zurückbekommen.",
+  "lines": [
+   {
+    "speaker": "Assistant",
+    "you": false,
+    "text": "Hi there, can I help you?",
+    "de": "Hallo, kann ich Ihnen helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, please. I bought this jumper last week, but it's too small.",
+    "de": "Ja, bitte. Ich habe diesen Pullover letzte Woche gekauft, aber er ist zu klein."
+   },
+   {
+    "speaker": "Assistant",
+    "you": false,
+    "text": "No problem. Have you got the receipt?",
+    "de": "Kein Problem. Haben Sie den Kassenbon?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, here it is. Could I exchange it for a larger size?",
+    "de": "Ja, hier ist er. Könnte ich ihn gegen eine größere Größe umtauschen?"
+   },
+   {
+    "speaker": "Assistant",
+    "you": false,
+    "text": "Let me check… I'm sorry, we haven't got it in a large any more.",
+    "de": "Ich schaue mal … Tut mir leid, wir haben ihn nicht mehr in L."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a shame. Can I get a refund instead?",
+    "de": "Schade. Kann ich stattdessen mein Geld zurückbekommen?"
+   },
+   {
+    "speaker": "Assistant",
+    "you": false,
+    "text": "Of course. Did you pay by card or cash?",
+    "de": "Natürlich. Haben Sie mit Karte oder bar bezahlt?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "By card.",
+    "de": "Mit Karte."
+   },
+   {
+    "speaker": "Assistant",
+    "you": false,
+    "text": "Great. The money will be back in your account in three to five days.",
+    "de": "Super. Das Geld ist in drei bis fünf Tagen wieder auf Ihrem Konto."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "It's too small / big.",
+    "de": "Es ist zu klein / groß."
+   },
+   {
+    "target": "Have you got the receipt?",
+    "de": "Haben Sie den Kassenbon?"
+   },
+   {
+    "target": "Could I exchange it for …?",
+    "de": "Könnte ich es gegen … umtauschen?"
+   },
+   {
+    "target": "Can I get a refund?",
+    "de": "Kann ich mein Geld zurückbekommen?"
+   },
+   {
+    "target": "Did you pay by card or cash?",
+    "de": "Haben Sie mit Karte oder bar bezahlt?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst den Pullover gegen eine andere Farbe tauschen.",
+    "options": [
+     "Could I exchange it for a different colour?",
+     "Can I change it in other colour?",
+     "I want other colour, please give."
+    ],
+    "answer": 0,
+    "explain": "exchange for = umtauschen gegen."
+   },
+   {
+    "id": "2",
+    "prompt": "Kassenbon heißt auf Englisch …",
+    "options": [
+     "receipt",
+     "recipe",
+     "bill of shop"
+    ],
+    "answer": 0,
+    "explain": "receipt (p stumm). recipe = Kochrezept."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst dein Geld zurück.",
+    "options": [
+     "Can I get a refund, please?",
+     "Can I have my money back again, yes?",
+     "Give money back."
+    ],
+    "answer": 0,
+    "explain": "refund = Rückerstattung."
+   },
+   {
+    "id": "4",
+    "prompt": "Die Verkäuferin fragt „Cash or card?“. Du zahlst bar.",
+    "options": [
+     "Cash, please.",
+     "In money.",
+     "With cash money."
+    ],
+    "answer": 0,
+    "explain": "cash = bar."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst nach der Umkleidekabine.",
+    "options": [
+     "Where are the changing rooms?",
+     "Where is the dressing cabin?",
+     "Where can I change me?"
+    ],
+    "answer": 0,
+    "explain": "changing rooms (UK) / fitting rooms."
+   },
+   {
+    "id": "6",
+    "prompt": "„Es passt mir nicht.“",
+    "options": [
+     "It doesn't fit me.",
+     "It doesn't suit to me.",
+     "It isn't fitting for me."
+    ],
+    "answer": 0,
+    "explain": "fit = passen (Größe). suit = stehen (Aussehen)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-train-uk",
+  "title": "Zugfahrt in England",
+  "level": "B1",
+  "setting": "Am Bahnhof King's Cross in London. Du willst nach York.",
+  "goal": "Eine Fahrkarte kaufen und nach Gleis und Umsteigen fragen.",
+  "lines": [
+   {
+    "speaker": "Clerk",
+    "you": false,
+    "text": "Morning. Where to?",
+    "de": "Morgen. Wohin?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "A return to York, please. Coming back on Sunday.",
+    "de": "Eine Rückfahrkarte nach York, bitte. Zurück am Sonntag."
+   },
+   {
+    "speaker": "Clerk",
+    "you": false,
+    "text": "Would you like an off-peak ticket? It's cheaper if you travel after half nine.",
+    "de": "Möchten Sie ein Off-Peak-Ticket? Es ist billiger, wenn Sie nach halb zehn fahren."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, that's fine. Do I need to change trains?",
+    "de": "Ja, das passt. Muss ich umsteigen?"
+   },
+   {
+    "speaker": "Clerk",
+    "you": false,
+    "text": "No, it's a direct train. That'll be eighty-four pounds fifty.",
+    "de": "Nein, das ist ein Direktzug. Das macht vierundachtzig Pfund fünfzig."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Here you are. Which platform does it leave from?",
+    "de": "Bitte schön. Von welchem Gleis fährt er ab?"
+   },
+   {
+    "speaker": "Clerk",
+    "you": false,
+    "text": "It's not on the board yet. Keep an eye on the screens – usually about ten minutes before.",
+    "de": "Es steht noch nicht auf der Tafel. Achten Sie auf die Bildschirme – meist etwa zehn Minuten vorher."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Okay, thanks. And is there a café on the train?",
+    "de": "Okay, danke. Und gibt es ein Café im Zug?"
+   },
+   {
+    "speaker": "Clerk",
+    "you": false,
+    "text": "Yes, there's a trolley service. Have a good trip!",
+    "de": "Ja, es gibt einen Wagen mit Snacks. Gute Reise!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "A return / single to …, please.",
+    "de": "Eine Rückfahrkarte / einfache Fahrt nach …, bitte."
+   },
+   {
+    "target": "Do I need to change trains?",
+    "de": "Muss ich umsteigen?"
+   },
+   {
+    "target": "Which platform does it leave from?",
+    "de": "Von welchem Gleis fährt er ab?"
+   },
+   {
+    "target": "off-peak",
+    "de": "außerhalb der Stoßzeiten (billiger)"
+   },
+   {
+    "target": "Keep an eye on …",
+    "de": "Achten Sie auf …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst nur eine Hinfahrt.",
+    "options": [
+     "A single to York, please.",
+     "One way only to York, please give.",
+     "A simple to York."
+    ],
+    "answer": 0,
+    "explain": "single = einfache Fahrt (UK)."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst, ob du umsteigen musst.",
+    "options": [
+     "Do I need to change trains?",
+     "Must I change the train station?",
+     "Do I change train?"
+    ],
+    "answer": 0,
+    "explain": "change trains = umsteigen."
+   },
+   {
+    "id": "3",
+    "prompt": "„Gleis 4“ heißt …",
+    "options": [
+     "platform 4",
+     "rail 4",
+     "track place 4"
+    ],
+    "answer": 0,
+    "explain": "platform (UK) = Gleis/Bahnsteig."
+   },
+   {
+    "id": "4",
+    "prompt": "Was ist ein „off-peak ticket“?",
+    "options": [
+     "Ein billigeres Ticket außerhalb der Stoßzeiten.",
+     "Ein Ticket für die erste Klasse.",
+     "Ein Ticket nur für Wochenenden."
+    ],
+    "answer": 0,
+    "explain": "peak = Stoßzeit."
+   },
+   {
+    "id": "5",
+    "prompt": "Der Zug ist verspätet. Die Ansage sagt „delayed by 20 minutes“. Das heißt:",
+    "options": [
+     "Er kommt 20 Minuten später.",
+     "Er fällt aus.",
+     "Er fährt 20 Minuten früher."
+    ],
+    "answer": 0,
+    "explain": "delayed = verspätet. cancelled = gestrichen."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst einen Mitreisenden, ob der Platz frei ist.",
+    "options": [
+     "Is this seat taken?",
+     "Is this place free from you?",
+     "Can I sit here me?"
+    ],
+    "answer": 0,
+    "explain": "Is this seat taken? = Ist hier frei?"
+   }
+  ]
+ },
+ {
+  "id": "en-s-directions",
+  "title": "Nach dem Weg fragen",
+  "level": "B1",
+  "setting": "Du bist in Edinburgh und suchst das Schloss.",
+  "goal": "Nach dem Weg fragen und die Beschreibung verstehen.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Excuse me, could you tell me how to get to the castle?",
+    "de": "Entschuldigung, können Sie mir sagen, wie ich zum Schloss komme?"
+   },
+   {
+    "speaker": "Woman",
+    "you": false,
+    "text": "Sure. Go straight on until you reach the traffic lights.",
+    "de": "Klar. Gehen Sie geradeaus bis zur Ampel."
+   },
+   {
+    "speaker": "Woman",
+    "you": false,
+    "text": "Then turn left and go up the hill. You can't miss it.",
+    "de": "Dann links abbiegen und den Hügel hoch. Sie können es nicht verfehlen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Is it far from here?",
+    "de": "Ist es weit von hier?"
+   },
+   {
+    "speaker": "Woman",
+    "you": false,
+    "text": "Not really, about fifteen minutes on foot.",
+    "de": "Nicht wirklich, etwa fünfzehn Minuten zu Fuß."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "And is there a bus?",
+    "de": "Und gibt es einen Bus?"
+   },
+   {
+    "speaker": "Woman",
+    "you": false,
+    "text": "There is, but honestly, walking is quicker with all the traffic.",
+    "de": "Ja, aber ehrlich gesagt ist man zu Fuß schneller bei dem ganzen Verkehr."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great, thanks so much for your help!",
+    "de": "Super, vielen Dank für Ihre Hilfe!"
+   },
+   {
+    "speaker": "Woman",
+    "you": false,
+    "text": "No worries. Enjoy your visit!",
+    "de": "Gern geschehen. Viel Spaß bei Ihrem Besuch!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Could you tell me how to get to …?",
+    "de": "Können Sie mir sagen, wie ich zu … komme?"
+   },
+   {
+    "target": "Go straight on.",
+    "de": "Gehen Sie geradeaus."
+   },
+   {
+    "target": "Turn left / right.",
+    "de": "Biegen Sie links / rechts ab."
+   },
+   {
+    "target": "You can't miss it.",
+    "de": "Sie können es nicht verfehlen."
+   },
+   {
+    "target": "on foot",
+    "de": "zu Fuß"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du sprichst jemanden höflich an.",
+    "options": [
+     "Excuse me, …",
+     "Sorry me, …",
+     "Hey you, …"
+    ],
+    "answer": 0,
+    "explain": "Excuse me = Entschuldigung (Aufmerksamkeit)."
+   },
+   {
+    "id": "2",
+    "prompt": "„Gehen Sie geradeaus.“",
+    "options": [
+     "Go straight on.",
+     "Go straight away.",
+     "Go right on."
+    ],
+    "answer": 0,
+    "explain": "straight on = geradeaus. straight away = sofort!"
+   },
+   {
+    "id": "3",
+    "prompt": "„Ampel“ heißt …",
+    "options": [
+     "traffic lights",
+     "street lamp",
+     "traffic signal light post"
+    ],
+    "answer": 0,
+    "explain": "traffic lights."
+   },
+   {
+    "id": "4",
+    "prompt": "„It's on your right“ heißt:",
+    "options": [
+     "Es ist auf der rechten Seite.",
+     "Biegen Sie rechts ab.",
+     "Sie haben recht."
+    ],
+    "answer": 0,
+    "explain": "on your right = rechts von Ihnen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, wie lange es zu Fuß dauert.",
+    "options": [
+     "How long does it take on foot?",
+     "How long is it with foot?",
+     "How much time by feet?"
+    ],
+    "answer": 0,
+    "explain": "on foot = zu Fuß."
+   },
+   {
+    "id": "6",
+    "prompt": "Jemand sagt „No worries“. Das bedeutet:",
+    "options": [
+     "Gern geschehen / kein Problem.",
+     "Keine Sorge, ich weiß es nicht.",
+     "Kein Interesse."
+    ],
+    "answer": 0,
+    "explain": "Locker für „gern geschehen“."
+   }
+  ]
+ },
+ {
+  "id": "en-s-phone-appt",
+  "title": "Einen Termin telefonisch vereinbaren",
+  "level": "B1",
+  "setting": "Du rufst bei einem Friseursalon in Brighton an.",
+  "goal": "Einen Termin ausmachen, Uhrzeit bestätigen und deinen Namen buchstabieren.",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Good afternoon, Cut Above, how can I help?",
+    "de": "Guten Tag, Cut Above, wie kann ich helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi, I'd like to book a haircut, please.",
+    "de": "Hallo, ich möchte gern einen Haarschnitt buchen."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Of course. When would suit you?",
+    "de": "Natürlich. Wann würde es Ihnen passen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Have you got anything on Thursday afternoon?",
+    "de": "Haben Sie Donnerstagnachmittag etwas frei?"
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "We've got a slot at quarter past three or at five.",
+    "de": "Wir haben einen Termin um Viertel nach drei oder um fünf."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Quarter past three is perfect.",
+    "de": "Viertel nach drei ist perfekt."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Lovely. Can I take your name?",
+    "de": "Prima. Darf ich Ihren Namen haben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Alex Meyer. That's M-E-Y-E-R.",
+    "de": "Alex Meyer. Das schreibt sich M-E-Y-E-R."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Thanks, Alex. See you on Thursday at three fifteen.",
+    "de": "Danke, Alex. Bis Donnerstag um 15:15 Uhr."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'd like to book …",
+    "de": "Ich möchte … buchen."
+   },
+   {
+    "target": "When would suit you?",
+    "de": "Wann würde es Ihnen passen?"
+   },
+   {
+    "target": "Have you got anything on …?",
+    "de": "Haben Sie am … etwas frei?"
+   },
+   {
+    "target": "Can I take your name?",
+    "de": "Darf ich Ihren Namen haben?"
+   },
+   {
+    "target": "That's spelt …",
+    "de": "Das schreibt sich …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst einen Termin vereinbaren.",
+    "options": [
+     "I'd like to make an appointment, please.",
+     "I want to do a date, please.",
+     "I'd like a termin, please."
+    ],
+    "answer": 0,
+    "explain": "appointment = Termin. date = Verabredung (privat)."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst, ob Freitagmorgen etwas frei ist.",
+    "options": [
+     "Have you got anything on Friday morning?",
+     "Is something free Friday morning by you?",
+     "Have you free on Friday in the morning time?"
+    ],
+    "answer": 0,
+    "explain": "on Friday morning."
+   },
+   {
+    "id": "3",
+    "prompt": "Der Termin passt dir nicht.",
+    "options": [
+     "I'm afraid that doesn't work for me.",
+     "That's not good for me, no.",
+     "This time is wrong."
+    ],
+    "answer": 0,
+    "explain": "I'm afraid … = höfliche Absage."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst den Termin absagen.",
+    "options": [
+     "I'm afraid I need to cancel my appointment.",
+     "I must delete my appointment.",
+     "I want to stop my appointment."
+    ],
+    "answer": 0,
+    "explain": "cancel = absagen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst verschieben.",
+    "options": [
+     "Could I move my appointment to next week?",
+     "Can I push my appointment next week?",
+     "Can I change appointment for later week?"
+    ],
+    "answer": 0,
+    "explain": "move / reschedule = verschieben."
+   },
+   {
+    "id": "6",
+    "prompt": "„Viertel nach drei“ heißt …",
+    "options": [
+     "quarter past three",
+     "quarter after three o'clock past",
+     "three and quarter"
+    ],
+    "answer": 0,
+    "explain": "quarter past = Viertel nach."
+   }
+  ]
+ },
+ {
+  "id": "en-s-pharmacy",
+  "title": "In der Apotheke",
+  "level": "B1",
+  "setting": "Du hast dich auf einer Wanderung in Wales erkältet und gehst in eine Apotheke.",
+  "goal": "Deine Beschwerden beschreiben und ein passendes Mittel bekommen.",
+  "lines": [
+   {
+    "speaker": "Pharmacist",
+    "you": false,
+    "text": "Hello, what can I do for you?",
+    "de": "Hallo, was kann ich für Sie tun?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've got a sore throat and a blocked nose.",
+    "de": "Ich habe Halsschmerzen und eine verstopfte Nase."
+   },
+   {
+    "speaker": "Pharmacist",
+    "you": false,
+    "text": "How long have you had it?",
+    "de": "Wie lange haben Sie das schon?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Since yesterday. I think it's just a cold.",
+    "de": "Seit gestern. Ich glaube, es ist nur eine Erkältung."
+   },
+   {
+    "speaker": "Pharmacist",
+    "you": false,
+    "text": "Are you taking any other medication?",
+    "de": "Nehmen Sie andere Medikamente?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, nothing.",
+    "de": "Nein, nichts."
+   },
+   {
+    "speaker": "Pharmacist",
+    "you": false,
+    "text": "Then I'd recommend these lozenges and a nasal spray. Don't use the spray for more than five days.",
+    "de": "Dann empfehle ich diese Lutschtabletten und ein Nasenspray. Benutzen Sie das Spray nicht länger als fünf Tage."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Okay. Can I take the lozenges with food?",
+    "de": "Okay. Kann ich die Lutschtabletten mit dem Essen nehmen?"
+   },
+   {
+    "speaker": "Pharmacist",
+    "you": false,
+    "text": "Yes, that's fine. If you're not better in a week, see a doctor.",
+    "de": "Ja, das geht. Wenn es Ihnen in einer Woche nicht besser geht, gehen Sie zum Arzt."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I've got a sore throat.",
+    "de": "Ich habe Halsschmerzen."
+   },
+   {
+    "target": "a blocked / runny nose",
+    "de": "verstopfte / laufende Nase"
+   },
+   {
+    "target": "Are you taking any other medication?",
+    "de": "Nehmen Sie andere Medikamente?"
+   },
+   {
+    "target": "I'd recommend …",
+    "de": "Ich würde … empfehlen."
+   },
+   {
+    "target": "If you're not better …",
+    "de": "Wenn es Ihnen nicht besser geht …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du hast Kopfschmerzen.",
+    "options": [
+     "I've got a headache.",
+     "I have head pain.",
+     "My head is hurting me pain."
+    ],
+    "answer": 0,
+    "explain": "headache = Kopfschmerzen."
+   },
+   {
+    "id": "2",
+    "prompt": "„laufende Nase“",
+    "options": [
+     "a runny nose",
+     "a running nose",
+     "a walking nose"
+    ],
+    "answer": 0,
+    "explain": "runny nose."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst, wie oft du es nehmen sollst.",
+    "options": [
+     "How often should I take it?",
+     "How many times I take it?",
+     "How often must I eat it?"
+    ],
+    "answer": 0,
+    "explain": "take medicine = Medizin nehmen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob es müde macht.",
+    "options": [
+     "Does it make you drowsy?",
+     "Does it make tired me?",
+     "Is it tiring for sleep?"
+    ],
+    "answer": 0,
+    "explain": "drowsy = schläfrig."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Apothekerin sagt „Take two tablets three times a day“. Das heißt:",
+    "options": [
+     "Dreimal täglich zwei Tabletten.",
+     "Zweimal täglich drei Tabletten.",
+     "Insgesamt drei Tabletten."
+    ],
+    "answer": 0,
+    "explain": "three times a day = dreimal täglich."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst etwas gegen Husten.",
+    "options": [
+     "Have you got anything for a cough?",
+     "Have you something against cough?",
+     "I need cough thing."
+    ],
+    "answer": 0,
+    "explain": "something for = etwas gegen (Beschwerden)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-taxi",
+  "title": "Mit dem Taxi fahren",
+  "level": "B1",
+  "setting": "Spät abends in Dublin. Du nimmst ein Taxi zu deinem Hotel.",
+  "goal": "Das Ziel nennen, nach dem Preis fragen und bezahlen.",
+  "lines": [
+   {
+    "speaker": "Driver",
+    "you": false,
+    "text": "Evening! Where are you heading?",
+    "de": "Abend! Wohin soll's gehen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "To the Riverside Hotel on Ormond Quay, please.",
+    "de": "Zum Riverside Hotel am Ormond Quay, bitte."
+   },
+   {
+    "speaker": "Driver",
+    "you": false,
+    "text": "No problem. Hop in.",
+    "de": "Kein Problem. Steigen Sie ein."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Roughly how much will it be?",
+    "de": "Ungefähr wie viel wird es kosten?"
+   },
+   {
+    "speaker": "Driver",
+    "you": false,
+    "text": "Should be around fifteen euros, depending on traffic.",
+    "de": "Sollte um die fünfzehn Euro sein, je nach Verkehr."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Okay. Could you stop at a cash machine on the way?",
+    "de": "Okay. Könnten Sie unterwegs an einem Geldautomaten halten?"
+   },
+   {
+    "speaker": "Driver",
+    "you": false,
+    "text": "You can pay by card if you like.",
+    "de": "Sie können auch mit Karte zahlen, wenn Sie möchten."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Oh, great. … Here we are. Keep the change.",
+    "de": "Oh, super. … Da sind wir. Stimmt so."
+   },
+   {
+    "speaker": "Driver",
+    "you": false,
+    "text": "Thanks very much. Have a good night!",
+    "de": "Vielen Dank. Schönen Abend noch!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Where are you heading?",
+    "de": "Wohin wollen Sie?"
+   },
+   {
+    "target": "Roughly how much will it be?",
+    "de": "Ungefähr wie viel wird es kosten?"
+   },
+   {
+    "target": "Could you stop at …?",
+    "de": "Könnten Sie bei … halten?"
+   },
+   {
+    "target": "Keep the change.",
+    "de": "Stimmt so."
+   },
+   {
+    "target": "Can I pay by card?",
+    "de": "Kann ich mit Karte zahlen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du nennst das Ziel.",
+    "options": [
+     "To the train station, please.",
+     "Bring me the train station.",
+     "Go train station."
+    ],
+    "answer": 0,
+    "explain": "To …, please."
+   },
+   {
+    "id": "2",
+    "prompt": "„Stimmt so“ beim Bezahlen heißt …",
+    "options": [
+     "Keep the change.",
+     "It's correct like this.",
+     "This is right so."
+    ],
+    "answer": 0,
+    "explain": "Keep the change."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst eine Quittung.",
+    "options": [
+     "Could I have a receipt, please?",
+     "Can I have a recipe, please?",
+     "Give me paper of money."
+    ],
+    "answer": 0,
+    "explain": "receipt = Quittung."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst, dass der Fahrer hier hält.",
+    "options": [
+     "Could you pull over here, please?",
+     "Stop you here.",
+     "Can you stand here?"
+    ],
+    "answer": 0,
+    "explain": "pull over = (am Rand) anhalten."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, wie lange die Fahrt dauert.",
+    "options": [
+     "How long will it take?",
+     "How long does it go?",
+     "How much time is the drive long?"
+    ],
+    "answer": 0,
+    "explain": "take = dauern."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Fahrer fragt „Hop in!“. Was sollst du tun?",
+    "options": [
+     "Einsteigen.",
+     "Hüpfen.",
+     "Aussteigen."
+    ],
+    "answer": 0,
+    "explain": "hop in = einsteigen (locker)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-neighbour",
+  "title": "Neue Nachbarn kennenlernen",
+  "level": "B1",
+  "setting": "Du bist gerade in ein Haus in Leeds gezogen. Deine Nachbarin klingelt.",
+  "goal": "Dich vorstellen, Fragen zur Gegend stellen und Hilfe anbieten.",
+  "lines": [
+   {
+    "speaker": "Sarah",
+    "you": false,
+    "text": "Hi! I'm Sarah from next door. I just wanted to say welcome!",
+    "de": "Hi! Ich bin Sarah von nebenan. Ich wollte nur Hallo sagen!"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Oh, that's so kind of you! I'm Alex. Nice to meet you.",
+    "de": "Oh, wie nett! Ich bin Alex. Freut mich."
+   },
+   {
+    "speaker": "Sarah",
+    "you": false,
+    "text": "How are you finding the area so far?",
+    "de": "Wie gefällt dir die Gegend bisher?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's lovely and quiet. Is there a good supermarket nearby?",
+    "de": "Sie ist schön ruhig. Gibt es einen guten Supermarkt in der Nähe?"
+   },
+   {
+    "speaker": "Sarah",
+    "you": false,
+    "text": "There's one just round the corner, and a great bakery on the high street.",
+    "de": "Es gibt einen gleich um die Ecke und eine tolle Bäckerei an der Hauptstraße."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Brilliant. And when do the bins get collected?",
+    "de": "Super. Und wann wird der Müll abgeholt?"
+   },
+   {
+    "speaker": "Sarah",
+    "you": false,
+    "text": "Tuesday mornings. Recycling is every other week.",
+    "de": "Dienstagmorgens. Wertstoffe alle zwei Wochen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Good to know. If you ever need anything, just knock.",
+    "de": "Gut zu wissen. Wenn du mal was brauchst, klopf einfach."
+   },
+   {
+    "speaker": "Sarah",
+    "you": false,
+    "text": "Same here. Pop round for a cup of tea sometime!",
+    "de": "Ebenso. Komm mal auf eine Tasse Tee vorbei!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "from next door",
+    "de": "von nebenan"
+   },
+   {
+    "target": "How are you finding …?",
+    "de": "Wie gefällt dir …?"
+   },
+   {
+    "target": "just round the corner",
+    "de": "gleich um die Ecke"
+   },
+   {
+    "target": "every other week",
+    "de": "alle zwei Wochen"
+   },
+   {
+    "target": "Pop round sometime!",
+    "de": "Komm mal vorbei!"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du bedankst dich für die nette Geste.",
+    "options": [
+     "That's so kind of you!",
+     "That's very kindly from you!",
+     "You are so kindness!"
+    ],
+    "answer": 0,
+    "explain": "That's kind of you."
+   },
+   {
+    "id": "2",
+    "prompt": "„alle zwei Wochen“",
+    "options": [
+     "every other week",
+     "every second weeks",
+     "all two weeks"
+    ],
+    "answer": 0,
+    "explain": "every other week."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst, wann der Müll abgeholt wird.",
+    "options": [
+     "When do the bins get collected?",
+     "When comes the rubbish man?",
+     "When is the trash taking?"
+    ],
+    "answer": 0,
+    "explain": "bins (UK) = Mülltonnen."
+   },
+   {
+    "id": "4",
+    "prompt": "Sarah sagt „Pop round sometime!“. Das heißt:",
+    "options": [
+     "Komm mal vorbei!",
+     "Mach mal Pause!",
+     "Ruf mal an!"
+    ],
+    "answer": 0,
+    "explain": "pop round = kurz vorbeikommen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du bietest Hilfe an.",
+    "options": [
+     "If you ever need anything, just let me know.",
+     "If you need, ask me something.",
+     "Need help? Me."
+    ],
+    "answer": 0,
+    "explain": "let me know = sag Bescheid."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst nach einer guten Bäckerei.",
+    "options": [
+     "Is there a good bakery nearby?",
+     "Is near a good bakery?",
+     "Where is good bakery close?"
+    ],
+    "answer": 0,
+    "explain": "Is there … nearby?"
+   }
+  ]
+ },
+ {
+  "id": "en-s-cafe",
+  "title": "Im Café bestellen",
+  "level": "B1",
+  "setting": "Ein kleines Café in Cambridge. Viel los, die Barista ist schnell.",
+  "goal": "Ein Getränk nach deinen Wünschen bestellen und die Rückfragen verstehen.",
+  "lines": [
+   {
+    "speaker": "Barista",
+    "you": false,
+    "text": "Hi, what can I get you?",
+    "de": "Hi, was darf's sein?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Could I have a flat white, please?",
+    "de": "Könnte ich einen Flat White haben, bitte?"
+   },
+   {
+    "speaker": "Barista",
+    "you": false,
+    "text": "Sure. Regular or large?",
+    "de": "Klar. Normal oder groß?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Regular, please. With oat milk, if you have it.",
+    "de": "Normal, bitte. Mit Hafermilch, falls Sie welche haben."
+   },
+   {
+    "speaker": "Barista",
+    "you": false,
+    "text": "We do. Is that to have in or take away?",
+    "de": "Haben wir. Zum Hiertrinken oder zum Mitnehmen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "To have in. And one of those scones, please.",
+    "de": "Zum Hiertrinken. Und einen von den Scones, bitte."
+   },
+   {
+    "speaker": "Barista",
+    "you": false,
+    "text": "Would you like it warmed up, with butter and jam?",
+    "de": "Möchten Sie ihn aufgewärmt, mit Butter und Marmelade?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, please. How much is that?",
+    "de": "Ja, bitte. Wie viel macht das?"
+   },
+   {
+    "speaker": "Barista",
+    "you": false,
+    "text": "Six pounds eighty. I'll bring it over to your table.",
+    "de": "Sechs Pfund achtzig. Ich bringe es an Ihren Tisch."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "What can I get you?",
+    "de": "Was darf's sein?"
+   },
+   {
+    "target": "Could I have …?",
+    "de": "Könnte ich … haben?"
+   },
+   {
+    "target": "to have in / take away",
+    "de": "zum Hieressen / zum Mitnehmen"
+   },
+   {
+    "target": "if you have it",
+    "de": "falls Sie welche haben"
+   },
+   {
+    "target": "How much is that?",
+    "de": "Wie viel macht das?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst das Getränk mitnehmen.",
+    "options": [
+     "To take away, please.",
+     "To bring away, please.",
+     "For going, please."
+    ],
+    "answer": 0,
+    "explain": "take away (UK) / to go (US)."
+   },
+   {
+    "id": "2",
+    "prompt": "Du bestellst höflich einen Tee.",
+    "options": [
+     "Could I have a tea, please?",
+     "I take a tea.",
+     "Give a tea."
+    ],
+    "answer": 0,
+    "explain": "Could I have …?"
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst keinen Zucker.",
+    "options": [
+     "No sugar, thanks.",
+     "Without sugar, please give.",
+     "Sugar no."
+    ],
+    "answer": 0,
+    "explain": "No …, thanks."
+   },
+   {
+    "id": "4",
+    "prompt": "Die Barista fragt „Anything else?“",
+    "options": [
+     "That's all, thanks.",
+     "That's everything of me.",
+     "No more anything."
+    ],
+    "answer": 0,
+    "explain": "That's all = das wär's."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, ob es WLAN gibt.",
+    "options": [
+     "Do you have Wi-Fi here?",
+     "Is here Wi-Fi?",
+     "Have you got the internet in?"
+    ],
+    "answer": 0,
+    "explain": "Do you have …?"
+   },
+   {
+    "id": "6",
+    "prompt": "„Hafermilch“ heißt …",
+    "options": [
+     "oat milk",
+     "oats milky",
+     "corn milk"
+    ],
+    "answer": 0,
+    "explain": "oat = Hafer."
+   }
+  ]
+ },
+ {
+  "id": "en-s-plans",
+  "title": "Pläne mit einem Freund machen",
+  "level": "B1",
+  "setting": "Du schreibst mit deinem Freund Tom und überlegst, was ihr am Samstag macht.",
+  "goal": "Vorschläge machen, ablehnen, dich einigen und eine Uhrzeit ausmachen.",
+  "lines": [
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Hey! Are you free on Saturday?",
+    "de": "Hey! Hast du Samstag Zeit?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yeah, I think so. What did you have in mind?",
+    "de": "Ja, ich glaube schon. Woran hast du gedacht?"
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "How about going to the football match?",
+    "de": "Wie wäre es mit dem Fußballspiel?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hmm, I'm not really into football. Why don't we go to the new Italian restaurant instead?",
+    "de": "Hm, Fußball ist nicht so meins. Warum gehen wir nicht stattdessen ins neue italienische Restaurant?"
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Sounds good. Shall we see a film afterwards?",
+    "de": "Klingt gut. Sollen wir danach einen Film schauen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great idea. What time shall we meet?",
+    "de": "Tolle Idee. Um wie viel Uhr treffen wir uns?"
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Let's say seven at the restaurant?",
+    "de": "Sagen wir sieben am Restaurant?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfect. I'll book a table.",
+    "de": "Perfekt. Ich reserviere einen Tisch."
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Cheers! See you then.",
+    "de": "Danke! Bis dann."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Are you free on …?",
+    "de": "Hast du am … Zeit?"
+   },
+   {
+    "target": "How about …-ing?",
+    "de": "Wie wäre es mit …?"
+   },
+   {
+    "target": "I'm not really into …",
+    "de": "… ist nicht so meins."
+   },
+   {
+    "target": "Why don't we …?",
+    "de": "Warum … wir nicht …?"
+   },
+   {
+    "target": "Let's say …",
+    "de": "Sagen wir …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du machst einen Vorschlag.",
+    "options": [
+     "How about going to the cinema?",
+     "How about go to the cinema?",
+     "What about to go cinema?"
+    ],
+    "answer": 0,
+    "explain": "How about + -ing."
+   },
+   {
+    "id": "2",
+    "prompt": "Du lehnst höflich ab, weil du keine Zeit hast.",
+    "options": [
+     "Sorry, I can't make it on Saturday.",
+     "Sorry, Saturday is not possible me.",
+     "I can't do Saturday time."
+    ],
+    "answer": 0,
+    "explain": "can't make it = es nicht schaffen."
+   },
+   {
+    "id": "3",
+    "prompt": "„Das ist nicht so meins.“",
+    "options": [
+     "I'm not really into that.",
+     "That's not my thing of me.",
+     "I'm not into it really a lot."
+    ],
+    "answer": 0,
+    "explain": "be into = mögen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst nach dem Treffpunkt.",
+    "options": [
+     "Where shall we meet?",
+     "Where do we meet us?",
+     "Where meeting?"
+    ],
+    "answer": 0,
+    "explain": "shall we = sollen wir."
+   },
+   {
+    "id": "5",
+    "prompt": "Tom sagt „Cheers!“ am Ende. Was meint er?",
+    "options": [
+     "Danke / tschüss.",
+     "Prost, nur beim Trinken.",
+     "Gute Besserung."
+    ],
+    "answer": 0,
+    "explain": "cheers = danke/tschüss (UK, locker)."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich reserviere einen Tisch.“",
+    "options": [
+     "I'll book a table.",
+     "I reserve me a table.",
+     "I book table."
+    ],
+    "answer": 0,
+    "explain": "Spontanes Angebot → I'll."
+   }
+  ]
+ },
+ {
+  "id": "en-s-lost",
+  "title": "Fundbüro: Tasche verloren",
+  "level": "B1",
+  "setting": "Du hast deinen Rucksack im Zug liegen lassen und gehst zum Fundbüro am Bahnhof Manchester.",
+  "goal": "Den Verlust beschreiben und deine Kontaktdaten angeben.",
+  "lines": [
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Hello, how can I help?",
+    "de": "Hallo, wie kann ich helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi, I think I left my rucksack on the train from Liverpool this morning.",
+    "de": "Hallo, ich glaube, ich habe heute Morgen meinen Rucksack im Zug aus Liverpool liegen lassen."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Which train was it, roughly?",
+    "de": "Welcher Zug war es ungefähr?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "The one that arrived at ten past nine.",
+    "de": "Der, der um zehn nach neun ankam."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Can you describe the bag?",
+    "de": "Können Sie die Tasche beschreiben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's dark blue with a red zip. There's a laptop and a book inside.",
+    "de": "Er ist dunkelblau mit einem roten Reißverschluss. Ein Laptop und ein Buch sind drin."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Nothing's been handed in yet, I'm afraid. Can I take your phone number?",
+    "de": "Leider wurde noch nichts abgegeben. Darf ich Ihre Telefonnummer aufnehmen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Of course. It's a German number: plus four nine …",
+    "de": "Natürlich. Es ist eine deutsche Nummer: plus vier neun …"
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Great. We'll give you a call if it turns up.",
+    "de": "Prima. Wir rufen Sie an, wenn er auftaucht."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I think I left … on …",
+    "de": "Ich glaube, ich habe … in … liegen lassen."
+   },
+   {
+    "target": "Can you describe …?",
+    "de": "Können Sie … beschreiben?"
+   },
+   {
+    "target": "It's … with …",
+    "de": "Es ist … mit …"
+   },
+   {
+    "target": "handed in",
+    "de": "abgegeben"
+   },
+   {
+    "target": "if it turns up",
+    "de": "falls es auftaucht"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich habe meinen Schirm verloren.“",
+    "options": [
+     "I've lost my umbrella.",
+     "I have losted my umbrella.",
+     "I lost me my umbrella."
+    ],
+    "answer": 0,
+    "explain": "lose – lost – lost."
+   },
+   {
+    "id": "2",
+    "prompt": "Du beschreibst: „Er ist schwarz und aus Leder.“",
+    "options": [
+     "It's black and made of leather.",
+     "It's black and from leather.",
+     "It's black of leather made."
+    ],
+    "answer": 0,
+    "explain": "made of = aus (Material)."
+   },
+   {
+    "id": "3",
+    "prompt": "„abgegeben“ (Fundsache)",
+    "options": [
+     "handed in",
+     "given out",
+     "put off"
+    ],
+    "answer": 0,
+    "explain": "hand in = abgeben."
+   },
+   {
+    "id": "4",
+    "prompt": "„Wenn er auftaucht …“",
+    "options": [
+     "If it turns up, …",
+     "If it comes up out, …",
+     "If it shows on, …"
+    ],
+    "answer": 0,
+    "explain": "turn up = auftauchen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, ob du später nochmal anrufen kannst.",
+    "options": [
+     "Can I call back later?",
+     "Can I call again after?",
+     "Can I phone you back after time?"
+    ],
+    "answer": 0,
+    "explain": "call back = zurückrufen."
+   },
+   {
+    "id": "6",
+    "prompt": "„Reißverschluss“ heißt …",
+    "options": [
+     "zip",
+     "zap",
+     "button line"
+    ],
+    "answer": 0,
+    "explain": "zip (UK) / zipper (US)."
+   }
+  ]
+ },
+ {
   "id": "en-s-interview",
   "title": "Vorstellungsgespräch",
   "level": "B2",
@@ -1514,6 +3044,1536 @@
     ],
     "answer": 0,
     "explain": "to recap = kurz zusammenfassen."
+   }
+  ]
+ },
+ {
+  "id": "en-s-carhire",
+  "title": "Mietwagen abholen",
+  "level": "B2",
+  "setting": "Am Schalter einer Autovermietung am Flughafen Glasgow.",
+  "goal": "Den Wagen übernehmen, Versicherung klären und nach Tankregeln fragen.",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Good morning. Have you got a booking with us?",
+    "de": "Guten Morgen. Haben Sie bei uns gebucht?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, under the name Meyer. A compact car for five days.",
+    "de": "Ja, auf den Namen Meyer. Ein Kompaktwagen für fünf Tage."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Lovely. Could I see your driving licence and a credit card for the deposit?",
+    "de": "Prima. Darf ich Ihren Führerschein und eine Kreditkarte für die Kaution sehen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Here you go. Is full insurance included in the price?",
+    "de": "Bitte schön. Ist eine Vollkasko im Preis enthalten?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Basic cover is. For an extra twelve pounds a day, you can reduce the excess to zero.",
+    "de": "Die Basisversicherung ja. Für zwölf Pfund extra pro Tag können Sie die Selbstbeteiligung auf null senken."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'll take that, just to be on the safe side. What's the fuel policy?",
+    "de": "Das nehme ich, sicher ist sicher. Wie ist die Tankregelung?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Full to full. If you bring it back with less, we'll charge you for the fuel plus a fee.",
+    "de": "Voll zu voll. Wenn Sie ihn mit weniger zurückbringen, berechnen wir den Sprit plus eine Gebühr."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Got it. And there's a small scratch on the door – could you note that down?",
+    "de": "Verstanden. Und an der Tür ist ein kleiner Kratzer – könnten Sie das notieren?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Good spot. I'll add it to the form so you won't be charged for it.",
+    "de": "Gut gesehen. Ich trage es ins Formular ein, damit Sie nicht dafür zahlen müssen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "driving licence",
+    "de": "Führerschein"
+   },
+   {
+    "target": "deposit",
+    "de": "Kaution"
+   },
+   {
+    "target": "excess",
+    "de": "Selbstbeteiligung"
+   },
+   {
+    "target": "just to be on the safe side",
+    "de": "sicherheitshalber"
+   },
+   {
+    "target": "Could you note that down?",
+    "de": "Könnten Sie das notieren?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du fragst, ob die Versicherung inklusive ist.",
+    "options": [
+     "Is insurance included in the price?",
+     "Is insurance inside the price?",
+     "Has the price insurance in?"
+    ],
+    "answer": 0,
+    "explain": "included = inklusive."
+   },
+   {
+    "id": "2",
+    "prompt": "„Selbstbeteiligung“ bei der Versicherung heißt (UK) …",
+    "options": [
+     "excess",
+     "self-part",
+     "own payment"
+    ],
+    "answer": 0,
+    "explain": "excess (UK) / deductible (US)."
+   },
+   {
+    "id": "3",
+    "prompt": "„sicherheitshalber“",
+    "options": [
+     "just to be on the safe side",
+     "for safety's side",
+     "to be on the sure way"
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung."
+   },
+   {
+    "id": "4",
+    "prompt": "Du weist auf einen Schaden hin.",
+    "options": [
+     "There's a dent on the bumper. Could you note it down?",
+     "The car is broken here, look.",
+     "Here is damage, not me."
+    ],
+    "answer": 0,
+    "explain": "dent = Delle, bumper = Stoßstange."
+   },
+   {
+    "id": "5",
+    "prompt": "„Full to full“ bedeutet:",
+    "options": [
+     "Voll abholen, voll zurückgeben.",
+     "Der Tank ist immer halb voll.",
+     "Sprit ist im Preis enthalten."
+    ],
+    "answer": 0,
+    "explain": "Tankregelung."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, ob ein zweiter Fahrer erlaubt ist.",
+    "options": [
+     "Can I add a second driver?",
+     "Can a second drive also?",
+     "Is two drivers okay to drive?"
+    ],
+    "answer": 0,
+    "explain": "add a driver."
+   }
+  ]
+ },
+ {
+  "id": "en-s-bank",
+  "title": "Gesperrte Bankkarte",
+  "level": "B2",
+  "setting": "Deine Karte wurde im Urlaub in Cornwall vom Automaten eingezogen. Du rufst deine britische Bank an.",
+  "goal": "Das Problem erklären, dich ausweisen und eine Lösung bekommen.",
+  "lines": [
+   {
+    "speaker": "Advisor",
+    "you": false,
+    "text": "Thank you for holding. How can I help you today?",
+    "de": "Danke fürs Warten. Wie kann ich Ihnen heute helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi. A cash machine has just swallowed my debit card.",
+    "de": "Hallo. Ein Geldautomat hat gerade meine Debitkarte eingezogen."
+   },
+   {
+    "speaker": "Advisor",
+    "you": false,
+    "text": "I'm sorry to hear that. For security, can you confirm your date of birth and postcode?",
+    "de": "Das tut mir leid. Können Sie zur Sicherheit Ihr Geburtsdatum und Ihre Postleitzahl bestätigen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sure, it's the fourth of March, and the postcode is TR18 4AB.",
+    "de": "Klar, der vierte März, und die Postleitzahl ist TR18 4AB."
+   },
+   {
+    "speaker": "Advisor",
+    "you": false,
+    "text": "Thank you. I can see a security block was triggered by a payment abroad.",
+    "de": "Danke. Ich sehe, dass eine Sicherheitssperre durch eine Zahlung im Ausland ausgelöst wurde."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That was me, in Germany last week. Can you lift the block?",
+    "de": "Das war ich, letzte Woche in Deutschland. Können Sie die Sperre aufheben?"
+   },
+   {
+    "speaker": "Advisor",
+    "you": false,
+    "text": "I've done that now. The card itself will be destroyed, so I'll order you a replacement.",
+    "de": "Das habe ich jetzt gemacht. Die Karte selbst wird vernichtet, also bestelle ich Ihnen eine neue."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "How long will that take? I'm travelling until Friday.",
+    "de": "Wie lange dauert das? Ich bin bis Freitag unterwegs."
+   },
+   {
+    "speaker": "Advisor",
+    "you": false,
+    "text": "Three to five working days. In the meantime, you can use the card in your mobile wallet.",
+    "de": "Drei bis fünf Werktage. In der Zwischenzeit können Sie die Karte in Ihrer Handy-Wallet nutzen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "The cash machine swallowed my card.",
+    "de": "Der Automat hat meine Karte eingezogen."
+   },
+   {
+    "target": "For security, …",
+    "de": "Aus Sicherheitsgründen …"
+   },
+   {
+    "target": "lift the block",
+    "de": "die Sperre aufheben"
+   },
+   {
+    "target": "a replacement card",
+    "de": "eine Ersatzkarte"
+   },
+   {
+    "target": "working days",
+    "de": "Werktage"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst deine Karte sperren lassen, weil sie gestohlen wurde.",
+    "options": [
+     "I'd like to cancel my card – it's been stolen.",
+     "Please close my card, it is stole.",
+     "Block card, thief."
+    ],
+    "answer": 0,
+    "explain": "cancel / freeze a card."
+   },
+   {
+    "id": "2",
+    "prompt": "„Geldautomat“ (UK, umgangssprachlich)",
+    "options": [
+     "cash machine",
+     "money automat",
+     "bank robot"
+    ],
+    "answer": 0,
+    "explain": "cash machine / cashpoint (UK), ATM (US)."
+   },
+   {
+    "id": "3",
+    "prompt": "„Werktage“",
+    "options": [
+     "working days",
+     "work days time",
+     "labour days"
+    ],
+    "answer": 0,
+    "explain": "working days / business days."
+   },
+   {
+    "id": "4",
+    "prompt": "Die Bank fragt nach deiner Postleitzahl.",
+    "options": [
+     "postcode",
+     "post number",
+     "mail code"
+    ],
+    "answer": 0,
+    "explain": "postcode (UK) / zip code (US)."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst nach Gebühren für Abhebungen im Ausland.",
+    "options": [
+     "Are there any fees for withdrawals abroad?",
+     "Costs it something abroad to take money?",
+     "Is abroad money expensive?"
+    ],
+    "answer": 0,
+    "explain": "withdrawal = Abhebung."
+   },
+   {
+    "id": "6",
+    "prompt": "„In der Zwischenzeit …“",
+    "options": [
+     "In the meantime, …",
+     "In the between time, …",
+     "Meanwhile time, …"
+    ],
+    "answer": 0,
+    "explain": "in the meantime."
+   }
+  ]
+ },
+ {
+  "id": "en-s-noise",
+  "title": "Nachbarn wegen Lärm ansprechen",
+  "level": "B2",
+  "setting": "Dein Nachbar in Bristol spielt seit Tagen bis spät in die Nacht laute Musik. Du klopfst bei ihm.",
+  "goal": "Das Problem freundlich, aber klar ansprechen und eine Lösung finden.",
+  "lines": [
+   {
+    "speaker": "Neighbour",
+    "you": false,
+    "text": "Oh, hi. Everything all right?",
+    "de": "Oh, hi. Alles in Ordnung?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi, sorry to bother you. I'm Alex from number twelve. Have you got a minute?",
+    "de": "Hi, entschuldige die Störung. Ich bin Alex von Nummer zwölf. Hast du kurz Zeit?"
+   },
+   {
+    "speaker": "Neighbour",
+    "you": false,
+    "text": "Sure, what's up?",
+    "de": "Klar, was gibt's?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's a bit awkward, but the music has been quite loud late at night recently.",
+    "de": "Es ist ein bisschen unangenehm, aber die Musik war in letzter Zeit spät abends ziemlich laut."
+   },
+   {
+    "speaker": "Neighbour",
+    "you": false,
+    "text": "Oh no, really? I had no idea it carried that far.",
+    "de": "Oh nein, wirklich? Ich hatte keine Ahnung, dass man das so weit hört."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I start work at seven, so I'm struggling to get enough sleep.",
+    "de": "Ich fange um sieben an zu arbeiten, also bekomme ich kaum genug Schlaf."
+   },
+   {
+    "speaker": "Neighbour",
+    "you": false,
+    "text": "I'm really sorry. I'll keep it down after ten, I promise.",
+    "de": "Tut mir echt leid. Ab zehn mache ich leiser, versprochen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thanks, I really appreciate it. And let me know if I'm ever too noisy, too.",
+    "de": "Danke, das weiß ich sehr zu schätzen. Und sag Bescheid, falls ich mal zu laut bin."
+   },
+   {
+    "speaker": "Neighbour",
+    "you": false,
+    "text": "Will do. Thanks for being so nice about it.",
+    "de": "Mache ich. Danke, dass du so nett darauf reagierst."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Sorry to bother you.",
+    "de": "Entschuldige die Störung."
+   },
+   {
+    "target": "It's a bit awkward, but …",
+    "de": "Es ist etwas unangenehm, aber …"
+   },
+   {
+    "target": "I'm struggling to …",
+    "de": "Ich habe Mühe, …"
+   },
+   {
+    "target": "keep it down",
+    "de": "leiser sein"
+   },
+   {
+    "target": "I really appreciate it.",
+    "de": "Das weiß ich sehr zu schätzen."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du leitest ein heikles Thema ein.",
+    "options": [
+     "It's a bit awkward, but …",
+     "It's a bit embarrassed, but …",
+     "Sorry for the awkward of it, …"
+    ],
+    "answer": 0,
+    "explain": "awkward = unangenehm."
+   },
+   {
+    "id": "2",
+    "prompt": "Du bittest, leiser zu sein.",
+    "options": [
+     "Would you mind keeping the noise down a bit?",
+     "Can you be less loud, yes?",
+     "Make silence, please."
+    ],
+    "answer": 0,
+    "explain": "Would you mind + -ing?"
+   },
+   {
+    "id": "3",
+    "prompt": "„leiser sein“",
+    "options": [
+     "keep it down",
+     "keep it under",
+     "make it low down"
+    ],
+    "answer": 0,
+    "explain": "keep it down."
+   },
+   {
+    "id": "4",
+    "prompt": "Der Nachbar sagt „Will do“. Das heißt:",
+    "options": [
+     "Mache ich.",
+     "Ich will das.",
+     "Vielleicht."
+    ],
+    "answer": 0,
+    "explain": "Will do = Mach ich."
+   },
+   {
+    "id": "5",
+    "prompt": "Du bleibst freundlich und bietest Gegenseitigkeit an.",
+    "options": [
+     "Let me know if I'm ever too noisy.",
+     "I'm never noisy, but okay.",
+     "You must tell me also."
+    ],
+    "answer": 0,
+    "explain": "Gegenseitig fair bleiben."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich habe Mühe, einzuschlafen.“",
+    "options": [
+     "I'm struggling to get to sleep.",
+     "I'm fighting to sleep in.",
+     "I'm hard to sleep."
+    ],
+    "answer": 0,
+    "explain": "struggle to = Mühe haben."
+   }
+  ]
+ },
+ {
+  "id": "en-s-repair",
+  "title": "Laptop zur Reparatur bringen",
+  "level": "B2",
+  "setting": "Dein Laptop startet nicht mehr. Du gehst in einen Reparaturladen in Cardiff.",
+  "goal": "Das Problem beschreiben, nach Kosten und Dauer fragen und deine Daten schützen.",
+  "lines": [
+   {
+    "speaker": "Technician",
+    "you": false,
+    "text": "Hi, what seems to be the problem?",
+    "de": "Hi, was scheint das Problem zu sein?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "My laptop won't turn on. The light comes on, but the screen stays black.",
+    "de": "Mein Laptop geht nicht an. Das Licht geht an, aber der Bildschirm bleibt schwarz."
+   },
+   {
+    "speaker": "Technician",
+    "you": false,
+    "text": "Did anything happen before that? Did you drop it or spill anything on it?",
+    "de": "Ist vorher etwas passiert? Ist er runtergefallen oder haben Sie etwas darüber verschüttet?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Not that I know of. It just stopped working after an update.",
+    "de": "Nicht dass ich wüsste. Er hat nach einem Update einfach aufgehört zu funktionieren."
+   },
+   {
+    "speaker": "Technician",
+    "you": false,
+    "text": "It could be the graphics card, but I'll need to run a diagnostic first.",
+    "de": "Es könnte die Grafikkarte sein, aber ich muss zuerst einen Test machen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "How much would that cost, roughly?",
+    "de": "Wie viel würde das ungefähr kosten?"
+   },
+   {
+    "speaker": "Technician",
+    "you": false,
+    "text": "The diagnostic is thirty pounds, which comes off the repair if you go ahead.",
+    "de": "Der Test kostet dreißig Pfund, die von der Reparatur abgezogen werden, wenn Sie sie machen lassen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Fair enough. Will my files be safe? I haven't backed everything up.",
+    "de": "In Ordnung. Sind meine Dateien sicher? Ich habe nicht alles gesichert."
+   },
+   {
+    "speaker": "Technician",
+    "you": false,
+    "text": "We don't touch your data, but I'd always recommend a backup. I'll call you tomorrow with a quote.",
+    "de": "Wir rühren Ihre Daten nicht an, aber ich empfehle immer ein Backup. Ich rufe Sie morgen mit einem Kostenvoranschlag an."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "It won't turn on.",
+    "de": "Er geht nicht an."
+   },
+   {
+    "target": "Not that I know of.",
+    "de": "Nicht dass ich wüsste."
+   },
+   {
+    "target": "run a diagnostic",
+    "de": "einen Test laufen lassen"
+   },
+   {
+    "target": "back up",
+    "de": "sichern"
+   },
+   {
+    "target": "a quote",
+    "de": "ein Kostenvoranschlag"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Er geht nicht an.“",
+    "options": [
+     "It won't turn on.",
+     "It doesn't go on.",
+     "It wants not start."
+    ],
+    "answer": 0,
+    "explain": "won't = will nicht (bei Geräten)."
+   },
+   {
+    "id": "2",
+    "prompt": "„Nicht dass ich wüsste.“",
+    "options": [
+     "Not that I know of.",
+     "Not what I know.",
+     "Nothing I know about it."
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst nach einem Kostenvoranschlag.",
+    "options": [
+     "Could you give me a quote first?",
+     "Can you give me a price guess?",
+     "How much is the say of cost?"
+    ],
+    "answer": 0,
+    "explain": "quote = Kostenvoranschlag."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich habe Kaffee darüber verschüttet.“",
+    "options": [
+     "I spilled coffee on it.",
+     "I spilled coffee over it out.",
+     "I spilt it coffee."
+    ],
+    "answer": 0,
+    "explain": "spill something on something."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, ob es Garantie gibt.",
+    "options": [
+     "Is the repair covered by a warranty?",
+     "Has the repair guarantee in?",
+     "Is there warranty on top?"
+    ],
+    "answer": 0,
+    "explain": "warranty / guarantee."
+   },
+   {
+    "id": "6",
+    "prompt": "„Fair enough“ bedeutet hier:",
+    "options": [
+     "In Ordnung, verstanden.",
+     "Das ist unfair.",
+     "Das reicht nicht."
+    ],
+    "answer": 0,
+    "explain": "Zustimmung."
+   }
+  ]
+ },
+ {
+  "id": "en-s-gym",
+  "title": "Fitnessstudio-Vertrag kündigen",
+  "level": "B2",
+  "setting": "Du ziehst zurück nach Deutschland und willst deinen Vertrag im Fitnessstudio in Leicester kündigen.",
+  "goal": "Den Vertrag kündigen, Fristen klären und dich nicht überreden lassen.",
+  "lines": [
+   {
+    "speaker": "Staff",
+    "you": false,
+    "text": "Hi there! How can I help?",
+    "de": "Hallo! Wie kann ich helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi, I'd like to cancel my membership, please. I'm moving abroad next month.",
+    "de": "Hallo, ich möchte meine Mitgliedschaft kündigen. Ich ziehe nächsten Monat ins Ausland."
+   },
+   {
+    "speaker": "Staff",
+    "you": false,
+    "text": "Oh, sorry to hear that. Have you thought about freezing it instead?",
+    "de": "Oh, schade. Haben Sie überlegt, sie stattdessen pausieren zu lassen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thanks, but I won't be coming back, so I'd rather cancel.",
+    "de": "Danke, aber ich komme nicht zurück, also kündige ich lieber."
+   },
+   {
+    "speaker": "Staff",
+    "you": false,
+    "text": "No problem. There's a one-month notice period, so your last payment will be in May.",
+    "de": "Kein Problem. Es gibt eine Kündigungsfrist von einem Monat, also ist Ihre letzte Zahlung im Mai."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's fine. Could I have that in writing?",
+    "de": "Das ist in Ordnung. Könnte ich das schriftlich haben?"
+   },
+   {
+    "speaker": "Staff",
+    "you": false,
+    "text": "Sure. You'll get a confirmation email within twenty-four hours.",
+    "de": "Klar. Sie bekommen innerhalb von 24 Stunden eine Bestätigungs-E-Mail."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great. And can I still use the gym until the end of May?",
+    "de": "Super. Und kann ich das Studio noch bis Ende Mai nutzen?"
+   },
+   {
+    "speaker": "Staff",
+    "you": false,
+    "text": "Absolutely. Good luck with the move!",
+    "de": "Auf jeden Fall. Viel Glück beim Umzug!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "cancel my membership",
+    "de": "meine Mitgliedschaft kündigen"
+   },
+   {
+    "target": "freeze",
+    "de": "pausieren"
+   },
+   {
+    "target": "notice period",
+    "de": "Kündigungsfrist"
+   },
+   {
+    "target": "I'd rather …",
+    "de": "Ich würde lieber …"
+   },
+   {
+    "target": "in writing",
+    "de": "schriftlich"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Kündigungsfrist“",
+    "options": [
+     "notice period",
+     "cancel time",
+     "end deadline"
+    ],
+    "answer": 0,
+    "explain": "notice period."
+   },
+   {
+    "id": "2",
+    "prompt": "Man will dich überreden. Du bleibst freundlich, aber klar.",
+    "options": [
+     "Thanks, but I've made up my mind.",
+     "No, you can't change me, stop.",
+     "Maybe, I don't know, okay."
+    ],
+    "answer": 0,
+    "explain": "make up one's mind = sich entscheiden."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst eine schriftliche Bestätigung.",
+    "options": [
+     "Could I have that in writing?",
+     "Can I have it on paper written?",
+     "Write me that, please."
+    ],
+    "answer": 0,
+    "explain": "in writing."
+   },
+   {
+    "id": "4",
+    "prompt": "„pausieren“ (Mitgliedschaft)",
+    "options": [
+     "freeze",
+     "pause up",
+     "hold off"
+    ],
+    "answer": 0,
+    "explain": "freeze a membership."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, ob eine Gebühr anfällt.",
+    "options": [
+     "Is there a cancellation fee?",
+     "Costs the cancel money?",
+     "Is cancelling paying?"
+    ],
+    "answer": 0,
+    "explain": "cancellation fee."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich würde lieber kündigen.“",
+    "options": [
+     "I'd rather cancel.",
+     "I'd rather to cancel.",
+     "I rather cancel would."
+    ],
+    "answer": 0,
+    "explain": "I'd rather + Grundform."
+   }
+  ]
+ },
+ {
+  "id": "en-s-wedding",
+  "title": "Smalltalk auf einer Hochzeit",
+  "level": "B2",
+  "setting": "Hochzeit deiner Freundin Lucy in Bath. Du sitzt neben einem Fremden, Mark.",
+  "goal": "Ins Gespräch kommen, über die Feier plaudern und Komplimente machen.",
+  "lines": [
+   {
+    "speaker": "Mark",
+    "you": false,
+    "text": "Hi, I'm Mark. I don't think we've met – are you a friend of Lucy's or James's?",
+    "de": "Hi, ich bin Mark. Ich glaube, wir kennen uns nicht – bist du mit Lucy oder James befreundet?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Lucy's. We used to work together in Munich. How about you?",
+    "de": "Mit Lucy. Wir haben früher in München zusammengearbeitet. Und du?"
+   },
+   {
+    "speaker": "Mark",
+    "you": false,
+    "text": "I'm James's cousin. What a stunning venue, isn't it?",
+    "de": "Ich bin James' Cousin. Was für ein tolles Ambiente, oder?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Absolutely. And the ceremony was so moving. I almost cried during the vows.",
+    "de": "Absolut. Und die Trauung war so bewegend. Beim Ehegelübde hätte ich fast geweint."
+   },
+   {
+    "speaker": "Mark",
+    "you": false,
+    "text": "Me too! Have you come all the way from Germany for this?",
+    "de": "Ich auch! Bist du extra aus Deutschland gekommen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, I wouldn't have missed it for the world.",
+    "de": "Ja, das hätte ich um nichts in der Welt verpasst."
+   },
+   {
+    "speaker": "Mark",
+    "you": false,
+    "text": "That's lovely. Are you staying for the dancing later?",
+    "de": "Wie schön. Bleibst du später noch zum Tanzen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Definitely, although I should warn you – I've got two left feet.",
+    "de": "Auf jeden Fall, obwohl ich dich warnen sollte – ich bin ein miserabler Tänzer."
+   },
+   {
+    "speaker": "Mark",
+    "you": false,
+    "text": "Ha! Don't worry, after a few glasses of champagne nobody will notice.",
+    "de": "Ha! Keine Sorge, nach ein paar Gläsern Champagner merkt das keiner."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "a friend of Lucy's",
+    "de": "eine Freundin / ein Freund von Lucy"
+   },
+   {
+    "target": "What a stunning venue!",
+    "de": "Was für ein tolles Ambiente!"
+   },
+   {
+    "target": "so moving",
+    "de": "so bewegend"
+   },
+   {
+    "target": "I wouldn't have missed it for the world.",
+    "de": "Das hätte ich um nichts in der Welt verpasst."
+   },
+   {
+    "target": "I've got two left feet.",
+    "de": "Ich kann überhaupt nicht tanzen."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du fragst, woher jemand das Brautpaar kennt.",
+    "options": [
+     "How do you know the happy couple?",
+     "From where you know the couple?",
+     "How long know you them?"
+    ],
+    "answer": 0,
+    "explain": "the happy couple = das Brautpaar."
+   },
+   {
+    "id": "2",
+    "prompt": "„Ich kann gar nicht tanzen“ (idiomatisch)",
+    "options": [
+     "I've got two left feet.",
+     "I have two wrong feet.",
+     "My feet are not dancing."
+    ],
+    "answer": 0,
+    "explain": "Redewendung."
+   },
+   {
+    "id": "3",
+    "prompt": "Du machst der Braut ein Kompliment.",
+    "options": [
+     "You look absolutely beautiful!",
+     "You look very much beauty!",
+     "You are looking beautifully!"
+    ],
+    "answer": 0,
+    "explain": "look + Adjektiv."
+   },
+   {
+    "id": "4",
+    "prompt": "„Das hätte ich um nichts in der Welt verpasst.“",
+    "options": [
+     "I wouldn't have missed it for the world.",
+     "I didn't want to miss it for world.",
+     "I won't miss it in the world."
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst einen Toast ausbringen.",
+    "options": [
+     "I'd like to propose a toast to the bride and groom.",
+     "I want to make toast for couple.",
+     "Let's drink on the bride and the man."
+    ],
+    "answer": 0,
+    "explain": "propose a toast."
+   },
+   {
+    "id": "6",
+    "prompt": "„bewegend“",
+    "options": [
+     "moving",
+     "moved",
+     "movable"
+    ],
+    "answer": 0,
+    "explain": "moving = bewegend (-ing = löst Gefühl aus)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-police",
+  "title": "Handydiebstahl bei der Polizei melden",
+  "level": "B2",
+  "setting": "Dir wurde in einem Café in London das Handy gestohlen. Du gehst zur Polizeiwache.",
+  "goal": "Den Diebstahl schildern und eine Anzeige für die Versicherung bekommen.",
+  "lines": [
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Hello. What can we do for you?",
+    "de": "Hallo. Was können wir für Sie tun?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd like to report a theft. Someone took my phone from my table in a café.",
+    "de": "Ich möchte einen Diebstahl anzeigen. Jemand hat mein Handy vom Tisch in einem Café genommen."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "I'm sorry. When and where did this happen?",
+    "de": "Das tut mir leid. Wann und wo ist das passiert?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "About an hour ago, at a café on Oxford Street. I only looked away for a second.",
+    "de": "Vor etwa einer Stunde, in einem Café in der Oxford Street. Ich habe nur kurz weggeschaut."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Did you see the person who took it?",
+    "de": "Haben Sie die Person gesehen, die es genommen hat?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Not really. Just a man in a grey hoodie walking off quickly.",
+    "de": "Nicht wirklich. Nur einen Mann in grauem Kapuzenpullover, der schnell weggegangen ist."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Have you blocked the SIM and tried tracking the phone?",
+    "de": "Haben Sie die SIM sperren lassen und versucht, das Handy zu orten?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, it was switched off straight away. I'll need a crime reference number for my insurance.",
+    "de": "Ja, es wurde sofort ausgeschaltet. Ich brauche ein Aktenzeichen für meine Versicherung."
+   },
+   {
+    "speaker": "Officer",
+    "you": false,
+    "text": "Of course. Let me take down the details and I'll give you the number.",
+    "de": "Natürlich. Ich nehme die Details auf und gebe Ihnen die Nummer."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'd like to report a theft.",
+    "de": "Ich möchte einen Diebstahl anzeigen."
+   },
+   {
+    "target": "I only looked away for a second.",
+    "de": "Ich habe nur kurz weggeschaut."
+   },
+   {
+    "target": "walking off",
+    "de": "weggehend"
+   },
+   {
+    "target": "a crime reference number",
+    "de": "ein Aktenzeichen"
+   },
+   {
+    "target": "take down the details",
+    "de": "die Details aufnehmen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich möchte einen Diebstahl anzeigen.“",
+    "options": [
+     "I'd like to report a theft.",
+     "I want to show a stealing.",
+     "I would announce a thief."
+    ],
+    "answer": 0,
+    "explain": "report = melden/anzeigen."
+   },
+   {
+    "id": "2",
+    "prompt": "„Mir wurde das Portemonnaie gestohlen.“",
+    "options": [
+     "My wallet has been stolen.",
+     "I was stolen my wallet.",
+     "My wallet is stole."
+    ],
+    "answer": 0,
+    "explain": "Passiv: has been stolen."
+   },
+   {
+    "id": "3",
+    "prompt": "Du beschreibst den Täter: „ungefähr 30, groß, mit Bart“.",
+    "options": [
+     "He was about thirty, tall, with a beard.",
+     "He had about thirty, big, with beard.",
+     "He was around 30 years, long, bearded man."
+    ],
+    "answer": 0,
+    "explain": "be + Alter."
+   },
+   {
+    "id": "4",
+    "prompt": "„Aktenzeichen“ für die Versicherung",
+    "options": [
+     "crime reference number",
+     "police number paper",
+     "file sign"
+    ],
+    "answer": 0,
+    "explain": "crime reference number (UK)."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, ob die Chance besteht, es zurückzubekommen.",
+    "options": [
+     "Is there any chance of getting it back?",
+     "Is there chance I get it again?",
+     "Will it come back maybe?"
+    ],
+    "answer": 0,
+    "explain": "chance of + -ing."
+   },
+   {
+    "id": "6",
+    "prompt": "„orten“ (Handy)",
+    "options": [
+     "track",
+     "find out place",
+     "locate on"
+    ],
+    "answer": 0,
+    "explain": "track a phone."
+   }
+  ]
+ },
+ {
+  "id": "en-s-host",
+  "title": "Gäste zum Essen einladen",
+  "level": "B2",
+  "setting": "Du hast britische Kollegen zum Abendessen eingeladen. Die erste Kollegin, Priya, kommt.",
+  "goal": "Gäste begrüßen, nach Essgewohnheiten fragen und für eine gute Atmosphäre sorgen.",
+  "lines": [
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "Hi! Sorry I'm a bit early. These are for you.",
+    "de": "Hi! Entschuldige, dass ich etwas früh bin. Die sind für dich."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Oh, beautiful flowers – you shouldn't have! Come in, make yourself at home.",
+    "de": "Oh, schöne Blumen – das wäre doch nicht nötig gewesen! Komm rein, fühl dich wie zu Hause."
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "Thanks! Something smells amazing.",
+    "de": "Danke! Hier riecht etwas fantastisch."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's a German dish – Käsespätzle. By the way, is there anything you don't eat?",
+    "de": "Das ist ein deutsches Gericht – Käsespätzle. Übrigens, gibt es etwas, das du nicht isst?"
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "I'm vegetarian, but I eat cheese, so that sounds perfect.",
+    "de": "Ich bin Vegetarierin, aber ich esse Käse, also klingt das perfekt."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great. Can I get you a drink while we wait for the others?",
+    "de": "Super. Kann ich dir etwas zu trinken holen, während wir auf die anderen warten?"
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "A glass of white wine would be lovely.",
+    "de": "Ein Glas Weißwein wäre toll."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Coming right up. Help yourself to some crisps.",
+    "de": "Kommt sofort. Bedien dich an den Chips."
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "You're a star. Can I give you a hand with anything?",
+    "de": "Du bist ein Schatz. Kann ich dir bei etwas helfen?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "You shouldn't have!",
+    "de": "Das wäre doch nicht nötig gewesen!"
+   },
+   {
+    "target": "Make yourself at home.",
+    "de": "Fühl dich wie zu Hause."
+   },
+   {
+    "target": "Is there anything you don't eat?",
+    "de": "Gibt es etwas, das du nicht isst?"
+   },
+   {
+    "target": "Help yourself!",
+    "de": "Bedien dich!"
+   },
+   {
+    "target": "Can I give you a hand?",
+    "de": "Kann ich dir helfen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Ein Gast bringt Wein mit. Du reagierst herzlich.",
+    "options": [
+     "Oh, you shouldn't have! Thank you.",
+     "Oh, you must not do it!",
+     "Why did you bring this?"
+    ],
+    "answer": 0,
+    "explain": "You shouldn't have! = sehr höflich."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst nach Allergien.",
+    "options": [
+     "Do you have any allergies or dietary requirements?",
+     "Are you allergy to something food?",
+     "What can't you eating?"
+    ],
+    "answer": 0,
+    "explain": "dietary requirements = Ernährungsbedürfnisse."
+   },
+   {
+    "id": "3",
+    "prompt": "„Bedient euch!“",
+    "options": [
+     "Help yourselves!",
+     "Serve you!",
+     "Take yourselves!"
+    ],
+    "answer": 0,
+    "explain": "help yourself/yourselves."
+   },
+   {
+    "id": "4",
+    "prompt": "Ein Gast fragt „Can I give you a hand?“. Du brauchst keine Hilfe.",
+    "options": [
+     "That's kind, but I've got it all under control.",
+     "No, go sit, you're in my way.",
+     "No hand, thanks."
+    ],
+    "answer": 0,
+    "explain": "Höflich ablehnen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du bietest Nachschlag an.",
+    "options": [
+     "Would anyone like seconds?",
+     "Does someone want more twice?",
+     "Again food for anyone?"
+    ],
+    "answer": 0,
+    "explain": "seconds = Nachschlag."
+   },
+   {
+    "id": "6",
+    "prompt": "Am Ende bedanken sich die Gäste. Du sagst:",
+    "options": [
+     "Thanks for coming – it was a lovely evening.",
+     "Okay, now go home.",
+     "Bye, was nice food."
+    ],
+    "answer": 0,
+    "explain": "Freundlicher Abschluss."
+   }
+  ]
+ },
+ {
+  "id": "en-s-extension",
+  "title": "Um mehr Zeit bitten",
+  "level": "B2",
+  "setting": "Du schaffst einen Bericht nicht rechtzeitig und rufst deine Projektleiterin Helen an.",
+  "goal": "Das Problem ehrlich erklären, eine neue Frist vorschlagen und Vertrauen erhalten.",
+  "lines": [
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "Hi Alex, what can I do for you?",
+    "de": "Hi Alex, was kann ich für dich tun?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi Helen. I wanted to give you a heads-up about the report that's due on Friday.",
+    "de": "Hi Helen. Ich wollte dir rechtzeitig Bescheid geben wegen des Berichts, der Freitag fällig ist."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "Okay. Is there a problem?",
+    "de": "Okay. Gibt es ein Problem?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "The sales data arrived three days late, so I'm behind schedule.",
+    "de": "Die Verkaufsdaten kamen drei Tage zu spät, deshalb bin ich im Verzug."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "I see. How much extra time would you need?",
+    "de": "Verstehe. Wie viel Zeit würdest du zusätzlich brauchen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "If I could have until Tuesday, I'm confident I can deliver something solid.",
+    "de": "Wenn ich bis Dienstag Zeit hätte, bin ich zuversichtlich, etwas Solides abzuliefern."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "Tuesday is tight for me, but doable. Could you send me a draft on Monday?",
+    "de": "Dienstag ist knapp für mich, aber machbar. Könntest du mir Montag einen Entwurf schicken?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Absolutely. Thanks for being so flexible.",
+    "de": "Auf jeden Fall. Danke, dass du so flexibel bist."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "No problem. Thanks for letting me know early.",
+    "de": "Kein Problem. Danke, dass du früh Bescheid gesagt hast."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "give someone a heads-up",
+    "de": "jemandem vorab Bescheid geben"
+   },
+   {
+    "target": "due on Friday",
+    "de": "fällig am Freitag"
+   },
+   {
+    "target": "behind schedule",
+    "de": "im Verzug"
+   },
+   {
+    "target": "tight, but doable",
+    "de": "knapp, aber machbar"
+   },
+   {
+    "target": "a draft",
+    "de": "ein Entwurf"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich wollte dir vorab Bescheid geben.“",
+    "options": [
+     "I wanted to give you a heads-up.",
+     "I wanted to give you a head up warning.",
+     "I wanted to say before you."
+    ],
+    "answer": 0,
+    "explain": "heads-up = Vorwarnung."
+   },
+   {
+    "id": "2",
+    "prompt": "„im Verzug“",
+    "options": [
+     "behind schedule",
+     "after the plan",
+     "late of time"
+    ],
+    "answer": 0,
+    "explain": "behind schedule."
+   },
+   {
+    "id": "3",
+    "prompt": "Du schlägst eine neue Frist vor.",
+    "options": [
+     "Would it be possible to have until Tuesday?",
+     "I give it Tuesday, okay?",
+     "Tuesday is my new deadline, sorry."
+    ],
+    "answer": 0,
+    "explain": "Höflich fragen statt bestimmen."
+   },
+   {
+    "id": "4",
+    "prompt": "„Entwurf“",
+    "options": [
+     "draft",
+     "design paper",
+     "plan out"
+    ],
+    "answer": 0,
+    "explain": "draft."
+   },
+   {
+    "id": "5",
+    "prompt": "Helen sagt „It's tight, but doable“. Das heißt:",
+    "options": [
+     "Es ist knapp, aber machbar.",
+     "Es ist unmöglich.",
+     "Es ist zu locker."
+    ],
+    "answer": 0,
+    "explain": "doable = machbar."
+   },
+   {
+    "id": "6",
+    "prompt": "Du zeigst Verantwortung.",
+    "options": [
+     "I should have flagged this earlier – sorry about that.",
+     "It's not my fault, the data was late.",
+     "Everybody is late, normal."
+    ],
+    "answer": 0,
+    "explain": "flag = ansprechen/melden."
+   }
+  ]
+ },
+ {
+  "id": "en-s-overbooked",
+  "title": "Hotel überbucht",
+  "level": "B2",
+  "setting": "Du kommst spät abends in deinem Hotel in York an. Die Rezeption findet deine Buchung nicht.",
+  "goal": "Ruhig bleiben, auf deiner Buchung bestehen und eine faire Lösung bekommen.",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "I'm terribly sorry, but I can't find your booking in the system.",
+    "de": "Es tut mir schrecklich leid, aber ich finde Ihre Buchung nicht im System."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've got the confirmation email right here. Booking number 77421.",
+    "de": "Ich habe die Bestätigungs-E-Mail hier. Buchungsnummer 77421."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Ah, I see it now. Unfortunately, we're fully booked tonight – it seems we've been overbooked.",
+    "de": "Ah, jetzt sehe ich sie. Leider sind wir heute ausgebucht – es scheint, wir sind überbucht."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's really not ideal. It's almost midnight. What are you going to do about it?",
+    "de": "Das ist wirklich nicht ideal. Es ist fast Mitternacht. Was werden Sie dagegen tun?"
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "We can put you up in our partner hotel ten minutes away, and we'll pay for the taxi.",
+    "de": "Wir können Sie in unserem Partnerhotel zehn Minuten entfernt unterbringen und zahlen das Taxi."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Is it the same standard? I booked a double room with breakfast.",
+    "de": "Ist es der gleiche Standard? Ich habe ein Doppelzimmer mit Frühstück gebucht."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "It's actually four-star, so it's an upgrade, and breakfast is included.",
+    "de": "Es ist sogar vier Sterne, also ein Upgrade, und das Frühstück ist inklusive."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Okay, that sounds fair. Could you confirm it in writing, please?",
+    "de": "Okay, das klingt fair. Könnten Sie das bitte schriftlich bestätigen?"
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Of course. Again, I do apologise for the inconvenience.",
+    "de": "Natürlich. Nochmals, ich entschuldige mich für die Unannehmlichkeiten."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "We're fully booked.",
+    "de": "Wir sind ausgebucht."
+   },
+   {
+    "target": "overbooked",
+    "de": "überbucht"
+   },
+   {
+    "target": "What are you going to do about it?",
+    "de": "Was werden Sie dagegen tun?"
+   },
+   {
+    "target": "put someone up",
+    "de": "jemanden unterbringen"
+   },
+   {
+    "target": "I apologise for the inconvenience.",
+    "de": "Entschuldigen Sie die Unannehmlichkeiten."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du bleibst ruhig, aber bestimmt.",
+    "options": [
+     "I understand, but I do have a confirmed booking.",
+     "This is a disaster, you are terrible!",
+     "Okay, I sleep in the car then."
+    ],
+    "answer": 0,
+    "explain": "Ruhig, aber klar."
+   },
+   {
+    "id": "2",
+    "prompt": "„ausgebucht“",
+    "options": [
+     "fully booked",
+     "all booked out",
+     "complete booked"
+    ],
+    "answer": 0,
+    "explain": "fully booked."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst nach einer Entschädigung.",
+    "options": [
+     "Will there be any compensation?",
+     "Do I get money for sad?",
+     "What do you pay me back?"
+    ],
+    "answer": 0,
+    "explain": "compensation = Entschädigung."
+   },
+   {
+    "id": "4",
+    "prompt": "„jemanden unterbringen“",
+    "options": [
+     "put someone up",
+     "put someone down",
+     "place someone in"
+    ],
+    "answer": 0,
+    "explain": "put up = beherbergen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst die Lösung schriftlich.",
+    "options": [
+     "Could you confirm that in writing?",
+     "Write it to me, yes?",
+     "Can you put it on a paper for me?"
+    ],
+    "answer": 0,
+    "explain": "in writing."
+   },
+   {
+    "id": "6",
+    "prompt": "Die Rezeption sagt „I do apologise“. Warum „do“?",
+    "options": [
+     "Zur Betonung – sehr höflich.",
+     "Weil es eine Frage ist.",
+     "Weil es Vergangenheit ist."
+    ],
+    "answer": 0,
+    "explain": "do + Verb betont."
    }
   ]
  },
