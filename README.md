@@ -27,8 +27,10 @@ npm run build    # Produktionsbuild
 ```
 
 ## Branches & Veröffentlichung
-- `dev` – Entwicklungsstand. Neue Funktionen und Inhalte kommen per Pull Request hierher. Tests laufen automatisch.
-- `prod` – die Live-Version. Ein Pull Request `dev → prod` veröffentlicht die App über GitHub Actions auf GitHub Pages
-  (`.github/workflows/deploy.yml`).
+Es gibt nur einen Branch: `prod`. Er ist die Live-Version.
+- Jeder Push bzw. Merge nach `prod` testet, baut und veröffentlicht die App über GitHub Actions auf GitHub Pages
+  (`.github/workflows/deploy.yml`). Schlagen die Tests fehl, wird nichts veröffentlicht.
+- Pull Requests nach `prod` (z. B. von Dependabot) werden vorab automatisch getestet (`.github/workflows/ci.yml`).
+- Bei einem Fehler wird der betreffende Commit mit `git revert` rückgängig gemacht; der Revert wird wie jede Änderung sofort live.
 
 Einmalig nötig: Repository → Settings → Pages → Source: **GitHub Actions**.
