@@ -8440,5 +8440,1292 @@
   "target": "andare a prendere",
   "example": "Ti vengo a prendere alla stazione.",
   "exampleDe": "Ich hole dich am Bahnhof ab."
+ },
+ {
+  "id": "it-v939",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "annehmen, akzeptieren",
+  "target": "accettare",
+  "example": "Accetto volentieri.",
+  "exampleDe": "Ich nehme gern an."
+ },
+ {
+  "id": "it-v940",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "ablehnen",
+  "target": "rifiutare",
+  "example": "Ha rifiutato l'offerta.",
+  "exampleDe": "Er hat das Angebot abgelehnt."
+ },
+ {
+  "id": "it-v941",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "erzählen",
+  "target": "raccontare",
+  "example": "Raccontami tutto!",
+  "exampleDe": "Erzähl mir alles!"
+ },
+ {
+  "id": "it-v942",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "beschreiben",
+  "target": "descrivere",
+  "example": "Mi descrivi la casa?",
+  "exampleDe": "Beschreibst du mir das Haus?"
+ },
+ {
+  "id": "it-v943",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "wiederholen",
+  "target": "ripetere",
+  "example": "Può ripetere, per favore?",
+  "exampleDe": "Können Sie das bitte wiederholen?"
+ },
+ {
+  "id": "it-v944",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "übersetzen",
+  "target": "tradurre",
+  "example": "Mi traduci questa frase?",
+  "exampleDe": "Übersetzt du mir diesen Satz?"
+ },
+ {
+  "id": "it-v945",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "korrigieren",
+  "target": "correggere",
+  "example": "Correggimi se sbaglio.",
+  "exampleDe": "Korrigier mich, wenn ich Fehler mache."
+ },
+ {
+  "id": "it-v946",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich irren",
+  "target": "sbagliarsi",
+  "example": "Mi sono sbagliato.",
+  "exampleDe": "Ich habe mich geirrt."
+ },
+ {
+  "id": "it-v947",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "bemerken; merken",
+  "target": "rendersi conto",
+  "example": "Non mi sono reso conto dell'ora.",
+  "exampleDe": "Ich habe nicht gemerkt, wie spät es ist."
+ },
+ {
+  "id": "it-v948",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "verstehen (Gefühl), begreifen",
+  "target": "comprendere",
+  "example": "Comprendo la tua situazione.",
+  "exampleDe": "Ich verstehe deine Lage."
+ },
+ {
+  "id": "it-v949",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "bedeuten",
+  "target": "significare",
+  "example": "Che cosa significa?",
+  "exampleDe": "Was bedeutet das?"
+ },
+ {
+  "id": "it-v950",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich vorstellen (denken)",
+  "target": "immaginare",
+  "example": "Immagina una casa sul mare.",
+  "exampleDe": "Stell dir ein Haus am Meer vor."
+ },
+ {
+  "id": "it-v951",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "hoffen",
+  "target": "sperare",
+  "example": "Spero di sì.",
+  "exampleDe": "Ich hoffe es."
+ },
+ {
+  "id": "it-v952",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "wünschen",
+  "target": "augurare",
+  "example": "Ti auguro buona fortuna.",
+  "exampleDe": "Ich wünsche dir viel Glück."
+ },
+ {
+  "id": "it-v953",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "danken",
+  "target": "ringraziare",
+  "example": "Ti ringrazio di cuore.",
+  "exampleDe": "Ich danke dir von Herzen."
+ },
+ {
+  "id": "it-v954",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich entschuldigen",
+  "target": "scusarsi",
+  "example": "Mi scuso per il ritardo.",
+  "exampleDe": "Ich entschuldige mich für die Verspätung."
+ },
+ {
+  "id": "it-v955",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "verzeihen",
+  "target": "perdonare",
+  "example": "Perdonami!",
+  "exampleDe": "Verzeih mir!"
+ },
+ {
+  "id": "it-v956",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "streiten",
+  "target": "litigare",
+  "example": "Litigano sempre.",
+  "exampleDe": "Sie streiten ständig."
+ },
+ {
+  "id": "it-v957",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "diskutieren",
+  "target": "discutere",
+  "example": "Ne discutiamo domani.",
+  "exampleDe": "Wir besprechen das morgen."
+ },
+ {
+  "id": "it-v958",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "überzeugen",
+  "target": "convincere",
+  "example": "Mi hai convinto.",
+  "exampleDe": "Du hast mich überzeugt."
+ },
+ {
+  "id": "it-v959",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "empfehlen",
+  "target": "consigliare",
+  "example": "Cosa mi consiglia?",
+  "exampleDe": "Was empfehlen Sie mir?"
+ },
+ {
+  "id": "it-v960",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "warnen",
+  "target": "avvertire",
+  "example": "Ti avverto: è caro.",
+  "exampleDe": "Ich warne dich: Es ist teuer."
+ },
+ {
+  "id": "it-v961",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "versprechen",
+  "target": "promettere",
+  "example": "Te lo prometto.",
+  "exampleDe": "Ich verspreche es dir."
+ },
+ {
+  "id": "it-v962",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "beschließen, bestimmen",
+  "target": "stabilire",
+  "example": "Abbiamo stabilito una data.",
+  "exampleDe": "Wir haben ein Datum festgelegt."
+ },
+ {
+  "id": "it-v963",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "planen",
+  "target": "programmare",
+  "example": "Programmiamo le vacanze.",
+  "exampleDe": "Wir planen den Urlaub."
+ },
+ {
+  "id": "it-v964",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "vorbereiten (sich)",
+  "target": "prepararsi",
+  "example": "Mi preparo per l'esame.",
+  "exampleDe": "Ich bereite mich auf die Prüfung vor."
+ },
+ {
+  "id": "it-v965",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "fortsetzen",
+  "target": "continuare",
+  "example": "Continua così!",
+  "exampleDe": "Mach weiter so!"
+ },
+ {
+  "id": "it-v966",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "unterbrechen",
+  "target": "interrompere",
+  "example": "Scusa se ti interrompo.",
+  "exampleDe": "Entschuldige, wenn ich dich unterbreche."
+ },
+ {
+  "id": "it-v967",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "aufhören (lassen)",
+  "target": "fermare",
+  "example": "Ferma la macchina!",
+  "exampleDe": "Halt das Auto an!"
+ },
+ {
+  "id": "it-v968",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "anhalten (sich)",
+  "target": "fermarsi",
+  "example": "Ci fermiamo a mangiare?",
+  "exampleDe": "Halten wir zum Essen an?"
+ },
+ {
+  "id": "it-v969",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "wegfahren, weggehen",
+  "target": "andarsene",
+  "example": "Me ne vado.",
+  "exampleDe": "Ich gehe jetzt."
+ },
+ {
+  "id": "it-v970",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "überqueren",
+  "target": "attraversare",
+  "example": "Attraversa sulle strisce.",
+  "exampleDe": "Geh über den Zebrastreifen."
+ },
+ {
+  "id": "it-v971",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "folgen",
+  "target": "seguire",
+  "example": "Mi segua, prego.",
+  "exampleDe": "Folgen Sie mir bitte."
+ },
+ {
+  "id": "it-v972",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "begleiten",
+  "target": "accompagnare",
+  "example": "Ti accompagno a casa.",
+  "exampleDe": "Ich bringe dich nach Hause."
+ },
+ {
+  "id": "it-v973",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "besuchen (Ort)",
+  "target": "visitare",
+  "example": "Abbiamo visitato Pompei.",
+  "exampleDe": "Wir haben Pompeji besichtigt."
+ },
+ {
+  "id": "it-v974",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "besuchen (Person)",
+  "target": "andare a trovare",
+  "example": "Vado a trovare la nonna.",
+  "exampleDe": "Ich besuche Oma."
+ },
+ {
+  "id": "it-v975",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "zurückgeben",
+  "target": "restituire",
+  "example": "Ti restituisco il libro domani.",
+  "exampleDe": "Ich gebe dir das Buch morgen zurück."
+ },
+ {
+  "id": "it-v976",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "ausgeben (Geld)",
+  "target": "spendere",
+  "example": "Ho speso troppo.",
+  "exampleDe": "Ich habe zu viel ausgegeben."
+ },
+ {
+  "id": "it-v977",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sparen",
+  "target": "risparmiare",
+  "example": "Sto risparmiando per un viaggio.",
+  "exampleDe": "Ich spare für eine Reise."
+ },
+ {
+  "id": "it-v978",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "bezahlen lassen, berechnen",
+  "target": "far pagare",
+  "example": "Mi hanno fatto pagare il doppio.",
+  "exampleDe": "Sie haben mir das Doppelte berechnet."
+ },
+ {
+  "id": "it-v979",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "bestellen",
+  "target": "ordinare",
+  "example": "Avete già ordinato?",
+  "exampleDe": "Habt ihr schon bestellt?"
+ },
+ {
+  "id": "it-v980",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "unterschreiben",
+  "target": "firmare",
+  "example": "Firmi qui, per favore.",
+  "exampleDe": "Unterschreiben Sie bitte hier."
+ },
+ {
+  "id": "it-v981",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "markieren, eintragen",
+  "target": "segnare",
+  "example": "Segna la data sul calendario.",
+  "exampleDe": "Trag das Datum in den Kalender ein."
+ },
+ {
+  "id": "it-v982",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich fühlen",
+  "target": "sentirsi",
+  "example": "Come ti senti?",
+  "exampleDe": "Wie fühlst du dich?"
+ },
+ {
+  "id": "it-v983",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich freuen",
+  "target": "essere contento",
+  "example": "Sono contento che tu sia qui.",
+  "exampleDe": "Ich freue mich, dass du da bist."
+ },
+ {
+  "id": "it-v984",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich interessieren für",
+  "target": "interessarsi di",
+  "example": "Mi interesso di arte.",
+  "exampleDe": "Ich interessiere mich für Kunst."
+ },
+ {
+  "id": "it-v985",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich bewegen",
+  "target": "muoversi",
+  "example": "Muoviti, è tardi!",
+  "exampleDe": "Beweg dich, es ist spät!"
+ },
+ {
+  "id": "it-v986",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich verlaufen",
+  "target": "perdersi",
+  "example": "Ci siamo persi a Venezia.",
+  "exampleDe": "Wir haben uns in Venedig verlaufen."
+ },
+ {
+  "id": "it-v987",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich treffen",
+  "target": "incontrarsi",
+  "example": "Ci incontriamo alle otto.",
+  "exampleDe": "Wir treffen uns um acht."
+ },
+ {
+  "id": "it-v988",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich kennenlernen",
+  "target": "conoscersi",
+  "example": "Ci siamo conosciuti in vacanza.",
+  "exampleDe": "Wir haben uns im Urlaub kennengelernt."
+ },
+ {
+  "id": "it-v989",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich verabschieden",
+  "target": "salutarsi",
+  "example": "Ci siamo salutati alla stazione.",
+  "exampleDe": "Wir haben uns am Bahnhof verabschiedet."
+ },
+ {
+  "id": "it-v990",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "grüßen",
+  "target": "salutare",
+  "example": "Salutami tua madre!",
+  "exampleDe": "Grüß deine Mutter von mir!"
+ },
+ {
+  "id": "it-v991",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "klopfen",
+  "target": "bussare",
+  "example": "Qualcuno bussa alla porta.",
+  "exampleDe": "Jemand klopft an die Tür."
+ },
+ {
+  "id": "it-v992",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "klingeln",
+  "target": "suonare",
+  "example": "Il telefono suona.",
+  "exampleDe": "Das Telefon klingelt."
+ },
+ {
+  "id": "it-v993",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "malen",
+  "target": "dipingere",
+  "example": "Mi piace dipingere.",
+  "exampleDe": "Ich male gern."
+ },
+ {
+  "id": "it-v994",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "zeichnen",
+  "target": "disegnare",
+  "example": "Disegna benissimo.",
+  "exampleDe": "Er zeichnet sehr gut."
+ },
+ {
+  "id": "it-v995",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "fotografieren",
+  "target": "fotografare",
+  "example": "È vietato fotografare.",
+  "exampleDe": "Fotografieren verboten."
+ },
+ {
+  "id": "it-v996",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sammeln",
+  "target": "raccogliere",
+  "example": "Raccogliamo le olive a novembre.",
+  "exampleDe": "Im November ernten wir die Oliven."
+ },
+ {
+  "id": "it-v997",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "pflanzen",
+  "target": "piantare",
+  "example": "Abbiamo piantato un albero.",
+  "exampleDe": "Wir haben einen Baum gepflanzt."
+ },
+ {
+  "id": "it-v998",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "gießen",
+  "target": "innaffiare",
+  "example": "Innaffia le piante.",
+  "exampleDe": "Gieß die Pflanzen."
+ },
+ {
+  "id": "it-v999",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "füttern",
+  "target": "dare da mangiare",
+  "example": "Dai da mangiare al gatto.",
+  "exampleDe": "Füttere die Katze."
+ },
+ {
+  "id": "it-v1000",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "bauen",
+  "target": "costruire",
+  "example": "Hanno costruito un nuovo ponte.",
+  "exampleDe": "Sie haben eine neue Brücke gebaut."
+ },
+ {
+  "id": "it-v1001",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "zerbrechen, kaputtmachen",
+  "target": "rompere",
+  "example": "Ho rotto un bicchiere.",
+  "exampleDe": "Ich habe ein Glas zerbrochen."
+ },
+ {
+  "id": "it-v1002",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "verstecken",
+  "target": "nascondere",
+  "example": "Dove hai nascosto i regali?",
+  "exampleDe": "Wo hast du die Geschenke versteckt?"
+ },
+ {
+  "id": "it-v1003",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "werfen",
+  "target": "buttare",
+  "example": "Non buttare la carta per terra.",
+  "exampleDe": "Wirf das Papier nicht auf den Boden."
+ },
+ {
+  "id": "it-v1004",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "wegwerfen",
+  "target": "buttare via",
+  "example": "Butta via queste scarpe vecchie.",
+  "exampleDe": "Wirf diese alten Schuhe weg."
+ },
+ {
+  "id": "it-v1005",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "springen",
+  "target": "saltare",
+  "example": "Il cane salta sul divano.",
+  "exampleDe": "Der Hund springt aufs Sofa."
+ },
+ {
+  "id": "it-v1006",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "klettern, steigen",
+  "target": "salire",
+  "example": "Saliamo sulla torre?",
+  "exampleDe": "Steigen wir auf den Turm?"
+ },
+ {
+  "id": "it-v1007",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "herunterkommen",
+  "target": "scendere",
+  "example": "Scendo subito!",
+  "exampleDe": "Ich komme sofort runter!"
+ },
+ {
+  "id": "it-v1008",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich ausruhen",
+  "target": "riposare",
+  "example": "Riposa un po'.",
+  "exampleDe": "Ruh dich ein bisschen aus."
+ },
+ {
+  "id": "it-v1009",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "träumen",
+  "target": "sognare",
+  "example": "Ho sognato di volare.",
+  "exampleDe": "Ich habe geträumt, dass ich fliege."
+ },
+ {
+  "id": "it-v1010",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "lügen",
+  "target": "mentire",
+  "example": "Non mentire!",
+  "exampleDe": "Lüg nicht!"
+ },
+ {
+  "id": "it-v1011",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "stehlen",
+  "target": "rubare",
+  "example": "Mi hanno rubato il portafoglio.",
+  "exampleDe": "Man hat mir den Geldbeutel gestohlen."
+ },
+ {
+  "id": "it-v1012",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "anzeigen (Polizei)",
+  "target": "denunciare",
+  "example": "Ho denunciato il furto.",
+  "exampleDe": "Ich habe den Diebstahl angezeigt."
+ },
+ {
+  "id": "it-v1013",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "schützen",
+  "target": "proteggere",
+  "example": "Proteggi la pelle dal sole.",
+  "exampleDe": "Schütz deine Haut vor der Sonne."
+ },
+ {
+  "id": "it-v1014",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "retten",
+  "target": "salvare",
+  "example": "Mi hai salvato la vita!",
+  "exampleDe": "Du hast mir das Leben gerettet!"
+ },
+ {
+  "id": "it-v1015",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "töten",
+  "target": "uccidere",
+  "example": "Le zanzare mi uccidono!",
+  "exampleDe": "Die Mücken bringen mich um!"
+ },
+ {
+  "id": "it-v1016",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "beißen, stechen (Insekt)",
+  "target": "pungere",
+  "example": "Mi ha punto una vespa.",
+  "exampleDe": "Mich hat eine Wespe gestochen."
+ },
+ {
+  "id": "it-v1017",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "weh tun",
+  "target": "fare male",
+  "example": "Mi fa male la testa.",
+  "exampleDe": "Mir tut der Kopf weh."
+ },
+ {
+  "id": "it-v1018",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "husten",
+  "target": "tossire",
+  "example": "Tossisco da giorni.",
+  "exampleDe": "Ich huste seit Tagen."
+ },
+ {
+  "id": "it-v1019",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "niesen",
+  "target": "starnutire",
+  "example": "Salute! – Grazie, ho starnutito.",
+  "exampleDe": "Gesundheit! – Danke, ich habe geniest."
+ },
+ {
+  "id": "it-v1020",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "abnehmen (Gewicht)",
+  "target": "dimagrire",
+  "example": "Sono dimagrito tre chili.",
+  "exampleDe": "Ich habe drei Kilo abgenommen."
+ },
+ {
+  "id": "it-v1021",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "zunehmen (Gewicht)",
+  "target": "ingrassare",
+  "example": "In vacanza si ingrassa sempre.",
+  "exampleDe": "Im Urlaub nimmt man immer zu."
+ },
+ {
+  "id": "it-v1022",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "heilen, gesund werden",
+  "target": "guarire",
+  "example": "Sono guarito.",
+  "exampleDe": "Ich bin wieder gesund."
+ },
+ {
+  "id": "it-v1023",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "messen",
+  "target": "misurare",
+  "example": "Misura la febbre.",
+  "exampleDe": "Miss Fieber."
+ },
+ {
+  "id": "it-v1024",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "wiegen",
+  "target": "pesare",
+  "example": "Quanto pesa la valigia?",
+  "exampleDe": "Wie viel wiegt der Koffer?"
+ },
+ {
+  "id": "it-v1025",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "vergleichen",
+  "target": "paragonare",
+  "example": "Non si può paragonare.",
+  "exampleDe": "Das kann man nicht vergleichen."
+ },
+ {
+  "id": "it-v1026",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "teilen",
+  "target": "dividere",
+  "example": "Dividiamo il conto?",
+  "exampleDe": "Teilen wir die Rechnung?"
+ },
+ {
+  "id": "it-v1027",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "mischen",
+  "target": "mescolare",
+  "example": "Mescola bene.",
+  "exampleDe": "Gut umrühren."
+ },
+ {
+  "id": "it-v1028",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "füllen",
+  "target": "riempire",
+  "example": "Riempi la bottiglia.",
+  "exampleDe": "Füll die Flasche."
+ },
+ {
+  "id": "it-v1029",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "leeren",
+  "target": "svuotare",
+  "example": "Svuota la lavastoviglie.",
+  "exampleDe": "Räum die Spülmaschine aus."
+ },
+ {
+  "id": "it-v1030",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "tragen, mitnehmen",
+  "target": "portare via",
+  "example": "Da portare via, grazie.",
+  "exampleDe": "Zum Mitnehmen, danke."
+ },
+ {
+  "id": "it-v1031",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "verlassen (Ort/Person)",
+  "target": "lasciare",
+  "example": "Ho lasciato le chiavi in macchina.",
+  "exampleDe": "Ich habe die Schlüssel im Auto gelassen."
+ },
+ {
+  "id": "it-v1032",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "es bleiben lassen",
+  "target": "lasciar perdere",
+  "example": "Lascia perdere!",
+  "exampleDe": "Vergiss es!"
+ },
+ {
+  "id": "it-v1033",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich beschäftigen mit",
+  "target": "dedicarsi a",
+  "example": "Si dedica alla famiglia.",
+  "exampleDe": "Er widmet sich der Familie."
+ },
+ {
+  "id": "it-v1034",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "sich anstrengen",
+  "target": "impegnarsi",
+  "example": "Mi impegno molto.",
+  "exampleDe": "Ich strenge mich sehr an."
+ },
+ {
+  "id": "it-v1035",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "scheitern, nicht bestehen",
+  "target": "fallire",
+  "example": "Il progetto è fallito.",
+  "exampleDe": "Das Projekt ist gescheitert."
+ },
+ {
+  "id": "it-v1036",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "bestehen (Prüfung)",
+  "target": "superare",
+  "example": "Ho superato l'esame!",
+  "exampleDe": "Ich habe die Prüfung bestanden!"
+ },
+ {
+  "id": "it-v1037",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "durchfallen",
+  "target": "essere bocciato",
+  "example": "È stato bocciato all'esame.",
+  "exampleDe": "Er ist durch die Prüfung gefallen."
+ },
+ {
+  "id": "it-v1038",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "unterrichten",
+  "target": "insegnare",
+  "example": "Insegna matematica.",
+  "exampleDe": "Sie unterrichtet Mathe."
+ },
+ {
+  "id": "it-v1039",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "üben",
+  "target": "esercitarsi",
+  "example": "Mi esercito ogni giorno.",
+  "exampleDe": "Ich übe jeden Tag."
+ },
+ {
+  "id": "it-v1040",
+  "topic": "Verben B1 (2)",
+  "level": "B1",
+  "de": "verbessern (sich)",
+  "target": "migliorarsi",
+  "example": "Voglio migliorarmi.",
+  "exampleDe": "Ich will mich verbessern."
+ },
+ {
+  "id": "it-v1041",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Wohnzimmer",
+  "target": "il soggiorno, il salotto",
+  "example": "Ci sediamo in salotto.",
+  "exampleDe": "Wir setzen uns ins Wohnzimmer."
+ },
+ {
+  "id": "it-v1042",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Schlafzimmer",
+  "target": "la camera da letto",
+  "example": "La camera da letto è al piano di sopra.",
+  "exampleDe": "Das Schlafzimmer ist oben."
+ },
+ {
+  "id": "it-v1043",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Stockwerk",
+  "target": "il piano",
+  "example": "Abito al terzo piano.",
+  "exampleDe": "Ich wohne im dritten Stock."
+ },
+ {
+  "id": "it-v1044",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Erdgeschoss",
+  "target": "il pianterreno",
+  "example": "Il bar è al pianterreno.",
+  "exampleDe": "Die Bar ist im Erdgeschoss."
+ },
+ {
+  "id": "it-v1045",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Dach",
+  "target": "il tetto",
+  "example": "Il tetto perde acqua.",
+  "exampleDe": "Das Dach ist undicht."
+ },
+ {
+  "id": "it-v1046",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Wand",
+  "target": "il muro, la parete",
+  "example": "Appendo il quadro alla parete.",
+  "exampleDe": "Ich hänge das Bild an die Wand."
+ },
+ {
+  "id": "it-v1047",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Boden",
+  "target": "il pavimento",
+  "example": "Il pavimento è bagnato.",
+  "exampleDe": "Der Boden ist nass."
+ },
+ {
+  "id": "it-v1048",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Decke (Zimmer)",
+  "target": "il soffitto",
+  "example": "Il soffitto è altissimo.",
+  "exampleDe": "Die Decke ist sehr hoch."
+ },
+ {
+  "id": "it-v1049",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Decke (Bett)",
+  "target": "la coperta",
+  "example": "Mi dai un'altra coperta?",
+  "exampleDe": "Gibst du mir noch eine Decke?"
+ },
+ {
+  "id": "it-v1050",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Kissen",
+  "target": "il cuscino",
+  "example": "Un cuscino in più, per favore.",
+  "exampleDe": "Noch ein Kissen, bitte."
+ },
+ {
+  "id": "it-v1051",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Bettlaken",
+  "target": "il lenzuolo (Pl. le lenzuola)",
+  "example": "Cambio le lenzuola.",
+  "exampleDe": "Ich wechsle die Bettwäsche."
+ },
+ {
+  "id": "it-v1052",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Spiegel",
+  "target": "lo specchio",
+  "example": "Guardati allo specchio.",
+  "exampleDe": "Schau dich im Spiegel an."
+ },
+ {
+  "id": "it-v1053",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Herd",
+  "target": "i fornelli",
+  "example": "Accendi i fornelli.",
+  "exampleDe": "Mach den Herd an."
+ },
+ {
+  "id": "it-v1054",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Backofen",
+  "target": "il forno",
+  "example": "La pizza è nel forno.",
+  "exampleDe": "Die Pizza ist im Ofen."
+ },
+ {
+  "id": "it-v1055",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Spülmaschine",
+  "target": "la lavastoviglie",
+  "example": "Hai acceso la lavastoviglie?",
+  "exampleDe": "Hast du die Spülmaschine angemacht?"
+ },
+ {
+  "id": "it-v1056",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Heizung",
+  "target": "il riscaldamento",
+  "example": "Il riscaldamento non funziona.",
+  "exampleDe": "Die Heizung funktioniert nicht."
+ },
+ {
+  "id": "it-v1057",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Klimaanlage",
+  "target": "l'aria condizionata",
+  "example": "Accendiamo l'aria condizionata?",
+  "exampleDe": "Machen wir die Klimaanlage an?"
+ },
+ {
+  "id": "it-v1058",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Steckdose",
+  "target": "la presa",
+  "example": "C'è una presa vicino al letto?",
+  "exampleDe": "Gibt es eine Steckdose am Bett?"
+ },
+ {
+  "id": "it-v1059",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Wasserhahn",
+  "target": "il rubinetto",
+  "example": "Il rubinetto perde.",
+  "exampleDe": "Der Wasserhahn tropft."
+ },
+ {
+  "id": "it-v1060",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Vermieter",
+  "target": "il padrone di casa",
+  "example": "Il padrone di casa è gentile.",
+  "exampleDe": "Der Vermieter ist nett."
+ },
+ {
+  "id": "it-v1061",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Mieter",
+  "target": "l'inquilino",
+  "example": "Gli inquilini del piano di sopra.",
+  "exampleDe": "Die Mieter von oben."
+ },
+ {
+  "id": "it-v1062",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "möbliert",
+  "target": "arredato",
+  "example": "Un appartamento arredato.",
+  "exampleDe": "Eine möblierte Wohnung."
+ },
+ {
+  "id": "it-v1063",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Möbel",
+  "target": "i mobili",
+  "example": "Abbiamo comprato mobili nuovi.",
+  "exampleDe": "Wir haben neue Möbel gekauft."
+ },
+ {
+  "id": "it-v1064",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Schreibtisch",
+  "target": "la scrivania",
+  "example": "Lavoro alla scrivania.",
+  "exampleDe": "Ich arbeite am Schreibtisch."
+ },
+ {
+  "id": "it-v1065",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Sessel",
+  "target": "la poltrona",
+  "example": "Una poltrona comoda.",
+  "exampleDe": "Ein bequemer Sessel."
+ },
+ {
+  "id": "it-v1066",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Sofa",
+  "target": "il divano",
+  "example": "Dormo sul divano.",
+  "exampleDe": "Ich schlafe auf dem Sofa."
+ },
+ {
+  "id": "it-v1067",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Teppich",
+  "target": "il tappeto",
+  "example": "Un tappeto persiano.",
+  "exampleDe": "Ein Perserteppich."
+ },
+ {
+  "id": "it-v1068",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Vorhang",
+  "target": "la tenda",
+  "example": "Chiudi le tende.",
+  "exampleDe": "Zieh die Vorhänge zu."
+ },
+ {
+  "id": "it-v1069",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Fensterladen",
+  "target": "la persiana",
+  "example": "Apri le persiane!",
+  "exampleDe": "Mach die Fensterläden auf!"
+ },
+ {
+  "id": "it-v1070",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Klingel",
+  "target": "il campanello",
+  "example": "Suona il campanello.",
+  "exampleDe": "Klingel mal."
+ },
+ {
+  "id": "it-v1071",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Briefkasten",
+  "target": "la cassetta delle lettere",
+  "example": "C'è posta nella cassetta delle lettere.",
+  "exampleDe": "Im Briefkasten ist Post."
+ },
+ {
+  "id": "it-v1072",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Hof",
+  "target": "il cortile",
+  "example": "I bambini giocano in cortile.",
+  "exampleDe": "Die Kinder spielen im Hof."
+ },
+ {
+  "id": "it-v1073",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Terrasse",
+  "target": "la terrazza",
+  "example": "Ceniamo in terrazza.",
+  "exampleDe": "Wir essen auf der Terrasse."
+ },
+ {
+  "id": "it-v1074",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Garage",
+  "target": "il garage",
+  "example": "La macchina è in garage.",
+  "exampleDe": "Das Auto ist in der Garage."
+ },
+ {
+  "id": "it-v1075",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "der Keller",
+  "target": "la cantina",
+  "example": "Il vino è in cantina.",
+  "exampleDe": "Der Wein ist im Keller."
+ },
+ {
+  "id": "it-v1076",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "umziehen (Wohnung)",
+  "target": "trasferirsi",
+  "example": "Ci siamo trasferiti a Bologna.",
+  "exampleDe": "Wir sind nach Bologna gezogen."
+ },
+ {
+  "id": "it-v1077",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "die Hausarbeit",
+  "target": "le faccende di casa",
+  "example": "Odio le faccende di casa.",
+  "exampleDe": "Ich hasse Hausarbeit."
+ },
+ {
+  "id": "it-v1078",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "staubsaugen",
+  "target": "passare l'aspirapolvere",
+  "example": "Passo l'aspirapolvere.",
+  "exampleDe": "Ich sauge Staub."
+ },
+ {
+  "id": "it-v1079",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "bügeln",
+  "target": "stirare",
+  "example": "Devo stirare le camicie.",
+  "exampleDe": "Ich muss die Hemden bügeln."
+ },
+ {
+  "id": "it-v1080",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "Wäsche aufhängen",
+  "target": "stendere i panni",
+  "example": "Stendo i panni al sole.",
+  "exampleDe": "Ich hänge die Wäsche in die Sonne."
+ },
+ {
+  "id": "it-v1081",
+  "topic": "Haus & Wohnen B1",
+  "level": "B1",
+  "de": "das Bett machen",
+  "target": "rifare il letto",
+  "example": "Rifai il letto!",
+  "exampleDe": "Mach dein Bett!"
  }
 ]
