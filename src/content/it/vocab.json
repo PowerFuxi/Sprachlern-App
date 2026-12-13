@@ -12013,5 +12013,1922 @@
   "target": "tanto",
   "example": "Tanto non cambia niente.",
   "exampleDe": "Es ändert sich sowieso nichts."
+ },
+ {
+  "id": "it-v1336",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Hobby",
+  "target": "l'hobby",
+  "example": "Qual è il tuo hobby preferito?",
+  "exampleDe": "Was ist dein Lieblingshobby?"
+ },
+ {
+  "id": "it-v1337",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Freizeitbeschäftigung",
+  "target": "il passatempo",
+  "example": "Leggere è il mio passatempo.",
+  "exampleDe": "Lesen ist mein Zeitvertreib."
+ },
+ {
+  "id": "it-v1338",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "angeln",
+  "target": "pescare",
+  "example": "Mio nonno va a pescare.",
+  "exampleDe": "Mein Opa geht angeln."
+ },
+ {
+  "id": "it-v1339",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "wandern (Berg)",
+  "target": "fare escursioni",
+  "example": "D'estate facciamo escursioni.",
+  "exampleDe": "Im Sommer wandern wir."
+ },
+ {
+  "id": "it-v1340",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "Ski fahren",
+  "target": "sciare",
+  "example": "Sai sciare?",
+  "exampleDe": "Kannst du Ski fahren?"
+ },
+ {
+  "id": "it-v1341",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "Rad fahren",
+  "target": "andare in bicicletta",
+  "example": "Vado al lavoro in bicicletta.",
+  "exampleDe": "Ich fahre mit dem Rad zur Arbeit."
+ },
+ {
+  "id": "it-v1342",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Fitnessstudio",
+  "target": "la palestra",
+  "example": "Vado in palestra tre volte a settimana.",
+  "exampleDe": "Ich gehe dreimal pro Woche ins Fitnessstudio."
+ },
+ {
+  "id": "it-v1343",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Schwimmbad",
+  "target": "la piscina",
+  "example": "La piscina è chiusa oggi.",
+  "exampleDe": "Das Schwimmbad ist heute geschlossen."
+ },
+ {
+  "id": "it-v1344",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Wettkampf",
+  "target": "la gara",
+  "example": "Ha vinto la gara.",
+  "exampleDe": "Er hat den Wettkampf gewonnen."
+ },
+ {
+  "id": "it-v1345",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Fußball",
+  "target": "il calcio",
+  "example": "Guardi il calcio?",
+  "exampleDe": "Schaust du Fußball?"
+ },
+ {
+  "id": "it-v1346",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Sportverein",
+  "target": "la società sportiva",
+  "example": "È iscritto a una società sportiva.",
+  "exampleDe": "Er ist in einem Sportverein."
+ },
+ {
+  "id": "it-v1347",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Fan",
+  "target": "il tifoso",
+  "example": "È un tifoso della Roma.",
+  "exampleDe": "Er ist Fan von AS Rom."
+ },
+ {
+  "id": "it-v1348",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "unentschieden",
+  "target": "il pareggio",
+  "example": "È finita con un pareggio.",
+  "exampleDe": "Es endete unentschieden."
+ },
+ {
+  "id": "it-v1349",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Tor (Fußball)",
+  "target": "il gol",
+  "example": "Che bel gol!",
+  "exampleDe": "Was für ein schönes Tor!"
+ },
+ {
+  "id": "it-v1350",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Instrument",
+  "target": "lo strumento",
+  "example": "Suoni uno strumento?",
+  "exampleDe": "Spielst du ein Instrument?"
+ },
+ {
+  "id": "it-v1351",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Gitarre",
+  "target": "la chitarra",
+  "example": "Suono la chitarra da dieci anni.",
+  "exampleDe": "Ich spiele seit zehn Jahren Gitarre."
+ },
+ {
+  "id": "it-v1352",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Klavier",
+  "target": "il pianoforte",
+  "example": "Mia figlia studia pianoforte.",
+  "exampleDe": "Meine Tochter lernt Klavier."
+ },
+ {
+  "id": "it-v1353",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Lied",
+  "target": "la canzone",
+  "example": "Conosci questa canzone?",
+  "exampleDe": "Kennst du dieses Lied?"
+ },
+ {
+  "id": "it-v1354",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Sänger",
+  "target": "il cantante",
+  "example": "È il mio cantante preferito.",
+  "exampleDe": "Er ist mein Lieblingssänger."
+ },
+ {
+  "id": "it-v1355",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Film",
+  "target": "il film",
+  "example": "Che film danno stasera?",
+  "exampleDe": "Welcher Film läuft heute Abend?"
+ },
+ {
+  "id": "it-v1356",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Schauspieler",
+  "target": "l'attore",
+  "example": "È un attore famoso.",
+  "exampleDe": "Er ist ein berühmter Schauspieler."
+ },
+ {
+  "id": "it-v1357",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Vorstellung (Theater)",
+  "target": "lo spettacolo",
+  "example": "Lo spettacolo inizia alle nove.",
+  "exampleDe": "Die Vorstellung beginnt um neun."
+ },
+ {
+  "id": "it-v1358",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Eintrittskarte",
+  "target": "il biglietto d'ingresso",
+  "example": "Quanto costa il biglietto d'ingresso?",
+  "exampleDe": "Wie viel kostet der Eintritt?"
+ },
+ {
+  "id": "it-v1359",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Brettspiel",
+  "target": "il gioco da tavolo",
+  "example": "Facciamo un gioco da tavolo?",
+  "exampleDe": "Spielen wir ein Brettspiel?"
+ },
+ {
+  "id": "it-v1360",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Karten (Spiel)",
+  "target": "le carte",
+  "example": "Giochiamo a carte?",
+  "exampleDe": "Spielen wir Karten?"
+ },
+ {
+  "id": "it-v1361",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "das Foto",
+  "target": "la foto",
+  "example": "Facciamo una foto!",
+  "exampleDe": "Machen wir ein Foto!"
+ },
+ {
+  "id": "it-v1362",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Gartenarbeit",
+  "target": "il giardinaggio",
+  "example": "Mi rilassa il giardinaggio.",
+  "exampleDe": "Gartenarbeit entspannt mich."
+ },
+ {
+  "id": "it-v1363",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "stricken",
+  "target": "lavorare a maglia",
+  "example": "Mia nonna lavora a maglia.",
+  "exampleDe": "Meine Oma strickt."
+ },
+ {
+  "id": "it-v1364",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "sammeln",
+  "target": "collezionare",
+  "example": "Colleziona francobolli.",
+  "exampleDe": "Er sammelt Briefmarken."
+ },
+ {
+  "id": "it-v1365",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "ausgehen (abends)",
+  "target": "uscire la sera",
+  "example": "Usciamo stasera?",
+  "exampleDe": "Gehen wir heute Abend aus?"
+ },
+ {
+  "id": "it-v1366",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "der Aperitif",
+  "target": "l'aperitivo",
+  "example": "Ci vediamo per un aperitivo?",
+  "exampleDe": "Treffen wir uns auf einen Aperitif?"
+ },
+ {
+  "id": "it-v1367",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Kneipe, Bar",
+  "target": "il bar",
+  "example": "Ci vediamo al bar.",
+  "exampleDe": "Wir treffen uns in der Bar."
+ },
+ {
+  "id": "it-v1368",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "die Diskothek",
+  "target": "la discoteca",
+  "example": "Andiamo in discoteca sabato.",
+  "exampleDe": "Wir gehen am Samstag in die Disco."
+ },
+ {
+  "id": "it-v1369",
+  "topic": "Freizeit & Hobbys",
+  "level": "B1",
+  "de": "abschalten",
+  "target": "staccare la spina",
+  "example": "Ho bisogno di staccare la spina.",
+  "exampleDe": "Ich muss mal abschalten."
+ },
+ {
+  "id": "it-v1370",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "das Einkaufszentrum",
+  "target": "il centro commerciale",
+  "example": "Andiamo al centro commerciale.",
+  "exampleDe": "Gehen wir ins Einkaufszentrum."
+ },
+ {
+  "id": "it-v1371",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "das Schaufenster",
+  "target": "la vetrina",
+  "example": "Ho visto una giacca in vetrina.",
+  "exampleDe": "Ich habe eine Jacke im Schaufenster gesehen."
+ },
+ {
+  "id": "it-v1372",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "anprobieren",
+  "target": "provare (vestiti)",
+  "example": "Posso provare questa gonna?",
+  "exampleDe": "Kann ich diesen Rock anprobieren?"
+ },
+ {
+  "id": "it-v1373",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "eng",
+  "target": "stretto (vestito)",
+  "example": "I pantaloni sono troppo stretti.",
+  "exampleDe": "Die Hose ist zu eng."
+ },
+ {
+  "id": "it-v1374",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "weit (Kleidung)",
+  "target": "largo (vestito)",
+  "example": "La giacca è un po' larga.",
+  "exampleDe": "Die Jacke ist etwas weit."
+ },
+ {
+  "id": "it-v1375",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "umtauschen",
+  "target": "cambiare (un acquisto)",
+  "example": "Posso cambiarlo se non va bene?",
+  "exampleDe": "Kann ich es umtauschen, wenn es nicht passt?"
+ },
+ {
+  "id": "it-v1376",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "das Kleid",
+  "target": "l'abito",
+  "example": "Che bell'abito!",
+  "exampleDe": "Was für ein schönes Kleid!"
+ },
+ {
+  "id": "it-v1377",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "der Anzug",
+  "target": "il completo",
+  "example": "Si è messo il completo blu.",
+  "exampleDe": "Er hat den blauen Anzug angezogen."
+ },
+ {
+  "id": "it-v1378",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Krawatte",
+  "target": "la cravatta",
+  "example": "Devo mettere la cravatta?",
+  "exampleDe": "Muss ich eine Krawatte tragen?"
+ },
+ {
+  "id": "it-v1379",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Stiefel",
+  "target": "gli stivali",
+  "example": "Ho comprato stivali nuovi.",
+  "exampleDe": "Ich habe neue Stiefel gekauft."
+ },
+ {
+  "id": "it-v1380",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Sandalen",
+  "target": "i sandali",
+  "example": "D'estate porto i sandali.",
+  "exampleDe": "Im Sommer trage ich Sandalen."
+ },
+ {
+  "id": "it-v1381",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Turnschuhe",
+  "target": "le scarpe da ginnastica",
+  "example": "Metti le scarpe da ginnastica.",
+  "exampleDe": "Zieh die Turnschuhe an."
+ },
+ {
+  "id": "it-v1382",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Unterwäsche",
+  "target": "la biancheria intima",
+  "example": "La biancheria intima è al primo piano.",
+  "exampleDe": "Die Unterwäsche ist im ersten Stock."
+ },
+ {
+  "id": "it-v1383",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "der Schlafanzug",
+  "target": "il pigiama",
+  "example": "Sono ancora in pigiama.",
+  "exampleDe": "Ich bin noch im Schlafanzug."
+ },
+ {
+  "id": "it-v1384",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Tasche (Handtasche)",
+  "target": "la borsetta",
+  "example": "Ha perso la borsetta.",
+  "exampleDe": "Sie hat ihre Handtasche verloren."
+ },
+ {
+  "id": "it-v1385",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "der Rucksack",
+  "target": "lo zaino",
+  "example": "Metti tutto nello zaino.",
+  "exampleDe": "Pack alles in den Rucksack."
+ },
+ {
+  "id": "it-v1386",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "der Schmuck",
+  "target": "i gioielli",
+  "example": "Non porto gioielli.",
+  "exampleDe": "Ich trage keinen Schmuck."
+ },
+ {
+  "id": "it-v1387",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Uhr (Armband)",
+  "target": "l'orologio",
+  "example": "Che ore sono? Non ho l'orologio.",
+  "exampleDe": "Wie spät ist es? Ich habe keine Uhr."
+ },
+ {
+  "id": "it-v1388",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "der Ring",
+  "target": "l'anello",
+  "example": "Le ha regalato un anello.",
+  "exampleDe": "Er hat ihr einen Ring geschenkt."
+ },
+ {
+  "id": "it-v1389",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Mode",
+  "target": "la moda",
+  "example": "Milano è la capitale della moda.",
+  "exampleDe": "Mailand ist die Hauptstadt der Mode."
+ },
+ {
+  "id": "it-v1390",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "modisch",
+  "target": "alla moda",
+  "example": "È sempre vestita alla moda.",
+  "exampleDe": "Sie ist immer modisch gekleidet."
+ },
+ {
+  "id": "it-v1391",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "das Angebot",
+  "target": "l'offerta",
+  "example": "Oggi c'è un'offerta speciale.",
+  "exampleDe": "Heute gibt es ein Sonderangebot."
+ },
+ {
+  "id": "it-v1392",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "ausverkauft",
+  "target": "esaurito",
+  "example": "Il modello è esaurito.",
+  "exampleDe": "Das Modell ist ausverkauft."
+ },
+ {
+  "id": "it-v1393",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "die Kundenkarte",
+  "target": "la tessera fedeltà",
+  "example": "Ha la tessera fedeltà?",
+  "exampleDe": "Haben Sie eine Kundenkarte?"
+ },
+ {
+  "id": "it-v1394",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "bar zahlen",
+  "target": "pagare in contanti",
+  "example": "Posso pagare in contanti?",
+  "exampleDe": "Kann ich bar zahlen?"
+ },
+ {
+  "id": "it-v1395",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "das Wechselgeld",
+  "target": "il resto",
+  "example": "Tenga il resto.",
+  "exampleDe": "Behalten Sie das Wechselgeld."
+ },
+ {
+  "id": "it-v1396",
+  "topic": "Einkaufen & Kleidung",
+  "level": "B1",
+  "de": "das Kleingeld",
+  "target": "gli spiccioli",
+  "example": "Non ho spiccioli.",
+  "exampleDe": "Ich habe kein Kleingeld."
+ },
+ {
+  "id": "it-v1397",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Grundschule",
+  "target": "la scuola elementare",
+  "example": "Mio figlio va alla scuola elementare.",
+  "exampleDe": "Mein Sohn geht in die Grundschule."
+ },
+ {
+  "id": "it-v1398",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "das Gymnasium",
+  "target": "il liceo",
+  "example": "Ho fatto il liceo classico.",
+  "exampleDe": "Ich war auf einem altsprachlichen Gymnasium."
+ },
+ {
+  "id": "it-v1399",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Klasse (Raum)",
+  "target": "l'aula",
+  "example": "L'aula è al secondo piano.",
+  "exampleDe": "Der Klassenraum ist im zweiten Stock."
+ },
+ {
+  "id": "it-v1400",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "der Lehrer",
+  "target": "il professore, la professoressa",
+  "example": "La professoressa è molto brava.",
+  "exampleDe": "Die Lehrerin ist sehr gut."
+ },
+ {
+  "id": "it-v1401",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Note",
+  "target": "il voto (scuola)",
+  "example": "Ho preso un bel voto.",
+  "exampleDe": "Ich habe eine gute Note bekommen."
+ },
+ {
+  "id": "it-v1402",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Hausaufgaben",
+  "target": "i compiti",
+  "example": "Hai fatto i compiti?",
+  "exampleDe": "Hast du die Hausaufgaben gemacht?"
+ },
+ {
+  "id": "it-v1403",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Übung",
+  "target": "l'esercizio",
+  "example": "Fate l'esercizio a pagina 10.",
+  "exampleDe": "Macht die Übung auf Seite 10."
+ },
+ {
+  "id": "it-v1404",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "das Wörterbuch",
+  "target": "il dizionario",
+  "example": "Cerca la parola nel dizionario.",
+  "exampleDe": "Such das Wort im Wörterbuch."
+ },
+ {
+  "id": "it-v1405",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "das Heft",
+  "target": "il quaderno",
+  "example": "Scrivi nel quaderno.",
+  "exampleDe": "Schreib ins Heft."
+ },
+ {
+  "id": "it-v1406",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "der Kugelschreiber",
+  "target": "la penna",
+  "example": "Mi presti una penna?",
+  "exampleDe": "Leihst du mir einen Kuli?"
+ },
+ {
+  "id": "it-v1407",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "der Bleistift",
+  "target": "la matita",
+  "example": "Scrivi a matita.",
+  "exampleDe": "Schreib mit Bleistift."
+ },
+ {
+  "id": "it-v1408",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "bestehen (Prüfung)",
+  "target": "superare l'esame",
+  "example": "Ho superato l'esame!",
+  "exampleDe": "Ich habe die Prüfung bestanden!"
+ },
+ {
+  "id": "it-v1409",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "auswendig lernen",
+  "target": "imparare a memoria",
+  "example": "Ho imparato la poesia a memoria.",
+  "exampleDe": "Ich habe das Gedicht auswendig gelernt."
+ },
+ {
+  "id": "it-v1410",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "der Abschluss",
+  "target": "la laurea",
+  "example": "Ha preso la laurea in legge.",
+  "exampleDe": "Sie hat ihren Abschluss in Jura gemacht."
+ },
+ {
+  "id": "it-v1411",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "das Studienfach",
+  "target": "la materia",
+  "example": "Qual è la tua materia preferita?",
+  "exampleDe": "Was ist dein Lieblingsfach?"
+ },
+ {
+  "id": "it-v1412",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Mathematik",
+  "target": "la matematica",
+  "example": "Non sono bravo in matematica.",
+  "exampleDe": "Ich bin nicht gut in Mathe."
+ },
+ {
+  "id": "it-v1413",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Kunstgeschichte",
+  "target": "la storia dell'arte",
+  "example": "Studio storia dell'arte.",
+  "exampleDe": "Ich studiere Kunstgeschichte."
+ },
+ {
+  "id": "it-v1414",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Sprachschule",
+  "target": "la scuola di lingue",
+  "example": "Frequento una scuola di lingue.",
+  "exampleDe": "Ich besuche eine Sprachschule."
+ },
+ {
+  "id": "it-v1415",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "der Anfänger",
+  "target": "il principiante",
+  "example": "Sono ancora un principiante.",
+  "exampleDe": "Ich bin noch Anfänger."
+ },
+ {
+  "id": "it-v1416",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Aussprache",
+  "target": "la pronuncia",
+  "example": "La tua pronuncia è ottima.",
+  "exampleDe": "Deine Aussprache ist sehr gut."
+ },
+ {
+  "id": "it-v1417",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "die Grammatik",
+  "target": "la grammatica",
+  "example": "La grammatica è difficile.",
+  "exampleDe": "Die Grammatik ist schwierig."
+ },
+ {
+  "id": "it-v1418",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "der Wortschatz",
+  "target": "il vocabolario",
+  "example": "Voglio ampliare il vocabolario.",
+  "exampleDe": "Ich will meinen Wortschatz erweitern."
+ },
+ {
+  "id": "it-v1419",
+  "topic": "Schule & Lernen",
+  "level": "B1",
+  "de": "fließend",
+  "target": "correntemente",
+  "example": "Parla tedesco correntemente.",
+  "exampleDe": "Sie spricht fließend Deutsch."
+ },
+ {
+  "id": "it-v1420",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "das Handy",
+  "target": "il cellulare",
+  "example": "Ho dimenticato il cellulare.",
+  "exampleDe": "Ich habe mein Handy vergessen."
+ },
+ {
+  "id": "it-v1421",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "das Display",
+  "target": "il display",
+  "example": "Il display è rotto.",
+  "exampleDe": "Das Display ist kaputt."
+ },
+ {
+  "id": "it-v1422",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "aufladen",
+  "target": "ricaricare",
+  "example": "Devo ricaricare il telefono.",
+  "exampleDe": "Ich muss das Handy aufladen."
+ },
+ {
+  "id": "it-v1423",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die SMS",
+  "target": "l'SMS",
+  "example": "Ti mando un SMS.",
+  "exampleDe": "Ich schicke dir eine SMS."
+ },
+ {
+  "id": "it-v1424",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "zurückrufen",
+  "target": "richiamare",
+  "example": "Ti richiamo più tardi.",
+  "exampleDe": "Ich rufe dich später zurück."
+ },
+ {
+  "id": "it-v1425",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "der Anrufbeantworter",
+  "target": "la segreteria telefonica",
+  "example": "Ho lasciato un messaggio in segreteria.",
+  "exampleDe": "Ich habe eine Nachricht auf dem Anrufbeantworter hinterlassen."
+ },
+ {
+  "id": "it-v1426",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "besetzt (Telefon)",
+  "target": "occupato (telefono)",
+  "example": "Il numero è occupato.",
+  "exampleDe": "Die Nummer ist besetzt."
+ },
+ {
+  "id": "it-v1427",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die Telefonnummer",
+  "target": "il numero di telefono",
+  "example": "Mi dai il tuo numero di telefono?",
+  "exampleDe": "Gibst du mir deine Telefonnummer?"
+ },
+ {
+  "id": "it-v1428",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die App",
+  "target": "l'app",
+  "example": "Scarica l'app del museo.",
+  "exampleDe": "Lade die App des Museums herunter."
+ },
+ {
+  "id": "it-v1429",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die Webseite",
+  "target": "il sito",
+  "example": "Guarda sul sito.",
+  "exampleDe": "Schau auf der Webseite."
+ },
+ {
+  "id": "it-v1430",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "sich anmelden (online)",
+  "target": "accedere",
+  "example": "Non riesco ad accedere.",
+  "exampleDe": "Ich komme nicht rein."
+ },
+ {
+  "id": "it-v1431",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "das Konto (online)",
+  "target": "l'account",
+  "example": "Crea un account.",
+  "exampleDe": "Leg ein Konto an."
+ },
+ {
+  "id": "it-v1432",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "der Anhang",
+  "target": "l'allegato",
+  "example": "Ti mando il file in allegato.",
+  "exampleDe": "Ich schicke dir die Datei im Anhang."
+ },
+ {
+  "id": "it-v1433",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die Datei",
+  "target": "il file",
+  "example": "Il file è troppo grande.",
+  "exampleDe": "Die Datei ist zu groß."
+ },
+ {
+  "id": "it-v1434",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "speichern",
+  "target": "salvare (un file)",
+  "example": "Hai salvato il documento?",
+  "exampleDe": "Hast du das Dokument gespeichert?"
+ },
+ {
+  "id": "it-v1435",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "löschen",
+  "target": "cancellare",
+  "example": "Ho cancellato le foto per errore.",
+  "exampleDe": "Ich habe die Fotos aus Versehen gelöscht."
+ },
+ {
+  "id": "it-v1436",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die Tastatur",
+  "target": "la tastiera",
+  "example": "La tastiera non funziona.",
+  "exampleDe": "Die Tastatur funktioniert nicht."
+ },
+ {
+  "id": "it-v1437",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "der Drucker",
+  "target": "la stampante",
+  "example": "La stampante è senza carta.",
+  "exampleDe": "Der Drucker hat kein Papier."
+ },
+ {
+  "id": "it-v1438",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "die sozialen Medien",
+  "target": "i social",
+  "example": "Passa troppo tempo sui social.",
+  "exampleDe": "Er verbringt zu viel Zeit in den sozialen Medien."
+ },
+ {
+  "id": "it-v1439",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "teilen (online)",
+  "target": "condividere",
+  "example": "Ho condiviso il post.",
+  "exampleDe": "Ich habe den Beitrag geteilt."
+ },
+ {
+  "id": "it-v1440",
+  "topic": "Technik & Kommunikation",
+  "level": "B1",
+  "de": "der Akku ist leer",
+  "target": "il telefono è scarico",
+  "example": "Il telefono è scarico.",
+  "exampleDe": "Mein Handy-Akku ist leer."
+ },
+ {
+  "id": "it-v1441",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Kunst",
+  "target": "l'arte",
+  "example": "L'Italia è piena d'arte.",
+  "exampleDe": "Italien ist voller Kunst."
+ },
+ {
+  "id": "it-v1442",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "das Gemälde",
+  "target": "il dipinto",
+  "example": "È un dipinto del Cinquecento.",
+  "exampleDe": "Es ist ein Gemälde aus dem 16. Jahrhundert."
+ },
+ {
+  "id": "it-v1443",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Skulptur",
+  "target": "la scultura",
+  "example": "Il David è una scultura famosa.",
+  "exampleDe": "Der David ist eine berühmte Skulptur."
+ },
+ {
+  "id": "it-v1444",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Künstler",
+  "target": "l'artista",
+  "example": "È un artista molto conosciuto.",
+  "exampleDe": "Er ist ein sehr bekannter Künstler."
+ },
+ {
+  "id": "it-v1445",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "das Werk",
+  "target": "l'opera",
+  "example": "Le opere di Dante sono classiche.",
+  "exampleDe": "Dantes Werke sind Klassiker."
+ },
+ {
+  "id": "it-v1446",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Oper",
+  "target": "l'opera lirica",
+  "example": "Andiamo all'opera lirica all'Arena.",
+  "exampleDe": "Wir gehen in die Oper in der Arena."
+ },
+ {
+  "id": "it-v1447",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Schriftsteller",
+  "target": "lo scrittore",
+  "example": "È uno scrittore napoletano.",
+  "exampleDe": "Er ist ein neapolitanischer Schriftsteller."
+ },
+ {
+  "id": "it-v1448",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "das Gedicht",
+  "target": "la poesia",
+  "example": "Conosci questa poesia?",
+  "exampleDe": "Kennst du dieses Gedicht?"
+ },
+ {
+  "id": "it-v1449",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Figur (Roman)",
+  "target": "il personaggio",
+  "example": "Il personaggio principale è una donna.",
+  "exampleDe": "Die Hauptfigur ist eine Frau."
+ },
+ {
+  "id": "it-v1450",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Handlung",
+  "target": "la trama",
+  "example": "La trama è complicata.",
+  "exampleDe": "Die Handlung ist kompliziert."
+ },
+ {
+  "id": "it-v1451",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Regisseur",
+  "target": "il regista",
+  "example": "Fellini è un grande regista.",
+  "exampleDe": "Fellini ist ein großer Regisseur."
+ },
+ {
+  "id": "it-v1452",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Untertitel",
+  "target": "i sottotitoli",
+  "example": "Guardo i film con i sottotitoli.",
+  "exampleDe": "Ich schaue Filme mit Untertiteln."
+ },
+ {
+  "id": "it-v1453",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "synchronisiert",
+  "target": "doppiato",
+  "example": "In Italia i film sono doppiati.",
+  "exampleDe": "In Italien werden Filme synchronisiert."
+ },
+ {
+  "id": "it-v1454",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Kritik (Rezension)",
+  "target": "la recensione",
+  "example": "Ha avuto ottime recensioni.",
+  "exampleDe": "Er hat sehr gute Kritiken bekommen."
+ },
+ {
+  "id": "it-v1455",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "veröffentlichen",
+  "target": "pubblicare",
+  "example": "Ha pubblicato un nuovo libro.",
+  "exampleDe": "Sie hat ein neues Buch veröffentlicht."
+ },
+ {
+  "id": "it-v1456",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Verlag",
+  "target": "la casa editrice",
+  "example": "Lavora per una casa editrice.",
+  "exampleDe": "Sie arbeitet für einen Verlag."
+ },
+ {
+  "id": "it-v1457",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Zeitschrift",
+  "target": "la rivista",
+  "example": "Leggo una rivista di viaggi.",
+  "exampleDe": "Ich lese eine Reisezeitschrift."
+ },
+ {
+  "id": "it-v1458",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Journalist",
+  "target": "il giornalista",
+  "example": "Il giornalista ha fatto un'intervista.",
+  "exampleDe": "Der Journalist hat ein Interview geführt."
+ },
+ {
+  "id": "it-v1459",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "das Interview",
+  "target": "l'intervista",
+  "example": "Ho letto l'intervista.",
+  "exampleDe": "Ich habe das Interview gelesen."
+ },
+ {
+  "id": "it-v1460",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Schlagzeile",
+  "target": "il titolo (giornale)",
+  "example": "Hai visto il titolo in prima pagina?",
+  "exampleDe": "Hast du die Schlagzeile auf der Titelseite gesehen?"
+ },
+ {
+  "id": "it-v1461",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Werbung",
+  "target": "la pubblicità",
+  "example": "C'è troppa pubblicità in TV.",
+  "exampleDe": "Es gibt zu viel Werbung im Fernsehen."
+ },
+ {
+  "id": "it-v1462",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Sender (TV)",
+  "target": "il canale",
+  "example": "Cambia canale!",
+  "exampleDe": "Schalt um!"
+ },
+ {
+  "id": "it-v1463",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Sendung",
+  "target": "la trasmissione",
+  "example": "La trasmissione va in onda alle otto.",
+  "exampleDe": "Die Sendung läuft um acht."
+ },
+ {
+  "id": "it-v1464",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "live, direkt",
+  "target": "in diretta",
+  "example": "La partita è in diretta.",
+  "exampleDe": "Das Spiel ist live."
+ },
+ {
+  "id": "it-v1465",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Zuschauer",
+  "target": "lo spettatore",
+  "example": "Gli spettatori hanno applaudito.",
+  "exampleDe": "Die Zuschauer haben applaudiert."
+ },
+ {
+  "id": "it-v1466",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "die Tradition",
+  "target": "la tradizione",
+  "example": "È una tradizione di famiglia.",
+  "exampleDe": "Das ist eine Familientradition."
+ },
+ {
+  "id": "it-v1467",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "das Fest (Volks-)",
+  "target": "la sagra",
+  "example": "Andiamo alla sagra del paese.",
+  "exampleDe": "Wir gehen zum Dorffest."
+ },
+ {
+  "id": "it-v1468",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Feiertag",
+  "target": "il giorno festivo",
+  "example": "Domani è un giorno festivo.",
+  "exampleDe": "Morgen ist ein Feiertag."
+ },
+ {
+  "id": "it-v1469",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "der Brauch",
+  "target": "l'usanza",
+  "example": "È un'usanza antica.",
+  "exampleDe": "Das ist ein alter Brauch."
+ },
+ {
+  "id": "it-v1470",
+  "topic": "Kultur & Medien",
+  "level": "B2",
+  "de": "das Erbe (Kultur)",
+  "target": "l'eredità",
+  "example": "L'eredità romana è ovunque.",
+  "exampleDe": "Das römische Erbe ist überall."
+ },
+ {
+  "id": "it-v1471",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Autobahn",
+  "target": "l'autostrada",
+  "example": "Prendiamo l'autostrada.",
+  "exampleDe": "Wir nehmen die Autobahn."
+ },
+ {
+  "id": "it-v1472",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Maut",
+  "target": "il pedaggio",
+  "example": "Quanto costa il pedaggio?",
+  "exampleDe": "Wie viel kostet die Maut?"
+ },
+ {
+  "id": "it-v1473",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Ausfahrt",
+  "target": "l'uscita",
+  "example": "Prendi la prossima uscita.",
+  "exampleDe": "Nimm die nächste Ausfahrt."
+ },
+ {
+  "id": "it-v1474",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Umleitung",
+  "target": "la deviazione",
+  "example": "C'è una deviazione per lavori.",
+  "exampleDe": "Wegen Bauarbeiten gibt es eine Umleitung."
+ },
+ {
+  "id": "it-v1475",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Baustelle",
+  "target": "il cantiere",
+  "example": "C'è un cantiere sulla strada.",
+  "exampleDe": "Auf der Straße ist eine Baustelle."
+ },
+ {
+  "id": "it-v1476",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Unfall",
+  "target": "l'incidente",
+  "example": "C'è stato un incidente.",
+  "exampleDe": "Es gab einen Unfall."
+ },
+ {
+  "id": "it-v1477",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Führerschein",
+  "target": "la patente",
+  "example": "Ho preso la patente a diciotto anni.",
+  "exampleDe": "Ich habe mit achtzehn den Führerschein gemacht."
+ },
+ {
+  "id": "it-v1478",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Geschwindigkeit",
+  "target": "la velocità",
+  "example": "Rispetta i limiti di velocità.",
+  "exampleDe": "Halte die Geschwindigkeitsbegrenzung ein."
+ },
+ {
+  "id": "it-v1479",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "überholen",
+  "target": "sorpassare",
+  "example": "Non sorpassare in curva.",
+  "exampleDe": "Nicht in der Kurve überholen."
+ },
+ {
+  "id": "it-v1480",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "bremsen",
+  "target": "frenare",
+  "example": "Ho frenato all'ultimo.",
+  "exampleDe": "Ich habe im letzten Moment gebremst."
+ },
+ {
+  "id": "it-v1481",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Kurve",
+  "target": "la curva",
+  "example": "Attenzione, curva pericolosa.",
+  "exampleDe": "Achtung, gefährliche Kurve."
+ },
+ {
+  "id": "it-v1482",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die verkehrsberuhigte Zone",
+  "target": "la ZTL (zona a traffico limitato)",
+  "example": "Non entrare nella ZTL!",
+  "exampleDe": "Fahr nicht in die Zone mit Fahrbeschränkung!"
+ },
+ {
+  "id": "it-v1483",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Fußgänger",
+  "target": "il pedone",
+  "example": "Attenzione ai pedoni.",
+  "exampleDe": "Achte auf Fußgänger."
+ },
+ {
+  "id": "it-v1484",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Zebrastreifen",
+  "target": "le strisce pedonali",
+  "example": "Attraversa sulle strisce pedonali.",
+  "exampleDe": "Geh über den Zebrastreifen."
+ },
+ {
+  "id": "it-v1485",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Anschluss (Reise)",
+  "target": "la coincidenza",
+  "example": "Ho perso la coincidenza.",
+  "exampleDe": "Ich habe meinen Anschluss verpasst."
+ },
+ {
+  "id": "it-v1486",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "stornieren",
+  "target": "annullare",
+  "example": "Il volo è stato annullato.",
+  "exampleDe": "Der Flug wurde annulliert."
+ },
+ {
+  "id": "it-v1487",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Bordkarte",
+  "target": "la carta d'imbarco",
+  "example": "Ecco la carta d'imbarco.",
+  "exampleDe": "Hier ist die Bordkarte."
+ },
+ {
+  "id": "it-v1488",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "das Handgepäck",
+  "target": "il bagaglio a mano",
+  "example": "Ho solo il bagaglio a mano.",
+  "exampleDe": "Ich habe nur Handgepäck."
+ },
+ {
+  "id": "it-v1489",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Zoll",
+  "target": "la dogana",
+  "example": "Dobbiamo passare la dogana.",
+  "exampleDe": "Wir müssen durch den Zoll."
+ },
+ {
+  "id": "it-v1490",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "der Ferienbauernhof",
+  "target": "l'agriturismo",
+  "example": "Abbiamo dormito in un agriturismo.",
+  "exampleDe": "Wir haben auf einem Bauernhof übernachtet."
+ },
+ {
+  "id": "it-v1491",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Pension",
+  "target": "la pensione (albergo)",
+  "example": "È una pensione a conduzione familiare.",
+  "exampleDe": "Es ist eine familiengeführte Pension."
+ },
+ {
+  "id": "it-v1492",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Halbpension",
+  "target": "la mezza pensione",
+  "example": "Abbiamo preso la mezza pensione.",
+  "exampleDe": "Wir haben Halbpension genommen."
+ },
+ {
+  "id": "it-v1493",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "die Hochsaison",
+  "target": "l'alta stagione",
+  "example": "In alta stagione costa di più.",
+  "exampleDe": "In der Hochsaison kostet es mehr."
+ },
+ {
+  "id": "it-v1494",
+  "topic": "Reisen & Verkehr",
+  "level": "B2",
+  "de": "das Reiseziel",
+  "target": "la meta",
+  "example": "Qual è la vostra meta?",
+  "exampleDe": "Was ist euer Reiseziel?"
+ },
+ {
+  "id": "it-v1495",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "anspruchsvoll",
+  "target": "impegnativo",
+  "example": "È un lavoro impegnativo.",
+  "exampleDe": "Das ist eine anspruchsvolle Arbeit."
+ },
+ {
+  "id": "it-v1496",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "zufrieden stellend",
+  "target": "soddisfacente",
+  "example": "Il risultato è soddisfacente.",
+  "exampleDe": "Das Ergebnis ist zufriedenstellend."
+ },
+ {
+  "id": "it-v1497",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "wesentlich",
+  "target": "essenziale",
+  "example": "È essenziale arrivare in tempo.",
+  "exampleDe": "Es ist wesentlich, pünktlich zu sein."
+ },
+ {
+  "id": "it-v1498",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "offensichtlich",
+  "target": "evidente",
+  "example": "È evidente che ha ragione.",
+  "exampleDe": "Es ist offensichtlich, dass er recht hat."
+ },
+ {
+  "id": "it-v1499",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "wahrscheinlich",
+  "target": "probabile",
+  "example": "È probabile che piova.",
+  "exampleDe": "Es wird wahrscheinlich regnen."
+ },
+ {
+  "id": "it-v1500",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "unmöglich",
+  "target": "impossibile",
+  "example": "Non è impossibile.",
+  "exampleDe": "Es ist nicht unmöglich."
+ },
+ {
+  "id": "it-v1501",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "ausreichend",
+  "target": "sufficiente",
+  "example": "Il tempo non è sufficiente.",
+  "exampleDe": "Die Zeit reicht nicht."
+ },
+ {
+  "id": "it-v1502",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "geeignet",
+  "target": "idoneo",
+  "example": "Non è idoneo per bambini.",
+  "exampleDe": "Es ist nicht für Kinder geeignet."
+ },
+ {
+  "id": "it-v1503",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "zuständig",
+  "target": "competente (ufficio)",
+  "example": "Rivolgiti all'ufficio competente.",
+  "exampleDe": "Wende dich an das zuständige Amt."
+ },
+ {
+  "id": "it-v1504",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "gültig",
+  "target": "valido",
+  "example": "Il biglietto non è valido.",
+  "exampleDe": "Die Fahrkarte ist nicht gültig."
+ },
+ {
+  "id": "it-v1505",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "abgelaufen",
+  "target": "scaduto",
+  "example": "Il passaporto è scaduto.",
+  "exampleDe": "Der Pass ist abgelaufen."
+ },
+ {
+  "id": "it-v1506",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "verpflichtend",
+  "target": "obbligatorio",
+  "example": "Il casco è obbligatorio.",
+  "exampleDe": "Der Helm ist Pflicht."
+ },
+ {
+  "id": "it-v1507",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "freiwillig",
+  "target": "facoltativo",
+  "example": "La visita è facoltativa.",
+  "exampleDe": "Die Besichtigung ist freiwillig."
+ },
+ {
+  "id": "it-v1508",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "öffentlich",
+  "target": "pubblico",
+  "example": "È un parco pubblico.",
+  "exampleDe": "Das ist ein öffentlicher Park."
+ },
+ {
+  "id": "it-v1509",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "privat",
+  "target": "privato",
+  "example": "È una spiaggia privata.",
+  "exampleDe": "Das ist ein Privatstrand."
+ },
+ {
+  "id": "it-v1510",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "gemeinsam",
+  "target": "comune",
+  "example": "Abbiamo interessi comuni.",
+  "exampleDe": "Wir haben gemeinsame Interessen."
+ },
+ {
+  "id": "it-v1511",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "ähnlich",
+  "target": "simile",
+  "example": "Abbiamo gusti simili.",
+  "exampleDe": "Wir haben einen ähnlichen Geschmack."
+ },
+ {
+  "id": "it-v1512",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "verschieden, unterschiedlich",
+  "target": "differente",
+  "example": "Siamo molto differenti.",
+  "exampleDe": "Wir sind sehr verschieden."
+ },
+ {
+  "id": "it-v1513",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "zahlreich",
+  "target": "numeroso",
+  "example": "Erano numerosi.",
+  "exampleDe": "Sie waren zahlreich."
+ },
+ {
+  "id": "it-v1514",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "selten",
+  "target": "raro",
+  "example": "È un fiore raro.",
+  "exampleDe": "Das ist eine seltene Blume."
+ },
+ {
+  "id": "it-v1515",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "häufig",
+  "target": "frequente",
+  "example": "È un errore frequente.",
+  "exampleDe": "Das ist ein häufiger Fehler."
+ },
+ {
+  "id": "it-v1516",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "modern",
+  "target": "moderno",
+  "example": "È un appartamento moderno.",
+  "exampleDe": "Es ist eine moderne Wohnung."
+ },
+ {
+  "id": "it-v1517",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "altmodisch",
+  "target": "antiquato",
+  "example": "Ha idee un po' antiquate.",
+  "exampleDe": "Er hat etwas altmodische Ideen."
+ },
+ {
+  "id": "it-v1518",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "gewöhnlich",
+  "target": "ordinario",
+  "example": "È una giornata ordinaria.",
+  "exampleDe": "Es ist ein gewöhnlicher Tag."
+ },
+ {
+  "id": "it-v1519",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "außergewöhnlich",
+  "target": "straordinario",
+  "example": "È stato un concerto straordinario.",
+  "exampleDe": "Es war ein außergewöhnliches Konzert."
+ },
+ {
+  "id": "it-v1520",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "beeindruckend",
+  "target": "impressionante",
+  "example": "La vista è impressionante.",
+  "exampleDe": "Die Aussicht ist beeindruckend."
+ },
+ {
+  "id": "it-v1521",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "enttäuschend",
+  "target": "deludente",
+  "example": "Il film è stato deludente.",
+  "exampleDe": "Der Film war enttäuschend."
+ },
+ {
+  "id": "it-v1522",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "überraschend",
+  "target": "sorprendente",
+  "example": "È un risultato sorprendente.",
+  "exampleDe": "Das ist ein überraschendes Ergebnis."
+ },
+ {
+  "id": "it-v1523",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "lästig",
+  "target": "fastidioso",
+  "example": "Che rumore fastidioso!",
+  "exampleDe": "Was für ein lästiges Geräusch!"
+ },
+ {
+  "id": "it-v1524",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "peinlich",
+  "target": "imbarazzante",
+  "example": "Che situazione imbarazzante!",
+  "exampleDe": "Was für eine peinliche Situation!"
+ },
+ {
+  "id": "it-v1525",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "empfindlich (Haut)",
+  "target": "delicato",
+  "example": "Ho la pelle delicata.",
+  "exampleDe": "Ich habe empfindliche Haut."
+ },
+ {
+  "id": "it-v1526",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "vorsichtig",
+  "target": "prudente",
+  "example": "Sii prudente alla guida.",
+  "exampleDe": "Fahr vorsichtig."
+ },
+ {
+  "id": "it-v1527",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "mutig",
+  "target": "coraggioso",
+  "example": "È stato molto coraggioso.",
+  "exampleDe": "Er war sehr mutig."
+ },
+ {
+  "id": "it-v1528",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "verantwortungsbewusst",
+  "target": "coscienzioso",
+  "example": "È un lavoratore coscienzioso.",
+  "exampleDe": "Er ist ein gewissenhafter Arbeiter."
+ },
+ {
+  "id": "it-v1529",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "es geht um",
+  "target": "si tratta di",
+  "example": "Si tratta di una questione delicata.",
+  "exampleDe": "Es geht um eine heikle Angelegenheit."
+ },
+ {
+  "id": "it-v1530",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "in Kauf nehmen",
+  "target": "mettere in conto",
+  "example": "Bisogna mettere in conto qualche ritardo.",
+  "exampleDe": "Man muss ein paar Verspätungen in Kauf nehmen."
+ },
+ {
+  "id": "it-v1531",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "zur Kenntnis nehmen",
+  "target": "prendere atto di",
+  "example": "Prendiamo atto della sua decisione.",
+  "exampleDe": "Wir nehmen Ihre Entscheidung zur Kenntnis."
+ },
+ {
+  "id": "it-v1532",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "berücksichtigen",
+  "target": "tenere conto di",
+  "example": "Bisogna tenere conto dei costi.",
+  "exampleDe": "Man muss die Kosten berücksichtigen."
+ },
+ {
+  "id": "it-v1533",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "zur Folge haben",
+  "target": "comportare",
+  "example": "Questo comporta dei rischi.",
+  "exampleDe": "Das bringt Risiken mit sich."
+ },
+ {
+  "id": "it-v1534",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "kurz zusammenfassen",
+  "target": "riassumere in breve",
+  "example": "Riassumendo in breve: no.",
+  "exampleDe": "Kurz gesagt: nein."
+ },
+ {
+  "id": "it-v1535",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "sich bewusst sein",
+  "target": "essere consapevole di",
+  "example": "Sono consapevole dei rischi.",
+  "exampleDe": "Ich bin mir der Risiken bewusst."
+ },
+ {
+  "id": "it-v1536",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "ins Gewicht fallen",
+  "target": "avere peso",
+  "example": "Questo argomento ha un certo peso.",
+  "exampleDe": "Dieses Argument fällt ins Gewicht."
+ },
+ {
+  "id": "it-v1537",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "aufs Spiel setzen",
+  "target": "mettere a rischio",
+  "example": "Non mettere a rischio il tuo lavoro.",
+  "exampleDe": "Setz deinen Job nicht aufs Spiel."
+ },
+ {
+  "id": "it-v1538",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "in Frage stellen",
+  "target": "mettere in discussione",
+  "example": "Nessuno mette in discussione la sua competenza.",
+  "exampleDe": "Niemand stellt seine Kompetenz in Frage."
+ },
+ {
+  "id": "it-v1539",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "ans Licht kommen",
+  "target": "venire alla luce",
+  "example": "È venuta alla luce la verità.",
+  "exampleDe": "Die Wahrheit ist ans Licht gekommen."
+ },
+ {
+  "id": "it-v1540",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "Rücksicht nehmen auf",
+  "target": "avere riguardo per",
+  "example": "Abbi riguardo per gli altri.",
+  "exampleDe": "Nimm Rücksicht auf andere."
+ },
+ {
+  "id": "it-v1541",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "außer Acht lassen",
+  "target": "trascurare",
+  "example": "Non trascurare i dettagli.",
+  "exampleDe": "Lass die Details nicht außer Acht."
+ },
+ {
+  "id": "it-v1542",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "die Nase voll haben",
+  "target": "essere stufo",
+  "example": "Sono stufo di aspettare.",
+  "exampleDe": "Ich habe die Nase voll vom Warten."
+ },
+ {
+  "id": "it-v1543",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "sich zusammenreißen",
+  "target": "darsi una regolata",
+  "example": "Datti una regolata!",
+  "exampleDe": "Reiß dich zusammen!"
+ },
+ {
+  "id": "it-v1544",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "aus allen Wolken fallen",
+  "target": "cadere dalle nuvole",
+  "example": "Sono caduto dalle nuvole.",
+  "exampleDe": "Ich bin aus allen Wolken gefallen."
+ },
+ {
+  "id": "it-v1545",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "Pech haben",
+  "target": "essere sfortunato",
+  "example": "Sono proprio sfortunato.",
+  "exampleDe": "Ich habe echt Pech."
+ },
+ {
+  "id": "it-v1546",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "sich etwas einfallen lassen",
+  "target": "inventarsi qualcosa",
+  "example": "Ci inventeremo qualcosa.",
+  "exampleDe": "Uns wird schon etwas einfallen."
+ },
+ {
+  "id": "it-v1547",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "auf etwas hinauslaufen",
+  "target": "andare a finire",
+  "example": "Dove andrà a finire tutto questo?",
+  "exampleDe": "Worauf läuft das alles hinaus?"
+ },
+ {
+  "id": "it-v1548",
+  "topic": "Ausdrücke C1",
+  "level": "C1",
+  "de": "nicht ganz dicht sein",
+  "target": "essere fuori di testa",
+  "example": "Sei fuori di testa?",
+  "exampleDe": "Spinnst du?"
  }
 ]
