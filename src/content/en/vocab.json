@@ -10906,5 +10906,1544 @@
   "target": "unwavering",
   "example": "She has unwavering support.",
   "exampleDe": "Sie hat unerschütterliche Unterstützung."
+ },
+ {
+  "id": "en-v1213",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Bürgersteig",
+  "target": "pavement",
+  "example": "Walk on the pavement.",
+  "exampleDe": "Geh auf dem Bürgersteig."
+ },
+ {
+  "id": "en-v1214",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Zebrastreifen",
+  "target": "zebra crossing",
+  "example": "Cross at the zebra crossing.",
+  "exampleDe": "Geh über den Zebrastreifen."
+ },
+ {
+  "id": "en-v1215",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Ampel",
+  "target": "traffic lights",
+  "example": "Turn left at the traffic lights.",
+  "exampleDe": "Bieg an der Ampel links ab."
+ },
+ {
+  "id": "en-v1216",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Kreuzung",
+  "target": "crossroads",
+  "example": "Go straight on at the crossroads.",
+  "exampleDe": "Fahr an der Kreuzung geradeaus."
+ },
+ {
+  "id": "en-v1217",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Ecke",
+  "target": "corner",
+  "example": "The shop is on the corner.",
+  "exampleDe": "Der Laden ist an der Ecke."
+ },
+ {
+  "id": "en-v1218",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Gasse",
+  "target": "alley",
+  "example": "They walked down a narrow alley.",
+  "exampleDe": "Sie gingen eine enge Gasse entlang."
+ },
+ {
+  "id": "en-v1219",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Brücke",
+  "target": "bridge",
+  "example": "Cross the bridge and turn right.",
+  "exampleDe": "Geh über die Brücke und bieg rechts ab."
+ },
+ {
+  "id": "en-v1220",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Rathaus",
+  "target": "town hall",
+  "example": "The town hall is in the square.",
+  "exampleDe": "Das Rathaus steht am Platz."
+ },
+ {
+  "id": "en-v1221",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Bibliothek",
+  "target": "library",
+  "example": "I borrowed it from the library.",
+  "exampleDe": "Ich habe es aus der Bücherei ausgeliehen."
+ },
+ {
+  "id": "en-v1222",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Post (Amt)",
+  "target": "post office",
+  "example": "Where's the nearest post office?",
+  "exampleDe": "Wo ist die nächste Post?"
+ },
+ {
+  "id": "en-v1223",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Polizeiwache",
+  "target": "police station",
+  "example": "We went to the police station.",
+  "exampleDe": "Wir gingen zur Polizeiwache."
+ },
+ {
+  "id": "en-v1224",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Krankenhaus",
+  "target": "hospital",
+  "example": "She's still in hospital.",
+  "exampleDe": "Sie ist noch im Krankenhaus."
+ },
+ {
+  "id": "en-v1225",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Einkaufszentrum",
+  "target": "shopping centre",
+  "example": "Let's meet at the shopping centre.",
+  "exampleDe": "Treffen wir uns im Einkaufszentrum."
+ },
+ {
+  "id": "en-v1226",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Parkplatz (Platz)",
+  "target": "car park",
+  "example": "The car park is full.",
+  "exampleDe": "Der Parkplatz ist voll."
+ },
+ {
+  "id": "en-v1227",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Vorort",
+  "target": "suburb",
+  "example": "We live in the suburbs.",
+  "exampleDe": "Wir wohnen in einem Vorort."
+ },
+ {
+  "id": "en-v1228",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Innenstadt",
+  "target": "city centre",
+  "example": "Is it far from the city centre?",
+  "exampleDe": "Ist es weit von der Innenstadt?"
+ },
+ {
+  "id": "en-v1229",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "geradeaus",
+  "target": "straight on",
+  "example": "Go straight on.",
+  "exampleDe": "Geh geradeaus."
+ },
+ {
+  "id": "en-v1230",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "abbiegen",
+  "target": "to turn",
+  "example": "Turn right after the bank.",
+  "exampleDe": "Bieg nach der Bank rechts ab."
+ },
+ {
+  "id": "en-v1231",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "gegenüber",
+  "target": "opposite",
+  "example": "The café is opposite the station.",
+  "exampleDe": "Das Café ist gegenüber dem Bahnhof."
+ },
+ {
+  "id": "en-v1232",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "neben",
+  "target": "next to",
+  "example": "It's next to the cinema.",
+  "exampleDe": "Es ist neben dem Kino."
+ },
+ {
+  "id": "en-v1233",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "zwischen",
+  "target": "between",
+  "example": "It's between the bank and the bakery.",
+  "exampleDe": "Es ist zwischen der Bank und der Bäckerei."
+ },
+ {
+  "id": "en-v1234",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "in der Nähe von",
+  "target": "near",
+  "example": "Is there a cash machine near here?",
+  "exampleDe": "Gibt es hier in der Nähe einen Geldautomaten?"
+ },
+ {
+  "id": "en-v1235",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "Geldautomat",
+  "target": "cash machine",
+  "example": "The cash machine is out of order.",
+  "exampleDe": "Der Geldautomat ist außer Betrieb."
+ },
+ {
+  "id": "en-v1236",
+  "topic": "Stadt & Wege",
+  "level": "B1",
+  "de": "außer Betrieb",
+  "target": "out of order",
+  "example": "The lift is out of order.",
+  "exampleDe": "Der Aufzug ist außer Betrieb."
+ },
+ {
+  "id": "en-v1237",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Schlüssel",
+  "target": "key",
+  "example": "I've lost my keys.",
+  "exampleDe": "Ich habe meine Schlüssel verloren."
+ },
+ {
+  "id": "en-v1238",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Geldbörse",
+  "target": "wallet",
+  "example": "My wallet was stolen.",
+  "exampleDe": "Meine Geldbörse wurde gestohlen."
+ },
+ {
+  "id": "en-v1239",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Regenschirm",
+  "target": "umbrella",
+  "example": "Take an umbrella.",
+  "exampleDe": "Nimm einen Regenschirm mit."
+ },
+ {
+  "id": "en-v1240",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Brille",
+  "target": "glasses",
+  "example": "I can't find my glasses.",
+  "exampleDe": "Ich finde meine Brille nicht."
+ },
+ {
+  "id": "en-v1241",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Uhr (Armband)",
+  "target": "watch",
+  "example": "My watch is five minutes fast.",
+  "exampleDe": "Meine Uhr geht fünf Minuten vor."
+ },
+ {
+  "id": "en-v1242",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Geschenk",
+  "target": "present",
+  "example": "What a lovely present!",
+  "exampleDe": "Was für ein schönes Geschenk!"
+ },
+ {
+  "id": "en-v1243",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Einladung",
+  "target": "invitation",
+  "example": "Thanks for the invitation.",
+  "exampleDe": "Danke für die Einladung."
+ },
+ {
+  "id": "en-v1244",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Geburtstag",
+  "target": "birthday",
+  "example": "Happy birthday!",
+  "exampleDe": "Alles Gute zum Geburtstag!"
+ },
+ {
+  "id": "en-v1245",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Jahrestag",
+  "target": "anniversary",
+  "example": "It's our wedding anniversary.",
+  "exampleDe": "Es ist unser Hochzeitstag."
+ },
+ {
+  "id": "en-v1246",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Feiertag",
+  "target": "bank holiday",
+  "example": "Monday is a bank holiday.",
+  "exampleDe": "Montag ist ein Feiertag."
+ },
+ {
+  "id": "en-v1247",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Urlaub",
+  "target": "holiday",
+  "example": "Where are you going on holiday?",
+  "exampleDe": "Wohin fährst du in den Urlaub?"
+ },
+ {
+  "id": "en-v1248",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Wochenende",
+  "target": "weekend",
+  "example": "Have a nice weekend!",
+  "exampleDe": "Schönes Wochenende!"
+ },
+ {
+  "id": "en-v1249",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "vierzehn Tage",
+  "target": "fortnight",
+  "example": "I'll be away for a fortnight.",
+  "exampleDe": "Ich bin zwei Wochen weg."
+ },
+ {
+  "id": "en-v1250",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Jahrhundert",
+  "target": "century",
+  "example": "It was built in the 19th century.",
+  "exampleDe": "Es wurde im 19. Jahrhundert gebaut."
+ },
+ {
+  "id": "en-v1251",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Jahrzehnt",
+  "target": "decade",
+  "example": "Prices have doubled in a decade.",
+  "exampleDe": "Die Preise haben sich in einem Jahrzehnt verdoppelt."
+ },
+ {
+  "id": "en-v1252",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Zukunft",
+  "target": "future",
+  "example": "What are your plans for the future?",
+  "exampleDe": "Was sind deine Zukunftspläne?"
+ },
+ {
+  "id": "en-v1253",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Vergangenheit",
+  "target": "past",
+  "example": "Forget the past.",
+  "exampleDe": "Vergiss die Vergangenheit."
+ },
+ {
+  "id": "en-v1254",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "die Gegenwart",
+  "target": "present (time)",
+  "example": "Live in the present.",
+  "exampleDe": "Lebe in der Gegenwart."
+ },
+ {
+  "id": "en-v1255",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Zufall",
+  "target": "coincidence",
+  "example": "What a coincidence!",
+  "exampleDe": "Was für ein Zufall!"
+ },
+ {
+  "id": "en-v1256",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "das Glück",
+  "target": "luck",
+  "example": "Good luck!",
+  "exampleDe": "Viel Glück!"
+ },
+ {
+  "id": "en-v1257",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Pech",
+  "target": "bad luck",
+  "example": "What bad luck!",
+  "exampleDe": "So ein Pech!"
+ },
+ {
+  "id": "en-v1258",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Unfall",
+  "target": "accident",
+  "example": "He had a car accident.",
+  "exampleDe": "Er hatte einen Autounfall."
+ },
+ {
+  "id": "en-v1259",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Notfall",
+  "target": "emergency",
+  "example": "In an emergency, call 999.",
+  "exampleDe": "Im Notfall 999 anrufen."
+ },
+ {
+  "id": "en-v1260",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Hilfe",
+  "target": "help",
+  "example": "Do you need any help?",
+  "exampleDe": "Brauchst du Hilfe?"
+ },
+ {
+  "id": "en-v1261",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Frage",
+  "target": "question",
+  "example": "Can I ask you a question?",
+  "exampleDe": "Darf ich dir eine Frage stellen?"
+ },
+ {
+  "id": "en-v1262",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Antwort",
+  "target": "answer",
+  "example": "I don't know the answer.",
+  "exampleDe": "Ich weiß die Antwort nicht."
+ },
+ {
+  "id": "en-v1263",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Problem",
+  "target": "problem",
+  "example": "No problem!",
+  "exampleDe": "Kein Problem!"
+ },
+ {
+  "id": "en-v1264",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Idee",
+  "target": "idea",
+  "example": "That's a great idea.",
+  "exampleDe": "Das ist eine tolle Idee."
+ },
+ {
+  "id": "en-v1265",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Plan",
+  "target": "plan",
+  "example": "What's the plan?",
+  "exampleDe": "Was ist der Plan?"
+ },
+ {
+  "id": "en-v1266",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Wahl, Auswahl",
+  "target": "choice",
+  "example": "You have no choice.",
+  "exampleDe": "Du hast keine Wahl."
+ },
+ {
+  "id": "en-v1267",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Chance",
+  "target": "chance",
+  "example": "Give me a chance.",
+  "exampleDe": "Gib mir eine Chance."
+ },
+ {
+  "id": "en-v1268",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Risiko",
+  "target": "risk",
+  "example": "It's not worth the risk.",
+  "exampleDe": "Das ist das Risiko nicht wert."
+ },
+ {
+  "id": "en-v1269",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Regel",
+  "target": "rule",
+  "example": "Those are the rules.",
+  "exampleDe": "Das sind die Regeln."
+ },
+ {
+  "id": "en-v1270",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Beispiel",
+  "target": "example",
+  "example": "Can you give me an example?",
+  "exampleDe": "Kannst du mir ein Beispiel geben?"
+ },
+ {
+  "id": "en-v1271",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Information",
+  "target": "information",
+  "example": "I need more information.",
+  "exampleDe": "Ich brauche mehr Informationen."
+ },
+ {
+  "id": "en-v1272",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Nachricht(en)",
+  "target": "news",
+  "example": "Have you heard the news?",
+  "exampleDe": "Hast du die Neuigkeiten gehört?"
+ },
+ {
+  "id": "en-v1273",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Wetter",
+  "target": "weather",
+  "example": "What's the weather like?",
+  "exampleDe": "Wie ist das Wetter?"
+ },
+ {
+  "id": "en-v1274",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Wettervorhersage",
+  "target": "weather forecast",
+  "example": "The forecast says rain.",
+  "exampleDe": "Die Vorhersage sagt Regen."
+ },
+ {
+  "id": "en-v1275",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Gewitter",
+  "target": "thunderstorm",
+  "example": "There was a huge thunderstorm.",
+  "exampleDe": "Es gab ein heftiges Gewitter."
+ },
+ {
+  "id": "en-v1276",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "Nieselregen",
+  "target": "drizzle",
+  "example": "It's just a bit of drizzle.",
+  "exampleDe": "Es nieselt nur ein bisschen."
+ },
+ {
+  "id": "en-v1277",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "bewölkt",
+  "target": "cloudy",
+  "example": "It's cloudy today.",
+  "exampleDe": "Heute ist es bewölkt."
+ },
+ {
+  "id": "en-v1278",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "neblig",
+  "target": "foggy",
+  "example": "It's foggy this morning.",
+  "exampleDe": "Heute Morgen ist es neblig."
+ },
+ {
+  "id": "en-v1279",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "eiskalt",
+  "target": "freezing",
+  "example": "It's freezing outside!",
+  "exampleDe": "Draußen ist es eiskalt!"
+ },
+ {
+  "id": "en-v1280",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "kühl",
+  "target": "chilly",
+  "example": "It's a bit chilly.",
+  "exampleDe": "Es ist etwas kühl."
+ },
+ {
+  "id": "en-v1281",
+  "topic": "Häufige Wörter B1",
+  "level": "B1",
+  "de": "schwül",
+  "target": "humid",
+  "example": "It's very humid in summer.",
+  "exampleDe": "Im Sommer ist es sehr schwül."
+ },
+ {
+  "id": "en-v1282",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "passieren",
+  "target": "to happen",
+  "example": "What happened?",
+  "exampleDe": "Was ist passiert?"
+ },
+ {
+  "id": "en-v1283",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "erscheinen",
+  "target": "to appear",
+  "example": "He appeared from nowhere.",
+  "exampleDe": "Er tauchte aus dem Nichts auf."
+ },
+ {
+  "id": "en-v1284",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "verschwinden",
+  "target": "to disappear",
+  "example": "My keys have disappeared.",
+  "exampleDe": "Meine Schlüssel sind verschwunden."
+ },
+ {
+  "id": "en-v1285",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "wachsen",
+  "target": "to grow",
+  "example": "The city is growing fast.",
+  "exampleDe": "Die Stadt wächst schnell."
+ },
+ {
+  "id": "en-v1286",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "fallen",
+  "target": "to fall",
+  "example": "Be careful, don't fall.",
+  "exampleDe": "Pass auf, fall nicht hin."
+ },
+ {
+  "id": "en-v1287",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "fallen lassen",
+  "target": "to drop",
+  "example": "I dropped my phone.",
+  "exampleDe": "Ich habe mein Handy fallen lassen."
+ },
+ {
+  "id": "en-v1288",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "tragen (Kleidung)",
+  "target": "to wear",
+  "example": "What are you wearing tonight?",
+  "exampleDe": "Was ziehst du heute Abend an?"
+ },
+ {
+  "id": "en-v1289",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "tragen (halten)",
+  "target": "to carry",
+  "example": "Can you carry this bag?",
+  "exampleDe": "Kannst du diese Tasche tragen?"
+ },
+ {
+  "id": "en-v1290",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "halten",
+  "target": "to hold",
+  "example": "Hold my hand.",
+  "exampleDe": "Halt meine Hand."
+ },
+ {
+  "id": "en-v1291",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "berühren",
+  "target": "to touch",
+  "example": "Don't touch that!",
+  "exampleDe": "Fass das nicht an!"
+ },
+ {
+  "id": "en-v1292",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "treten",
+  "target": "to kick",
+  "example": "He kicked the ball.",
+  "exampleDe": "Er trat gegen den Ball."
+ },
+ {
+  "id": "en-v1293",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "schlagen",
+  "target": "to hit",
+  "example": "The car hit a tree.",
+  "exampleDe": "Das Auto prallte gegen einen Baum."
+ },
+ {
+  "id": "en-v1294",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "springen",
+  "target": "to jump",
+  "example": "The cat jumped onto the table.",
+  "exampleDe": "Die Katze sprang auf den Tisch."
+ },
+ {
+  "id": "en-v1295",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "klettern",
+  "target": "to climb",
+  "example": "We climbed to the top.",
+  "exampleDe": "Wir sind bis nach oben geklettert."
+ },
+ {
+  "id": "en-v1296",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "lächeln",
+  "target": "to smile",
+  "example": "Smile for the camera!",
+  "exampleDe": "Lächeln für die Kamera!"
+ },
+ {
+  "id": "en-v1297",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "lachen",
+  "target": "to laugh",
+  "example": "We laughed all evening.",
+  "exampleDe": "Wir haben den ganzen Abend gelacht."
+ },
+ {
+  "id": "en-v1298",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "weinen",
+  "target": "to cry",
+  "example": "The baby is crying.",
+  "exampleDe": "Das Baby weint."
+ },
+ {
+  "id": "en-v1299",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "schreien",
+  "target": "to shout",
+  "example": "Don't shout at me!",
+  "exampleDe": "Schrei mich nicht an!"
+ },
+ {
+  "id": "en-v1300",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "flüstern",
+  "target": "to whisper",
+  "example": "Why are you whispering?",
+  "exampleDe": "Warum flüsterst du?"
+ },
+ {
+  "id": "en-v1301",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "lügen",
+  "target": "to lie",
+  "example": "Don't lie to me.",
+  "exampleDe": "Lüg mich nicht an."
+ },
+ {
+  "id": "en-v1302",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "stehlen",
+  "target": "to steal",
+  "example": "Someone stole my bike.",
+  "exampleDe": "Jemand hat mein Fahrrad gestohlen."
+ },
+ {
+  "id": "en-v1303",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "kämpfen",
+  "target": "to fight",
+  "example": "The kids are fighting again.",
+  "exampleDe": "Die Kinder streiten sich wieder."
+ },
+ {
+  "id": "en-v1304",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "verdienen",
+  "target": "to earn",
+  "example": "She earns a good salary.",
+  "exampleDe": "Sie verdient gut."
+ },
+ {
+  "id": "en-v1305",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "ausgeben (Geld)",
+  "target": "to spend",
+  "example": "I spent too much money.",
+  "exampleDe": "Ich habe zu viel Geld ausgegeben."
+ },
+ {
+  "id": "en-v1306",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "verkaufen",
+  "target": "to sell",
+  "example": "They sold their house.",
+  "exampleDe": "Sie haben ihr Haus verkauft."
+ },
+ {
+  "id": "en-v1307",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "liefern",
+  "target": "to deliver",
+  "example": "They deliver on Saturdays.",
+  "exampleDe": "Sie liefern samstags."
+ },
+ {
+  "id": "en-v1308",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "senden, schicken",
+  "target": "to send",
+  "example": "Send me a photo.",
+  "exampleDe": "Schick mir ein Foto."
+ },
+ {
+  "id": "en-v1309",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "empfangen",
+  "target": "to receive",
+  "example": "Did you receive my email?",
+  "exampleDe": "Hast du meine Mail bekommen?"
+ },
+ {
+  "id": "en-v1310",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "einladen",
+  "target": "to invite",
+  "example": "We invited twenty people.",
+  "exampleDe": "Wir haben zwanzig Leute eingeladen."
+ },
+ {
+  "id": "en-v1311",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "feiern",
+  "target": "to celebrate",
+  "example": "Let's celebrate!",
+  "exampleDe": "Lass uns feiern!"
+ },
+ {
+  "id": "en-v1312",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "heiraten",
+  "target": "to get married",
+  "example": "They got married in May.",
+  "exampleDe": "Sie haben im Mai geheiratet."
+ },
+ {
+  "id": "en-v1313",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "sich treffen",
+  "target": "to meet up",
+  "example": "Let's meet up next week.",
+  "exampleDe": "Lass uns nächste Woche treffen."
+ },
+ {
+  "id": "en-v1314",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "besuchen (Person)",
+  "target": "to visit",
+  "example": "We visited my grandma.",
+  "exampleDe": "Wir haben meine Oma besucht."
+ },
+ {
+  "id": "en-v1315",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "bleiben",
+  "target": "to stay",
+  "example": "How long are you staying?",
+  "exampleDe": "Wie lange bleibst du?"
+ },
+ {
+  "id": "en-v1316",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "verlassen",
+  "target": "to leave",
+  "example": "What time do you leave work?",
+  "exampleDe": "Wann gehst du von der Arbeit?"
+ },
+ {
+  "id": "en-v1317",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "zurückkommen",
+  "target": "to come back",
+  "example": "When are you coming back?",
+  "exampleDe": "Wann kommst du zurück?"
+ },
+ {
+  "id": "en-v1318",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "folgen",
+  "target": "to follow",
+  "example": "Follow me.",
+  "exampleDe": "Folge mir."
+ },
+ {
+  "id": "en-v1319",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "führen",
+  "target": "to lead",
+  "example": "This road leads to the beach.",
+  "exampleDe": "Diese Straße führt zum Strand."
+ },
+ {
+  "id": "en-v1320",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "anhalten",
+  "target": "to stop",
+  "example": "The bus stopped suddenly.",
+  "exampleDe": "Der Bus hielt plötzlich an."
+ },
+ {
+  "id": "en-v1321",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "warten",
+  "target": "to wait",
+  "example": "Wait for me!",
+  "exampleDe": "Warte auf mich!"
+ },
+ {
+  "id": "en-v1322",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "hoffen",
+  "target": "to hope",
+  "example": "I hope so.",
+  "exampleDe": "Ich hoffe es."
+ },
+ {
+  "id": "en-v1323",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "wünschen",
+  "target": "to wish",
+  "example": "I wish I could come.",
+  "exampleDe": "Ich wünschte, ich könnte kommen."
+ },
+ {
+  "id": "en-v1324",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "sich vorstellen",
+  "target": "to imagine",
+  "example": "Imagine a world without cars.",
+  "exampleDe": "Stell dir eine Welt ohne Autos vor."
+ },
+ {
+  "id": "en-v1325",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "glauben",
+  "target": "to believe",
+  "example": "I don't believe it!",
+  "exampleDe": "Ich glaub's nicht!"
+ },
+ {
+  "id": "en-v1326",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "vermuten, schätzen",
+  "target": "to guess",
+  "example": "Guess what happened!",
+  "exampleDe": "Rate mal, was passiert ist!"
+ },
+ {
+  "id": "en-v1327",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "sich fragen",
+  "target": "to wonder",
+  "example": "I wonder why he left.",
+  "exampleDe": "Ich frage mich, warum er gegangen ist."
+ },
+ {
+  "id": "en-v1328",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "bemerken",
+  "target": "to realise",
+  "example": "I didn't realise it was so late.",
+  "exampleDe": "Mir war nicht klar, dass es so spät ist."
+ },
+ {
+  "id": "en-v1329",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "verstehen (begreifen)",
+  "target": "to understand",
+  "example": "I don't understand.",
+  "exampleDe": "Ich verstehe nicht."
+ },
+ {
+  "id": "en-v1330",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "vergessen",
+  "target": "to forget",
+  "example": "Don't forget your keys.",
+  "exampleDe": "Vergiss deine Schlüssel nicht."
+ },
+ {
+  "id": "en-v1331",
+  "topic": "Häufige Verben (3)",
+  "level": "B1",
+  "de": "kennen, wissen",
+  "target": "to know",
+  "example": "Do you know him?",
+  "exampleDe": "Kennst du ihn?"
+ },
+ {
+  "id": "en-v1332",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "betonen",
+  "target": "to stress",
+  "example": "I want to stress this point.",
+  "exampleDe": "Ich möchte diesen Punkt betonen."
+ },
+ {
+  "id": "en-v1333",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "andeuten",
+  "target": "to hint",
+  "example": "She hinted that she might leave.",
+  "exampleDe": "Sie deutete an, dass sie gehen könnte."
+ },
+ {
+  "id": "en-v1334",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "zustimmen",
+  "target": "to approve of",
+  "example": "My parents don't approve of him.",
+  "exampleDe": "Meine Eltern sind nicht mit ihm einverstanden."
+ },
+ {
+  "id": "en-v1335",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "widersprechen",
+  "target": "to disagree",
+  "example": "I'm afraid I disagree.",
+  "exampleDe": "Ich fürchte, da widerspreche ich."
+ },
+ {
+  "id": "en-v1336",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "zusammenfassen",
+  "target": "to sum up",
+  "example": "To sum up, it was a success.",
+  "exampleDe": "Zusammengefasst war es ein Erfolg."
+ },
+ {
+  "id": "en-v1337",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "übertreiben (Gefühl)",
+  "target": "to overreact",
+  "example": "Don't overreact.",
+  "exampleDe": "Reagier nicht über."
+ },
+ {
+  "id": "en-v1338",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "ausreden lassen",
+  "target": "to let sb finish",
+  "example": "Please let me finish.",
+  "exampleDe": "Bitte lass mich ausreden."
+ },
+ {
+  "id": "en-v1339",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "das Thema wechseln",
+  "target": "to change the subject",
+  "example": "Let's change the subject.",
+  "exampleDe": "Lass uns das Thema wechseln."
+ },
+ {
+  "id": "en-v1340",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "auf den Punkt kommen",
+  "target": "to get to the point",
+  "example": "Get to the point!",
+  "exampleDe": "Komm auf den Punkt!"
+ },
+ {
+  "id": "en-v1341",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "ein Gespräch führen",
+  "target": "to have a conversation",
+  "example": "We had a long conversation.",
+  "exampleDe": "Wir haben ein langes Gespräch geführt."
+ },
+ {
+  "id": "en-v1342",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Gerücht",
+  "target": "rumour",
+  "example": "It's just a rumour.",
+  "exampleDe": "Das ist nur ein Gerücht."
+ },
+ {
+  "id": "en-v1343",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Klatsch",
+  "target": "gossip",
+  "example": "Don't listen to gossip.",
+  "exampleDe": "Hör nicht auf Klatsch."
+ },
+ {
+  "id": "en-v1344",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Ausrede",
+  "target": "excuse",
+  "example": "That's no excuse.",
+  "exampleDe": "Das ist keine Ausrede."
+ },
+ {
+  "id": "en-v1345",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Versprechen",
+  "target": "promise",
+  "example": "You made a promise.",
+  "exampleDe": "Du hast es versprochen."
+ },
+ {
+  "id": "en-v1346",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Drohung",
+  "target": "threat",
+  "example": "Is that a threat?",
+  "exampleDe": "Ist das eine Drohung?"
+ },
+ {
+  "id": "en-v1347",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Vorschlag",
+  "target": "suggestion",
+  "example": "Any suggestions?",
+  "exampleDe": "Irgendwelche Vorschläge?"
+ },
+ {
+  "id": "en-v1348",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Bitte (Anfrage)",
+  "target": "request",
+  "example": "I have a request.",
+  "exampleDe": "Ich habe eine Bitte."
+ },
+ {
+  "id": "en-v1349",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Bemerkung",
+  "target": "remark",
+  "example": "That was a rude remark.",
+  "exampleDe": "Das war eine unhöfliche Bemerkung."
+ },
+ {
+  "id": "en-v1350",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Kompliment",
+  "target": "compliment",
+  "example": "Thanks for the compliment.",
+  "exampleDe": "Danke für das Kompliment."
+ },
+ {
+  "id": "en-v1351",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Entschuldigung",
+  "target": "apology",
+  "example": "I owe you an apology.",
+  "exampleDe": "Ich schulde dir eine Entschuldigung."
+ },
+ {
+  "id": "en-v1352",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Ton (Stimme)",
+  "target": "tone",
+  "example": "Don't use that tone with me.",
+  "exampleDe": "Sprich nicht in diesem Ton mit mir."
+ },
+ {
+  "id": "en-v1353",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Körpersprache",
+  "target": "body language",
+  "example": "Watch your body language.",
+  "exampleDe": "Achte auf deine Körpersprache."
+ },
+ {
+  "id": "en-v1354",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "Small Talk",
+  "target": "small talk",
+  "example": "I'm not good at small talk.",
+  "exampleDe": "Ich bin nicht gut im Small Talk."
+ },
+ {
+  "id": "en-v1355",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "direkt (unverblümt)",
+  "target": "straightforward",
+  "example": "She's very straightforward.",
+  "exampleDe": "Sie ist sehr direkt."
+ },
+ {
+  "id": "en-v1356",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "sarkastisch",
+  "target": "sarcastic",
+  "example": "Are you being sarcastic?",
+  "exampleDe": "Meinst du das sarkastisch?"
+ },
+ {
+  "id": "en-v1357",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "wörtlich",
+  "target": "literally",
+  "example": "Don't take it literally.",
+  "exampleDe": "Nimm es nicht wörtlich."
+ },
+ {
+  "id": "en-v1358",
+  "topic": "Sprache & Kommunikation",
+  "level": "B2",
+  "de": "im übertragenen Sinn",
+  "target": "figuratively",
+  "example": "I mean it figuratively.",
+  "exampleDe": "Ich meine es im übertragenen Sinn."
+ },
+ {
+  "id": "en-v1359",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "ein Risiko eingehen",
+  "target": "to run a risk",
+  "example": "We can't run that risk.",
+  "exampleDe": "Dieses Risiko können wir nicht eingehen."
+ },
+ {
+  "id": "en-v1360",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Fortschritte machen",
+  "target": "to make headway",
+  "example": "We're finally making headway.",
+  "exampleDe": "Wir kommen endlich voran."
+ },
+ {
+  "id": "en-v1361",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "eine Rolle spielen",
+  "target": "to come into play",
+  "example": "Other factors come into play.",
+  "exampleDe": "Andere Faktoren spielen eine Rolle."
+ },
+ {
+  "id": "en-v1362",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Bedenken äußern",
+  "target": "to voice concerns",
+  "example": "Several staff voiced concerns.",
+  "exampleDe": "Mehrere Mitarbeiter äußerten Bedenken."
+ },
+ {
+  "id": "en-v1363",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "eine Frist setzen",
+  "target": "to set a deadline",
+  "example": "Let's set a deadline.",
+  "exampleDe": "Lass uns eine Frist setzen."
+ },
+ {
+  "id": "en-v1364",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "einen Mittelweg finden",
+  "target": "to strike a balance",
+  "example": "We need to strike a balance.",
+  "exampleDe": "Wir müssen einen Mittelweg finden."
+ },
+ {
+  "id": "en-v1365",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "ein Versprechen halten",
+  "target": "to keep a promise",
+  "example": "He always keeps his promises.",
+  "exampleDe": "Er hält immer seine Versprechen."
+ },
+ {
+  "id": "en-v1366",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "ein Versprechen brechen",
+  "target": "to break a promise",
+  "example": "Never break a promise.",
+  "exampleDe": "Brich nie ein Versprechen."
+ },
+ {
+  "id": "en-v1367",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "die Schuld auf sich nehmen",
+  "target": "to shoulder the blame",
+  "example": "He shouldered the blame.",
+  "exampleDe": "Er nahm die Schuld auf sich."
+ },
+ {
+  "id": "en-v1368",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Aufmerksamkeit schenken",
+  "target": "to pay attention",
+  "example": "Pay attention to the details.",
+  "exampleDe": "Achte auf die Details."
+ },
+ {
+  "id": "en-v1369",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "einen Unterschied machen",
+  "target": "to make a difference",
+  "example": "Every small step makes a difference.",
+  "exampleDe": "Jeder kleine Schritt macht einen Unterschied."
+ },
+ {
+  "id": "en-v1370",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Schritt halten mit",
+  "target": "to keep pace with",
+  "example": "Wages haven't kept pace with prices.",
+  "exampleDe": "Die Löhne haben mit den Preisen nicht Schritt gehalten."
+ },
+ {
+  "id": "en-v1371",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Wirkung zeigen",
+  "target": "to take effect",
+  "example": "The medicine took effect quickly.",
+  "exampleDe": "Das Medikament wirkte schnell."
+ },
+ {
+  "id": "en-v1372",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "in Kraft treten",
+  "target": "to enter into force",
+  "example": "The law enters into force in May.",
+  "exampleDe": "Das Gesetz tritt im Mai in Kraft."
+ },
+ {
+  "id": "en-v1373",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "ein Ziel verfolgen",
+  "target": "to pursue a goal",
+  "example": "She's pursuing her goal.",
+  "exampleDe": "Sie verfolgt ihr Ziel."
+ },
+ {
+  "id": "en-v1374",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "eine Lösung finden",
+  "target": "to come up with a solution",
+  "example": "We came up with a solution.",
+  "exampleDe": "Wir haben eine Lösung gefunden."
+ },
+ {
+  "id": "en-v1375",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Kritik üben",
+  "target": "to level criticism at",
+  "example": "Criticism was levelled at the minister.",
+  "exampleDe": "Am Minister wurde Kritik geübt."
+ },
+ {
+  "id": "en-v1376",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Maßstäbe setzen",
+  "target": "to set the standard",
+  "example": "The company sets the standard.",
+  "exampleDe": "Die Firma setzt Maßstäbe."
+ },
+ {
+  "id": "en-v1377",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "eine Entscheidung treffen",
+  "target": "to reach a decision",
+  "example": "We reached a decision.",
+  "exampleDe": "Wir haben eine Entscheidung getroffen."
+ },
+ {
+  "id": "en-v1378",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "ins Detail gehen",
+  "target": "to go into detail",
+  "example": "I won't go into detail.",
+  "exampleDe": "Ich gehe nicht ins Detail."
+ },
+ {
+  "id": "en-v1379",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "zur Sprache bringen",
+  "target": "to bring up a topic",
+  "example": "She brought up the topic of money.",
+  "exampleDe": "Sie brachte das Thema Geld zur Sprache."
+ },
+ {
+  "id": "en-v1380",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "Wert legen auf",
+  "target": "to place emphasis on",
+  "example": "We place emphasis on quality.",
+  "exampleDe": "Wir legen Wert auf Qualität."
+ },
+ {
+  "id": "en-v1381",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "unter Druck setzen",
+  "target": "to put pressure on",
+  "example": "Don't put pressure on her.",
+  "exampleDe": "Setz sie nicht unter Druck."
+ },
+ {
+  "id": "en-v1382",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "in Betracht ziehen",
+  "target": "to take into account",
+  "example": "Take the costs into account.",
+  "exampleDe": "Berücksichtige die Kosten."
+ },
+ {
+  "id": "en-v1383",
+  "topic": "Kollokationen C1 (2)",
+  "level": "C1",
+  "de": "außer Kontrolle geraten",
+  "target": "to get out of hand",
+  "example": "The party got out of hand.",
+  "exampleDe": "Die Party geriet außer Kontrolle."
  }
 ]
