@@ -116,6 +116,39 @@
     ],
     "answer": 0,
     "explain": "„Altrettanto“ = gleichfalls."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst einen Cappuccino und ein Hörnchen.",
+    "options": [
+     "Un cappuccino e un cornetto, per favore.",
+     "Voglio cappuccino e cornetto.",
+     "Dammi un cappuccino."
+    ],
+    "answer": 0,
+    "explain": "Höflich bestellen mit per favore."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst ein Glas Wasser dazu.",
+    "options": [
+     "Un bicchiere d'acqua, per favore.",
+     "Un vetro di acqua, per favore.",
+     "Acqua, ora."
+    ],
+    "answer": 0,
+    "explain": "bicchiere = Glas (zum Trinken)."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst an der Kasse zahlen und sagst, was du hattest.",
+    "options": [
+     "Un caffè e una brioche.",
+     "Ho bevuto caffè e mangiato brioche, pago?",
+     "Pagare caffè."
+    ],
+    "answer": 0,
+    "explain": "An der Kasse einfach aufzählen."
    }
   ]
  },
@@ -251,6 +284,28 @@
     ],
     "answer": 1,
     "explain": "un po' = ein bisschen."
+   },
+   {
+    "id": "5",
+    "prompt": "Giulia fragt „Di dove sei?“. Was will sie wissen?",
+    "options": [
+     "Woher du kommst.",
+     "Wo du wohnst.",
+     "Wie alt du bist."
+    ],
+    "answer": 0,
+    "explain": "Di dove sei? = Woher kommst du?"
+   },
+   {
+    "id": "6",
+    "prompt": "Du sagst, was du beruflich machst: Ingenieur.",
+    "options": [
+     "Sono ingegnere.",
+     "Sono un'ingegnere.",
+     "Faccio ingegnere sono."
+    ],
+    "answer": 0,
+    "explain": "Beruf: Sono + Beruf (ohne Artikel)."
    }
   ]
  },
@@ -371,6 +426,39 @@
     ],
     "answer": 0,
     "explain": "posso + Infinitiv = kann ich …?"
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob der Zug Verspätung hat.",
+    "options": [
+     "Il treno è in ritardo?",
+     "Il treno ha tardi?",
+     "Il treno è tardo?"
+    ],
+    "answer": 0,
+    "explain": "in ritardo = verspätet."
+   },
+   {
+    "id": "5",
+    "prompt": "Was musst du in Italien mit dem Regionalzug-Ticket oft vor der Fahrt machen?",
+    "options": [
+     "Es entwerten (convalidare).",
+     "Es unterschreiben.",
+     "Es dem Schaffner per E-Mail schicken."
+    ],
+    "answer": 0,
+    "explain": "Biglietto convalidare = entwerten."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, ob du umsteigen musst.",
+    "options": [
+     "Devo cambiare treno?",
+     "Devo girare treno?",
+     "Cambio io il treno?"
+    ],
+    "answer": 0,
+    "explain": "cambiare treno = umsteigen."
    }
   ]
  },
@@ -485,6 +573,39 @@
     ],
     "answer": 0,
     "explain": "lontano = weit entfernt."
+   },
+   {
+    "id": "4",
+    "prompt": "Die Frau sagt „sempre dritto“. Was sollst du tun?",
+    "options": [
+     "Immer geradeaus gehen.",
+     "Rechts abbiegen.",
+     "Zurückgehen."
+    ],
+    "answer": 0,
+    "explain": "sempre dritto = immer geradeaus."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, wie lange man zu Fuß braucht.",
+    "options": [
+     "Quanto ci vuole a piedi?",
+     "Quanto è a piedi tempo?",
+     "Come lungo a piedi?"
+    ],
+    "answer": 0,
+    "explain": "Quanto ci vuole? = Wie lange dauert es?"
+   },
+   {
+    "id": "6",
+    "prompt": "Du bedankst dich herzlich.",
+    "options": [
+     "Grazie mille!",
+     "Grazie mila!",
+     "Molto grazie!"
+    ],
+    "answer": 0,
+    "explain": "Grazie mille = Tausend Dank."
    }
   ]
  },
@@ -599,6 +720,39 @@
     ],
     "answer": 0,
     "explain": "il conto = die Rechnung im Restaurant."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, was der Kellner empfiehlt.",
+    "options": [
+     "Cosa ci consiglia?",
+     "Cosa ci raccomanda per mangiare noi?",
+     "Che è buono?"
+    ],
+    "answer": 0,
+    "explain": "consigliare = empfehlen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst noch Wasser: still.",
+    "options": [
+     "Una bottiglia d'acqua naturale, per favore.",
+     "Un'acqua senza bolle, per favore.",
+     "Acqua morta, per favore."
+    ],
+    "answer": 0,
+    "explain": "naturale = still, frizzante = mit Kohlensäure."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst sagen, dass es sehr gut war.",
+    "options": [
+     "Era tutto buonissimo!",
+     "Era tutto molto buonissimo!",
+     "Tutto è stato bene!"
+    ],
+    "answer": 0,
+    "explain": "buonissimo = sehr lecker."
    }
   ]
  },
@@ -719,6 +873,39 @@
     ],
     "answer": 0,
     "explain": "A che ora …? = Um wie viel Uhr …?"
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst nach dem WLAN-Passwort.",
+    "options": [
+     "Qual è la password del wifi?",
+     "Che è la password del wifi?",
+     "Dov'è il wifi parola?"
+    ],
+    "answer": 0,
+    "explain": "Qual è …? = Was ist …?"
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, bis wann du auschecken musst.",
+    "options": [
+     "Entro che ora devo lasciare la camera?",
+     "Quando devo andare via ora?",
+     "A che ora check?"
+    ],
+    "answer": 0,
+    "explain": "lasciare la camera = auschecken."
+   },
+   {
+    "id": "6",
+    "prompt": "Die Rezeption sagt „Ecco la chiave, camera 12“. Du antwortest:",
+    "options": [
+     "Grazie, gentilissimo!",
+     "Prego!",
+     "Ecco a lei!"
+    ],
+    "answer": 0,
+    "explain": "Danke sagen; prego wäre „bitte schön“."
    }
   ]
  },
@@ -845,6 +1032,39 @@
     ],
     "answer": 0,
     "explain": "quante volte = wie oft."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob du ein Rezept brauchst.",
+    "options": [
+     "Serve la ricetta?",
+     "Devo la ricetta?",
+     "È ricetta necessario?"
+    ],
+    "answer": 0,
+    "explain": "Serve …? = Braucht man …?"
+   },
+   {
+    "id": "5",
+    "prompt": "Du hast Bauchweh.",
+    "options": [
+     "Ho mal di pancia.",
+     "Ho male di pancia.",
+     "Ho dolore pancia."
+    ],
+    "answer": 0,
+    "explain": "mal di + Körperteil."
+   },
+   {
+    "id": "6",
+    "prompt": "Du hast eine Allergie gegen Penicillin.",
+    "options": [
+     "Sono allergico alla penicillina.",
+     "Ho allergico la penicillina.",
+     "Sono allergia penicillina."
+    ],
+    "answer": 0,
+    "explain": "essere allergico a."
    }
   ]
  },
@@ -965,6 +1185,39 @@
     ],
     "answer": 0,
     "explain": "la camicia → la prendo, Pronomen vor dem Verb."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst nach einer größeren Größe.",
+    "options": [
+     "Ce l'ha in una taglia più grande?",
+     "Ha una taglia più grossa di questo?",
+     "C'è più grande taglia?"
+    ],
+    "answer": 0,
+    "explain": "Ce l'ha in …? = Haben Sie es in …?"
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, wo die Umkleidekabine ist.",
+    "options": [
+     "Dov'è il camerino?",
+     "Dov'è la cabina per vestire?",
+     "Dove mi cambio la stanza?"
+    ],
+    "answer": 0,
+    "explain": "il camerino = Umkleidekabine."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, ob es reduziert ist.",
+    "options": [
+     "È scontato?",
+     "È più basso?",
+     "Ha sconto lui?"
+    ],
+    "answer": 0,
+    "explain": "scontato = reduziert."
    }
   ]
  },
@@ -1079,6 +1332,39 @@
     ],
     "answer": 0,
     "explain": "Peccato = schade."
+   },
+   {
+    "id": "4",
+    "prompt": "Chiara fragt „Com'è andato il weekend?“. Es war schön.",
+    "options": [
+     "Benissimo, grazie!",
+     "È andato bene benissimo!",
+     "Bello weekend!"
+    ],
+    "answer": 0,
+    "explain": "Com'è andato? = Wie war's?"
+   },
+   {
+    "id": "5",
+    "prompt": "„Ich habe lange geschlafen.“",
+    "options": [
+     "Ho dormito tanto.",
+     "Sono dormito tanto.",
+     "Ho dormito lungo."
+    ],
+    "answer": 0,
+    "explain": "dormire mit avere."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst zurück.",
+    "options": [
+     "E tu, cosa hai fatto?",
+     "E tu, cosa sei fatto?",
+     "E tu cosa fai fatto?"
+    ],
+    "answer": 0,
+    "explain": "fare mit avere: hai fatto."
    }
   ]
  },
@@ -1199,6 +1485,39 @@
     ],
     "answer": 0,
     "explain": "andare bene = passen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, wann jemand kommen kann.",
+    "options": [
+     "Quando può venire qualcuno?",
+     "Quando viene qualcuno può?",
+     "Qualcuno può quando?"
+    ],
+    "answer": 0,
+    "explain": "può venire = kann kommen."
+   },
+   {
+    "id": "5",
+    "prompt": "„Es gibt kein warmes Wasser.“",
+    "options": [
+     "Non c'è acqua calda.",
+     "Non è acqua calda.",
+     "Acqua calda non ha."
+    ],
+    "answer": 0,
+    "explain": "Non c'è = es gibt nicht."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Vermieter entschuldigt sich. Du sagst: Kein Problem.",
+    "options": [
+     "Non si preoccupi.",
+     "Non ti preoccupa.",
+     "Niente problemo."
+    ],
+    "answer": 0,
+    "explain": "Höflich: Non si preoccupi."
    }
   ]
  },
@@ -1319,6 +1638,39 @@
     ],
     "answer": 0,
     "explain": "assaggiare = probieren (Essen). provare = anprobieren."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, was ein Kilo Tomaten kostet.",
+    "options": [
+     "Quanto costano i pomodori al chilo?",
+     "Quanto costa il chilo dei pomodori loro?",
+     "Quanto pomodori al chilo?"
+    ],
+    "answer": 0,
+    "explain": "Quanto costano …? (Mehrzahl)."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst ein halbes Kilo.",
+    "options": [
+     "Mezzo chilo, per favore.",
+     "Metà chilo, per favore.",
+     "Un mezzo di chilo."
+    ],
+    "answer": 0,
+    "explain": "mezzo chilo."
+   },
+   {
+    "id": "6",
+    "prompt": "Du zahlst mit 10 Euro. Der Verkäufer sagt „Ecco il resto“. Was ist il resto?",
+    "options": [
+     "das Wechselgeld",
+     "der Rest der Ware",
+     "die Quittung"
+    ],
+    "answer": 0,
+    "explain": "il resto = Wechselgeld."
    }
   ]
  },
@@ -1439,6 +1791,39 @@
     ],
     "answer": 0,
     "explain": "pensarci = sich um etwas kümmern."
+   },
+   {
+    "id": "4",
+    "prompt": "Du bedankst dich herzlich bei der Nachbarin.",
+    "options": [
+     "La ringrazio tantissimo, è molto gentile!",
+     "Ti ringrazio, sei gentile signora!",
+     "Grazie, brava!"
+    ],
+    "answer": 0,
+    "explain": "Höflich mit Lei."
+   },
+   {
+    "id": "5",
+    "prompt": "Du sagst, dass du ihr etwas mitbringst.",
+    "options": [
+     "Le porto qualcosa dal viaggio.",
+     "La porto qualcosa dal viaggio.",
+     "Gli porto qualcosa di viaggio."
+    ],
+    "answer": 0,
+    "explain": "a Lei → Le porto."
+   },
+   {
+    "id": "6",
+    "prompt": "„Wenn Sie keine Zeit haben, ist das kein Problem.“",
+    "options": [
+     "Se non ha tempo, non c'è problema.",
+     "Se non hai tempo, non è problema.",
+     "Se non tempo, niente problema."
+    ],
+    "answer": 0,
+    "explain": "Lei-Form: non ha tempo."
    }
   ]
  },
@@ -1559,6 +1944,39 @@
     ],
     "answer": 0,
     "explain": "Plötzliches Ereignis → passato prossimo."
+   },
+   {
+    "id": "4",
+    "prompt": "„Wir haben eine Woche in Lecce verbracht.“",
+    "options": [
+     "Abbiamo passato una settimana a Lecce.",
+     "Siamo passati una settimana a Lecce.",
+     "Passavamo una settimana a Lecce."
+    ],
+    "answer": 0,
+    "explain": "passare (Zeit verbringen) mit avere."
+   },
+   {
+    "id": "5",
+    "prompt": "„Das Essen war fantastisch.“",
+    "options": [
+     "Il cibo era fantastico.",
+     "Il cibo è stato fantastica.",
+     "Il cibo era fantastica."
+    ],
+    "answer": 0,
+    "explain": "Beschreibung → imperfetto."
+   },
+   {
+    "id": "6",
+    "prompt": "Ein Freund fragt „Ci torneresti?“. Was will er wissen?",
+    "options": [
+     "Ob du wieder hinfahren würdest.",
+     "Ob du zurück bist.",
+     "Wann du zurückgekommen bist."
+    ],
+    "answer": 0,
+    "explain": "tornarci = dorthin zurückkehren."
    }
   ]
  },
@@ -1679,6 +2097,39 @@
     ],
     "answer": 0,
     "explain": "condizionale macht es höflich."
+   },
+   {
+    "id": "4",
+    "prompt": "Der Verkäufer bietet einen Gutschein an. Gutschein heißt …",
+    "options": [
+     "un buono",
+     "un biglietto",
+     "una ricevuta"
+    ],
+    "answer": 0,
+    "explain": "buono = Gutschein."
+   },
+   {
+    "id": "5",
+    "prompt": "Du sagst: „Er funktioniert nicht.“",
+    "options": [
+     "Non funziona.",
+     "Non va bene funziona.",
+     "Non lavora."
+    ],
+    "answer": 0,
+    "explain": "funzionare = funktionieren."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst lieber ein anderes Modell.",
+    "options": [
+     "Potrei cambiarlo con un altro modello?",
+     "Voglio altro modello subito.",
+     "Posso cambio con altro?"
+    ],
+    "answer": 0,
+    "explain": "cambiare con = umtauschen gegen."
    }
   ]
  },
@@ -1793,6 +2244,39 @@
     ],
     "answer": 0,
     "explain": "portare = mitbringen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob jemand vegetarisch isst.",
+    "options": [
+     "C'è qualcuno vegetariano?",
+     "Qualcuno è vegetariana?",
+     "Chi vegetariano c'è?"
+    ],
+    "answer": 0,
+    "explain": "C'è qualcuno …?"
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, um wie viel Uhr ihr euch trefft.",
+    "options": [
+     "A che ora ci vediamo?",
+     "Che ora vediamo?",
+     "Quando ore incontrare?"
+    ],
+    "answer": 0,
+    "explain": "A che ora …?"
+   },
+   {
+    "id": "6",
+    "prompt": "„Gute Idee!“",
+    "options": [
+     "Buona idea!",
+     "Bene idea!",
+     "Bella idea è!"
+    ],
+    "answer": 0,
+    "explain": "Buona idea / Bella idea!"
    }
   ]
  },
@@ -1913,6 +2397,39 @@
     ],
     "answer": 0,
     "explain": "Auch: all'incirca, circa."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, was es ungefähr kosten wird.",
+    "options": [
+     "Più o meno quanto verrà a costare?",
+     "Quanto costa più meno?",
+     "Che prezzo è circa sarà?"
+    ],
+    "answer": 0,
+    "explain": "verrà a costare = wird kosten."
+   },
+   {
+    "id": "5",
+    "prompt": "„Die Bremsen quietschen.“",
+    "options": [
+     "I freni fanno rumore.",
+     "I freni gridano.",
+     "Le frene fanno rumore."
+    ],
+    "answer": 0,
+    "explain": "i freni = die Bremsen."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Mechaniker sagt „È pronta domani mattina“. Du fragst, ob es heute geht.",
+    "options": [
+     "Non sarebbe possibile oggi?",
+     "Non è possibile oggi?",
+     "Oggi no possibile?"
+    ],
+    "answer": 0,
+    "explain": "Höflich: Non sarebbe possibile …?"
    }
   ]
  },
@@ -2033,6 +2550,39 @@
     ],
     "answer": 0,
     "explain": "cavarsela = zurechtkommen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du nennst eine Stärke.",
+    "options": [
+     "Sono una persona molto organizzata.",
+     "Sono molto organizzato persona.",
+     "Ho organizzazione molto."
+    ],
+    "answer": 0,
+    "explain": "Natürliche Satzstellung."
+   },
+   {
+    "id": "5",
+    "prompt": "„Was mich an dieser Stelle reizt, ist …“",
+    "options": [
+     "Ciò che mi attira di questa posizione è …",
+     "Che mi attira questa posizione è …",
+     "Mi attira cui questa posizione …"
+    ],
+    "answer": 0,
+    "explain": "Ciò che = das, was."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst nach den nächsten Schritten.",
+    "options": [
+     "Quali sono i prossimi passi?",
+     "Che sono i prossimi passi?",
+     "Quali passi prossimi ci sono loro?"
+    ],
+    "answer": 0,
+    "explain": "i prossimi passi."
    }
   ]
  },
@@ -2153,6 +2703,39 @@
     ],
     "answer": 0,
     "explain": "bisognerebbe = man müsste (condizionale)."
+   },
+   {
+    "id": "4",
+    "prompt": "Du stimmst teilweise zu.",
+    "options": [
+     "Sono d'accordo fino a un certo punto.",
+     "Sono accordo un po'.",
+     "Ho d'accordo parzialmente."
+    ],
+    "answer": 0,
+    "explain": "essere d'accordo."
+   },
+   {
+    "id": "5",
+    "prompt": "„Einerseits …, andererseits …“",
+    "options": [
+     "Da un lato …, dall'altro …",
+     "Una parte …, altra parte …",
+     "Da un lato …, d'altra lato …"
+    ],
+    "answer": 0,
+    "explain": "Da un lato …, dall'altro …"
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst ein Beispiel geben.",
+    "options": [
+     "Per esempio, …",
+     "Per esempio di, …",
+     "Come esempio, …"
+    ],
+    "answer": 0,
+    "explain": "Per esempio."
    }
   ]
  },
@@ -2267,6 +2850,39 @@
     ],
     "answer": 0,
     "explain": "bolletta = Versorger-Rechnung; conto = Rechnung im Restaurant."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst nach einer Kundennummer-Bestätigung per E-Mail.",
+    "options": [
+     "Potrebbe mandarmi una conferma per email?",
+     "Mi manda conferma email, sì?",
+     "Conferma via email voglio."
+    ],
+    "answer": 0,
+    "explain": "Höflich mit condizionale."
+   },
+   {
+    "id": "5",
+    "prompt": "„Ich erwarte eine Gutschrift.“",
+    "options": [
+     "Mi aspetto un rimborso.",
+     "Aspetto me un rimborso.",
+     "Mi attendo rimborsare."
+    ],
+    "answer": 0,
+    "explain": "aspettarsi = erwarten."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Mitarbeiter sagt „Le passo un collega“. Was passiert?",
+    "options": [
+     "Du wirst weiterverbunden.",
+     "Du sollst später anrufen.",
+     "Ein Kollege kommt zu dir nach Hause."
+    ],
+    "answer": 0,
+    "explain": "passare qualcuno = weiterverbinden."
    }
   ]
  },
@@ -2381,6 +2997,39 @@
     ],
     "answer": 0,
     "explain": "se + congiuntivo imperfetto."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob die Nebenkosten inklusive sind.",
+    "options": [
+     "Le spese condominiali sono incluse?",
+     "Le spese sono dentro?",
+     "Costi extra inclusi loro?"
+    ],
+    "answer": 0,
+    "explain": "spese condominiali = Nebenkosten."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst nach der Mindestmietdauer.",
+    "options": [
+     "Qual è la durata minima del contratto?",
+     "Quanto lungo deve essere il contratto minimo?",
+     "Contratto quanto minimo?"
+    ],
+    "answer": 0,
+    "explain": "durata minima."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich würde sie gern noch einmal besichtigen.“",
+    "options": [
+     "Vorrei rivederlo un'altra volta.",
+     "Voglio vederlo ancora volta.",
+     "Vedrei ancora una volta l'appartamento io."
+    ],
+    "answer": 0,
+    "explain": "rivedere = nochmals ansehen."
    }
   ]
  },
@@ -2501,6 +3150,39 @@
     ],
     "answer": 0,
     "explain": "stare a riposo = sich ausruhen, schonen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du beschreibst den Schmerz als stechend.",
+    "options": [
+     "È un dolore acuto, come una fitta.",
+     "È un dolore puntuto.",
+     "Fa male come ago."
+    ],
+    "answer": 0,
+    "explain": "fitta = stechender Schmerz."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Ärztin fragt „Ha preso qualcosa?“. Was will sie wissen?",
+    "options": [
+     "Ob du Medikamente genommen hast.",
+     "Ob du etwas gegessen hast.",
+     "Ob du etwas gekauft hast."
+    ],
+    "answer": 0,
+    "explain": "prendere = einnehmen."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, ob du zu einem Facharzt musst.",
+    "options": [
+     "Devo andare da uno specialista?",
+     "Devo andare a uno specialista?",
+     "Devo specialista vedere?"
+    ],
+    "answer": 0,
+    "explain": "andare da + Person."
    }
   ]
  },
@@ -2615,6 +3297,39 @@
     ],
     "answer": 0,
     "explain": "Per concludere / In conclusione."
+   },
+   {
+    "id": "4",
+    "prompt": "Du verweist auf eine Grafik.",
+    "options": [
+     "Come si può vedere da questo grafico, …",
+     "Come può vedere dal grafico qui, …",
+     "Guardate il grafico, si vede che …?"
+    ],
+    "answer": 0,
+    "explain": "Come si può vedere = wie man sehen kann."
+   },
+   {
+    "id": "5",
+    "prompt": "Jemand stellt eine schwierige Frage. Du gewinnst Zeit.",
+    "options": [
+     "È un'ottima domanda, ci tornerò alla fine.",
+     "Domanda difficile, non so.",
+     "Dopo, adesso no."
+    ],
+    "answer": 0,
+    "explain": "Höflich auf später verweisen."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich bedanke mich für Ihre Aufmerksamkeit.“",
+    "options": [
+     "Vi ringrazio per l'attenzione.",
+     "Grazie per la vostra attenta.",
+     "Ringrazio voi per attenzione."
+    ],
+    "answer": 0,
+    "explain": "Standardschluss."
    }
   ]
  },
@@ -2729,6 +3444,39 @@
     ],
     "answer": 0,
     "explain": "Feste Wendung: Affare fatto!"
+   },
+   {
+    "id": "4",
+    "prompt": "Du verweist auf ein günstigeres Angebot.",
+    "options": [
+     "Ho ricevuto un preventivo più basso da un'altra ditta.",
+     "Un'altra ditta è meno cara di lei.",
+     "Altri fanno meno prezzo."
+    ],
+    "answer": 0,
+    "explain": "preventivo = Kostenvoranschlag."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst nach Ratenzahlung.",
+    "options": [
+     "Sarebbe possibile pagare a rate?",
+     "Posso pagare a pezzi?",
+     "Pago in parti, sì?"
+    ],
+    "answer": 0,
+    "explain": "pagare a rate = in Raten zahlen."
+   },
+   {
+    "id": "6",
+    "prompt": "„Das ist mein letztes Angebot.“",
+    "options": [
+     "È la mia ultima offerta.",
+     "È il mio ultimo offerto.",
+     "Questa è offerta finale di me."
+    ],
+    "answer": 0,
+    "explain": "offerta (weiblich)."
    }
   ]
  },
@@ -2849,6 +3597,39 @@
     ],
     "answer": 0,
     "explain": "Futur II (futuro anteriore) für vorzeitige Zukunft."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst nach den Öffnungszeiten des Amts.",
+    "options": [
+     "Quali sono gli orari di apertura dell'ufficio?",
+     "Quando è aperto l'ufficio ore?",
+     "Che ore apre ufficio?"
+    ],
+    "answer": 0,
+    "explain": "orari di apertura."
+   },
+   {
+    "id": "5",
+    "prompt": "„Muss ich einen Termin vereinbaren?“",
+    "options": [
+     "Devo prendere un appuntamento?",
+     "Devo fare un termine?",
+     "Devo prenotare un termine?"
+    ],
+    "answer": 0,
+    "explain": "prendere un appuntamento (Termin = appuntamento)."
+   },
+   {
+    "id": "6",
+    "prompt": "Du bittest um eine Kopie.",
+    "options": [
+     "Potrei averne una copia?",
+     "Potrei avere copia di questo lui?",
+     "Copia per me, possibile?"
+    ],
+    "answer": 0,
+    "explain": "averne una copia = eine Kopie davon."
    }
   ]
  },
@@ -2963,6 +3744,39 @@
     ],
     "answer": 0,
     "explain": "affinché → congiuntivo."
+   },
+   {
+    "id": "4",
+    "prompt": "Du räumst etwas ein: „Es ist zwar wahr, dass …“",
+    "options": [
+     "È pur vero che …",
+     "È vero pure che …",
+     "Pure è vero che …"
+    ],
+    "answer": 0,
+    "explain": "È pur vero che = es stimmt zwar, dass."
+   },
+   {
+    "id": "5",
+    "prompt": "Du ziehst ein Fazit.",
+    "options": [
+     "In definitiva, credo che …",
+     "In definitivo, credo che …",
+     "Definitivamente credo …"
+    ],
+    "answer": 0,
+    "explain": "In definitiva = letztlich."
+   },
+   {
+    "id": "6",
+    "prompt": "Du unterbrichst höflich.",
+    "options": [
+     "Scusate, posso aggiungere una cosa?",
+     "Aspetta, parlo io.",
+     "Silenzio, ora io."
+    ],
+    "answer": 0,
+    "explain": "Höflich ums Wort bitten."
    }
   ]
  },
@@ -3083,6 +3897,39 @@
     ],
     "answer": 0,
     "explain": "passaggio = Mitfahrgelegenheit; passeggiata = Spaziergang."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich werde nie vergessen, wie …“",
+    "options": [
+     "Non dimenticherò mai come …",
+     "Non dimentico mai come …",
+     "Mai dimenticare come …"
+    ],
+    "answer": 0,
+    "explain": "Futur: non dimenticherò."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Großmutter sagt „Era destino!“. Was meint sie?",
+    "options": [
+     "Es war Schicksal.",
+     "Es war ein Ziel.",
+     "Es war Zufall ohne Bedeutung."
+    ],
+    "answer": 0,
+    "explain": "destino = Schicksal."
+   },
+   {
+    "id": "6",
+    "prompt": "„Kaum war ich angekommen, …“",
+    "options": [
+     "Appena arrivato, …",
+     "Appena arrivavo, …",
+     "Appena sono arrivare, …"
+    ],
+    "answer": 0,
+    "explain": "Appena + Partizip = kaum."
    }
   ]
  }
