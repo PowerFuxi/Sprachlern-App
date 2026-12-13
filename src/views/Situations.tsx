@@ -7,12 +7,14 @@ import type { LangProgress, Progress } from '../lib/progress';
 import { withDay } from '../lib/progress';
 import { href } from '../lib/route';
 import { canSpeak, speak, stopSpeaking } from '../lib/speech';
-import { BackLink, RepeatButton, SpeakButton } from './common';
+import { BackLink, LevelHeading, LockedLevel, RepeatButton, SpeakButton } from './common';
+import { groupByLevel, isUnlocked, learnable, unlockedLevel, type Level } from '../lib/levels';
 
 interface Props {
   content: LangContent;
   progress: Progress;
   updateLang: (lang: Lang, fn: (lp: LangProgress) => LangProgress) => void;
+  unlock: (level: Level) => void;
   sub?: string;
 }
 
@@ -22,30 +24,43 @@ export function Situations(props: Props) {
   return <List {...props} />;
 }
 
-function List({ content, progress }: Props) {
+function List({ content, progress, unlock }: Props) {
   const stats = progress.langs[content.lang].situations;
-  const rec = pickSituation(content.situations, progress, content.lang);
+  const rec = pickSituation(learnable(content, progress).situations, progress, content.lang);
+  const top = unlockedLevel(content, progress);
   return (
     <div className="page">
       <h1>Alltagssituationen {content.flag}</h1>
       <p className="muted">Echte Gespräche aus dem Alltag. Hören, verstehen, deine Rolle laut sprechen.</p>
-      <ul className="list">
-        {content.situations.map((s) => {
-          const st = stats[s.id];
-          return (
-            <li key={s.id}>
-              <a className="card list-item" href={href({ tab: 'situations', sub: s.id })}>
-                <span className="li-body">
-                  <strong>{s.title}</strong>
-                  <span className="muted small">{s.goal}</span>
-                  {rec?.situation.id === s.id && <span className="badge rec">Empfohlen</span>}
-                </span>
-                <span className={`score ${st ? (st.lastScore >= 1 ? 'ok' : 'weak') : ''}`}>{st ? `${st.times}×` : s.level}</span>
-              </a>
-            </li>
-          );
-        })}
-      </ul>
+      {groupByLevel(content.lang, content.situations).map(([level, list]) => {
+        const done = list.filter((s) => stats[s.id]).length;
+        return (
+          <section key={level}>
+            <LevelHeading level={level} extra={`${done}/${list.length} geübt`} />
+            {isUnlocked(level, top) ? (
+              <ul className="list">
+                {list.map((s) => {
+                  const st = stats[s.id];
+                  return (
+                    <li key={s.id}>
+                      <a className="card list-item" href={href({ tab: 'situations', sub: s.id })}>
+                        <span className="li-body">
+                          <strong>{s.title}</strong>
+                          <span className="muted small">{s.goal}</span>
+                          {rec?.situation.id === s.id && <span className="badge rec">Empfohlen</span>}
+                        </span>
+                        <span className={`score ${st ? (st.lastScore >= 1 ? 'ok' : 'weak') : ''}`}>{st ? `${st.times}×` : 'neu'}</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : (
+              <LockedLevel content={content} progress={progress} level={level} what={`${list.length} Alltagssituationen`} onUnlock={unlock} />
+            )}
+          </section>
+        );
+      })}
     </div>
   );
 }

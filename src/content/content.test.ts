@@ -17,6 +17,12 @@ describe.each(LANGS)('Inhalte %s', (lang) => {
     expect(c.vocab.length).toBeGreaterThan(50);
   });
 
+  it('kein Wort kommt doppelt vor (auch nicht über Niveaus hinweg)', () => {
+    const seen = new Set<string>();
+    const doubles = c.vocab.map((v) => v.target).filter((t) => seen.has(t) || !seen.add(t));
+    expect(doubles).toEqual([]);
+  });
+
   it('Grammatikübungen haben gültige Lösungen', () => {
     const ids = new Set<string>();
     for (const g of c.grammar) {

@@ -639,5 +639,2918 @@
     "explain": "Warum → perché."
    }
   ]
+ },
+ {
+  "id": "it-g-preposizioni",
+  "title": "Präposition + Artikel: al, del, nel …",
+  "level": "A2",
+  "summary": "a, di, da, in, su verschmelzen mit dem Artikel.",
+  "explanation": [
+   "Die Präpositionen a (zu, an), di (von), da (von, bei), in (in) und su (auf) verschmelzen mit dem bestimmten Artikel zu einem Wort.",
+   "a + il = al, a + la = alla, a + l' = all', a + i = ai, a + le = alle. Genauso: del, della, dei … / dal, dalla … / nel, nella, nei … / sul, sulla …",
+   "Beispiele: Vado al bar. Il libro è sul tavolo. Achtung: Bei Räumen und festen Orten sagt man oft ohne Artikel: in cucina, in bagno, in centro, a casa.",
+   "con (mit) und per (für) verschmelzen heute normalerweise nicht: con il treno, per la mamma."
+  ],
+  "examples": [
+   {
+    "target": "Vado al supermercato.",
+    "de": "Ich gehe zum Supermarkt."
+   },
+   {
+    "target": "Le chiavi sono sul tavolo.",
+    "de": "Die Schlüssel sind auf dem Tisch."
+   },
+   {
+    "target": "Torno dal lavoro alle sei.",
+    "de": "Ich komme um sechs von der Arbeit zurück."
+   },
+   {
+    "target": "Il latte è nel frigo.",
+    "de": "Die Milch ist im Kühlschrank."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Andiamo ___ cinema stasera?",
+    "options": [
+     "al",
+     "alla",
+     "nel"
+    ],
+    "answer": "al",
+    "explain": "a + il = al."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Il gatto dorme ___ divano.",
+    "options": [
+     "sul",
+     "sulla",
+     "del"
+    ],
+    "answer": "sul",
+    "explain": "su + il = sul (auf dem Sofa)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Questa è la macchina ___ mia amica.",
+    "options": [
+     "del",
+     "della",
+     "dalla"
+    ],
+    "answer": "della",
+    "explain": "di + la = della."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Metto il vino ___ frigorifero. (in + il)",
+    "answer": [
+     "nel"
+    ],
+    "explain": "in + il = nel."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Vado ___ dottore domani.",
+    "options": [
+     "dal",
+     "al",
+     "nel"
+    ],
+    "answer": "dal",
+    "explain": "Zu einer Person gehen → da: dal dottore."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Telefono ___ amiche. (a + le)",
+    "answer": [
+     "alle"
+    ],
+    "explain": "a + le = alle."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I bambini giocano ___ giardino.",
+    "options": [
+     "nel",
+     "al",
+     "sul"
+    ],
+    "answer": "nel",
+    "explain": "in + il = nel (im Garten)."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "È l'ora ___ cena!",
+    "options": [
+     "della",
+     "di",
+     "alla"
+    ],
+    "answer": "di",
+    "explain": "Feste Wendung ohne Artikel: l'ora di cena."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pp-avere",
+  "title": "Vergangenheit: passato prossimo mit avere",
+  "level": "A2",
+  "summary": "„Ho mangiato“ – so erzählst du, was du gemacht hast.",
+  "explanation": [
+   "Das passato prossimo ist die wichtigste Vergangenheit im Gespräch. Es entspricht dem deutschen Perfekt: ich habe gegessen = ho mangiato.",
+   "Form: avere (ho, hai, ha, abbiamo, avete, hanno) + Partizip.",
+   "Partizip regelmäßig: -are → -ato (parlato), -ere → -uto (venduto), -ire → -ito (dormito).",
+   "Wichtige unregelmäßige Partizipien: fare → fatto, prendere → preso, vedere → visto, leggere → letto, scrivere → scritto, bere → bevuto, aprire → aperto, dire → detto."
+  ],
+  "examples": [
+   {
+    "target": "Ieri ho lavorato fino alle sette.",
+    "de": "Gestern habe ich bis sieben gearbeitet."
+   },
+   {
+    "target": "Abbiamo visto un film bellissimo.",
+    "de": "Wir haben einen wunderschönen Film gesehen."
+   },
+   {
+    "target": "Hai fatto la spesa?",
+    "de": "Hast du eingekauft?"
+   },
+   {
+    "target": "Hanno preso il treno delle otto.",
+    "de": "Sie haben den Zug um acht genommen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Ieri sera ___ una pizza.",
+    "options": [
+     "ho mangiato",
+     "ho mangiata",
+     "sono mangiato"
+    ],
+    "answer": "ho mangiato",
+    "explain": "mangiare → avere + mangiato."
+   },
+   {
+    "id": "2",
+    "type": "input",
+    "prompt": "Che cosa ___ (fare, tu) ieri?",
+    "answer": [
+     "hai fatto"
+    ],
+    "explain": "tu → hai; fare → fatto (unregelmäßig)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Noi ___ due ore.",
+    "options": [
+     "abbiamo dormito",
+     "abbiamo dormuto",
+     "siamo dormiti"
+    ],
+    "answer": "abbiamo dormito",
+    "explain": "-ire → -ito."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Marco ___ (leggere) tutto il libro.",
+    "answer": [
+     "ha letto"
+    ],
+    "explain": "leggere → letto."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Avete ___ la mail?",
+    "options": [
+     "scrivuto",
+     "scritto",
+     "scriveto"
+    ],
+    "answer": "scritto",
+    "explain": "scrivere → scritto (unregelmäßig)."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Ieri ___ (vedere, io) Giulia al bar.",
+    "answer": [
+     "ho visto",
+     "ho veduto"
+    ],
+    "explain": "vedere → visto."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Loro ___ il treno delle nove.",
+    "options": [
+     "hanno preso",
+     "hanno prenduto",
+     "ha preso"
+    ],
+    "answer": "hanno preso",
+    "explain": "loro → hanno; prendere → preso."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Non ___ ancora finito.",
+    "options": [
+     "ho",
+     "sono",
+     "abbia"
+    ],
+    "answer": "ho",
+    "explain": "finire bildet mit avere: non ho ancora finito."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pp-essere",
+  "title": "Vergangenheit mit essere: sono andato/a",
+  "level": "A2",
+  "summary": "Bewegung und Veränderung → essere, und das Partizip passt sich an.",
+  "explanation": [
+   "Manche Verben bilden das passato prossimo mit essere: vor allem Bewegung (andare, venire, partire, arrivare, uscire, tornare), Bleiben (stare, restare) und Veränderung (nascere, diventare).",
+   "Auch alle reflexiven Verben nehmen essere: mi sono alzato.",
+   "Mit essere passt sich das Partizip an wie ein Adjektiv: andato (er), andata (sie), andati (sie, Plural/gemischt), andate (nur Frauen).",
+   "Faustregel: Wo das Deutsche „sein“ nimmt (ich bin gegangen), nimmt auch das Italienische meist essere. Aber: Ich bin gewesen = sono stato."
+  ],
+  "examples": [
+   {
+    "target": "Sono andato a Roma in treno.",
+    "de": "Ich bin mit dem Zug nach Rom gefahren. (Mann)"
+   },
+   {
+    "target": "Giulia è arrivata ieri sera.",
+    "de": "Giulia ist gestern Abend angekommen."
+   },
+   {
+    "target": "Siamo usciti alle dieci.",
+    "de": "Wir sind um zehn ausgegangen."
+   },
+   {
+    "target": "Le ragazze sono tornate tardi.",
+    "de": "Die Mädchen sind spät zurückgekommen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Ieri Maria ___ al mare.",
+    "options": [
+     "è andata",
+     "ha andato",
+     "è andato"
+    ],
+    "answer": "è andata",
+    "explain": "andare → essere; Maria → andata."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Marco e Luca ___ alle otto.",
+    "options": [
+     "sono partiti",
+     "hanno partito",
+     "sono partite"
+    ],
+    "answer": "sono partiti",
+    "explain": "Zwei Männer → -i."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Io (Mann) ___ (tornare) a casa tardi.",
+    "answer": [
+     "sono tornato"
+    ],
+    "explain": "tornare → essere; männlich → tornato."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "A che ora ___ (voi)?",
+    "options": [
+     "siete arrivati",
+     "avete arrivato",
+     "siete arrivato"
+    ],
+    "answer": "siete arrivati",
+    "explain": "voi → siete; Plural → arrivati."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Mia sorella ___ due settimane a Napoli.",
+    "options": [
+     "è stata",
+     "ha stato",
+     "è stato"
+    ],
+    "answer": "è stata",
+    "explain": "stare/essere → è stata (weiblich)."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Anna e Sara ___ (uscire) insieme.",
+    "answer": [
+     "sono uscite"
+    ],
+    "explain": "Nur Frauen → uscite."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Ieri ___ un caffè e sono uscito.",
+    "options": [
+     "ho preso",
+     "sono preso",
+     "sono presa"
+    ],
+    "answer": "ho preso",
+    "explain": "prendere hat ein Objekt (un caffè) → avere."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Mio nonno ___ nel 1940.",
+    "options": [
+     "è nato",
+     "ha nato",
+     "è nata"
+    ],
+    "answer": "è nato",
+    "explain": "nascere → essere; Großvater → nato."
+   }
+  ]
+ },
+ {
+  "id": "it-g-riflessivi",
+  "title": "Reflexive Verben: mi alzo, ti chiami",
+  "level": "A2",
+  "summary": "Tagesablauf erzählen mit alzarsi, vestirsi, divertirsi …",
+  "explanation": [
+   "Reflexive Verben haben ein Pronomen davor: mi, ti, si, ci, vi, si. Im Wörterbuch enden sie auf -si: alzarsi (aufstehen), chiamarsi (heißen).",
+   "Präsens: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano.",
+   "Viele sind im Deutschen nicht reflexiv: alzarsi = aufstehen, svegliarsi = aufwachen, addormentarsi = einschlafen.",
+   "Vergangenheit immer mit essere: mi sono alzato/a, ci siamo divertiti."
+  ],
+  "examples": [
+   {
+    "target": "Mi sveglio alle sette e mi alzo subito.",
+    "de": "Ich wache um sieben auf und stehe sofort auf."
+   },
+   {
+    "target": "Come ti chiami?",
+    "de": "Wie heißt du?"
+   },
+   {
+    "target": "Ci siamo divertiti molto alla festa.",
+    "de": "Wir haben uns auf der Party sehr amüsiert."
+   },
+   {
+    "target": "I bambini si lavano i denti.",
+    "de": "Die Kinder putzen sich die Zähne."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "La mattina io ___ alle sette.",
+    "options": [
+     "mi alzo",
+     "si alzo",
+     "alzo"
+    ],
+    "answer": "mi alzo",
+    "explain": "io → mi alzo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Come ___ tuo fratello?",
+    "options": [
+     "si chiama",
+     "ti chiama",
+     "chiama"
+    ],
+    "answer": "si chiama",
+    "explain": "er/sie → si."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Noi ___ (divertirsi) sempre con Paolo.",
+    "answer": [
+     "ci divertiamo"
+    ],
+    "explain": "noi → ci + -iamo."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Voi a che ora ___ ?",
+    "options": [
+     "vi svegliate",
+     "si svegliate",
+     "ci svegliamo"
+    ],
+    "answer": "vi svegliate",
+    "explain": "voi → vi."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Ieri sera Laura ___ presto.",
+    "options": [
+     "si è addormentata",
+     "ha addormentato",
+     "si ha addormentata"
+    ],
+    "answer": "si è addormentata",
+    "explain": "Reflexiv → essere; weiblich → -a."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Io (Frau) ___ (vestirsi) in fretta stamattina.",
+    "answer": [
+     "mi sono vestita"
+    ],
+    "explain": "Vergangenheit: mi sono + vestita."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I ragazzi ___ molto alla festa.",
+    "options": [
+     "si sono divertiti",
+     "hanno divertito",
+     "si sono divertito"
+    ],
+    "answer": "si sono divertiti",
+    "explain": "Plural → divertiti."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Tu ___ sempre la sera?",
+    "options": [
+     "ti lavi",
+     "si lavi",
+     "lavi ti"
+    ],
+    "answer": "ti lavi",
+    "explain": "tu → ti, Pronomen vor dem Verb."
+   }
+  ]
+ },
+ {
+  "id": "it-g-possessivi",
+  "title": "Mein, dein, sein: il mio, la tua …",
+  "level": "A2",
+  "summary": "Besitz ausdrücken – mit Artikel, außer bei Familie im Singular.",
+  "explanation": [
+   "Possessiva richten sich nach der Sache, nicht nach dem Besitzer: il mio libro, la mia casa, i miei amici, le mie scarpe.",
+   "Formen: mio, tuo, suo (sein/ihr/Ihr), nostro, vostro, loro. loro bleibt immer gleich: il loro cane, la loro casa.",
+   "Normalerweise steht der Artikel davor: la mia macchina.",
+   "Ausnahme Familie im Singular: KEIN Artikel: mia madre, tuo padre, sua sorella. Aber im Plural mit Artikel: le mie sorelle. Und loro immer mit Artikel: la loro madre."
+  ],
+  "examples": [
+   {
+    "target": "La mia casa è vicino al mare.",
+    "de": "Mein Haus ist in der Nähe des Meeres."
+   },
+   {
+    "target": "Mio fratello vive a Torino.",
+    "de": "Mein Bruder wohnt in Turin."
+   },
+   {
+    "target": "I nostri amici arrivano domani.",
+    "de": "Unsere Freunde kommen morgen."
+   },
+   {
+    "target": "Signora, questa è la sua borsa?",
+    "de": "Ist das Ihre Tasche, gnädige Frau?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ macchina è rossa.",
+    "options": [
+     "La mia",
+     "Il mio",
+     "Mia"
+    ],
+    "answer": "La mia",
+    "explain": "macchina ist weiblich → la mia."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ madre è insegnante.",
+    "options": [
+     "La mia",
+     "Mia",
+     "Mio"
+    ],
+    "answer": "Mia",
+    "explain": "Familie im Singular → ohne Artikel."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Dove sono ___ chiavi?",
+    "options": [
+     "le mie",
+     "i miei",
+     "mie"
+    ],
+    "answer": "le mie",
+    "explain": "chiavi ist weiblich Plural."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Questi sono ___ (mein, Plural) amici.",
+    "answer": [
+     "i miei"
+    ],
+    "explain": "amici männlich Plural → i miei."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Paolo e Anna? ___ figlio studia a Milano.",
+    "options": [
+     "Il loro",
+     "Loro",
+     "Suo"
+    ],
+    "answer": "Il loro",
+    "explain": "loro immer mit Artikel, auch bei Familie."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Le ___ sorelle sono simpatiche.",
+    "options": [
+     "tue",
+     "tua",
+     "tuoi"
+    ],
+    "answer": "tue",
+    "explain": "Plural weiblich → tue (mit Artikel, weil Plural)."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Marco ama ___ (seine) moglie.",
+    "answer": [
+     "sua"
+    ],
+    "explain": "moglie ist weiblich → sua; Familie Singular ohne Artikel."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Questo è ___ ufficio.",
+    "options": [
+     "il nostro",
+     "la nostra",
+     "nostro"
+    ],
+    "answer": "il nostro",
+    "explain": "ufficio ist männlich → il nostro."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pronomi-diretti",
+  "title": "Ihn, sie, es: lo, la, li, le",
+  "level": "A2",
+  "summary": "Wörter nicht wiederholen – mit direkten Objektpronomen.",
+  "explanation": [
+   "Direkte Objektpronomen ersetzen eine Sache oder Person: mi (mich), ti (dich), lo (ihn/es), la (sie/Sie), ci (uns), vi (euch), li (sie, männl. Plural), le (sie, weibl. Plural).",
+   "Sie stehen VOR dem Verb: Il caffè? Lo prendo amaro. La pizza? La mangio sempre.",
+   "Bei Infinitiv werden sie hinten angehängt: Voglio comprarlo. (oder: Lo voglio comprare.)",
+   "In der Vergangenheit: lo/la werden vor avere zu l' und das Partizip passt sich an: La pizza? L'ho mangiata."
+  ],
+  "examples": [
+   {
+    "target": "Conosci Marco? – Sì, lo conosco bene.",
+    "de": "Kennst du Marco? – Ja, ich kenne ihn gut."
+   },
+   {
+    "target": "Dove sono le chiavi? Non le trovo.",
+    "de": "Wo sind die Schlüssel? Ich finde sie nicht."
+   },
+   {
+    "target": "Ti chiamo stasera.",
+    "de": "Ich rufe dich heute Abend an."
+   },
+   {
+    "target": "Il libro? L'ho già letto.",
+    "de": "Das Buch? Das habe ich schon gelesen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Il vino? ___ compro io.",
+    "options": [
+     "Lo",
+     "La",
+     "Li"
+    ],
+    "answer": "Lo",
+    "explain": "il vino → lo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "La signora Rossi? Non ___ conosco.",
+    "options": [
+     "lo",
+     "la",
+     "le"
+    ],
+    "answer": "la",
+    "explain": "weiblich Singular → la."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Gli spaghetti? ___ mangio sempre al dente.",
+    "options": [
+     "Li",
+     "Le",
+     "Lo"
+    ],
+    "answer": "Li",
+    "explain": "männlich Plural → li."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Le foto? ___ guardo dopo.",
+    "answer": [
+     "Le"
+    ],
+    "explain": "weiblich Plural → le."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Domani ___ chiamo, va bene? (dich)",
+    "options": [
+     "ti",
+     "mi",
+     "vi"
+    ],
+    "answer": "ti",
+    "explain": "dich → ti."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "La torta? L'ho ___ ieri.",
+    "options": [
+     "fatto",
+     "fatta",
+     "fatti"
+    ],
+    "answer": "fatta",
+    "explain": "Mit la/l' passt sich das Partizip an: fatta."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Questo film voglio veder___ . (es, angehängt)",
+    "answer": [
+     "lo"
+    ],
+    "explain": "Infinitiv + Pronomen: vederlo."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Marco e Luca? ___ vedo stasera.",
+    "options": [
+     "Li",
+     "Gli",
+     "Le"
+    ],
+    "answer": "Li",
+    "explain": "Personen männlich Plural → li."
+   }
+  ]
+ },
+ {
+  "id": "it-g-imperfetto",
+  "title": "Imperfetto oder passato prossimo?",
+  "level": "B1",
+  "summary": "Wie es war (imperfetto) und was passiert ist (passato prossimo).",
+  "explanation": [
+   "Imperfetto bildest du so: Endung -re weg, dann -vo, -vi, -va, -vamo, -vate, -vano. parlare → parlavo, avere → avevo, dormire → dormivo. Unregelmäßig: essere → ero, eri, era, eravamo, eravate, erano; fare → facevo.",
+   "Imperfetto: Beschreibung, Hintergrund, Gewohnheit („früher immer“), was gerade im Gange war. Da bambino giocavo sempre a calcio. Era tardi e pioveva.",
+   "Passato prossimo: einzelne abgeschlossene Ereignisse, die die Geschichte voranbringen. Ieri ho incontrato Marco.",
+   "Typisch zusammen: Mentre dormivo (Hintergrund), è suonato il telefono (Ereignis)."
+  ],
+  "examples": [
+   {
+    "target": "Quando ero piccolo, andavo al mare ogni estate.",
+    "de": "Als ich klein war, fuhr ich jeden Sommer ans Meer."
+   },
+   {
+    "target": "Ieri sono andato al mare.",
+    "de": "Gestern bin ich ans Meer gefahren."
+   },
+   {
+    "target": "Mentre cucinavo, è arrivata Giulia.",
+    "de": "Während ich kochte, kam Giulia an."
+   },
+   {
+    "target": "C'era il sole e faceva caldo.",
+    "de": "Die Sonne schien und es war heiß."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Da bambino ___ sempre con mio nonno.",
+    "options": [
+     "giocavo",
+     "ho giocato",
+     "gioco"
+    ],
+    "answer": "giocavo",
+    "explain": "Gewohnheit früher („sempre“) → imperfetto."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Ieri sera ___ un film bellissimo.",
+    "options": [
+     "vedevo",
+     "ho visto",
+     "vedo"
+    ],
+    "answer": "ho visto",
+    "explain": "Einmaliges, abgeschlossenes Ereignis → passato prossimo."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Mentre ___ la doccia, è suonato il telefono.",
+    "options": [
+     "facevo",
+     "ho fatto",
+     "faccio"
+    ],
+    "answer": "facevo",
+    "explain": "Hintergrund, der unterbrochen wird → imperfetto."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Quando ___ (essere, io) giovane, vivevo a Roma.",
+    "answer": [
+     "ero"
+    ],
+    "explain": "essere im imperfetto: ero."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "La casa ___ grande e luminosa.",
+    "options": [
+     "era",
+     "è stata",
+     "sarà"
+    ],
+    "answer": "era",
+    "explain": "Beschreibung → imperfetto."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Improvvisamente ___ a piovere.",
+    "options": [
+     "cominciava",
+     "è cominciato",
+     "comincia"
+    ],
+    "answer": "è cominciato",
+    "explain": "Plötzliches Ereignis → passato prossimo. (Auch „ha cominciato“ ist üblich.)"
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Ogni domenica noi ___ (mangiare) dalla nonna.",
+    "answer": [
+     "mangiavamo"
+    ],
+    "explain": "Gewohnheit, noi → mangiavamo."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Non sono uscito perché ___ stanco.",
+    "options": [
+     "ero",
+     "sono stato",
+     "sarò"
+    ],
+    "answer": "ero",
+    "explain": "Zustand, Grund → imperfetto."
+   }
+  ]
+ },
+ {
+  "id": "it-g-futuro",
+  "title": "Zukunft: futuro semplice",
+  "level": "B1",
+  "summary": "„Domani partirò“ – Pläne, Vermutungen und Versprechen.",
+  "explanation": [
+   "Form: -are und -ere → -erò, -erai, -erà, -eremo, -erete, -eranno (parlerò, prenderò). -ire → -irò, -irai … (dormirò).",
+   "Unregelmäßig (wichtig!): essere → sarò, avere → avrò, andare → andrò, fare → farò, venire → verrò, potere → potrò, volere → vorrò, dovere → dovrò.",
+   "Im Alltag benutzen Italiener für feste Pläne oft auch einfach das Präsens: Domani vado a Roma.",
+   "Besonders: Das Futur drückt auch Vermutungen aus. Dove sarà Marco? – Sarà ancora in ufficio. (Er wird wohl noch im Büro sein.)"
+  ],
+  "examples": [
+   {
+    "target": "L'anno prossimo andrò in Sicilia.",
+    "de": "Nächstes Jahr werde ich nach Sizilien fahren."
+   },
+   {
+    "target": "Ti chiamerò appena arrivo.",
+    "de": "Ich rufe dich an, sobald ich ankomme."
+   },
+   {
+    "target": "Che ore sono? – Saranno le otto.",
+    "de": "Wie spät ist es? – Es wird wohl acht sein."
+   },
+   {
+    "target": "Domani farà bel tempo.",
+    "de": "Morgen wird schönes Wetter sein."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Domani ___ (io) la spesa.",
+    "options": [
+     "farò",
+     "farei",
+     "facevo"
+    ],
+    "answer": "farò",
+    "explain": "fare → farò."
+   },
+   {
+    "id": "2",
+    "type": "input",
+    "prompt": "L'estate prossima noi ___ (andare) in Puglia.",
+    "answer": [
+     "andremo"
+    ],
+    "explain": "andare → andremo (unregelmäßig, ohne e)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Secondo me, ___ un grande successo.",
+    "options": [
+     "sarà",
+     "era",
+     "è stato"
+    ],
+    "answer": "sarà",
+    "explain": "essere → sarà."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Dov'è Luca? – Non lo so, ___ a casa.",
+    "options": [
+     "sarà",
+     "era",
+     "sia"
+    ],
+    "answer": "sarà",
+    "explain": "Vermutung → Futur."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "Quando ___ (avere, tu) tempo, chiamami.",
+    "answer": [
+     "avrai"
+    ],
+    "explain": "avere → avrai."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "I miei genitori ___ a trovarci a maggio.",
+    "options": [
+     "verranno",
+     "venderanno",
+     "veniranno"
+    ],
+    "answer": "verranno",
+    "explain": "venire → verranno."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Se studi, ___ l'esame.",
+    "options": [
+     "passerai",
+     "passi",
+     "passeresti"
+    ],
+    "answer": "passerai",
+    "explain": "-are → -erai: passerai."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Domani non ___ (potere, io) venire.",
+    "answer": [
+     "potrò"
+    ],
+    "explain": "potere → potrò."
+   }
+  ]
+ },
+ {
+  "id": "it-g-condizionale",
+  "title": "Höflich und Wünsche: vorrei, potresti …",
+  "level": "B1",
+  "summary": "Der condizionale – höflich bitten, Ratschläge geben, Wünsche äußern.",
+  "explanation": [
+   "Form: wie das Futur, aber mit -ei, -esti, -ebbe, -emmo, -este, -ebbero. parlerei, prenderesti, dormirebbe.",
+   "Unregelmäßige Stämme wie im Futur: sarei, avrei, andrei, farei, verrei, potrei, vorrei, dovrei.",
+   "Höflich bitten: Potrebbe aiutarmi? Vorrei un caffè. Mi daresti una mano?",
+   "Ratschlag: Dovresti dormire di più. (Du solltest mehr schlafen.) Wunsch: Mi piacerebbe vivere al mare."
+  ],
+  "examples": [
+   {
+    "target": "Vorrei prenotare un tavolo per due.",
+    "de": "Ich würde gern einen Tisch für zwei reservieren."
+   },
+   {
+    "target": "Potresti chiudere la finestra?",
+    "de": "Könntest du das Fenster schließen?"
+   },
+   {
+    "target": "Al posto tuo, non lo farei.",
+    "de": "An deiner Stelle würde ich das nicht machen."
+   },
+   {
+    "target": "Mi piacerebbe imparare a cucinare.",
+    "de": "Ich würde gern kochen lernen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ un bicchiere d'acqua, per favore.",
+    "options": [
+     "Vorrei",
+     "Voglio",
+     "Volevo"
+    ],
+    "answer": "Vorrei",
+    "explain": "Höflich bestellen → vorrei."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Scusi, ___ dirmi dov'è la stazione?",
+    "options": [
+     "potrebbe",
+     "può essere",
+     "potrà"
+    ],
+    "answer": "potrebbe",
+    "explain": "Höfliche Bitte (Lei) → potrebbe."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Sei stanco. ___ (dovere, tu) riposarti.",
+    "answer": [
+     "dovresti"
+    ],
+    "explain": "Ratschlag → dovresti."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Mi ___ visitare il Giappone.",
+    "options": [
+     "piacerebbe",
+     "piacerei",
+     "piace rebbe"
+    ],
+    "answer": "piacerebbe",
+    "explain": "Mir würde gefallen → mi piacerebbe."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Al posto tuo, io ___ subito.",
+    "options": [
+     "accetterei",
+     "accetterò",
+     "accettavo"
+    ],
+    "answer": "accetterei",
+    "explain": "An deiner Stelle würde ich … → condizionale."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Noi ___ (venire) volentieri, ma non possiamo.",
+    "answer": [
+     "verremmo"
+    ],
+    "explain": "venire → verremmo (Doppel-m!)."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Che cosa ___ al mio posto?",
+    "options": [
+     "faresti",
+     "farai",
+     "facevi"
+    ],
+    "answer": "faresti",
+    "explain": "Was würdest du tun? → faresti."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Loro ___ comprare una casa al mare.",
+    "options": [
+     "vorrebbero",
+     "vorrebbe",
+     "vorranno"
+    ],
+    "answer": "vorrebbero",
+    "explain": "loro → -ebbero."
+   }
+  ]
+ },
+ {
+  "id": "it-g-ci-ne",
+  "title": "Die kleinen Wörter ci und ne",
+  "level": "B1",
+  "summary": "„Ci vado“ (dahin) und „ne prendo due“ (davon).",
+  "explanation": [
+   "ci ersetzt einen Ort („dort, dahin“): Vai a Roma? – Sì, ci vado domani. Außerdem in festen Ausdrücken: c'è / ci sono (es gibt), ci vuole (man braucht).",
+   "ne ersetzt eine Menge („davon“): Quanti caffè bevi? – Ne bevo tre. Bei Mengenangaben MUSS ne stehen; im Deutschen fällt „davon“ oft weg.",
+   "ne ersetzt auch „di + etwas“ („darüber, davon“): Che ne pensi? (Was hältst du davon?)",
+   "Beide stehen vor dem konjugierten Verb: ci vado, ne voglio."
+  ],
+  "examples": [
+   {
+    "target": "Sei mai stato a Napoli? – Sì, ci sono stato l'anno scorso.",
+    "de": "Warst du schon mal in Neapel? – Ja, letztes Jahr."
+   },
+   {
+    "target": "Quante sorelle hai? – Ne ho due.",
+    "de": "Wie viele Schwestern hast du? – Ich habe zwei."
+   },
+   {
+    "target": "Per arrivare in centro ci vogliono dieci minuti.",
+    "de": "Bis ins Zentrum braucht man zehn Minuten."
+   },
+   {
+    "target": "Che ne pensi di questo film?",
+    "de": "Was hältst du von diesem Film?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Vai spesso in palestra? – Sì, ___ vado tre volte a settimana.",
+    "options": [
+     "ci",
+     "ne",
+     "lo"
+    ],
+    "answer": "ci",
+    "explain": "Ort (in palestra) → ci."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Vuoi delle mele? – Sì, ___ prendo due.",
+    "options": [
+     "ne",
+     "ci",
+     "le"
+    ],
+    "answer": "ne",
+    "explain": "Menge (due) → ne."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Quanti anni hai? – ___ ho trentadue.",
+    "options": [
+     "Ne",
+     "Ci",
+     "Li"
+    ],
+    "answer": "Ne",
+    "explain": "Menge → ne ho trentadue."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Che ___ pensi del nuovo capo?",
+    "answer": [
+     "ne"
+    ],
+    "explain": "„darüber“ (di + etwas) → ne."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Per fare il pane ___ vuole tempo.",
+    "options": [
+     "ci",
+     "ne",
+     "si"
+    ],
+    "answer": "ci",
+    "explain": "Fester Ausdruck: ci vuole = man braucht."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Sei mai stato in Sardegna? – No, non ___ sono mai stato.",
+    "options": [
+     "ci",
+     "ne",
+     "lo"
+    ],
+    "answer": "ci",
+    "explain": "Ort → ci."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Hai figli? – Sì, ___ ho uno.",
+    "answer": [
+     "ne"
+    ],
+    "explain": "Menge (uno) → ne."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Quanti caffè bevi al giorno? – ___ bevo troppi!",
+    "options": [
+     "Ne",
+     "Ci",
+     "Li"
+    ],
+    "answer": "Ne",
+    "explain": "Menge (troppi) → ne."
+   }
+  ]
+ },
+ {
+  "id": "it-g-imperativo",
+  "title": "Aufforderungen: Imperativ",
+  "level": "B1",
+  "summary": "„Senti!“, „Scusi!“, „Non preoccuparti!“ – Tipps und Bitten.",
+  "explanation": [
+   "tu: -are → -a (parla!), -ere/-ire → -i (prendi! senti!). noi: wie Präsens (andiamo!). voi: wie Präsens (venite!).",
+   "Verneinung bei tu: non + Infinitiv. Non parlare! Non preoccuparti!",
+   "Höflich (Lei): -are → -i, -ere/-ire → -a. Scusi! Senta! Prenda! Venga!",
+   "Kurzformen bei tu: va' (geh), fa' (mach), da' (gib), di' (sag), sta' (bleib). Pronomen werden angehängt: Dimmi! Fammi vedere! Aiutami!"
+  ],
+  "examples": [
+   {
+    "target": "Senti, hai tempo stasera?",
+    "de": "Hör mal, hast du heute Abend Zeit?"
+   },
+   {
+    "target": "Scusi, mi può aiutare?",
+    "de": "Entschuldigen Sie, können Sie mir helfen?"
+   },
+   {
+    "target": "Non preoccuparti, ci penso io.",
+    "de": "Mach dir keine Sorgen, ich kümmere mich darum."
+   },
+   {
+    "target": "Prenda la seconda a destra.",
+    "de": "Nehmen Sie die zweite rechts."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Marco, ___ la porta, per favore!",
+    "options": [
+     "chiudi",
+     "chiuda",
+     "chiudere"
+    ],
+    "answer": "chiudi",
+    "explain": "tu, -ere → -i: chiudi."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Signora, ___ pure!",
+    "options": [
+     "entra",
+     "entri",
+     "entrare"
+    ],
+    "answer": "entri",
+    "explain": "Lei, -are → -i: entri."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Non ___ ! Va tutto bene.",
+    "options": [
+     "preoccupati",
+     "preoccuparti",
+     "ti preoccupi"
+    ],
+    "answer": "preoccuparti",
+    "explain": "Verneint bei tu: non + Infinitiv."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Ragazzi, ___ (venire, voi) qui!",
+    "answer": [
+     "venite"
+    ],
+    "explain": "voi → wie Präsens: venite."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "___ , che cosa è successo? (sag mir)",
+    "options": [
+     "Dimmi",
+     "Dici mi",
+     "Mi di'"
+    ],
+    "answer": "Dimmi",
+    "explain": "di' + mi → dimmi (Konsonant verdoppelt)."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Scusi, ___ la prima a sinistra.",
+    "options": [
+     "prenda",
+     "prendi",
+     "prende"
+    ],
+    "answer": "prenda",
+    "explain": "Lei, -ere → -a: prenda."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Non ___ (parlare, tu) così veloce!",
+    "answer": [
+     "parlare"
+    ],
+    "explain": "Verneint bei tu: non + Infinitiv."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ ! Il film comincia. (lass uns gehen)",
+    "options": [
+     "Andiamo",
+     "Andate",
+     "Vada"
+    ],
+    "answer": "Andiamo",
+    "explain": "noi → andiamo!"
+   }
+  ]
+ },
+ {
+  "id": "it-g-pronomi-indiretti",
+  "title": "Ihm, ihr, mir: gli, le, mi",
+  "level": "B1",
+  "summary": "Indirekte Objektpronomen – und warum „mi piace“ so funktioniert.",
+  "explanation": [
+   "Indirekte Objektpronomen (wem?): mi (mir), ti (dir), gli (ihm), le (ihr), Le (Ihnen), ci (uns), vi (euch), gli (ihnen).",
+   "Sie stehen vor dem Verb: Gli scrivo una mail. Le regalo un libro.",
+   "Verben mit indirektem Objekt: dare, dire, scrivere, telefonare, regalare, chiedere, rispondere, piacere.",
+   "piacere funktioniert wie „gefallen“: Mi piace il caffè (Mir gefällt Kaffee). Gli piacciono i cani (Ihm gefallen Hunde). Le piace ballare (Ihr gefällt Tanzen)."
+  ],
+  "examples": [
+   {
+    "target": "Telefono a Marco. → Gli telefono.",
+    "de": "Ich rufe Marco an. → Ich rufe ihn an."
+   },
+   {
+    "target": "Cosa regali a tua madre? – Le regalo dei fiori.",
+    "de": "Was schenkst du deiner Mutter? – Ich schenke ihr Blumen."
+   },
+   {
+    "target": "Ci piace molto questa città.",
+    "de": "Uns gefällt diese Stadt sehr."
+   },
+   {
+    "target": "Le posso offrire un caffè?",
+    "de": "Darf ich Ihnen einen Kaffee anbieten?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Hai scritto a Luca? – Sì, ___ ho scritto ieri.",
+    "options": [
+     "gli",
+     "le",
+     "lo"
+    ],
+    "answer": "gli",
+    "explain": "a Luca (ihm) → gli."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "E a Giulia? – ___ telefono stasera.",
+    "options": [
+     "Le",
+     "La",
+     "Gli"
+    ],
+    "answer": "Le",
+    "explain": "a Giulia (ihr) → le."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "A Paolo ___ piacciono i gatti.",
+    "options": [
+     "gli",
+     "lo",
+     "le"
+    ],
+    "answer": "gli",
+    "explain": "Ihm gefallen → gli piacciono."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "___ piace il gelato? (dir)",
+    "answer": [
+     "Ti"
+    ],
+    "explain": "dir → ti."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Mi ___ molto queste scarpe.",
+    "options": [
+     "piace",
+     "piacciono",
+     "piaccio"
+    ],
+    "answer": "piacciono",
+    "explain": "Plural (queste scarpe) → piacciono."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Signora, ___ porto il menù.",
+    "options": [
+     "Le",
+     "La",
+     "Gli"
+    ],
+    "answer": "Le",
+    "explain": "Höflich „Ihnen“ → Le."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Ai miei amici ___ piace il calcio.",
+    "answer": [
+     "gli"
+    ],
+    "explain": "ihnen (Plural) → gli, im Alltag üblich."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Puoi dar___ una mano? (mir)",
+    "options": [
+     "mi",
+     "me",
+     "ti"
+    ],
+    "answer": "mi",
+    "explain": "An den Infinitiv angehängt: darmi."
+   }
+  ]
+ },
+ {
+  "id": "it-g-congiuntivo",
+  "title": "Konjunktiv (congiuntivo presente)",
+  "level": "B2",
+  "summary": "„Penso che sia …“ – nach Meinung, Gefühl, Wunsch und Zweifel.",
+  "explanation": [
+   "Der congiuntivo steht nach Ausdrücken, die eine persönliche Sicht ausdrücken: Meinung (penso che, credo che, mi sembra che), Wunsch (voglio che, spero che), Gefühl (sono contento che, ho paura che), Zweifel (non so se, dubito che) und unpersönliche Ausdrücke (è importante che, bisogna che).",
+   "Form: -are → -i (parli), -ere/-ire → -a (prenda, dorma). Die drei Singularformen sind gleich: che io/tu/lui parli. noi: -iamo, voi: -iate, loro: -ino/-ano.",
+   "Wichtige unregelmäßige: essere → sia, avere → abbia, fare → faccia, andare → vada, potere → possa, volere → voglia, sapere → sappia, venire → venga, dire → dica, stare → stia.",
+   "Bei Gewissheit (so che, è vero che, sono sicuro che) steht der Indikativ: So che è vero."
+  ],
+  "examples": [
+   {
+    "target": "Penso che sia una buona idea.",
+    "de": "Ich denke, dass es eine gute Idee ist."
+   },
+   {
+    "target": "Spero che tu stia bene.",
+    "de": "Ich hoffe, dass es dir gut geht."
+   },
+   {
+    "target": "È importante che arriviate in orario.",
+    "de": "Es ist wichtig, dass ihr pünktlich ankommt."
+   },
+   {
+    "target": "Voglio che tu venga con me.",
+    "de": "Ich will, dass du mit mir kommst."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Penso che Marco ___ ragione.",
+    "options": [
+     "ha",
+     "abbia",
+     "avrebbe"
+    ],
+    "answer": "abbia",
+    "explain": "Meinung (penso che) → congiuntivo: abbia."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Spero che domani ___ bel tempo.",
+    "options": [
+     "fa",
+     "faccia",
+     "farà"
+    ],
+    "answer": "faccia",
+    "explain": "Hoffnung → congiuntivo von fare: faccia."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "So che Giulia ___ a Roma.",
+    "options": [
+     "è",
+     "sia",
+     "fosse"
+    ],
+    "answer": "è",
+    "explain": "Gewissheit (so che) → Indikativ."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "È importante che tu ___ (essere) puntuale.",
+    "answer": [
+     "sia"
+    ],
+    "explain": "essere → sia."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Credo che loro ___ già partiti.",
+    "options": [
+     "siano",
+     "sono",
+     "sarebbero"
+    ],
+    "answer": "siano",
+    "explain": "Meinung → congiuntivo; loro → siano."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Voglio che voi ___ (venire) alla festa.",
+    "answer": [
+     "veniate"
+    ],
+    "explain": "venire → veniate."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Non so se ___ possibile.",
+    "options": [
+     "sia",
+     "è stato",
+     "fossi"
+    ],
+    "answer": "sia",
+    "explain": "Zweifel → congiuntivo."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Mi sembra che tu ___ un po' stanco.",
+    "options": [
+     "sei",
+     "sia",
+     "saresti"
+    ],
+    "answer": "sia",
+    "explain": "Mi sembra che → congiuntivo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-congiuntivo-imperfetto",
+  "title": "Konjunktiv der Vergangenheit: pensavo che fosse",
+  "level": "B2",
+  "summary": "congiuntivo imperfetto – wenn der Hauptsatz in der Vergangenheit steht.",
+  "explanation": [
+   "Steht das Verb im Hauptsatz in der Vergangenheit oder im Konditional, folgt oft der congiuntivo imperfetto: Pensavo che fosse tardi. Vorrei che tu venissi.",
+   "Form: Stamm des imperfetto + -ssi, -ssi, -sse, -ssimo, -ste, -ssero. parlare → parlassi, avere → avessi, dormire → dormissi.",
+   "Unregelmäßig: essere → fossi, fossi, fosse, fossimo, foste, fossero; dare → dessi; stare → stessi; fare → facessi; dire → dicessi.",
+   "Sehr wichtig für Wünsche: Magari fosse vero! (Wenn es doch nur wahr wäre!)"
+  ],
+  "examples": [
+   {
+    "target": "Pensavo che fossi italiano.",
+    "de": "Ich dachte, du wärst Italiener."
+   },
+   {
+    "target": "Vorrei che restassi ancora un po'.",
+    "de": "Ich möchte, dass du noch etwas bleibst."
+   },
+   {
+    "target": "Non sapevo che parlassero tedesco.",
+    "de": "Ich wusste nicht, dass sie Deutsch sprechen."
+   },
+   {
+    "target": "Magari avessi più tempo!",
+    "de": "Hätte ich doch nur mehr Zeit!"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Credevo che il negozio ___ aperto.",
+    "options": [
+     "è",
+     "sia",
+     "fosse"
+    ],
+    "answer": "fosse",
+    "explain": "Hauptsatz Vergangenheit → congiuntivo imperfetto."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Vorrei che tu mi ___ la verità.",
+    "options": [
+     "dica",
+     "dicessi",
+     "dici"
+    ],
+    "answer": "dicessi",
+    "explain": "Vorrei che → congiuntivo imperfetto."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Magari ___ (avere, io) una casa al mare!",
+    "answer": [
+     "avessi"
+    ],
+    "explain": "Wunsch → avessi."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Pensavamo che voi ___ in vacanza.",
+    "options": [
+     "foste",
+     "siate",
+     "eravate"
+    ],
+    "answer": "foste",
+    "explain": "voi → foste."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "Non sapevo che Luca ___ (parlare) cinese.",
+    "answer": [
+     "parlasse"
+    ],
+    "explain": "parlare → parlasse."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Speravo che ___ bel tempo.",
+    "options": [
+     "faccia",
+     "facesse",
+     "fa"
+    ],
+    "answer": "facesse",
+    "explain": "Vergangenheit → facesse."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Era necessario che tutti ___ il modulo.",
+    "options": [
+     "firmassero",
+     "firmino",
+     "firmano"
+    ],
+    "answer": "firmassero",
+    "explain": "loro → -ssero."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Mi piacerebbe che voi ___ (stare) qui con noi.",
+    "answer": [
+     "steste"
+    ],
+    "explain": "stare → steste."
+   }
+  ]
+ },
+ {
+  "id": "it-g-ipotetico2",
+  "title": "Wenn ich reich wäre …: se + congiuntivo",
+  "level": "B2",
+  "summary": "Periodo ipotetico – reale und unwahrscheinliche Bedingungen.",
+  "explanation": [
+   "Real (Typ 1): se + Präsens, dann Präsens/Futur. Se piove, resto a casa.",
+   "Unwahrscheinlich/irreal jetzt (Typ 2): se + congiuntivo imperfetto, dann condizionale. Se avessi tempo, verrei. (Wenn ich Zeit hätte, würde ich kommen.)",
+   "Typischer Fehler: Nie condizionale nach se! Falsch: „Se avrei tempo …“. Richtig: „Se avessi tempo …“.",
+   "Häufig: Se fossi in te … (An deiner Stelle …), Se potessi … (Wenn ich könnte …)."
+  ],
+  "examples": [
+   {
+    "target": "Se vincessi alla lotteria, comprerei una casa in Toscana.",
+    "de": "Wenn ich im Lotto gewinnen würde, würde ich ein Haus in der Toskana kaufen."
+   },
+   {
+    "target": "Se fossi in te, accetterei.",
+    "de": "An deiner Stelle würde ich annehmen."
+   },
+   {
+    "target": "Se avessimo più tempo, viaggeremmo di più.",
+    "de": "Wenn wir mehr Zeit hätten, würden wir mehr reisen."
+   },
+   {
+    "target": "Se vieni domani, ti preparo una cena.",
+    "de": "Wenn du morgen kommst, koche ich dir ein Abendessen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Se ___ ricco, smetterei di lavorare.",
+    "options": [
+     "sarei",
+     "fossi",
+     "sono"
+    ],
+    "answer": "fossi",
+    "explain": "Nach se: congiuntivo imperfetto, nie condizionale."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Se avessi una macchina, ___ al mare ogni weekend.",
+    "options": [
+     "andrei",
+     "andassi",
+     "vado"
+    ],
+    "answer": "andrei",
+    "explain": "Folge → condizionale."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Se fossi in te, non lo ___ (fare).",
+    "answer": [
+     "farei"
+    ],
+    "explain": "condizionale von fare: farei."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Se domani piove, ___ a casa.",
+    "options": [
+     "resto",
+     "resterei",
+     "restassi"
+    ],
+    "answer": "resto",
+    "explain": "Reale Bedingung → Präsens."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "Se ___ (potere, io), ti aiuterei.",
+    "answer": [
+     "potessi"
+    ],
+    "explain": "potere → potessi."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Cosa faresti se ___ un milione?",
+    "options": [
+     "vincessi",
+     "vinceresti",
+     "vinci"
+    ],
+    "answer": "vincessi",
+    "explain": "se + congiuntivo imperfetto."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Se sapessi la risposta, te la ___.",
+    "options": [
+     "direi",
+     "dicessi",
+     "dico"
+    ],
+    "answer": "direi",
+    "explain": "Folge → condizionale."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Se noi ___ (avere) più soldi, compreremmo casa.",
+    "answer": [
+     "avessimo"
+    ],
+    "explain": "avere → avessimo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-trapassato",
+  "title": "Vorvergangenheit: trapassato prossimo",
+  "level": "B2",
+  "summary": "„Avevo già mangiato“ – was vorher schon passiert war.",
+  "explanation": [
+   "Das trapassato prossimo entspricht dem deutschen Plusquamperfekt: Ich hatte schon gegessen = Avevo già mangiato.",
+   "Form: imperfetto von avere oder essere + Partizip. avevo fatto, eri andato, era partita.",
+   "Die Wahl von avere/essere und die Angleichung des Partizips funktionieren wie beim passato prossimo.",
+   "Typische Signalwörter: già, ancora, prima, quando, perché. Quando sono arrivato, il film era già cominciato."
+  ],
+  "examples": [
+   {
+    "target": "Quando siamo arrivati, il treno era già partito.",
+    "de": "Als wir ankamen, war der Zug schon abgefahren."
+   },
+   {
+    "target": "Non avevo mai visto il mare prima.",
+    "de": "Ich hatte das Meer vorher noch nie gesehen."
+   },
+   {
+    "target": "Ero stanco perché avevo lavorato tutto il giorno.",
+    "de": "Ich war müde, weil ich den ganzen Tag gearbeitet hatte."
+   },
+   {
+    "target": "Lei mi ha detto che aveva già mangiato.",
+    "de": "Sie sagte mir, dass sie schon gegessen hatte."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Quando sono arrivato, Marco ___ già uscito.",
+    "options": [
+     "era",
+     "aveva",
+     "è"
+    ],
+    "answer": "era",
+    "explain": "uscire → essere → era uscito."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Non ho fame, ___ già mangiato a casa.",
+    "options": [
+     "avevo",
+     "ero",
+     "ho avuto"
+    ],
+    "answer": "avevo",
+    "explain": "mangiare → avere → avevo mangiato."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Lei era triste perché ___ (perdere) il lavoro.",
+    "answer": [
+     "aveva perso"
+    ],
+    "explain": "perdere → avere + perso."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Le ragazze ___ già partite quando ho chiamato.",
+    "options": [
+     "erano",
+     "avevano",
+     "sono"
+    ],
+    "answer": "erano",
+    "explain": "partire → essere; Frauen Plural → partite."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "Prima di quel viaggio non ___ (vedere, io) il mare.",
+    "answer": [
+     "avevo mai visto",
+     "avevo visto"
+    ],
+    "explain": "avere → avevo (mai) visto."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Mi ha detto che ___ il libro due volte.",
+    "options": [
+     "aveva letto",
+     "era letto",
+     "leggeva"
+    ],
+    "answer": "aveva letto",
+    "explain": "Vorzeitig → trapassato."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Quando ci siamo conosciuti, lei ___ già tre libri.",
+    "options": [
+     "aveva scritto",
+     "era scritta",
+     "scriveva"
+    ],
+    "answer": "aveva scritto",
+    "explain": "Vorher abgeschlossen → trapassato: aveva scritto."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Eravamo in ritardo perché ___ (perdere, noi) l'autobus.",
+    "answer": [
+     "avevamo perso"
+    ],
+    "explain": "avere → avevamo perso."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pronomi-combinati",
+  "title": "Doppelte Pronomen: me lo, glielo",
+  "level": "B2",
+  "summary": "„Te lo dico“ – zwei Pronomen kombinieren.",
+  "explanation": [
+   "Indirektes + direktes Pronomen werden kombiniert. mi, ti, ci, vi werden dabei zu me, te, ce, ve: me lo, te la, ce li, ve le.",
+   "gli und le (ihm, ihr, Ihnen) werden zu glie- und verschmelzen: glielo, gliela, glieli, gliele.",
+   "Auch mit ne: me ne, te ne, gliene. Me ne dai un po'? (Gibst du mir ein bisschen davon?)",
+   "Stellung wie bei einfachen Pronomen: vor dem Verb oder an den Infinitiv/Imperativ angehängt: Dammelo! Posso dirtelo?"
+  ],
+  "examples": [
+   {
+    "target": "Mi presti la penna? – Sì, te la presto.",
+    "de": "Leihst du mir den Stift? – Ja, ich leihe ihn dir."
+   },
+   {
+    "target": "Hai dato il libro a Marco? – Sì, gliel'ho dato.",
+    "de": "Hast du Marco das Buch gegeben? – Ja, ich habe es ihm gegeben."
+   },
+   {
+    "target": "Ce lo dici domani?",
+    "de": "Sagst du es uns morgen?"
+   },
+   {
+    "target": "Te ne porto un po'.",
+    "de": "Ich bringe dir ein bisschen davon."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Mi dai il sale? – Sì, ___ do subito.",
+    "options": [
+     "te lo",
+     "ti lo",
+     "tel"
+    ],
+    "answer": "te lo",
+    "explain": "ti + lo → te lo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Hai detto la notizia a Giulia? – Sì, ___ detta.",
+    "options": [
+     "gliel'ho",
+     "le l'ho",
+     "la le ho"
+    ],
+    "answer": "gliel'ho",
+    "explain": "le + la → gliela, vor ho → gliel'ho."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Ci mandi le foto? – Sì, ___ mando stasera.",
+    "answer": [
+     "ve le"
+    ],
+    "explain": "vi + le → ve le."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Puoi prestare la macchina a Luca? – Sì, ___ presto volentieri.",
+    "options": [
+     "gliela",
+     "glielo",
+     "gli la"
+    ],
+    "answer": "gliela",
+    "explain": "gli + la → gliela."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Mi spieghi la regola? – Certo, ___ spiego.",
+    "options": [
+     "te la",
+     "te lo",
+     "ti la"
+    ],
+    "answer": "te la",
+    "explain": "la regola → la; ti → te."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Questo segreto non posso dir___ . (es dir)",
+    "answer": [
+     "telo"
+    ],
+    "explain": "Infinitiv + te + lo → dirtelo."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Quanti biglietti ti servono? – ___ servono due.",
+    "options": [
+     "Me ne",
+     "Mi ne",
+     "Me li"
+    ],
+    "answer": "Me ne",
+    "explain": "mi + ne → me ne."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Signora, ___ porto subito il conto.",
+    "options": [
+     "glielo",
+     "le lo",
+     "la lo"
+    ],
+    "answer": "glielo",
+    "explain": "Le (Ihnen) + lo → glielo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-si-passivante",
+  "title": "„Man“ auf Italienisch: si impersonale",
+  "level": "B2",
+  "summary": "„In Italia si mangia bene“ – unpersönlich und passiv mit si.",
+  "explanation": [
+   "si + Verb in der 3. Person = „man“: Qui si parla italiano. (Hier spricht man Italienisch.)",
+   "Mit einem Nomen im Plural steht das Verb im Plural (si passivante): Si vendono biglietti. In Italia si mangiano molti spaghetti.",
+   "Mit reflexiven Verben wird es zu ci si: Ci si diverte molto. (Man amüsiert sich sehr.)",
+   "Vergangenheit immer mit essere: Si è mangiato bene. Adjektive danach im Plural: Quando si è stanchi, …"
+  ],
+  "examples": [
+   {
+    "target": "In questo ristorante si mangia benissimo.",
+    "de": "In diesem Restaurant isst man sehr gut."
+   },
+   {
+    "target": "Si affittano appartamenti.",
+    "de": "Wohnungen zu vermieten."
+   },
+   {
+    "target": "Come si dice „Schlüssel“ in italiano?",
+    "de": "Wie sagt man „Schlüssel“ auf Italienisch?"
+   },
+   {
+    "target": "Ci si abitua a tutto.",
+    "de": "Man gewöhnt sich an alles."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Come ___ scrive questa parola?",
+    "options": [
+     "si",
+     "ci",
+     "se"
+    ],
+    "answer": "si",
+    "explain": "man → si."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "In Italia ___ molti tipi di pasta.",
+    "options": [
+     "si mangia",
+     "si mangiano",
+     "mangiano si"
+    ],
+    "answer": "si mangiano",
+    "explain": "Plural-Nomen → Verb im Plural."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Qui non ___ fuma. (man)",
+    "answer": [
+     "si"
+    ],
+    "explain": "si fuma = man raucht."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "A quella festa ___ diverte sempre.",
+    "options": [
+     "si",
+     "ci si",
+     "se si"
+    ],
+    "answer": "ci si",
+    "explain": "Reflexives Verb (divertirsi) → ci si."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Ieri sera ___ mangiato benissimo.",
+    "options": [
+     "si è",
+     "si ha",
+     "si era"
+    ],
+    "answer": "si è",
+    "explain": "Vergangenheit mit essere: si è mangiato."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Da qui ___ le montagne.",
+    "options": [
+     "si vede",
+     "si vedono",
+     "vedono"
+    ],
+    "answer": "si vedono",
+    "explain": "le montagne (Plural) → si vedono."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Quando ___ è giovani, tutto sembra possibile.",
+    "answer": [
+     "si"
+    ],
+    "explain": "si è + Adjektiv im Plural (giovani)."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Come ___ arriva alla stazione?",
+    "options": [
+     "si",
+     "ci",
+     "ne"
+    ],
+    "answer": "si",
+    "explain": "Wie kommt man …? → Come si arriva …?"
+   }
+  ]
+ },
+ {
+  "id": "it-g-ipotetico3",
+  "title": "Hätte ich das gewusst …: irrealer Bedingungssatz",
+  "level": "C1",
+  "summary": "Periodo ipotetico dell'irrealtà – über verpasste Möglichkeiten sprechen.",
+  "explanation": [
+   "Irreal in der Vergangenheit: se + congiuntivo trapassato (avessi/fossi + Partizip), dann condizionale passato (avrei/sarei + Partizip).",
+   "Se l'avessi saputo, sarei venuto. (Wenn ich es gewusst hätte, wäre ich gekommen.)",
+   "Gemischt – Vergangenheit mit Folge jetzt: Se avessi studiato medicina, ora sarei medico.",
+   "Im gesprochenen Italienisch hört man oft das imperfetto in beiden Teilen: Se lo sapevo, venivo. Das ist umgangssprachlich; schriftlich und gehoben die volle Form."
+  ],
+  "examples": [
+   {
+    "target": "Se fossimo partiti prima, non avremmo perso il treno.",
+    "de": "Wären wir früher losgefahren, hätten wir den Zug nicht verpasst."
+   },
+   {
+    "target": "Se me l'avessi detto, ti avrei aiutato.",
+    "de": "Hättest du es mir gesagt, hätte ich dir geholfen."
+   },
+   {
+    "target": "Se avessi accettato quel lavoro, adesso vivrei a Milano.",
+    "de": "Hätte ich den Job angenommen, würde ich jetzt in Mailand leben."
+   },
+   {
+    "target": "Non sarebbe successo se avessimo fatto attenzione.",
+    "de": "Es wäre nicht passiert, wenn wir aufgepasst hätten."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Se ___ in tempo, avremmo preso il treno.",
+    "options": [
+     "fossimo arrivati",
+     "saremmo arrivati",
+     "arrivassimo"
+    ],
+    "answer": "fossimo arrivati",
+    "explain": "se + congiuntivo trapassato."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Se avessi studiato di più, ___ l'esame.",
+    "options": [
+     "avrei superato",
+     "superassi",
+     "avessi superato"
+    ],
+    "answer": "avrei superato",
+    "explain": "Folge in der Vergangenheit → condizionale passato."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Se l'___ (sapere, io), te l'avrei detto.",
+    "answer": [
+     "avessi saputo"
+    ],
+    "explain": "sapere → avessi saputo."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Se fossi nato in Italia, ora ___ perfettamente l'italiano.",
+    "options": [
+     "parlerei",
+     "avrei parlato",
+     "parlassi"
+    ],
+    "answer": "parlerei",
+    "explain": "Folge JETZT (ora) → condizionale presente."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "Se tu mi ___ (chiamare), sarei venuto.",
+    "answer": [
+     "avessi chiamato"
+    ],
+    "explain": "chiamare → avessi chiamato."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Non ___ così tardi se non avessimo sbagliato strada.",
+    "options": [
+     "saremmo arrivati",
+     "avremmo arrivato",
+     "fossimo arrivati"
+    ],
+    "answer": "saremmo arrivati",
+    "explain": "arrivare → essere → saremmo arrivati."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Umgangssprachlich: „Se lo sapevo, ___.“",
+    "options": [
+     "venivo",
+     "verrei",
+     "venga"
+    ],
+    "answer": "venivo",
+    "explain": "Gesprochen oft imperfetto in beiden Teilen."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Se ___ (prendere, noi) l'ombrello, non ci saremmo bagnati.",
+    "answer": [
+     "avessimo preso"
+    ],
+    "explain": "prendere → avessimo preso."
+   }
+  ]
+ },
+ {
+  "id": "it-g-concordanza",
+  "title": "Zeitenfolge im Konjunktiv",
+  "level": "C1",
+  "summary": "Welcher congiuntivo passt? Gleich-, vor- und nachzeitig.",
+  "explanation": [
+   "Hauptsatz im Präsens (penso che …): gleichzeitig → congiuntivo presente (sia); vorzeitig → congiuntivo passato (sia stato).",
+   "Hauptsatz in der Vergangenheit oder im Konditional (pensavo che / vorrei che …): gleichzeitig → congiuntivo imperfetto (fosse); vorzeitig → congiuntivo trapassato (fosse stato).",
+   "Nachzeitig nach Vergangenheit: condizionale passato. Pensavo che sarebbe venuto. (Ich dachte, er würde kommen.)",
+   "congiuntivo passato: abbia/sia + Partizip. Credo che abbia già mangiato. congiuntivo trapassato: avessi/fossi + Partizip."
+  ],
+  "examples": [
+   {
+    "target": "Penso che Marco sia già partito.",
+    "de": "Ich glaube, Marco ist schon abgefahren."
+   },
+   {
+    "target": "Pensavo che Marco fosse già partito.",
+    "de": "Ich dachte, Marco sei schon abgefahren."
+   },
+   {
+    "target": "Credevo che avreste accettato.",
+    "de": "Ich dachte, ihr würdet annehmen."
+   },
+   {
+    "target": "Mi dispiace che tu non sia potuto venire.",
+    "de": "Es tut mir leid, dass du nicht kommen konntest."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Credo che ieri Luca ___ male.",
+    "options": [
+     "sia stato",
+     "fosse",
+     "sia"
+    ],
+    "answer": "sia stato",
+    "explain": "Präsens im Hauptsatz, vorzeitig → congiuntivo passato."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Pensavo che tu ___ a casa in quel momento.",
+    "options": [
+     "sia",
+     "fossi",
+     "sia stato"
+    ],
+    "answer": "fossi",
+    "explain": "Vergangenheit, gleichzeitig → imperfetto."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Non sapevo che loro ___ già sposati l'anno prima.",
+    "options": [
+     "si siano",
+     "si fossero",
+     "si sarebbero"
+    ],
+    "answer": "si fossero",
+    "explain": "Vergangenheit, vorzeitig → trapassato."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Ero sicuro che lei ___ (venire). (nachzeitig)",
+    "answer": [
+     "sarebbe venuta",
+     "sarebbe venuto"
+    ],
+    "explain": "Nachzeitig nach Vergangenheit → condizionale passato."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Spero che abbiate ___ bene.",
+    "options": [
+     "dormito",
+     "dormire",
+     "dormiate"
+    ],
+    "answer": "dormito",
+    "explain": "congiuntivo passato: abbiate dormito."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Vorrei che tu ___ con me.",
+    "options": [
+     "venga",
+     "venissi",
+     "sia venuto"
+    ],
+    "answer": "venissi",
+    "explain": "Konditional im Hauptsatz → imperfetto."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Mi sembrava che Giulia ___ (piangere). (vorher)",
+    "answer": [
+     "avesse pianto"
+    ],
+    "explain": "Vergangenheit, vorzeitig → avesse pianto."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "È strano che non ___ ancora.",
+    "options": [
+     "abbia chiamato",
+     "avesse chiamato",
+     "chiamasse"
+    ],
+    "answer": "abbia chiamato",
+    "explain": "Präsens, vorzeitig → congiuntivo passato."
+   }
+  ]
+ },
+ {
+  "id": "it-g-passato-remoto",
+  "title": "Erzählvergangenheit: passato remoto",
+  "level": "C1",
+  "summary": "„Dante nacque a Firenze“ – in Büchern, Geschichte und im Süden.",
+  "explanation": [
+   "Das passato remoto beschreibt abgeschlossene Ereignisse ohne Bezug zur Gegenwart. Es steht in Romanen, Geschichtsbüchern und Märchen. In Süditalien wird es auch im Gespräch benutzt.",
+   "Regelmäßig: -are → -ai, -asti, -ò, -ammo, -aste, -arono (parlai, parlò). -ere → -ei/-etti, -é/-ette … (credetti). -ire → -ii, -isti, -ì … (dormì).",
+   "Wichtige unregelmäßige (3. Person): essere → fu, avere → ebbe, fare → fece, dire → disse, venire → venne, vedere → vide, nascere → nacque, morire → morì, prendere → prese, scrivere → scrisse.",
+   "Für dich wichtig ist vor allem: verstehen. Im Norden und im Alltag nutzt du weiter das passato prossimo."
+  ],
+  "examples": [
+   {
+    "target": "Leonardo da Vinci nacque nel 1452.",
+    "de": "Leonardo da Vinci wurde 1452 geboren."
+   },
+   {
+    "target": "C'era una volta un re che ebbe tre figlie.",
+    "de": "Es war einmal ein König, der drei Töchter hatte."
+   },
+   {
+    "target": "Garibaldi sbarcò in Sicilia nel 1860.",
+    "de": "Garibaldi landete 1860 auf Sizilien."
+   },
+   {
+    "target": "Quando lo vide, capì subito tutto.",
+    "de": "Als sie ihn sah, verstand sie sofort alles."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Dante ___ a Firenze nel 1265.",
+    "options": [
+     "nacque",
+     "nascé",
+     "nasceva"
+    ],
+    "answer": "nacque",
+    "explain": "nascere → nacque."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Colombo ___ in America nel 1492.",
+    "options": [
+     "arrivò",
+     "arrivai",
+     "arrivava"
+    ],
+    "answer": "arrivò",
+    "explain": "-are, 3. Person → -ò."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Manzoni ___ (scrivere) „I promessi sposi“.",
+    "answer": [
+     "scrisse"
+    ],
+    "explain": "scrivere → scrisse."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Il re ___ una grande festa.",
+    "options": [
+     "fece",
+     "facé",
+     "fò"
+    ],
+    "answer": "fece",
+    "explain": "fare → fece."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Gli ospiti ___ tardi.",
+    "options": [
+     "partirono",
+     "partirò",
+     "partivano"
+    ],
+    "answer": "partirono",
+    "explain": "loro, -ire → -irono."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Quando lo ___ (vedere, lei), rimase senza parole.",
+    "answer": [
+     "vide"
+    ],
+    "explain": "vedere → vide."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "La guerra ___ nel 1945.",
+    "options": [
+     "finì",
+     "finisce",
+     "finii"
+    ],
+    "answer": "finì",
+    "explain": "-ire, 3. Person → -ì."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Napoleone ___ a Sant'Elena.",
+    "options": [
+     "morì",
+     "morse",
+     "moriva"
+    ],
+    "answer": "morì",
+    "explain": "morire → morì."
+   }
+  ]
+ },
+ {
+  "id": "it-g-discorso-indiretto",
+  "title": "Indirekte Rede",
+  "level": "C1",
+  "summary": "Wiedergeben, was jemand gesagt oder gefragt hat.",
+  "explanation": [
+   "Steht das Einleitungsverb in der Vergangenheit (ha detto che, disse che), verschieben sich die Zeiten: Präsens → imperfetto, passato prossimo → trapassato, Futur → condizionale passato.",
+   "„Arrivo domani.“ → Ha detto che sarebbe arrivato il giorno dopo. (Die Zukunft wird zu condizionale passato, nicht condizionale presente!)",
+   "Zeit- und Ortsangaben: oggi → quel giorno, domani → il giorno dopo, ieri → il giorno prima, qui → lì.",
+   "Fragen mit se oder Fragewort: „Vieni?“ → Mi ha chiesto se venivo. Aufforderungen mit di + Infinitiv: „Chiudi la porta!“ → Mi ha detto di chiudere la porta."
+  ],
+  "examples": [
+   {
+    "target": "„Sono stanco.“ → Ha detto che era stanco.",
+    "de": "„Ich bin müde.“ → Er sagte, er sei müde."
+   },
+   {
+    "target": "„Ho perso le chiavi.“ → Ha detto che aveva perso le chiavi.",
+    "de": "„Ich habe die Schlüssel verloren.“ → Sie sagte, sie habe die Schlüssel verloren."
+   },
+   {
+    "target": "„Ti chiamerò.“ → Mi ha promesso che mi avrebbe chiamato.",
+    "de": "„Ich rufe dich an.“ → Er versprach, mich anzurufen."
+   },
+   {
+    "target": "„Aspetta!“ → Mi ha detto di aspettare.",
+    "de": "„Warte!“ → Er sagte mir, ich solle warten."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "„Ho fame.“ → Ha detto che ___ fame.",
+    "options": [
+     "aveva",
+     "ha",
+     "avrebbe"
+    ],
+    "answer": "aveva",
+    "explain": "Präsens → imperfetto."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "„Sono andata al mare.“ → Ha detto che ___ al mare.",
+    "options": [
+     "era andata",
+     "è andata",
+     "andava"
+    ],
+    "answer": "era andata",
+    "explain": "passato prossimo → trapassato."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "„Verrò domani.“ → Ha detto che ___ il giorno dopo.",
+    "options": [
+     "verrebbe",
+     "sarebbe venuto",
+     "veniva"
+    ],
+    "answer": "sarebbe venuto",
+    "explain": "Futur → condizionale passato."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "„Chiudi la finestra!“ → Mi ha detto ___ chiudere la finestra.",
+    "answer": [
+     "di"
+    ],
+    "explain": "Aufforderung → di + Infinitiv."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "„Sei libero stasera?“ → Mi ha chiesto ___ ero libero quella sera.",
+    "options": [
+     "se",
+     "che",
+     "di"
+    ],
+    "answer": "se",
+    "explain": "Ja/Nein-Frage → se."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "„Ti ho visto ieri.“ → Ha detto che mi aveva visto ___.",
+    "options": [
+     "ieri",
+     "il giorno prima",
+     "domani"
+    ],
+    "answer": "il giorno prima",
+    "explain": "ieri → il giorno prima."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "„Lavoro qui.“ → Ha detto che ___ (lavorare) lì.",
+    "answer": [
+     "lavorava"
+    ],
+    "explain": "Präsens → imperfetto; qui → lì."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "„Dove abiti?“ → Mi ha chiesto dove ___.",
+    "options": [
+     "abitavo",
+     "abito",
+     "abitassi mai"
+    ],
+    "answer": "abitavo",
+    "explain": "Indirekte Frage, Vergangenheit → imperfetto (gehoben auch abitassi)."
+   }
+  ]
+ },
+ {
+  "id": "it-g-gerundio-participio",
+  "title": "Kurz und gehoben: Gerundium und Partizip",
+  "level": "C1",
+  "summary": "„Arrivato a casa, …“ / „Avendo finito, …“ – Nebensätze verkürzen.",
+  "explanation": [
+   "Gerundio presente (-ando, -endo) ersetzt Nebensätze mit während, weil, wenn, indem: Camminando, ho visto Paolo. Sbagliando s'impara. (Aus Fehlern lernt man.)",
+   "Gerundio passato (avendo/essendo + Partizip): vorher abgeschlossen. Avendo finito il lavoro, sono uscito.",
+   "Participio passato allein (participio assoluto): Finito il lavoro, siamo usciti. Arrivata a casa, ha chiamato la madre. Das Partizip richtet sich nach dem Subjekt bzw. Objekt.",
+   "Pronomen werden angehängt: Vedendolo, ho capito. Dettogli tutto, me ne sono andato."
+  ],
+  "examples": [
+   {
+    "target": "Studiando ogni giorno, migliorerai presto.",
+    "de": "Wenn du jeden Tag lernst, wirst du dich bald verbessern."
+   },
+   {
+    "target": "Essendo arrivati tardi, abbiamo perso l'inizio.",
+    "de": "Da wir spät angekommen waren, haben wir den Anfang verpasst."
+   },
+   {
+    "target": "Finita la cena, siamo andati a ballare.",
+    "de": "Nach dem Abendessen sind wir tanzen gegangen."
+   },
+   {
+    "target": "Pur essendo stanco, ha continuato.",
+    "de": "Obwohl er müde war, machte er weiter."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ in macchina, ascolto sempre la radio.",
+    "options": [
+     "Guidando",
+     "Guidato",
+     "Avendo guidato"
+    ],
+    "answer": "Guidando",
+    "explain": "Gleichzeitig → gerundio presente."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ i compiti, i ragazzi sono usciti.",
+    "options": [
+     "Finiti",
+     "Finendo",
+     "Finito"
+    ],
+    "answer": "Finiti",
+    "explain": "participio assoluto, angeglichen an i compiti."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "___ (finire) il lavoro, sono andato a casa. (gerundio passato)",
+    "answer": [
+     "Avendo finito"
+    ],
+    "explain": "Vorher → avendo + Partizip."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "___ in ritardo, abbiamo preso un taxi.",
+    "options": [
+     "Essendo",
+     "Avendo",
+     "Stando"
+    ],
+    "answer": "Essendo",
+    "explain": "essere + in ritardo → essendo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Sbagliando s'___ .",
+    "options": [
+     "impara",
+     "imparando",
+     "imparato"
+    ],
+    "answer": "impara",
+    "explain": "Sprichwort: Sbagliando s'impara."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "___ a casa, Maria ha acceso la TV.",
+    "options": [
+     "Arrivata",
+     "Arrivato",
+     "Arrivando a"
+    ],
+    "answer": "Arrivata",
+    "explain": "Subjekt Maria → arrivata."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Pur ___ (sapere) la verità, non ha detto niente.",
+    "answer": [
+     "sapendo"
+    ],
+    "explain": "pur + gerundio = obwohl."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ , ho capito che era arrabbiato. (ihn sehend)",
+    "options": [
+     "Vedendolo",
+     "Lo vedendo",
+     "Vedendo lo"
+    ],
+    "answer": "Vedendolo",
+    "explain": "Pronomen wird angehängt."
+   }
+  ]
+ },
+ {
+  "id": "it-g-connettivi",
+  "title": "Gehobene Konjunktionen mit Konjunktiv",
+  "level": "C1",
+  "summary": "benché, purché, affinché, a meno che, prima che …",
+  "explanation": [
+   "Viele Konjunktionen verlangen den congiuntivo: benché / sebbene (obwohl), purché / a condizione che (vorausgesetzt), affinché / perché (damit), a meno che non (es sei denn), prima che (bevor), senza che (ohne dass), nel caso che/in caso (falls).",
+   "Benché piova, esco. Te lo presto purché tu me lo restituisca.",
+   "Ist das Subjekt gleich, nimmt man oft den Infinitiv: Prima di uscire (nicht: prima che io esca), Senza dire niente.",
+   "Ohne congiuntivo: anche se (obwohl), siccome/poiché (da), dato che (da), quindi (also)."
+  ],
+  "examples": [
+   {
+    "target": "Benché fosse tardi, abbiamo continuato a parlare.",
+    "de": "Obwohl es spät war, haben wir weitergeredet."
+   },
+   {
+    "target": "Ti aiuto, purché tu me lo chieda gentilmente.",
+    "de": "Ich helfe dir, vorausgesetzt, du fragst mich nett."
+   },
+   {
+    "target": "Parlo piano affinché tutti capiscano.",
+    "de": "Ich spreche langsam, damit alle verstehen."
+   },
+   {
+    "target": "Andiamo prima che inizi a piovere.",
+    "de": "Lass uns gehen, bevor es anfängt zu regnen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Benché ___ stanco, è venuto alla festa.",
+    "options": [
+     "era",
+     "fosse",
+     "sarebbe"
+    ],
+    "answer": "fosse",
+    "explain": "benché → congiuntivo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Anche se ___ stanco, è venuto alla festa.",
+    "options": [
+     "era",
+     "fosse",
+     "sia"
+    ],
+    "answer": "era",
+    "explain": "anche se → Indikativ."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Ti presto la macchina, purché tu me la ___ (restituire) domani.",
+    "answer": [
+     "restituisca"
+    ],
+    "explain": "purché → congiuntivo."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Dobbiamo uscire prima che ___ buio.",
+    "options": [
+     "fa",
+     "faccia",
+     "fare"
+    ],
+    "answer": "faccia",
+    "explain": "prima che → congiuntivo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Prima di ___ , chiudi la finestra.",
+    "options": [
+     "uscire",
+     "che esca",
+     "uscendo"
+    ],
+    "answer": "uscire",
+    "explain": "Gleiches Subjekt → prima di + Infinitiv."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Vengo, a meno che non ___ un problema al lavoro.",
+    "options": [
+     "ci sia",
+     "c'è",
+     "ci sarà"
+    ],
+    "answer": "ci sia",
+    "explain": "a meno che (non) → congiuntivo."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "È uscito senza che nessuno lo ___ (vedere).",
+    "answer": [
+     "vedesse"
+    ],
+    "explain": "senza che + Vergangenheit → congiuntivo imperfetto."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ è tardi, prendiamo un taxi.",
+    "options": [
+     "Siccome",
+     "Benché",
+     "Purché"
+    ],
+    "answer": "Siccome",
+    "explain": "Grund (da) → siccome + Indikativ."
+   }
+  ]
  }
 ]
