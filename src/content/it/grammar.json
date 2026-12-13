@@ -1467,6 +1467,1530 @@
   ]
  },
  {
+  "id": "it-g-plurale",
+  "title": "Mehrzahl: un libro – due libri",
+  "level": "A1",
+  "summary": "Wie aus einem Wort mehrere werden: -o → -i, -a → -e, -e → -i.",
+  "explanation": [
+   "Männliche Wörter auf -o: -o wird -i. il libro → i libri, il ragazzo → i ragazzi.",
+   "Weibliche Wörter auf -a: -a wird -e. la casa → le case, la pizza → le pizze.",
+   "Wörter auf -e (männlich oder weiblich): -e wird -i. il fiore → i fiori, la chiave → le chiavi.",
+   "Gleich bleiben: Wörter mit Akzent am Ende (il caffè → i caffè, la città → le città) und Wörter aus anderen Sprachen (il bar → i bar). Achtung: l'uomo → gli uomini, l'uovo → le uova."
+  ],
+  "examples": [
+   {
+    "target": "un gatto – due gatti",
+    "de": "eine Katze – zwei Katzen"
+   },
+   {
+    "target": "una birra – due birre",
+    "de": "ein Bier – zwei Biere"
+   },
+   {
+    "target": "un ristorante – tre ristoranti",
+    "de": "ein Restaurant – drei Restaurants"
+   },
+   {
+    "target": "un caffè – due caffè",
+    "de": "ein Kaffee – zwei Kaffee"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "un libro – due ___",
+    "options": [
+     "libri",
+     "libre",
+     "libros"
+    ],
+    "answer": "libri",
+    "explain": "-o → -i."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "una casa – due ___",
+    "options": [
+     "case",
+     "casi",
+     "casas"
+    ],
+    "answer": "case",
+    "explain": "-a → -e."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "un fiore – tre ___",
+    "options": [
+     "fiori",
+     "fiore",
+     "fiora"
+    ],
+    "answer": "fiori",
+    "explain": "-e → -i."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "una pizza – due ___",
+    "answer": [
+     "pizze"
+    ],
+    "explain": "-a → -e."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "un caffè – due ___",
+    "options": [
+     "caffè",
+     "caffi",
+     "caffè-i"
+    ],
+    "answer": "caffè",
+    "explain": "Akzent am Ende → bleibt gleich."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "un ragazzo – tre ___",
+    "answer": [
+     "ragazzi"
+    ],
+    "explain": "-o → -i."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "una città – due ___",
+    "options": [
+     "città",
+     "citte",
+     "città-e"
+    ],
+    "answer": "città",
+    "explain": "Akzent am Ende → bleibt gleich."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "la chiave – le ___",
+    "options": [
+     "chiavi",
+     "chiave",
+     "chiava"
+    ],
+    "answer": "chiavi",
+    "explain": "-e → -i, auch wenn weiblich."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "un amico – due ___ (Freunde)",
+    "answer": [
+     "amici"
+    ],
+    "explain": "amico → amici."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "un'amica – due ___",
+    "options": [
+     "amiche",
+     "amice",
+     "amici"
+    ],
+    "answer": "amiche",
+    "explain": "-ca → -che (h, damit es hart bleibt)."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "un bar – due ___",
+    "options": [
+     "bar",
+     "bari",
+     "bare"
+    ],
+    "answer": "bar",
+    "explain": "Fremdwort → bleibt gleich."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "uno studente – due ___",
+    "answer": [
+     "studenti"
+    ],
+    "explain": "-e → -i."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "un uomo – due ___",
+    "options": [
+     "uomini",
+     "uomi",
+     "uomo"
+    ],
+    "answer": "uomini",
+    "explain": "Unregelmäßig: uomini."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "un uovo – sei ___",
+    "options": [
+     "uova",
+     "uovi",
+     "uove"
+    ],
+    "answer": "uova",
+    "explain": "Unregelmäßig: le uova."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "una banana – due ___",
+    "answer": [
+     "banane"
+    ],
+    "explain": "-a → -e."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "un treno – due ___",
+    "options": [
+     "treni",
+     "trene",
+     "trenos"
+    ],
+    "answer": "treni",
+    "explain": "-o → -i."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "una notte – due ___",
+    "options": [
+     "notti",
+     "notte",
+     "notta"
+    ],
+    "answer": "notti",
+    "explain": "-e → -i."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "un gelato – due ___",
+    "answer": [
+     "gelati"
+    ],
+    "explain": "-o → -i."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "un film – due ___",
+    "options": [
+     "film",
+     "filmi",
+     "filme"
+    ],
+    "answer": "film",
+    "explain": "Fremdwort → bleibt gleich."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "la mano – le ___",
+    "options": [
+     "mani",
+     "mane",
+     "mano"
+    ],
+    "answer": "mani",
+    "explain": "la mano ist weiblich, Mehrzahl: le mani."
+   }
+  ]
+ },
+ {
+  "id": "it-g-un-una",
+  "title": "Ein, eine: un, uno, una, un'",
+  "level": "A1",
+  "summary": "Der unbestimmte Artikel – er richtet sich nach dem Anfang des Wortes.",
+  "explanation": [
+   "Männlich: un (un libro, un amico). Vor s+Konsonant, z, gn, ps: uno (uno zaino, uno studente).",
+   "Weiblich: una (una casa). Vor Vokal: un' mit Apostroph (un'amica, un'ora).",
+   "Merke: un amico (männlich, ohne Apostroph) – un'amica (weiblich, mit Apostroph).",
+   "Mehrzahl „einige“: dei, degli, delle (dei libri, degli amici, delle case) – das kommt später ausführlicher."
+  ],
+  "examples": [
+   {
+    "target": "un cappuccino e un cornetto",
+    "de": "ein Cappuccino und ein Hörnchen"
+   },
+   {
+    "target": "uno spritz, per favore",
+    "de": "einen Spritz, bitte"
+   },
+   {
+    "target": "una camera doppia",
+    "de": "ein Doppelzimmer"
+   },
+   {
+    "target": "un'aranciata",
+    "de": "eine Orangenlimonade"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ caffè",
+    "options": [
+     "un",
+     "uno",
+     "una"
+    ],
+    "answer": "un",
+    "explain": "männlich → un."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ birra",
+    "options": [
+     "una",
+     "un",
+     "uno"
+    ],
+    "answer": "una",
+    "explain": "weiblich → una."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "___ zucchero",
+    "options": [
+     "uno",
+     "un",
+     "una"
+    ],
+    "answer": "uno",
+    "explain": "vor z → uno."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "___ amica",
+    "options": [
+     "un'",
+     "un",
+     "una"
+    ],
+    "answer": "un'",
+    "explain": "weiblich vor Vokal → un'."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "___ amico",
+    "options": [
+     "un",
+     "un'",
+     "uno"
+    ],
+    "answer": "un",
+    "explain": "männlich vor Vokal → un (ohne Apostroph)."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "___ casa",
+    "answer": [
+     "una"
+    ],
+    "explain": "weiblich → una."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "___ studente",
+    "answer": [
+     "uno"
+    ],
+    "explain": "vor s+Konsonant → uno."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ ora",
+    "options": [
+     "un'",
+     "un",
+     "uno"
+    ],
+    "answer": "un'",
+    "explain": "ora ist weiblich → un'ora."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ albergo",
+    "options": [
+     "un",
+     "un'",
+     "una"
+    ],
+    "answer": "un",
+    "explain": "albergo ist männlich → un."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "___ gelato",
+    "answer": [
+     "un"
+    ],
+    "explain": "männlich → un."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "___ spremuta",
+    "options": [
+     "una",
+     "uno",
+     "un"
+    ],
+    "answer": "una",
+    "explain": "weiblich → una (s+Konsonant ist nur bei männlich wichtig)."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "___ psicologo",
+    "options": [
+     "uno",
+     "un",
+     "una"
+    ],
+    "answer": "uno",
+    "explain": "vor ps → uno."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "___ isola",
+    "answer": [
+     "un'"
+    ],
+    "explain": "weiblich vor Vokal → un'."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ panino",
+    "options": [
+     "un",
+     "uno",
+     "una"
+    ],
+    "answer": "un",
+    "explain": "männlich → un."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "___ zia",
+    "options": [
+     "una",
+     "uno",
+     "un'"
+    ],
+    "answer": "una",
+    "explain": "weiblich → una."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ specchio",
+    "options": [
+     "uno",
+     "un",
+     "una"
+    ],
+    "answer": "uno",
+    "explain": "vor s+Konsonant → uno."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "___ aranciata",
+    "answer": [
+     "un'"
+    ],
+    "explain": "weiblich vor Vokal → un'."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "___ euro",
+    "options": [
+     "un",
+     "un'",
+     "uno"
+    ],
+    "answer": "un",
+    "explain": "euro ist männlich → un euro."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "___ macchina",
+    "answer": [
+     "una"
+    ],
+    "explain": "weiblich → una."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ yogurt",
+    "options": [
+     "uno",
+     "un",
+     "una"
+    ],
+    "answer": "uno",
+    "explain": "vor y → uno."
+   }
+  ]
+ },
+ {
+  "id": "it-g-aggettivi",
+  "title": "Adjektive anpassen: rosso, rossa, rossi",
+  "level": "A1",
+  "summary": "Adjektive richten sich nach dem Nomen – männlich/weiblich, Einzahl/Mehrzahl.",
+  "explanation": [
+   "Adjektive auf -o haben vier Formen: rosso (m), rossa (w), rossi (m Mehrzahl), rosse (w Mehrzahl).",
+   "Adjektive auf -e haben zwei Formen: grande (Einzahl), grandi (Mehrzahl) – egal ob männlich oder weiblich.",
+   "Meist stehen Adjektive NACH dem Nomen: una macchina rossa, un vino buono. Einige kurze oft davor: una bella casa, un buon vino.",
+   "Gemischte Gruppe (männlich + weiblich) → männliche Mehrzahl: Marco e Anna sono stanchi."
+  ],
+  "examples": [
+   {
+    "target": "un vestito nero",
+    "de": "ein schwarzes Kleid"
+   },
+   {
+    "target": "una casa grande",
+    "de": "ein großes Haus"
+   },
+   {
+    "target": "i ragazzi sono simpatici",
+    "de": "die Jungs sind nett"
+   },
+   {
+    "target": "le scarpe nuove",
+    "de": "die neuen Schuhe"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "una macchina ___",
+    "options": [
+     "rossa",
+     "rosso",
+     "rosse"
+    ],
+    "answer": "rossa",
+    "explain": "weiblich Einzahl → -a."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "i vini ___",
+    "options": [
+     "italiani",
+     "italiano",
+     "italiane"
+    ],
+    "answer": "italiani",
+    "explain": "männlich Mehrzahl → -i."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "una città ___",
+    "options": [
+     "grande",
+     "granda",
+     "grandi"
+    ],
+    "answer": "grande",
+    "explain": "-e-Adjektiv, Einzahl → grande."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "le ragazze sono ___ (stanco)",
+    "answer": [
+     "stanche"
+    ],
+    "explain": "weiblich Mehrzahl → stanche (h bleibt hart)."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "un libro ___",
+    "options": [
+     "interessante",
+     "interessanto",
+     "interessanti"
+    ],
+    "answer": "interessante",
+    "explain": "-e-Adjektiv, Einzahl → -e."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "le case ___",
+    "options": [
+     "bianche",
+     "bianchi",
+     "bianca"
+    ],
+    "answer": "bianche",
+    "explain": "weiblich Mehrzahl → bianche."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "il ristorante è ___ (caro)",
+    "answer": [
+     "caro"
+    ],
+    "explain": "männlich Einzahl → caro."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Marco e Giulia sono ___.",
+    "options": [
+     "italiani",
+     "italiane",
+     "italiano"
+    ],
+    "answer": "italiani",
+    "explain": "gemischt → männliche Mehrzahl."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "due birre ___",
+    "options": [
+     "fredde",
+     "freddi",
+     "fredda"
+    ],
+    "answer": "fredde",
+    "explain": "weiblich Mehrzahl → -e."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "una giornata ___ (bello)",
+    "answer": [
+     "bella"
+    ],
+    "explain": "weiblich Einzahl → bella."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "gli esercizi sono ___",
+    "options": [
+     "facili",
+     "facile",
+     "facila"
+    ],
+    "answer": "facili",
+    "explain": "-e-Adjektiv, Mehrzahl → -i."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "la pasta è ___",
+    "options": [
+     "buona",
+     "buono",
+     "buone"
+    ],
+    "answer": "buona",
+    "explain": "weiblich Einzahl → buona."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "i bambini sono ___ (piccolo)",
+    "answer": [
+     "piccoli"
+    ],
+    "explain": "männlich Mehrzahl → piccoli."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Che ___ giornata!",
+    "options": [
+     "bella",
+     "bello",
+     "belle"
+    ],
+    "answer": "bella",
+    "explain": "giornata weiblich → bella."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "un caffè ___",
+    "options": [
+     "caldo",
+     "calda",
+     "caldi"
+    ],
+    "answer": "caldo",
+    "explain": "caffè männlich → caldo."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "le domande sono ___ (difficile)",
+    "answer": [
+     "difficili"
+    ],
+    "explain": "-e → -i in der Mehrzahl."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Lei è molto ___.",
+    "options": [
+     "gentile",
+     "gentila",
+     "gentili"
+    ],
+    "answer": "gentile",
+    "explain": "Einzahl → gentile."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "gli occhi ___",
+    "options": [
+     "azzurri",
+     "azzurre",
+     "azzurro"
+    ],
+    "answer": "azzurri",
+    "explain": "occhi männlich Mehrzahl → azzurri."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "una camera ___ (piccolo)",
+    "answer": [
+     "piccola"
+    ],
+    "explain": "weiblich Einzahl → piccola."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "I miei amici sono ___.",
+    "options": [
+     "simpatici",
+     "simpatichi",
+     "simpatico"
+    ],
+    "answer": "simpatici",
+    "explain": "simpatico → simpatici (ohne h)."
+   }
+  ]
+ },
+ {
+  "id": "it-g-ce",
+  "title": "Es gibt: c'è und ci sono",
+  "level": "A1",
+  "summary": "Sagen, was es wo gibt – und danach fragen.",
+  "explanation": [
+   "c'è (= ci è) + Einzahl: C'è un bar qui vicino? – Gibt es hier in der Nähe eine Bar?",
+   "ci sono + Mehrzahl: Ci sono molti turisti. – Es gibt viele Touristen.",
+   "Verneinung: Non c'è latte. Non ci sono problemi.",
+   "In der Vergangenheit: c'era / c'erano (es gab). Unterschied zu „è“: È qui = es ist hier (bestimmtes Ding). C'è = es gibt / ist da."
+  ],
+  "examples": [
+   {
+    "target": "C'è una farmacia qui vicino?",
+    "de": "Gibt es hier in der Nähe eine Apotheke?"
+   },
+   {
+    "target": "Ci sono due camere libere.",
+    "de": "Es gibt zwei freie Zimmer."
+   },
+   {
+    "target": "Non c'è problema!",
+    "de": "Kein Problem!"
+   },
+   {
+    "target": "C'è Marco? – No, non c'è.",
+    "de": "Ist Marco da? – Nein, er ist nicht da."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ un supermercato qui vicino?",
+    "options": [
+     "C'è",
+     "Ci sono",
+     "È"
+    ],
+    "answer": "C'è",
+    "explain": "Einzahl → c'è."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ molte persone in piazza.",
+    "options": [
+     "Ci sono",
+     "C'è",
+     "Sono"
+    ],
+    "answer": "Ci sono",
+    "explain": "Mehrzahl → ci sono."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Non ___ pane. (Einzahl)",
+    "answer": [
+     "c'è"
+    ],
+    "explain": "Non c'è = Es gibt kein."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Quanti studenti ___ in classe?",
+    "options": [
+     "ci sono",
+     "c'è",
+     "sono ci"
+    ],
+    "answer": "ci sono",
+    "explain": "Mehrzahl → ci sono."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Scusi, ___ un bagno?",
+    "options": [
+     "c'è",
+     "ci sono",
+     "è"
+    ],
+    "answer": "c'è",
+    "explain": "Einzahl → c'è."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "In frigo ___ tre uova. (Mehrzahl)",
+    "answer": [
+     "ci sono"
+    ],
+    "explain": "Mehrzahl → ci sono."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Non ___ problema!",
+    "options": [
+     "c'è",
+     "ci sono",
+     "è"
+    ],
+    "answer": "c'è",
+    "explain": "Feste Wendung: Non c'è problema."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ Giulia? – Sì, un momento.",
+    "options": [
+     "C'è",
+     "È",
+     "Ci sono"
+    ],
+    "answer": "C'è",
+    "explain": "Ist … da? → C'è …?"
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Ieri ___ (es gab, Einzahl) un concerto.",
+    "answer": [
+     "c'era"
+    ],
+    "explain": "Vergangenheit Einzahl → c'era."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ tanti bei negozi in centro.",
+    "options": [
+     "Ci sono",
+     "C'è",
+     "Ci è"
+    ],
+    "answer": "Ci sono",
+    "explain": "Mehrzahl → ci sono."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Che cosa ___ da mangiare?",
+    "options": [
+     "c'è",
+     "ci sono",
+     "è"
+    ],
+    "answer": "c'è",
+    "explain": "Was gibt es zu essen? → c'è."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Non ___ (Mehrzahl) tavoli liberi.",
+    "answer": [
+     "ci sono"
+    ],
+    "explain": "Mehrzahl, verneint → non ci sono."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Da bambino ___ molti alberi qui.",
+    "options": [
+     "c'erano",
+     "c'era",
+     "ci sono stati"
+    ],
+    "answer": "c'erano",
+    "explain": "Vergangenheit, Mehrzahl → c'erano."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ un'altra domanda?",
+    "options": [
+     "C'è",
+     "Ci sono",
+     "Sono"
+    ],
+    "answer": "C'è",
+    "explain": "Einzahl → c'è."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "___ (gibt es) una banca in questa strada?",
+    "answer": [
+     "c'è"
+    ],
+    "explain": "Einzahl → c'è."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Quante persone ___ alla festa?",
+    "options": [
+     "c'erano",
+     "c'era",
+     "erano ci"
+    ],
+    "answer": "c'erano",
+    "explain": "Vergangenheit, Mehrzahl → c'erano."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "In questa città ___ un bel museo.",
+    "options": [
+     "c'è",
+     "ci sono",
+     "ci"
+    ],
+    "answer": "c'è",
+    "explain": "Einzahl → c'è."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Oggi non ___ nessuno in ufficio. (Einzahl)",
+    "answer": [
+     "c'è"
+    ],
+    "explain": "nessuno ist Einzahl → non c'è nessuno."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ci sono ___ in camera?",
+    "options": [
+     "asciugamani",
+     "un asciugamano",
+     "l'asciugamano"
+    ],
+    "answer": "asciugamani",
+    "explain": "ci sono + Mehrzahl."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "C'è ___ per me?",
+    "options": [
+     "posta",
+     "lettere",
+     "le lettere"
+    ],
+    "answer": "posta",
+    "explain": "c'è + Einzahl."
+   }
+  ]
+ },
+ {
+  "id": "it-g-piace",
+  "title": "Mögen: mi piace, mi piacciono",
+  "level": "A1",
+  "summary": "Sagen, was dir gefällt – mit piace oder piacciono.",
+  "explanation": [
+   "Auf Italienisch „gefällt“ etwas einer Person: Mi piace il caffè = Mir gefällt der Kaffee = Ich mag Kaffee.",
+   "Eine Sache oder ein Verb → piace: Mi piace la pizza. Mi piace viaggiare. Mehrere Sachen → piacciono: Mi piacciono i gatti.",
+   "Wem? mi (mir), ti (dir), gli (ihm), le (ihr), Le (Ihnen, höflich), ci (uns), vi (euch), gli (ihnen).",
+   "Nicht mögen: Non mi piace. Fragen: Ti piace …? Mit Namen: A Marco piace il calcio."
+  ],
+  "examples": [
+   {
+    "target": "Mi piace molto l'Italia.",
+    "de": "Ich mag Italien sehr."
+   },
+   {
+    "target": "Ti piacciono i film italiani?",
+    "de": "Magst du italienische Filme?"
+   },
+   {
+    "target": "Non mi piace alzarmi presto.",
+    "de": "Ich stehe nicht gern früh auf."
+   },
+   {
+    "target": "A mia sorella piace ballare.",
+    "de": "Meine Schwester tanzt gern."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Mi ___ il gelato.",
+    "options": [
+     "piace",
+     "piacciono",
+     "piaccio"
+    ],
+    "answer": "piace",
+    "explain": "Eine Sache → piace."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Mi ___ le scarpe rosse.",
+    "options": [
+     "piacciono",
+     "piace",
+     "piacete"
+    ],
+    "answer": "piacciono",
+    "explain": "Mehrere → piacciono."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "___ piace cucinare? (dir)",
+    "options": [
+     "Ti",
+     "Tu",
+     "Te"
+    ],
+    "answer": "Ti",
+    "explain": "dir → ti."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Mi ___ (gefallen) leggere.",
+    "answer": [
+     "piace"
+    ],
+    "explain": "Verb (leggere) → piace."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Non mi ___ il caffè amaro.",
+    "options": [
+     "piace",
+     "piacciono",
+     "piaci"
+    ],
+    "answer": "piace",
+    "explain": "Eine Sache → piace."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "A Luca ___ il calcio.",
+    "options": [
+     "piace",
+     "piacciono",
+     "gli piacciono"
+    ],
+    "answer": "piace",
+    "explain": "A Luca piace … = Luca mag …"
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Ti ___ (gefallen) i cani?",
+    "answer": [
+     "piacciono"
+    ],
+    "explain": "Mehrere → piacciono."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ piace molto Roma. (uns)",
+    "options": [
+     "Ci",
+     "Noi",
+     "Ce"
+    ],
+    "answer": "Ci",
+    "explain": "uns → ci."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Signora, Le ___ il vino rosso?",
+    "options": [
+     "piace",
+     "piacciono",
+     "piaci"
+    ],
+    "answer": "piace",
+    "explain": "Höflich: Le piace …?"
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "___ piace la musica. (ihm)",
+    "answer": [
+     "gli"
+    ],
+    "explain": "ihm → gli."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Vi ___ le lasagne?",
+    "options": [
+     "piacciono",
+     "piace",
+     "piacete"
+    ],
+    "answer": "piacciono",
+    "explain": "lasagne = Mehrzahl → piacciono."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "A Giulia ___ i fiori.",
+    "options": [
+     "piacciono",
+     "piace",
+     "le piace"
+    ],
+    "answer": "piacciono",
+    "explain": "Mehrere → piacciono."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "___ piace viaggiare. (ihr)",
+    "answer": [
+     "le"
+    ],
+    "explain": "ihr → le."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Mi piace ___ in montagna.",
+    "options": [
+     "andare",
+     "vado",
+     "andando"
+    ],
+    "answer": "andare",
+    "explain": "Nach piace → Grundform (Infinitiv)."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Ti piace questo vestito? – Sì, mi ___ molto!",
+    "options": [
+     "piace",
+     "piacciono",
+     "piaci"
+    ],
+    "answer": "piace",
+    "explain": "Eine Sache → piace."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Non mi ___ (gefallen) gli spinaci.",
+    "answer": [
+     "piacciono"
+    ],
+    "explain": "spinaci = Mehrzahl → piacciono."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Cosa ti ___ fare nel tempo libero?",
+    "options": [
+     "piace",
+     "piacciono",
+     "piaci"
+    ],
+    "answer": "piace",
+    "explain": "Verb → piace."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Ai bambini ___ i dolci.",
+    "options": [
+     "piacciono",
+     "piace",
+     "piacciano"
+    ],
+    "answer": "piacciono",
+    "explain": "Mehrere → piacciono."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Mi ___ molto questa città!",
+    "answer": [
+     "piace"
+    ],
+    "explain": "Eine Sache → piace."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Ti piacciono i gatti? – No, preferisco ___ cani.",
+    "options": [
+     "i",
+     "le",
+     "gli"
+    ],
+    "answer": "i",
+    "explain": "cani männlich Mehrzahl → i."
+   }
+  ]
+ },
+ {
+  "id": "it-g-ore",
+  "title": "Uhrzeit und Zahlen: Sono le tre",
+  "level": "A1",
+  "summary": "Nach der Uhrzeit fragen, Uhrzeiten nennen, Preise verstehen.",
+  "explanation": [
+   "Wie spät ist es? Che ore sono? oder Che ora è? Antwort: Sono le tre (es ist drei). Aber: È l'una (1 Uhr), È mezzogiorno (12 Uhr mittags), È mezzanotte.",
+   "Minuten: Sono le tre e dieci (3:10), le tre e un quarto (3:15), le tre e mezza (3:30), le quattro meno un quarto (3:45).",
+   "Um wie viel Uhr? A che ora …? – Alle otto (um acht), all'una (um eins).",
+   "Preise: tre euro e cinquanta (3,50 €). Zahlen 20–100: venti, trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta, cento."
+  ],
+  "examples": [
+   {
+    "target": "Che ore sono? – Sono le sette e mezza.",
+    "de": "Wie spät ist es? – Halb acht."
+   },
+   {
+    "target": "Il treno parte alle nove e un quarto.",
+    "de": "Der Zug fährt um Viertel nach neun."
+   },
+   {
+    "target": "È l'una.",
+    "de": "Es ist ein Uhr."
+   },
+   {
+    "target": "Costa dodici euro.",
+    "de": "Es kostet zwölf Euro."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Che ore sono? – ___ le cinque.",
+    "options": [
+     "Sono",
+     "È",
+     "Ci sono"
+    ],
+    "answer": "Sono",
+    "explain": "Ab 2 Uhr → Sono le …"
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ l'una.",
+    "options": [
+     "È",
+     "Sono",
+     "Ha"
+    ],
+    "answer": "È",
+    "explain": "1 Uhr → È l'una."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "3:30 → Sono le tre e ___.",
+    "options": [
+     "mezza",
+     "metà",
+     "trenta minuti e"
+    ],
+    "answer": "mezza",
+    "explain": "halb → e mezza."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "3:15 → Sono le tre e un ___.",
+    "answer": [
+     "quarto"
+    ],
+    "explain": "Viertel → un quarto."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "2:45 → Sono le tre ___ un quarto.",
+    "options": [
+     "meno",
+     "e",
+     "più"
+    ],
+    "answer": "meno",
+    "explain": "Viertel vor → meno un quarto."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "A che ora parte il treno? – ___ otto.",
+    "options": [
+     "Alle",
+     "Le",
+     "A"
+    ],
+    "answer": "Alle",
+    "explain": "um acht → alle otto."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "12 Uhr mittags → È ___.",
+    "answer": [
+     "mezzogiorno"
+    ],
+    "explain": "mezzogiorno = Mittag."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "La lezione comincia ___ una.",
+    "options": [
+     "all'",
+     "alle",
+     "a"
+    ],
+    "answer": "all'",
+    "explain": "um eins → all'una."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "20 → ___",
+    "options": [
+     "venti",
+     "dodici",
+     "duecento"
+    ],
+    "answer": "venti",
+    "explain": "20 = venti."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "50 → ___",
+    "answer": [
+     "cinquanta"
+    ],
+    "explain": "50 = cinquanta."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Il caffè costa un euro e ___ (1,20 €).",
+    "options": [
+     "venti",
+     "due",
+     "dodici"
+    ],
+    "answer": "venti",
+    "explain": "20 Cent → venti."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "100 → ___",
+    "options": [
+     "cento",
+     "mille",
+     "cent"
+    ],
+    "answer": "cento",
+    "explain": "100 = cento."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Il museo apre ___ (um) nove.",
+    "answer": [
+     "alle"
+    ],
+    "explain": "um neun → alle nove."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "8:10 → Sono le otto e ___.",
+    "options": [
+     "dieci",
+     "dodici",
+     "venti"
+    ],
+    "answer": "dieci",
+    "explain": "10 = dieci."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Che ___ è? (Wie spät ist es?)",
+    "options": [
+     "ora",
+     "orologio",
+     "tempo"
+    ],
+    "answer": "ora",
+    "explain": "Che ora è? = Che ore sono?"
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "30 → ___",
+    "answer": [
+     "trenta"
+    ],
+    "explain": "30 = trenta."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Il negozio chiude ___ mezzanotte.",
+    "options": [
+     "a",
+     "alle",
+     "all'"
+    ],
+    "answer": "a",
+    "explain": "a mezzanotte / a mezzogiorno – ohne Artikel."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "15 → ___",
+    "options": [
+     "quindici",
+     "cinquanta",
+     "quattordici"
+    ],
+    "answer": "quindici",
+    "explain": "15 = quindici."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Sono le dieci di ___. (abends)",
+    "answer": [
+     "sera"
+    ],
+    "explain": "di sera = abends."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Fa 23 euro: ventitré ___.",
+    "options": [
+     "euro",
+     "euri",
+     "euros"
+    ],
+    "answer": "euro",
+    "explain": "euro bleibt in der Mehrzahl gleich."
+   }
+  ]
+ },
+ {
   "id": "it-g-preposizioni",
   "title": "Präposition + Artikel: al, del, nel …",
   "level": "A2",
@@ -2974,6 +4498,1545 @@
     ],
     "answer": "incontrati",
     "explain": "Mit li davor → Partizip -i."
+   }
+  ]
+ },
+ {
+  "id": "it-g-stare-gerundio",
+  "title": "Gerade tun: sto mangiando",
+  "level": "A2",
+  "summary": "stare + Gerundium – was gerade in diesem Moment passiert.",
+  "explanation": [
+   "stare (sto, stai, sta, stiamo, state, stanno) + Gerundium = gerade etwas tun. Sto lavorando = Ich arbeite gerade.",
+   "Gerundium: -are → -ando (parlando), -ere/-ire → -endo (leggendo, dormendo).",
+   "Unregelmäßig: fare → facendo, dire → dicendo, bere → bevendo.",
+   "Vergangenheit: stavo + Gerundium = war gerade dabei. Stavo uscendo quando hai chiamato."
+  ],
+  "examples": [
+   {
+    "target": "Cosa stai facendo?",
+    "de": "Was machst du gerade?"
+   },
+   {
+    "target": "Sto cucinando la cena.",
+    "de": "Ich koche gerade das Abendessen."
+   },
+   {
+    "target": "Stiamo arrivando!",
+    "de": "Wir sind gleich da!"
+   },
+   {
+    "target": "Stavo dormendo quando è suonato il telefono.",
+    "de": "Ich schlief gerade, als das Telefon klingelte."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Io sto ___ un libro.",
+    "options": [
+     "leggendo",
+     "leggando",
+     "letto"
+    ],
+    "answer": "leggendo",
+    "explain": "-ere → -endo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Cosa ___ facendo? (tu)",
+    "options": [
+     "stai",
+     "sei",
+     "stia"
+    ],
+    "answer": "stai",
+    "explain": "stare, tu → stai."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Noi stiamo ___ (mangiare).",
+    "answer": [
+     "mangiando"
+    ],
+    "explain": "-are → -ando."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Marco sta ___ . Non disturbarlo!",
+    "options": [
+     "dormendo",
+     "dormando",
+     "dorme"
+    ],
+    "answer": "dormendo",
+    "explain": "-ire → -endo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Loro ___ guardando un film.",
+    "options": [
+     "stanno",
+     "sono",
+     "stano"
+    ],
+    "answer": "stanno",
+    "explain": "stare, loro → stanno."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Che cosa stai ___ (fare)?",
+    "answer": [
+     "facendo"
+    ],
+    "explain": "fare → facendo."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Sto ___ un caffè. Ne vuoi uno?",
+    "options": [
+     "bevendo",
+     "bendo",
+     "bevando"
+    ],
+    "answer": "bevendo",
+    "explain": "bere → bevendo."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Aspetta, ___ arrivando! (io)",
+    "options": [
+     "sto",
+     "sono",
+     "stai"
+    ],
+    "answer": "sto",
+    "explain": "Ich komme gleich → Sto arrivando."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Lei sta ___ (parlare) al telefono.",
+    "answer": [
+     "parlando"
+    ],
+    "explain": "-are → -ando."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Voi ___ studiando?",
+    "options": [
+     "state",
+     "siete",
+     "stiate"
+    ],
+    "answer": "state",
+    "explain": "stare, voi → state."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Ieri alle otto ___ cenando.",
+    "options": [
+     "stavo",
+     "sto",
+     "sono stato"
+    ],
+    "answer": "stavo",
+    "explain": "War gerade dabei → stavo."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Cosa ___ (dire, du) ? Non capisco. (stai + Gerundium)",
+    "answer": [
+     "stai dicendo"
+    ],
+    "explain": "dire → dicendo."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Sta ___ . Prendi l'ombrello!",
+    "options": [
+     "piovendo",
+     "piovando",
+     "pioggia"
+    ],
+    "answer": "piovendo",
+    "explain": "piovere → piovendo."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Stavamo ___ quando è arrivato Luca.",
+    "options": [
+     "uscendo",
+     "uscando",
+     "usciti"
+    ],
+    "answer": "uscendo",
+    "explain": "-ire → -endo."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "I bambini stanno ___ (giocare) in giardino.",
+    "answer": [
+     "giocando"
+    ],
+    "explain": "-are → -ando."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Che cosa stai ___? – Una lettera.",
+    "options": [
+     "scrivendo",
+     "scrivando",
+     "scritto"
+    ],
+    "answer": "scrivendo",
+    "explain": "-ere → -endo."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Mi dispiace, il dottore sta ___ un paziente.",
+    "options": [
+     "visitando",
+     "visitendo",
+     "visita"
+    ],
+    "answer": "visitando",
+    "explain": "-are → -ando."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Sto ___ (cercare) le chiavi.",
+    "answer": [
+     "cercando"
+    ],
+    "explain": "-are → -ando."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Il film sta ___ . Sbrigati!",
+    "options": [
+     "cominciando",
+     "comincendo",
+     "comincia"
+    ],
+    "answer": "cominciando",
+    "explain": "-are → -ando."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Cosa stavi ___ quando ti ho chiamato?",
+    "options": [
+     "facendo",
+     "fando",
+     "fatto"
+    ],
+    "answer": "facendo",
+    "explain": "fare → facendo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-questo-quello",
+  "title": "Dieser und jener: questo, quello",
+  "level": "A2",
+  "summary": "Auf Dinge zeigen – nah (questo) und weiter weg (quello).",
+  "explanation": [
+   "questo = dieser/diese/dieses (nah): questo libro, questa casa, questi libri, queste case. Vor Vokal oft quest': quest'anno.",
+   "quello = jener / der da (weiter weg). Es verhält sich wie der bestimmte Artikel: quel libro (il), quello zaino (lo), quell'amico (l'), quella casa (la), quei libri (i), quegli amici (gli), quelle case (le).",
+   "Allein ohne Nomen: questo / quello (Questo è mio. Quello lì).",
+   "Feste Ausdrücke: quest'anno (dieses Jahr), stasera (= questa sera), stamattina (= questa mattina)."
+  ],
+  "examples": [
+   {
+    "target": "Questa pizza è buonissima!",
+    "de": "Diese Pizza ist super lecker!"
+   },
+   {
+    "target": "Quanto costa quel vestito?",
+    "de": "Wie viel kostet das Kleid da?"
+   },
+   {
+    "target": "Quegli studenti sono tedeschi.",
+    "de": "Die Studenten da sind Deutsche."
+   },
+   {
+    "target": "Quest'anno andiamo in Sicilia.",
+    "de": "Dieses Jahr fahren wir nach Sizilien."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ libro è interessante. (dieses)",
+    "options": [
+     "Questo",
+     "Questa",
+     "Quel"
+    ],
+    "answer": "Questo",
+    "explain": "männlich, nah → questo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ casa è mia. (dieses)",
+    "options": [
+     "Questa",
+     "Questo",
+     "Quella"
+    ],
+    "answer": "Questa",
+    "explain": "weiblich, nah → questa."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Quanto costa ___ borsa? (die da)",
+    "options": [
+     "quella",
+     "quel",
+     "questa"
+    ],
+    "answer": "quella",
+    "explain": "weiblich, weiter weg → quella."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Mi piace ___ vestito. (das da)",
+    "options": [
+     "quel",
+     "quello",
+     "quella"
+    ],
+    "answer": "quel",
+    "explain": "il vestito → quel."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "___ (diese, Mehrzahl) scarpe sono comode.",
+    "answer": [
+     "queste"
+    ],
+    "explain": "weiblich Mehrzahl → queste."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Chi è ___ ragazzo? (der da)",
+    "options": [
+     "quel",
+     "quello",
+     "quell'"
+    ],
+    "answer": "quel",
+    "explain": "il ragazzo → quel."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Chi sono ___ studenti? (die da)",
+    "options": [
+     "quegli",
+     "quei",
+     "quelli"
+    ],
+    "answer": "quegli",
+    "explain": "gli studenti → quegli."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ anno vado in Italia.",
+    "options": [
+     "Quest'",
+     "Questo",
+     "Quell'"
+    ],
+    "answer": "Quest'",
+    "explain": "vor Vokal → quest'anno."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Prendo ___ (jene, Mehrzahl, m) pomodori. (i pomodori)",
+    "answer": [
+     "quei"
+    ],
+    "explain": "i pomodori → quei."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Guarda ___ uomo! (der da)",
+    "options": [
+     "quell'",
+     "quel",
+     "quello"
+    ],
+    "answer": "quell'",
+    "explain": "l'uomo → quell'uomo."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "___ zaino è pesante. (der da)",
+    "options": [
+     "Quello",
+     "Quel",
+     "Quell'"
+    ],
+    "answer": "Quello",
+    "explain": "lo zaino → quello zaino."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "___ usciamo? (heute Abend)",
+    "options": [
+     "Stasera",
+     "Questa sere",
+     "Quella sera"
+    ],
+    "answer": "Stasera",
+    "explain": "questa sera → stasera."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "___ (diese, Mehrzahl, m) libri sono miei.",
+    "answer": [
+     "questi"
+    ],
+    "explain": "männlich Mehrzahl → questi."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Vorrei ___ mele lì. (die da)",
+    "options": [
+     "quelle",
+     "quegli",
+     "quei"
+    ],
+    "answer": "quelle",
+    "explain": "le mele → quelle."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Non questo, ___ lì!",
+    "options": [
+     "quello",
+     "quel",
+     "quell'"
+    ],
+    "answer": "quello",
+    "explain": "Ohne Nomen → quello."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Chi è ___ signora?",
+    "options": [
+     "quella",
+     "quel",
+     "quello"
+    ],
+    "answer": "quella",
+    "explain": "la signora → quella."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "___ (heute Morgen) ho bevuto due caffè.",
+    "answer": [
+     "Stamattina",
+     "Questa mattina"
+    ],
+    "explain": "questa mattina → stamattina."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Hai visto ___ amici di Marco?",
+    "options": [
+     "quegli",
+     "quei",
+     "quelle"
+    ],
+    "answer": "quegli",
+    "explain": "gli amici → quegli."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "___ è il mio numero.",
+    "options": [
+     "Questo",
+     "Questa",
+     "Quel"
+    ],
+    "answer": "Questo",
+    "explain": "Allein, „das hier“ → questo."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Ti piace ___ (diese) giacca?",
+    "answer": [
+     "questa"
+    ],
+    "explain": "weiblich, nah → questa."
+   }
+  ]
+ },
+ {
+  "id": "it-g-comparativi",
+  "title": "Vergleiche: più grande di, il più bello",
+  "level": "A2",
+  "summary": "Dinge vergleichen: mehr/weniger … als, genauso … wie, am meisten.",
+  "explanation": [
+   "più … di = mehr … als: Roma è più grande di Firenze. meno … di = weniger … als.",
+   "Vor Adjektiven, Verben oder Mengen, die direkt verglichen werden, steht che: È più facile parlare che scrivere. Ho più amici che soldi.",
+   "Gleich: (tanto) … quanto / (così) … come: Lui è alto quanto me.",
+   "Superlativ: il/la più … (di): la città più bella d'Italia. Unregelmäßig: buono → migliore, cattivo → peggiore, bene → meglio, male → peggio."
+  ],
+  "examples": [
+   {
+    "target": "Il treno è più veloce dell'autobus.",
+    "de": "Der Zug ist schneller als der Bus."
+   },
+   {
+    "target": "Questo vino è migliore.",
+    "de": "Dieser Wein ist besser."
+   },
+   {
+    "target": "È il ristorante più caro della città.",
+    "de": "Es ist das teuerste Restaurant der Stadt."
+   },
+   {
+    "target": "Sto meglio, grazie.",
+    "de": "Mir geht es besser, danke."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Milano è più grande ___ Bologna.",
+    "options": [
+     "di",
+     "che",
+     "come"
+    ],
+    "answer": "di",
+    "explain": "Vergleich von zwei Nomen/Namen → di."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Il caffè è più forte ___ tè.",
+    "options": [
+     "del",
+     "di",
+     "che il"
+    ],
+    "answer": "del",
+    "explain": "di + il → del."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "È più facile leggere ___ scrivere.",
+    "options": [
+     "che",
+     "di",
+     "del"
+    ],
+    "answer": "che",
+    "explain": "Zwei Verben → che."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Questa pizza è ___ (besser) di quella.",
+    "answer": [
+     "migliore"
+    ],
+    "explain": "buono → migliore."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Oggi sto ___ di ieri.",
+    "options": [
+     "meglio",
+     "migliore",
+     "più bene"
+    ],
+    "answer": "meglio",
+    "explain": "bene → meglio."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "È la città più bella ___ mondo.",
+    "options": [
+     "del",
+     "di",
+     "che il"
+    ],
+    "answer": "del",
+    "explain": "Superlativ + di + il → del mondo."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Marco è alto ___ (wie) suo padre.",
+    "answer": [
+     "quanto",
+     "come"
+    ],
+    "explain": "tanto … quanto / così … come."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Il film è ___ interessante del libro.",
+    "options": [
+     "meno",
+     "più meno",
+     "tanto"
+    ],
+    "answer": "meno",
+    "explain": "weniger … als → meno … di."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Questo è il ___ ristorante della città.",
+    "options": [
+     "migliore",
+     "più buono che",
+     "meglio"
+    ],
+    "answer": "migliore",
+    "explain": "il migliore = der beste."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Il tempo oggi è ___ (schlechter) di ieri.",
+    "answer": [
+     "peggiore",
+     "peggio"
+    ],
+    "explain": "cattivo → peggiore."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Ho più amici ___ nemici.",
+    "options": [
+     "che",
+     "di",
+     "dei"
+    ],
+    "answer": "che",
+    "explain": "Zwei Mengen direkt verglichen → che."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Lei è ___ simpatica della sorella.",
+    "options": [
+     "più",
+     "tanto",
+     "molto più di"
+    ],
+    "answer": "più",
+    "explain": "mehr … als → più … di."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Parla italiano ___ di me.",
+    "options": [
+     "meglio",
+     "migliore",
+     "più buono"
+    ],
+    "answer": "meglio",
+    "explain": "Adverb (wie man spricht) → meglio."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "È il giorno più ___ (schön) della mia vita.",
+    "answer": [
+     "bello"
+    ],
+    "explain": "il giorno più bello."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "La Sicilia è più calda ___ Lombardia.",
+    "options": [
+     "della",
+     "di",
+     "che"
+    ],
+    "answer": "della",
+    "explain": "di + la → della."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Questo esercizio è ___ difficile quanto l'altro.",
+    "options": [
+     "tanto",
+     "più",
+     "così"
+    ],
+    "answer": "tanto",
+    "explain": "tanto … quanto."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Sto ___ (schlechter) di ieri. (Adverb)",
+    "answer": [
+     "peggio"
+    ],
+    "explain": "male → peggio."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "È più bello d'estate ___ d'inverno.",
+    "options": [
+     "che",
+     "di",
+     "del"
+    ],
+    "answer": "che",
+    "explain": "Zwei Zeitangaben mit Präposition → che."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Il Monte Bianco è la montagna più alta ___ Europa.",
+    "options": [
+     "d'",
+     "in",
+     "dell'"
+    ],
+    "answer": "d'",
+    "explain": "Superlativ + di (vor Vokal d')."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Sei ___ (älter) di me? (più …)",
+    "answer": [
+     "più grande",
+     "più vecchio",
+     "più vecchia",
+     "maggiore"
+    ],
+    "explain": "älter → più grande / maggiore."
+   }
+  ]
+ },
+ {
+  "id": "it-g-modali",
+  "title": "Können, müssen, wollen: potere, dovere, volere, sapere",
+  "level": "A2",
+  "summary": "Die Modalverben und der Unterschied zwischen sapere und potere.",
+  "explanation": [
+   "potere = können/dürfen: posso, puoi, può, possiamo, potete, possono. dovere = müssen: devo, devi, deve, dobbiamo, dovete, devono. volere = wollen: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+   "Danach steht die Grundform: Devo lavorare. Posso entrare?",
+   "sapere + Grundform = etwas gelernt haben: So nuotare (Ich kann schwimmen). potere = Möglichkeit/Erlaubnis: Oggi non posso nuotare (heute geht es nicht).",
+   "In der Vergangenheit nehmen sie oft das Hilfsverb des folgenden Verbs: Sono dovuto partire. Ho dovuto lavorare."
+  ],
+  "examples": [
+   {
+    "target": "Posso pagare con la carta?",
+    "de": "Kann ich mit Karte zahlen?"
+   },
+   {
+    "target": "Devo andare, ciao!",
+    "de": "Ich muss los, tschüss!"
+   },
+   {
+    "target": "Sai parlare inglese?",
+    "de": "Kannst du Englisch?"
+   },
+   {
+    "target": "Vogliamo vedere il Colosseo.",
+    "de": "Wir wollen das Kolosseum sehen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ aprire la finestra? (Darf ich)",
+    "options": [
+     "Posso",
+     "So",
+     "Devo"
+    ],
+    "answer": "Posso",
+    "explain": "Erlaubnis → potere."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Domani ___ lavorare. (ich muss)",
+    "options": [
+     "devo",
+     "posso",
+     "voglio"
+    ],
+    "answer": "devo",
+    "explain": "müssen → devo."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Mio figlio ___ già leggere. (kann, gelernt)",
+    "options": [
+     "sa",
+     "può",
+     "deve"
+    ],
+    "answer": "sa",
+    "explain": "Fähigkeit gelernt → sapere."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Noi ___ (wollen) andare al mare.",
+    "answer": [
+     "vogliamo"
+    ],
+    "explain": "volere, noi → vogliamo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Tu ___ venire stasera?",
+    "options": [
+     "puoi",
+     "poi",
+     "può"
+    ],
+    "answer": "puoi",
+    "explain": "potere, tu → puoi."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Voi ___ (müssen) partire presto?",
+    "answer": [
+     "dovete"
+    ],
+    "explain": "dovere, voi → dovete."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Loro non ___ venire. (können nicht)",
+    "options": [
+     "possono",
+     "sanno",
+     "devono"
+    ],
+    "answer": "possono",
+    "explain": "potere, loro → possono."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ suonare il pianoforte? (Kannst du – gelernt)",
+    "options": [
+     "Sai",
+     "Puoi",
+     "Devi"
+    ],
+    "answer": "Sai",
+    "explain": "gelernt → sapere."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Lei ___ (müssen) studiare di più.",
+    "answer": [
+     "deve"
+    ],
+    "explain": "dovere, lei → deve."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Cosa ___ fare stasera? (willst du)",
+    "options": [
+     "vuoi",
+     "voi",
+     "vuole"
+    ],
+    "answer": "vuoi",
+    "explain": "volere, tu → vuoi."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Ieri ___ lavorare fino alle nove.",
+    "options": [
+     "ho dovuto",
+     "sono dovuto",
+     "devo"
+    ],
+    "answer": "ho dovuto",
+    "explain": "lavorare braucht avere → ho dovuto."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Ieri ___ partire presto. (Mann)",
+    "options": [
+     "sono dovuto",
+     "ho dovuto essere",
+     "devo"
+    ],
+    "answer": "sono dovuto",
+    "explain": "partire braucht essere → sono dovuto."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Mi dispiace, non ___ (können, ich).",
+    "answer": [
+     "posso"
+    ],
+    "explain": "potere, io → posso."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Loro ___ comprare una casa.",
+    "options": [
+     "vogliono",
+     "volono",
+     "vuolono"
+    ],
+    "answer": "vogliono",
+    "explain": "volere, loro → vogliono."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Non ___ nuotare, ho mal di schiena. (heute nicht möglich)",
+    "options": [
+     "posso",
+     "so",
+     "devo"
+    ],
+    "answer": "posso",
+    "explain": "Möglichkeit → potere."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Noi ___ (müssen) pagare adesso?",
+    "answer": [
+     "dobbiamo"
+    ],
+    "explain": "dovere, noi → dobbiamo."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "___ un caffè? (Möchtest du – volere)",
+    "options": [
+     "Vuoi",
+     "Puoi",
+     "Sai"
+    ],
+    "answer": "Vuoi",
+    "explain": "Willst du …? → Vuoi …?"
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Scusi, ___ ripetere, per favore? (Können Sie)",
+    "options": [
+     "può",
+     "puoi",
+     "sa"
+    ],
+    "answer": "può",
+    "explain": "Höflich (Lei) → può."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Non ___ (wissen) cucinare. (ich)",
+    "answer": [
+     "so"
+    ],
+    "explain": "sapere, io → so."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "I bambini ___ andare a letto alle nove.",
+    "options": [
+     "devono",
+     "dovono",
+     "deveno"
+    ],
+    "answer": "devono",
+    "explain": "dovere, loro → devono."
+   }
+  ]
+ },
+ {
+  "id": "it-g-negazione",
+  "title": "Verneinung: non … mai, niente, nessuno",
+  "level": "A2",
+  "summary": "Nie, nichts, niemand – im Italienischen mit doppelter Verneinung.",
+  "explanation": [
+   "Einfache Verneinung: non vor das Verb. Non parlo tedesco.",
+   "Doppelte Verneinung ist normal: non … mai (nie), non … niente/nulla (nichts), non … nessuno (niemand), non … più (nicht mehr), non … ancora (noch nicht).",
+   "Steht das Verneinungswort VOR dem Verb, fällt non weg: Nessuno è venuto. Niente è impossibile.",
+   "nessuno vor Nomen passt sich an wie un/uno/una: nessun problema, nessuna idea."
+  ],
+  "examples": [
+   {
+    "target": "Non mangio mai carne.",
+    "de": "Ich esse nie Fleisch."
+   },
+   {
+    "target": "Non ho visto nessuno.",
+    "de": "Ich habe niemanden gesehen."
+   },
+   {
+    "target": "Non c'è più latte.",
+    "de": "Es gibt keine Milch mehr."
+   },
+   {
+    "target": "Nessun problema!",
+    "de": "Kein Problem!"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Non bevo ___ caffè la sera. (nie)",
+    "options": [
+     "mai",
+     "niente",
+     "nessuno"
+    ],
+    "answer": "mai",
+    "explain": "nie → non … mai."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Non ho ___ fame. (nicht mehr)",
+    "options": [
+     "più",
+     "mai",
+     "ancora"
+    ],
+    "answer": "più",
+    "explain": "nicht mehr → non … più."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Non conosco ___ qui. (niemanden)",
+    "options": [
+     "nessuno",
+     "niente",
+     "mai"
+    ],
+    "answer": "nessuno",
+    "explain": "niemand → nessuno."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Non ho capito ___ . (nichts)",
+    "answer": [
+     "niente",
+     "nulla"
+    ],
+    "explain": "nichts → niente / nulla."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "___ è venuto alla festa.",
+    "options": [
+     "Nessuno",
+     "Non nessuno",
+     "Niente"
+    ],
+    "answer": "Nessuno",
+    "explain": "Vor dem Verb → ohne non."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Non sono ___ stato a Napoli. (noch nie)",
+    "options": [
+     "mai",
+     "più",
+     "niente"
+    ],
+    "answer": "mai",
+    "explain": "noch nie → non … mai."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Non ho ___ finito. (noch nicht)",
+    "options": [
+     "ancora",
+     "mai",
+     "più"
+    ],
+    "answer": "ancora",
+    "explain": "noch nicht → non … ancora."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "___ problema! (Kein)",
+    "answer": [
+     "Nessun"
+    ],
+    "explain": "nessun + männliches Nomen."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Non ho ___ idea.",
+    "options": [
+     "nessuna",
+     "nessun",
+     "nessuno"
+    ],
+    "answer": "nessuna",
+    "explain": "idea weiblich → nessuna."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Non voglio ___, grazie. (nichts)",
+    "options": [
+     "niente",
+     "nessuno",
+     "mai"
+    ],
+    "answer": "niente",
+    "explain": "nichts → niente."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Non lavoro ___ (nicht mehr) in banca.",
+    "answer": [
+     "più"
+    ],
+    "explain": "nicht mehr → più."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Non ho ___ fratelli né sorelle.",
+    "options": [
+     "né",
+     "o",
+     "neanche"
+    ],
+    "answer": "né",
+    "explain": "weder … noch → né … né."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Non ci vado ___. (auch nicht)",
+    "options": [
+     "neanche io",
+     "anche",
+     "mai io"
+    ],
+    "answer": "neanche io",
+    "explain": "ich auch nicht → neanche io."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Non è successo ___. (nichts)",
+    "answer": [
+     "niente",
+     "nulla"
+    ],
+    "explain": "nichts → niente."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "___ ha chiamato? – No, nessuno.",
+    "options": [
+     "Qualcuno",
+     "Nessuno",
+     "Niente"
+    ],
+    "answer": "Qualcuno",
+    "explain": "Frage nach „jemand“ → qualcuno."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ è perfetto.",
+    "options": [
+     "Nessuno",
+     "Non nessuno",
+     "Niente non"
+    ],
+    "answer": "Nessuno",
+    "explain": "Verneinungswort vor dem Verb → ohne non."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Non vedo ___ (niemanden).",
+    "answer": [
+     "nessuno"
+    ],
+    "explain": "niemand → nessuno."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Hai qualcosa da dichiarare? – No, ___.",
+    "options": [
+     "niente",
+     "nessuno",
+     "mai"
+    ],
+    "answer": "niente",
+    "explain": "nichts → niente."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Non mangio ___ carne né pesce.",
+    "options": [
+     "né",
+     "o",
+     "neanche"
+    ],
+    "answer": "né",
+    "explain": "weder … noch → né … né."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Non sono ___ (noch nicht) pronto.",
+    "answer": [
+     "ancora"
+    ],
+    "explain": "noch nicht → ancora."
+   }
+  ]
+ },
+ {
+  "id": "it-g-partitivo",
+  "title": "Etwas, einige: del pane, dei libri",
+  "level": "A2",
+  "summary": "Unbestimmte Mengen: di + Artikel, un po' di, alcuni, qualche.",
+  "explanation": [
+   "di + bestimmter Artikel = „etwas / einige“: del pane (etwas Brot), della frutta, dei pomodori, degli amici, delle mele.",
+   "Statt dessen auch: un po' di (ein bisschen): un po' di latte. alcuni/alcune + Mehrzahl: alcuni amici.",
+   "qualche + EINZAHL, bedeutet aber „einige“: qualche giorno (ein paar Tage), qualche volta (manchmal).",
+   "In Verneinungen fällt der Teilungsartikel meist weg: Non ho pane."
+  ],
+  "examples": [
+   {
+    "target": "Vorrei del pane, per favore.",
+    "de": "Ich hätte gern etwas Brot, bitte."
+   },
+   {
+    "target": "Ho comprato delle mele.",
+    "de": "Ich habe ein paar Äpfel gekauft."
+   },
+   {
+    "target": "Restiamo qualche giorno.",
+    "de": "Wir bleiben ein paar Tage."
+   },
+   {
+    "target": "Mi dai un po' d'acqua?",
+    "de": "Gibst du mir ein bisschen Wasser?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Vorrei ___ formaggio.",
+    "options": [
+     "del",
+     "dello",
+     "della"
+    ],
+    "answer": "del",
+    "explain": "il formaggio → del."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Compro ___ mele.",
+    "options": [
+     "delle",
+     "dei",
+     "degli"
+    ],
+    "answer": "delle",
+    "explain": "le mele → delle."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Ho invitato ___ amici.",
+    "options": [
+     "degli",
+     "dei",
+     "delle"
+    ],
+    "answer": "degli",
+    "explain": "gli amici → degli."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "C'è ___ acqua? (etwas, l'acqua)",
+    "answer": [
+     "dell'"
+    ],
+    "explain": "l'acqua → dell'."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Prendo ___ pomodori.",
+    "options": [
+     "dei",
+     "degli",
+     "delle"
+    ],
+    "answer": "dei",
+    "explain": "i pomodori → dei."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Restiamo ___ giorno.",
+    "options": [
+     "qualche",
+     "qualche i",
+     "alcuni"
+    ],
+    "answer": "qualche",
+    "explain": "qualche + Einzahl."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Ho ___ amici a Roma.",
+    "options": [
+     "alcuni",
+     "qualche",
+     "alcune"
+    ],
+    "answer": "alcuni",
+    "explain": "alcuni + männliche Mehrzahl."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Vuoi un ___ di zucchero?",
+    "answer": [
+     "po'"
+    ],
+    "explain": "un po' di = ein bisschen."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ volta vado al cinema.",
+    "options": [
+     "Qualche",
+     "Alcune",
+     "Della"
+    ],
+    "answer": "Qualche",
+    "explain": "qualche volta = manchmal."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Mi serve ___ zucchero.",
+    "options": [
+     "dello",
+     "del",
+     "della"
+    ],
+    "answer": "dello",
+    "explain": "lo zucchero → dello."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Abbiamo comprato ___ (etwas) frutta.",
+    "answer": [
+     "della"
+    ],
+    "explain": "la frutta → della."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Non ho ___ soldi.",
+    "options": [
+     "–",
+     "dei",
+     "qualche"
+    ],
+    "answer": "–",
+    "explain": "Verneinung → meist kein Teilungsartikel (– = nichts)."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Ci sono ___ studenti in biblioteca.",
+    "options": [
+     "alcuni",
+     "qualche",
+     "alcune"
+    ],
+    "answer": "alcuni",
+    "explain": "alcuni + männliche Mehrzahl."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Vorrei ___ spaghetti.",
+    "options": [
+     "degli",
+     "dei",
+     "delle"
+    ],
+    "answer": "degli",
+    "explain": "gli spaghetti → degli."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Ho ___ (einige) domande. (weiblich)",
+    "answer": [
+     "alcune",
+     "delle"
+    ],
+    "explain": "weiblich Mehrzahl → alcune / delle."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Aggiungi un po' ___ sale.",
+    "options": [
+     "di",
+     "del",
+     "da"
+    ],
+    "answer": "di",
+    "explain": "un po' di + Nomen ohne Artikel."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Ho letto ___ libro di Camilleri.",
+    "options": [
+     "qualche",
+     "alcuni",
+     "dei"
+    ],
+    "answer": "qualche",
+    "explain": "qualche + Einzahl."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Mi dai ___ (etwas) vino?",
+    "answer": [
+     "del"
+    ],
+    "explain": "il vino → del."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Abbiamo visto ___ belle chiese.",
+    "options": [
+     "delle",
+     "dei",
+     "qualche"
+    ],
+    "answer": "delle",
+    "explain": "le chiese → delle."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Prendi ___ biscotto!",
+    "options": [
+     "qualche",
+     "alcuni",
+     "dei"
+    ],
+    "answer": "qualche",
+    "explain": "qualche + Einzahl = ein paar Kekse."
    }
   ]
  },
