@@ -750,10 +750,10 @@
   "id": "en-v084",
   "topic": "Arbeit & Karriere",
   "level": "B2",
-  "de": "befördert werden",
-  "target": "to get promoted",
-  "example": "She got promoted to team leader last spring.",
-  "exampleDe": "Sie wurde letzten Frühling zur Teamleiterin befördert."
+  "de": "eine Gehaltserhöhung bekommen",
+  "target": "to get a pay rise",
+  "example": "She got a pay rise after her review.",
+  "exampleDe": "Sie hat nach dem Mitarbeitergespräch eine Gehaltserhöhung bekommen."
  },
  {
   "id": "en-v085",
@@ -930,28 +930,28 @@
   "id": "en-v104",
   "topic": "Gefühle & Charakter",
   "level": "B2",
-  "de": "enttäuscht",
-  "target": "disappointed",
-  "example": "I was really disappointed with the film.",
-  "exampleDe": "Ich war von dem Film echt enttäuscht."
+  "de": "gespannt, neugierig",
+  "target": "curious",
+  "example": "I'm curious to know what happened.",
+  "exampleDe": "Ich bin gespannt, was passiert ist."
  },
  {
   "id": "en-v105",
   "topic": "Gefühle & Charakter",
   "level": "B2",
-  "de": "erleichtert",
-  "target": "relieved",
-  "example": "I'm so relieved the exam is over.",
-  "exampleDe": "Ich bin so erleichtert, dass die Prüfung vorbei ist."
+  "de": "dankbar",
+  "target": "grateful",
+  "example": "I'm really grateful for your help.",
+  "exampleDe": "Ich bin dir wirklich dankbar für deine Hilfe."
  },
  {
   "id": "en-v106",
   "topic": "Gefühle & Charakter",
   "level": "B2",
-  "de": "genervt, verärgert",
-  "target": "annoyed",
-  "example": "I get annoyed when people are late.",
-  "exampleDe": "Ich ärgere mich, wenn Leute zu spät kommen."
+  "de": "frustriert",
+  "target": "frustrated",
+  "example": "I get frustrated when technology doesn't work.",
+  "exampleDe": "Ich bin frustriert, wenn die Technik nicht funktioniert."
  },
  {
   "id": "en-v107",
@@ -1128,10 +1128,10 @@
   "id": "en-v126",
   "topic": "Phrasal Verbs",
   "level": "B2",
-  "de": "sich etwas ausdenken",
-  "target": "to come up with",
-  "example": "She came up with a brilliant idea.",
-  "exampleDe": "Sie hat sich eine geniale Idee ausgedacht."
+  "de": "mithalten mit",
+  "target": "to keep up with",
+  "example": "It's hard to keep up with all the changes.",
+  "exampleDe": "Es ist schwer, mit allen Änderungen mitzuhalten."
  },
  {
   "id": "en-v127",
@@ -1146,28 +1146,28 @@
   "id": "en-v128",
   "topic": "Phrasal Verbs",
   "level": "B2",
-  "de": "ertragen, sich gefallen lassen",
-  "target": "to put up with",
-  "example": "I can't put up with this noise any longer.",
-  "exampleDe": "Ich ertrage diesen Lärm nicht mehr länger."
+  "de": "weglassen",
+  "target": "to leave out",
+  "example": "Don't leave out any details.",
+  "exampleDe": "Lass keine Details weg."
  },
  {
   "id": "en-v129",
   "topic": "Phrasal Verbs",
   "level": "B2",
-  "de": "absagen",
-  "target": "to call off",
-  "example": "They called off the meeting.",
-  "exampleDe": "Sie haben die Besprechung abgesagt."
+  "de": "durchführen",
+  "target": "to carry out",
+  "example": "The survey was carried out last year.",
+  "exampleDe": "Die Umfrage wurde letztes Jahr durchgeführt."
  },
  {
   "id": "en-v130",
   "topic": "Phrasal Verbs",
   "level": "B2",
-  "de": "verschieben",
-  "target": "to put off",
-  "example": "Stop putting off your tax return!",
-  "exampleDe": "Hör auf, deine Steuererklärung aufzuschieben!"
+  "de": "ablehnen (Angebot)",
+  "target": "to turn down",
+  "example": "She turned down the job offer.",
+  "exampleDe": "Sie hat das Jobangebot abgelehnt."
  },
  {
   "id": "en-v131",
@@ -1699,5 +1699,455 @@
   "target": "That's the whole point.",
   "example": "That's the whole point – it has to be simple.",
   "exampleDe": "Das ist ja der springende Punkt – es muss einfach sein."
+ },
+ {
+  "id": "en-v190",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "unwillig, abgeneigt",
+  "target": "reluctant",
+  "example": "She was reluctant to admit she was wrong.",
+  "exampleDe": "Sie gab nur ungern zu, dass sie falsch lag."
+ },
+ {
+  "id": "en-v191",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "vorläufig, zaghaft",
+  "target": "tentative",
+  "example": "We've made some tentative plans for the summer.",
+  "exampleDe": "Wir haben ein paar vorläufige Pläne für den Sommer gemacht."
+ },
+ {
+  "id": "en-v192",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "eindeutig, unmissverständlich",
+  "target": "unequivocal",
+  "example": "The answer was an unequivocal no.",
+  "exampleDe": "Die Antwort war ein unmissverständliches Nein."
+ },
+ {
+  "id": "en-v193",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "subtil, kaum merklich",
+  "target": "subtle",
+  "example": "There's a subtle difference between the two.",
+  "exampleDe": "Es gibt einen feinen Unterschied zwischen den beiden."
+ },
+ {
+  "id": "en-v194",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "zweideutig",
+  "target": "ambiguous",
+  "example": "The wording of the contract is ambiguous.",
+  "exampleDe": "Der Wortlaut des Vertrags ist zweideutig."
+ },
+ {
+  "id": "en-v195",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "weit verbreitet",
+  "target": "pervasive",
+  "example": "There's a pervasive sense of uncertainty.",
+  "exampleDe": "Es herrscht ein weit verbreitetes Gefühl der Unsicherheit."
+ },
+ {
+  "id": "en-v196",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "schlau, gerissen",
+  "target": "shrewd",
+  "example": "She's a shrewd negotiator.",
+  "exampleDe": "Sie ist eine gewiefte Verhandlerin."
+ },
+ {
+  "id": "en-v197",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "pedantisch, kleinlich",
+  "target": "pedantic",
+  "example": "Sorry to be pedantic, but it's \"fewer\", not \"less\".",
+  "exampleDe": "Entschuldige die Pedanterie, aber es heißt „fewer“, nicht „less“."
+ },
+ {
+  "id": "en-v198",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "vergänglich, flüchtig",
+  "target": "fleeting",
+  "example": "It was just a fleeting moment of doubt.",
+  "exampleDe": "Es war nur ein flüchtiger Moment des Zweifels."
+ },
+ {
+  "id": "en-v199",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "unverblümt, direkt",
+  "target": "blunt",
+  "example": "To be blunt, the report isn't good enough.",
+  "exampleDe": "Um es unverblümt zu sagen: Der Bericht ist nicht gut genug."
+ },
+ {
+  "id": "en-v200",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "wortgewandt",
+  "target": "articulate",
+  "example": "He's very articulate for someone so young.",
+  "exampleDe": "Er ist sehr wortgewandt für jemanden, der so jung ist."
+ },
+ {
+  "id": "en-v201",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "unbeschwert, sorglos",
+  "target": "carefree",
+  "example": "We spent a carefree summer by the lake.",
+  "exampleDe": "Wir verbrachten einen unbeschwerten Sommer am See."
+ },
+ {
+  "id": "en-v202",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "verschlimmern",
+  "target": "to exacerbate",
+  "example": "The delays only exacerbated the problem.",
+  "exampleDe": "Die Verzögerungen haben das Problem nur verschärft."
+ },
+ {
+  "id": "en-v203",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "lindern",
+  "target": "to alleviate",
+  "example": "The new road should alleviate traffic.",
+  "exampleDe": "Die neue Straße soll den Verkehr entlasten."
+ },
+ {
+  "id": "en-v204",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "beschönigen",
+  "target": "to gloss over",
+  "example": "The report glosses over the real issues.",
+  "exampleDe": "Der Bericht beschönigt die wahren Probleme."
+ },
+ {
+  "id": "en-v205",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "befürworten",
+  "target": "to advocate",
+  "example": "She advocates a four-day working week.",
+  "exampleDe": "Sie befürwortet eine Vier-Tage-Woche."
+ },
+ {
+  "id": "en-v206",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "verdeutlichen",
+  "target": "to illustrate",
+  "example": "Let me illustrate this with an example.",
+  "exampleDe": "Lassen Sie mich das an einem Beispiel verdeutlichen."
+ },
+ {
+  "id": "en-v207",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "anerkennen, einräumen",
+  "target": "to acknowledge",
+  "example": "He acknowledged that mistakes had been made.",
+  "exampleDe": "Er räumte ein, dass Fehler gemacht worden waren."
+ },
+ {
+  "id": "en-v208",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "untermauern",
+  "target": "to substantiate",
+  "example": "Can you substantiate that claim?",
+  "exampleDe": "Können Sie diese Behauptung belegen?"
+ },
+ {
+  "id": "en-v209",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "vorwegnehmen, rechnen mit",
+  "target": "to anticipate",
+  "example": "We didn't anticipate such a strong reaction.",
+  "exampleDe": "Mit einer so starken Reaktion haben wir nicht gerechnet."
+ },
+ {
+  "id": "en-v210",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "zusammenfassen",
+  "target": "to encapsulate",
+  "example": "That quote encapsulates the whole debate.",
+  "exampleDe": "Dieses Zitat fasst die ganze Debatte zusammen."
+ },
+ {
+  "id": "en-v211",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "Vorrang haben",
+  "target": "to take precedence",
+  "example": "Safety takes precedence over speed.",
+  "exampleDe": "Sicherheit hat Vorrang vor Geschwindigkeit."
+ },
+ {
+  "id": "en-v212",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "wohl, man könnte sagen",
+  "target": "arguably",
+  "example": "It's arguably the best film of the decade.",
+  "exampleDe": "Es ist wohl der beste Film des Jahrzehnts."
+ },
+ {
+  "id": "en-v213",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "zwangsläufig",
+  "target": "inevitably",
+  "example": "Inevitably, prices will rise.",
+  "exampleDe": "Zwangsläufig werden die Preise steigen."
+ },
+ {
+  "id": "en-v214",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "überflüssig zu sagen",
+  "target": "needless to say",
+  "example": "Needless to say, we were thrilled.",
+  "exampleDe": "Natürlich waren wir begeistert."
+ },
+ {
+  "id": "en-v215",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "vermutlich, angeblich",
+  "target": "supposedly",
+  "example": "It's supposedly the oldest pub in London.",
+  "exampleDe": "Es ist angeblich der älteste Pub Londons."
+ },
+ {
+  "id": "en-v216",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "bezeichnenderweise",
+  "target": "tellingly",
+  "example": "Tellingly, nobody asked any questions.",
+  "exampleDe": "Bezeichnenderweise stellte niemand Fragen."
+ },
+ {
+  "id": "en-v217",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "um es milde auszudrücken",
+  "target": "to put it mildly",
+  "example": "The meeting was tense, to put it mildly.",
+  "exampleDe": "Das Meeting war angespannt, um es milde auszudrücken."
+ },
+ {
+  "id": "en-v218",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "wenn man es genau nimmt",
+  "target": "when it comes down to it",
+  "example": "When it comes down to it, it's about trust.",
+  "exampleDe": "Wenn man es genau nimmt, geht es um Vertrauen."
+ },
+ {
+  "id": "en-v219",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "ohne Frage",
+  "target": "without a shadow of a doubt",
+  "example": "She is, without a shadow of a doubt, the best.",
+  "exampleDe": "Sie ist ohne jeden Zweifel die Beste."
+ },
+ {
+  "id": "en-v220",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "in den sauren Apfel beißen",
+  "target": "to bite the bullet",
+  "example": "I bit the bullet and booked the dentist.",
+  "exampleDe": "Ich habe in den sauren Apfel gebissen und einen Zahnarzttermin gemacht."
+ },
+ {
+  "id": "en-v221",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "das Kind mit dem Bade ausschütten",
+  "target": "to throw the baby out with the bathwater",
+  "example": "Let's fix the plan, not throw the baby out with the bathwater.",
+  "exampleDe": "Lass uns den Plan verbessern, nicht das Kind mit dem Bade ausschütten."
+ },
+ {
+  "id": "en-v222",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "jemandem reinen Wein einschenken",
+  "target": "to give it to sb straight",
+  "example": "Give it to me straight – is it serious?",
+  "exampleDe": "Sag es mir ehrlich – ist es ernst?"
+ },
+ {
+  "id": "en-v223",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "etwas in petto haben",
+  "target": "to have sth up your sleeve",
+  "example": "Don't worry, I've got a plan up my sleeve.",
+  "exampleDe": "Keine Sorge, ich habe einen Plan in petto."
+ },
+ {
+  "id": "en-v224",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "etwas auf die lange Bank schieben",
+  "target": "to kick sth into the long grass",
+  "example": "The proposal was kicked into the long grass.",
+  "exampleDe": "Der Vorschlag wurde auf die lange Bank geschoben."
+ },
+ {
+  "id": "en-v225",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "um ein Thema herumreden",
+  "target": "to skirt around the issue",
+  "example": "Politicians often skirt around the issue.",
+  "exampleDe": "Politiker reden oft um das Thema herum."
+ },
+ {
+  "id": "en-v226",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "den Ton angeben",
+  "target": "to call the shots",
+  "example": "In this house, the cat calls the shots.",
+  "exampleDe": "In diesem Haus hat die Katze das Sagen."
+ },
+ {
+  "id": "en-v227",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "zwischen den Zeilen lesen",
+  "target": "to read between the lines",
+  "example": "If you read between the lines, he's unhappy.",
+  "exampleDe": "Wenn man zwischen den Zeilen liest, ist er unzufrieden."
+ },
+ {
+  "id": "en-v228",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "nicht das Gelbe vom Ei",
+  "target": "not all it's cracked up to be",
+  "example": "The hotel wasn't all it was cracked up to be.",
+  "exampleDe": "Das Hotel war nicht das Gelbe vom Ei."
+ },
+ {
+  "id": "en-v229",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "ein zweischneidiges Schwert",
+  "target": "a double-edged sword",
+  "example": "Fame can be a double-edged sword.",
+  "exampleDe": "Ruhm kann ein zweischneidiges Schwert sein."
+ },
+ {
+  "id": "en-v230",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "alles auf eine Karte setzen",
+  "target": "to put all your eggs in one basket",
+  "example": "Don't put all your eggs in one basket.",
+  "exampleDe": "Setz nicht alles auf eine Karte."
+ },
+ {
+  "id": "en-v231",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "Haarspalterei betreiben",
+  "target": "to split hairs",
+  "example": "Now you're just splitting hairs.",
+  "exampleDe": "Jetzt betreibst du nur noch Haarspalterei."
+ },
+ {
+  "id": "en-v232",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "nicht schlecht (= sehr gut)",
+  "target": "not bad at all",
+  "example": "\"How was the concert?\" – \"Not bad at all.\"",
+  "exampleDe": "„Wie war das Konzert?“ – „Richtig gut.“"
+ },
+ {
+  "id": "en-v233",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "ein bisschen unglücklich (= Katastrophe)",
+  "target": "a bit unfortunate",
+  "example": "Losing the files was a bit unfortunate.",
+  "exampleDe": "Dass die Dateien weg sind, ist eine ziemliche Katastrophe."
+ },
+ {
+  "id": "en-v234",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "Ich höre, was du sagst (= Ich stimme nicht zu)",
+  "target": "I hear what you're saying",
+  "example": "I hear what you're saying, but we'll do it my way.",
+  "exampleDe": "Ich verstehe dich, aber wir machen es auf meine Art."
+ },
+ {
+  "id": "en-v235",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "Bei allem Respekt (= Du liegst falsch)",
+  "target": "with the greatest respect",
+  "example": "With the greatest respect, that's nonsense.",
+  "exampleDe": "Bei allem Respekt, das ist Unsinn."
+ },
+ {
+  "id": "en-v236",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "Ich werde es bedenken (= eher nein)",
+  "target": "I'll bear it in mind",
+  "example": "Thanks for the idea, I'll bear it in mind.",
+  "exampleDe": "Danke für die Idee, ich behalte sie im Hinterkopf."
+ },
+ {
+  "id": "en-v237",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "trockener Humor",
+  "target": "dry sense of humour",
+  "example": "He has a very dry sense of humour.",
+  "exampleDe": "Er hat einen sehr trockenen Humor."
+ },
+ {
+  "id": "en-v238",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "jemanden auf den Arm nehmen",
+  "target": "to pull sb's leg",
+  "example": "Relax, I'm just pulling your leg!",
+  "exampleDe": "Entspann dich, ich nehm dich nur auf den Arm!"
+ },
+ {
+  "id": "en-v239",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "ironisch gemeint",
+  "target": "tongue-in-cheek",
+  "example": "It was a tongue-in-cheek remark.",
+  "exampleDe": "Das war eine augenzwinkernde Bemerkung."
  }
 ]

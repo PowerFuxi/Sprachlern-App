@@ -1790,5 +1790,581 @@
     "explain": "Feste Wendung."
    }
   ]
+ },
+ {
+  "id": "en-s-debate-c2",
+  "title": "Streitgespräch über ein heißes Thema",
+  "level": "C2",
+  "setting": "Eine Podiumsdiskussion zum Thema Tempolimit auf Autobahnen. Du vertrittst eine Position.",
+  "goal": "Argumente präzise aufbauen, Gegenargumente aufgreifen und rhetorisch souverän bleiben.",
+  "lines": [
+   {
+    "speaker": "Moderator",
+    "you": false,
+    "text": "Alex, you're in favour of a speed limit. Why?",
+    "de": "Alex, du bist für ein Tempolimit. Warum?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Put simply, it saves lives and reduces emissions. Those two points alone should settle the matter.",
+    "de": "Einfach gesagt: Es rettet Leben und senkt Emissionen. Diese beiden Punkte allein sollten die Sache klären."
+   },
+   {
+    "speaker": "Opponent",
+    "you": false,
+    "text": "With respect, the data on safety is far from conclusive.",
+    "de": "Bei allem Respekt, die Daten zur Sicherheit sind alles andere als eindeutig."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd take issue with that. Admittedly, the studies vary, but not one of them suggests higher speeds are safer.",
+    "de": "Da muss ich widersprechen. Zugegeben, die Studien unterscheiden sich, aber keine einzige deutet darauf hin, dass höhere Geschwindigkeiten sicherer sind."
+   },
+   {
+    "speaker": "Opponent",
+    "you": false,
+    "text": "But surely it's a question of personal freedom?",
+    "de": "Aber es geht doch sicher um persönliche Freiheit?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Freedom, yes – but my freedom ends where it endangers others. Much as I enjoy driving, that's a line I'm not prepared to cross.",
+    "de": "Freiheit, ja – aber meine Freiheit endet dort, wo sie andere gefährdet. So gern ich Auto fahre, diese Grenze will ich nicht überschreiten."
+   },
+   {
+    "speaker": "Opponent",
+    "you": false,
+    "text": "So you'd sacrifice freedom for marginal gains?",
+    "de": "Sie würden also Freiheit für minimale Vorteile opfern?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a slight misrepresentation of what I said. The gains are anything but marginal – we're talking about hundreds of lives a year.",
+    "de": "Das gibt meine Aussage leicht verzerrt wieder. Die Vorteile sind alles andere als minimal – es geht um Hunderte Leben pro Jahr."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Put simply, …",
+    "de": "Einfach gesagt …"
+   },
+   {
+    "target": "I'd take issue with that.",
+    "de": "Da muss ich widersprechen."
+   },
+   {
+    "target": "far from conclusive",
+    "de": "alles andere als eindeutig"
+   },
+   {
+    "target": "That's a slight misrepresentation of what I said.",
+    "de": "Das gibt meine Aussage verzerrt wieder."
+   },
+   {
+    "target": "anything but …",
+    "de": "alles andere als …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du widersprichst gehoben und bestimmt.",
+    "options": [
+     "I'd take issue with that.",
+     "No, false.",
+     "I take a problem with it."
+    ],
+    "answer": 0,
+    "explain": "take issue with = widersprechen, bemängeln."
+   },
+   {
+    "id": "2",
+    "prompt": "Dein Gegner verdreht deine Worte.",
+    "options": [
+     "That's a slight misrepresentation of what I said.",
+     "You're lying.",
+     "That's not what I meaned."
+    ],
+    "answer": 0,
+    "explain": "Höflich, aber unmissverständlich – sehr britisch."
+   },
+   {
+    "id": "3",
+    "prompt": "„alles andere als einfach“",
+    "options": [
+     "anything but easy",
+     "everything but easy",
+     "all other than easy"
+    ],
+    "answer": 0,
+    "explain": "anything but = alles andere als."
+   }
+  ]
+ },
+ {
+  "id": "en-s-party-irony",
+  "title": "Smalltalk mit britischer Ironie",
+  "level": "C2",
+  "setting": "Eine Gartenparty in Oxford. Es regnet seit Stunden. Du unterhältst dich mit Gastgeber Rupert.",
+  "goal": "Understatement und Ironie verstehen und selbst locker mitspielen.",
+  "lines": [
+   {
+    "speaker": "Rupert",
+    "you": false,
+    "text": "Lovely weather we're having, isn't it?",
+    "de": "Herrliches Wetter heute, nicht wahr?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Glorious. I'm thinking of taking up swimming – it seems the garden's halfway there already.",
+    "de": "Prächtig. Ich überlege, mit dem Schwimmen anzufangen – der Garten ist ja schon halb so weit."
+   },
+   {
+    "speaker": "Rupert",
+    "you": false,
+    "text": "Ha! Well, the barbecue was a bit of a non-starter, I'm afraid.",
+    "de": "Ha! Tja, das Grillen war leider ein ziemlicher Reinfall."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Not to worry. The sandwiches are quite something.",
+    "de": "Kein Problem. Die Sandwiches sind schon was."
+   },
+   {
+    "speaker": "Rupert",
+    "you": false,
+    "text": "My wife made them. Between you and me, cooking isn't exactly her forte.",
+    "de": "Meine Frau hat sie gemacht. Unter uns: Kochen ist nicht gerade ihre Stärke."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd never have guessed. Mind you, the cucumber ones are rather good.",
+    "de": "Wäre ich nie drauf gekommen. Wobei, die mit Gurke sind ziemlich gut."
+   },
+   {
+    "speaker": "Rupert",
+    "you": false,
+    "text": "Diplomatic of you. You'll go far in this country.",
+    "de": "Diplomatisch von dir. Du wirst es in diesem Land weit bringen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've had years of practice. Shall we brave the rain for another drink?",
+    "de": "Ich hatte jahrelang Übung. Wagen wir uns für noch einen Drink in den Regen?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Lovely weather, isn't it? (bei Regen)",
+    "de": "Herrliches Wetter, oder? (ironisch)"
+   },
+   {
+    "target": "a bit of a non-starter",
+    "de": "ein ziemlicher Reinfall"
+   },
+   {
+    "target": "quite something",
+    "de": "schon etwas Besonderes (gut oder schlecht!)"
+   },
+   {
+    "target": "isn't exactly my forte",
+    "de": "ist nicht gerade meine Stärke"
+   },
+   {
+    "target": "Shall we brave the rain?",
+    "de": "Wagen wir uns in den Regen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Rupert sagt bei Regen „Lovely weather!“. Er meint:",
+    "options": [
+     "Das Wetter ist schrecklich.",
+     "Er mag Regen wirklich.",
+     "Es hört gleich auf."
+    ],
+    "answer": 0,
+    "explain": "Typische britische Ironie."
+   },
+   {
+    "id": "2",
+    "prompt": "„Cooking isn't exactly her forte“ heißt:",
+    "options": [
+     "Sie kocht ziemlich schlecht.",
+     "Sie kocht sehr gut.",
+     "Sie kocht nie."
+    ],
+    "answer": 0,
+    "explain": "not exactly = höfliche, starke Untertreibung."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst ironisch locker antworten.",
+    "options": [
+     "I'd never have guessed.",
+     "That is not true!",
+     "I am very sorry for this."
+    ],
+    "answer": 0,
+    "explain": "Trockene Ironie spielt mit."
+   }
+  ]
+ },
+ {
+  "id": "en-s-crisis",
+  "title": "Krisengespräch mit einem Kunden",
+  "level": "C2",
+  "setting": "Wegen eines Systemausfalls konnte ein wichtiger Kunde einen Tag lang nicht arbeiten. Der Kunde ist verärgert.",
+  "goal": "Verantwortung übernehmen, deeskalieren und Vertrauen zurückgewinnen.",
+  "lines": [
+   {
+    "speaker": "Client",
+    "you": false,
+    "text": "Frankly, this is unacceptable. We lost an entire day of business.",
+    "de": "Ehrlich gesagt ist das inakzeptabel. Uns ist ein ganzer Geschäftstag verloren gegangen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "You're absolutely right, and I won't make excuses. We let you down, and I'm sorry.",
+    "de": "Sie haben völlig recht, und ich suche keine Ausreden. Wir haben Sie im Stich gelassen, und das tut mir leid."
+   },
+   {
+    "speaker": "Client",
+    "you": false,
+    "text": "I need to know this won't happen again.",
+    "de": "Ich muss wissen, dass das nicht wieder passiert."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Understandably. The root cause was a faulty update, which has since been rolled back. We've also put an extra layer of testing in place.",
+    "de": "Verständlich. Ursache war ein fehlerhaftes Update, das inzwischen zurückgenommen wurde. Außerdem haben wir eine zusätzliche Testebene eingeführt."
+   },
+   {
+    "speaker": "Client",
+    "you": false,
+    "text": "That's all well and good, but what about our losses?",
+    "de": "Schön und gut, aber was ist mit unseren Verlusten?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a fair point. I've already spoken to our director, and we'd like to offer you three months' service free of charge.",
+    "de": "Berechtigter Punkt. Ich habe bereits mit unserer Direktorin gesprochen, und wir möchten Ihnen drei Monate kostenlosen Service anbieten."
+   },
+   {
+    "speaker": "Client",
+    "you": false,
+    "text": "Well, that's a start.",
+    "de": "Na ja, das ist ein Anfang."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "And should anything like this ever happen again, you'll have my direct number. I'll personally see to it.",
+    "de": "Und sollte so etwas jemals wieder passieren, haben Sie meine Direktnummer. Ich kümmere mich persönlich darum."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I won't make excuses.",
+    "de": "Ich suche keine Ausreden."
+   },
+   {
+    "target": "We let you down.",
+    "de": "Wir haben Sie im Stich gelassen."
+   },
+   {
+    "target": "The root cause was …",
+    "de": "Die eigentliche Ursache war …"
+   },
+   {
+    "target": "That's all well and good, but …",
+    "de": "Schön und gut, aber …"
+   },
+   {
+    "target": "I'll personally see to it.",
+    "de": "Ich kümmere mich persönlich darum."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du übernimmst Verantwortung.",
+    "options": [
+     "We let you down, and I'm sorry.",
+     "It was not our fault.",
+     "These things happen."
+    ],
+    "answer": 0,
+    "explain": "Klare Entschuldigung deeskaliert."
+   },
+   {
+    "id": "2",
+    "prompt": "„Schön und gut, aber …“",
+    "options": [
+     "That's all well and good, but …",
+     "That's all good and well, so …",
+     "Fine and good, but …"
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung mit leichter Skepsis."
+   },
+   {
+    "id": "3",
+    "prompt": "Formell: „Falls so etwas wieder passiert …“",
+    "options": [
+     "Should anything like this happen again, …",
+     "If would happen again, …",
+     "When it happens again, …"
+    ],
+    "answer": 0,
+    "explain": "Inversion mit should = gehoben."
+   }
+  ]
+ },
+ {
+  "id": "en-s-anecdote",
+  "title": "Eine Anekdote erzählen",
+  "level": "C2",
+  "setting": "Abends im Pub. Jemand fragt nach deinem peinlichsten Reiseerlebnis.",
+  "goal": "Spannend erzählen, mit Timing, Humor und lebendigen Formulierungen.",
+  "lines": [
+   {
+    "speaker": "Jamie",
+    "you": false,
+    "text": "Go on, what's the most embarrassing thing that's ever happened to you abroad?",
+    "de": "Los, was ist das Peinlichste, das dir je im Ausland passiert ist?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Oh, that's easy. Picture this: my first business trip to London, an important dinner with the client.",
+    "de": "Oh, das ist leicht. Stell dir vor: meine erste Geschäftsreise nach London, ein wichtiges Abendessen mit dem Kunden."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd been practising my small talk for days. So, keen to impress, I tell the CEO's wife that I'm very \"excited\" to meet her.",
+    "de": "Ich hatte tagelang Smalltalk geübt. Also, eifrig bemüht, Eindruck zu machen, sage ich der Frau des Chefs, ich sei sehr „excited“, sie kennenzulernen."
+   },
+   {
+    "speaker": "Jamie",
+    "you": false,
+    "text": "Nothing wrong with that.",
+    "de": "Daran ist nichts falsch."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No – but then I wanted to say I was getting a cold. In German, we say \"Ich bin erkältet\" … so I said, \"I'm afraid I'm a bit cold-blooded today.\"",
+    "de": "Nein – aber dann wollte ich sagen, dass ich mich erkälte. Im Deutschen sagt man „Ich bin erkältet“ … also sagte ich: „Ich bin heute leider etwas kaltblütig.“"
+   },
+   {
+    "speaker": "Jamie",
+    "you": false,
+    "text": "You didn't!",
+    "de": "Nein!"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I did. There was this deathly silence. And then, to my utter relief, she burst out laughing.",
+    "de": "Doch. Es herrschte Totenstille. Und dann, zu meiner riesigen Erleichterung, brach sie in Gelächter aus."
+   },
+   {
+    "speaker": "Jamie",
+    "you": false,
+    "text": "Brilliant. Did you get the contract?",
+    "de": "Genial. Habt ihr den Auftrag bekommen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Would you believe it – we did. She said anyone that honest must be trustworthy.",
+    "de": "Ob du es glaubst oder nicht – ja. Sie sagte, jemand so Ehrliches müsse vertrauenswürdig sein."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Picture this: …",
+    "de": "Stell dir vor: …"
+   },
+   {
+    "target": "keen to impress",
+    "de": "eifrig bemüht, Eindruck zu machen"
+   },
+   {
+    "target": "There was this deathly silence.",
+    "de": "Es herrschte Totenstille."
+   },
+   {
+    "target": "to my utter relief",
+    "de": "zu meiner riesigen Erleichterung"
+   },
+   {
+    "target": "Would you believe it, …",
+    "de": "Ob du es glaubst oder nicht, …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du beginnst eine Geschichte lebendig.",
+    "options": [
+     "Picture this: …",
+     "Imagine you this: …",
+     "Look at this picture: …"
+    ],
+    "answer": 0,
+    "explain": "Picture this = Stell dir vor (Erzählstil)."
+   },
+   {
+    "id": "2",
+    "prompt": "In Anekdoten wechseln Briten oft ins Präsens. Warum?",
+    "options": [
+     "Es macht die Erzählung lebendiger.",
+     "Es ist ein Fehler.",
+     "Nur in der Schriftsprache."
+    ],
+    "answer": 0,
+    "explain": "„So I tell her …“ – Erzählpräsens erzeugt Spannung."
+   },
+   {
+    "id": "3",
+    "prompt": "„Sie brach in Gelächter aus.“",
+    "options": [
+     "She burst out laughing.",
+     "She broke into laugh.",
+     "She exploded laughing."
+    ],
+    "answer": 0,
+    "explain": "burst out laughing = in Lachen ausbrechen."
+   }
+  ]
+ },
+ {
+  "id": "en-s-pitch",
+  "title": "Überzeugend pitchen",
+  "level": "C2",
+  "setting": "Du hast fünf Minuten, um Investoren von deiner Geschäftsidee zu überzeugen: eine App, die Lebensmittelreste von Restaurants günstig verkauft.",
+  "goal": "Prägnant, überzeugend und mit rhetorischen Mitteln präsentieren und auf kritische Fragen reagieren.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Every year, restaurants in this city alone throw away forty thousand tonnes of perfectly good food. Let that sink in.",
+    "de": "Jedes Jahr werfen Restaurants allein in dieser Stadt vierzigtausend Tonnen einwandfreie Lebensmittel weg. Lassen Sie das sacken."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "What we offer is simple: restaurants sell their surplus at the end of the day, and customers get a great meal at a third of the price.",
+    "de": "Was wir anbieten, ist einfach: Restaurants verkaufen ihre Überschüsse am Ende des Tages, und Kunden bekommen ein tolles Essen zu einem Drittel des Preises."
+   },
+   {
+    "speaker": "Investor",
+    "you": false,
+    "text": "There are already apps doing this. What makes yours different?",
+    "de": "Es gibt schon Apps, die das machen. Was unterscheidet Ihre?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Fair question. Unlike our competitors, we work exclusively with independent restaurants, and we handle delivery. That's our edge.",
+    "de": "Berechtigte Frage. Im Gegensatz zur Konkurrenz arbeiten wir ausschließlich mit unabhängigen Restaurants und übernehmen die Lieferung. Das ist unser Vorsprung."
+   },
+   {
+    "speaker": "Investor",
+    "you": false,
+    "text": "Delivery is notoriously expensive. How will you make money?",
+    "de": "Lieferung ist bekanntermaßen teuer. Wie wollen Sie Geld verdienen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Not only do we take a fifteen percent commission, but we've also partnered with a cargo-bike collective, which keeps costs remarkably low.",
+    "de": "Wir nehmen nicht nur fünfzehn Prozent Provision, sondern arbeiten auch mit einem Lastenrad-Kollektiv zusammen, was die Kosten bemerkenswert niedrig hält."
+   },
+   {
+    "speaker": "Investor",
+    "you": false,
+    "text": "And your traction so far?",
+    "de": "Und Ihre bisherige Zugkraft?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sixty restaurants and twelve thousand users in six months – without a penny spent on advertising. Imagine what we could do with your backing.",
+    "de": "Sechzig Restaurants und zwölftausend Nutzer in sechs Monaten – ohne einen Cent für Werbung. Stellen Sie sich vor, was wir mit Ihrer Unterstützung erreichen könnten."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Let that sink in.",
+    "de": "Lassen Sie das sacken."
+   },
+   {
+    "target": "What we offer is simple: …",
+    "de": "Was wir anbieten, ist einfach: …"
+   },
+   {
+    "target": "That's our edge.",
+    "de": "Das ist unser Vorsprung."
+   },
+   {
+    "target": "Not only do we …, but we also …",
+    "de": "Wir … nicht nur …, sondern auch …"
+   },
+   {
+    "target": "Imagine what we could do with your backing.",
+    "de": "Stellen Sie sich vor, was wir mit Ihrer Unterstützung erreichen könnten."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst nach einer starken Zahl eine Pause wirken lassen.",
+    "options": [
+     "Let that sink in.",
+     "Let that sink down.",
+     "Think about it now."
+    ],
+    "answer": 0,
+    "explain": "Rhetorische Pause – typisch für Pitches."
+   },
+   {
+    "id": "2",
+    "prompt": "Dein Wettbewerbsvorteil heißt umgangssprachlich …",
+    "options": [
+     "our edge",
+     "our corner",
+     "our side"
+    ],
+    "answer": 0,
+    "explain": "competitive edge = Wettbewerbsvorteil."
+   },
+   {
+    "id": "3",
+    "prompt": "Du betonst zwei Vorteile mit Inversion.",
+    "options": [
+     "Not only do we save money, but we also save time.",
+     "Not only we save money, but also time we save.",
+     "We not only do save money."
+    ],
+    "answer": 0,
+    "explain": "Not only + do + Subjekt …, but … also."
+   }
+  ]
  }
 ]

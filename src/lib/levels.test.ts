@@ -17,13 +17,13 @@ function finishLevel(p: ReturnType<typeof emptyProgress>, lang: 'en' | 'it', lev
 }
 
 describe('Niveaus', () => {
-  it('Kursziele: Englisch bis C2, Italienisch bis C1; jedes Niveau mit Inhalten ist vollständig', () => {
+  it('Kursziele: Englisch bis C2, Italienisch bis C1; jedes Niveau hat Inhalte', () => {
     expect(courseLevels('en')).toEqual(['B1', 'B2', 'C1', 'C2']);
     expect(courseLevels('it')).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
     for (const lang of ['en', 'it'] as const) {
       const c = CONTENT[lang];
       for (const x of [...c.vocab, ...c.grammar, ...c.situations]) expect(courseLevels(lang)).toContain(x.level);
-      for (const l of courseLevels(lang).filter((lv) => c.vocab.some((v) => v.level === lv))) {
+      for (const l of courseLevels(lang)) {
         expect(c.vocab.filter((x) => x.level === l).length, `${lang} ${l} Vokabeln`).toBeGreaterThanOrEqual(40);
         expect(c.grammar.filter((x) => x.level === l).length, `${lang} ${l} Grammatik`).toBeGreaterThanOrEqual(5);
         expect(c.situations.filter((x) => x.level === l).length, `${lang} ${l} Alltag`).toBeGreaterThanOrEqual(4);
@@ -54,11 +54,11 @@ describe('Niveaus', () => {
 
   it('lässt sich selbst freischalten, Neues kommt trotzdem zuerst vom leichteren Niveau', () => {
     const p = emptyProgress();
-    p.settings.unlocked = { en: 'B2' };
-    expect(unlockedLevel(CONTENT.en, p)).toBe('B2');
+    p.settings.unlocked = { en: 'C1' };
+    expect(unlockedLevel(CONTENT.en, p)).toBe('C1');
     const open = learnable(CONTENT.en, p);
     expect(open.vocab[0].level).toBe('B1');
-    expect(open.vocab.some((v) => v.level === 'B2')).toBe(true);
-    expect(open.vocab.some((v) => v.level === 'C1')).toBe(false);
+    expect(open.vocab.some((v) => v.level === 'C1')).toBe(true);
+    expect(open.vocab.some((v) => v.level === 'C2')).toBe(false);
   });
 });
