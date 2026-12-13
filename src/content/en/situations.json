@@ -121,6 +121,28 @@
     ],
     "answer": 0,
     "explain": "„I'd better get back to …“ ist eine freundliche Art, ein Gespräch zu beenden."
+   },
+   {
+    "id": "5",
+    "prompt": "Emma fragt: „How are you settling in?“ Was will sie wissen?",
+    "options": [
+     "Wie du dich einlebst.",
+     "Wo du wohnst.",
+     "Ob du dich setzen willst."
+    ],
+    "answer": 0,
+    "explain": "settle in = sich einleben."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst fragen, was sie vorher gemacht hat.",
+    "options": [
+     "What were you doing before this?",
+     "What did you before?",
+     "What have you done before here?"
+    ],
+    "answer": 0,
+    "explain": "Vergangenheit mit did/were: What were you doing before?"
    }
   ]
  },
@@ -258,6 +280,28 @@
     ],
     "answer": 1,
     "explain": "Mit „I'm sorry, but …“ und einer Frage klingt eine Beschwerde höflich."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst wissen, ob ein Gericht vegetarisch ist.",
+    "options": [
+     "Is this dish vegetarian?",
+     "Has this dish vegetarian?",
+     "Is vegetarian this dish?"
+    ],
+    "answer": 0,
+    "explain": "Frage mit is + Subjekt."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Kellner fragt: „Are you ready to order?“ Du brauchst noch Zeit.",
+    "options": [
+     "Could we have a few more minutes, please?",
+     "We are not ready, go away.",
+     "Give us time."
+    ],
+    "answer": 0,
+    "explain": "Höflich um mehr Zeit bitten."
    }
   ]
  },
@@ -372,6 +416,39 @@
     ],
     "answer": 1,
     "explain": "Indirekte Frage: Wortstellung wie im Aussagesatz (where gate B14 is)."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, wie viel Gepäck erlaubt ist.",
+    "options": [
+     "What's the baggage allowance?",
+     "How much luggages can I bring?",
+     "How many baggage I can take?"
+    ],
+    "answer": 0,
+    "explain": "baggage allowance = Freigepäck. luggage/baggage sind unzählbar."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Durchsage sagt „final call“. Was bedeutet das?",
+    "options": [
+     "Letzter Aufruf – sofort zum Gate!",
+     "Der Flug ist gestrichen.",
+     "Das Boarding beginnt in einer Stunde."
+    ],
+    "answer": 0,
+    "explain": "final call = letzter Aufruf."
+   },
+   {
+    "id": "6",
+    "prompt": "Dein Koffer ist zu schwer. Du fragst, was es kostet.",
+    "options": [
+     "How much is the excess baggage fee?",
+     "How much costs the heavy?",
+     "What is the price for too heavy?"
+    ],
+    "answer": 0,
+    "explain": "excess baggage = Übergepäck."
    }
   ]
  },
@@ -486,6 +563,39 @@
     ],
     "answer": 0,
     "explain": "Rezept vom Arzt = prescription. recipe = Kochrezept, receipt = Kassenbon."
+   },
+   {
+    "id": "4",
+    "prompt": "Der Arzt fragt: „Are you allergic to anything?“ Du hast eine Penicillin-Allergie.",
+    "options": [
+     "Yes, I'm allergic to penicillin.",
+     "Yes, I have allergic penicillin.",
+     "Yes, penicillin is allergy me."
+    ],
+    "answer": 0,
+    "explain": "be allergic to something."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst wissen, ob du die Tabletten vor oder nach dem Essen nehmen sollst.",
+    "options": [
+     "Should I take them before or after meals?",
+     "Must I eat them before food?",
+     "When I take them, before or after eating?"
+    ],
+    "answer": 0,
+    "explain": "take tablets = Tabletten nehmen."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst sagen, dass dir schwindelig ist.",
+    "options": [
+     "I feel dizzy.",
+     "I am dizzying.",
+     "I have dizzy."
+    ],
+    "answer": 0,
+    "explain": "I feel dizzy = mir ist schwindelig."
    }
   ]
  },
@@ -600,6 +710,39 @@
     ],
     "answer": 0,
     "explain": "„I (really) appreciate it“ ist eine natürliche Dankesformel."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst fragen, bis wann Frühstück serviert wird.",
+    "options": [
+     "What time is breakfast served until?",
+     "Until when is breakfast?",
+     "How long breakfast is?"
+    ],
+    "answer": 0,
+    "explain": "What time is … served until?"
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst später auschecken.",
+    "options": [
+     "Would it be possible to have a late checkout?",
+     "Can I check out late, yes?",
+     "I want to stay longer in the room."
+    ],
+    "answer": 0,
+    "explain": "late checkout = späteres Auschecken."
+   },
+   {
+    "id": "6",
+    "prompt": "Das WLAN-Passwort fehlt dir.",
+    "options": [
+     "Could you tell me the Wi-Fi password, please?",
+     "Give me the Wi-Fi.",
+     "Where is the internet code?"
+    ],
+    "answer": 0,
+    "explain": "Höfliche Bitte mit Could you …?"
    }
   ]
  },
@@ -726,6 +869,39 @@
     ],
     "answer": 2,
     "explain": "Zeigt Interesse an der Arbeit. Urlaub fragt man besser später."
+   },
+   {
+    "id": "4",
+    "prompt": "Man fragt: „Why do you want to leave your current job?“ Welche Antwort wirkt professionell?",
+    "options": [
+     "I'm looking for a new challenge and more responsibility.",
+     "My boss is terrible.",
+     "I'm bored and want more money."
+    ],
+    "answer": 0,
+    "explain": "Positiv und zukunftsorientiert antworten."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst sagen, dass du gut unter Druck arbeiten kannst.",
+    "options": [
+     "I work well under pressure.",
+     "I work good with pressure.",
+     "Pressure makes me working well."
+    ],
+    "answer": 0,
+    "explain": "work well under pressure."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst nach den nächsten Schritten.",
+    "options": [
+     "What are the next steps in the process?",
+     "What happens now with me?",
+     "When I get the job?"
+    ],
+    "answer": 0,
+    "explain": "next steps = nächste Schritte."
    }
   ]
  },
@@ -852,6 +1028,39 @@
     ],
     "answer": 1,
     "explain": "Schriftliche Bestätigung schützt dich."
+   },
+   {
+    "id": "4",
+    "prompt": "Der Mitarbeiter fragt nach deiner Bestellnummer.",
+    "options": [
+     "Sure, it's 48215.",
+     "My number is a order of 48215.",
+     "Order is 48215 number."
+    ],
+    "answer": 0,
+    "explain": "Kurz und klar antworten."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst wissen, wie lange der Ersatz dauert.",
+    "options": [
+     "How long will the replacement take?",
+     "How long takes the replacement?",
+     "When comes the new one?"
+    ],
+    "answer": 0,
+    "explain": "Frage mit will: How long will … take?"
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst ruhig bleiben, aber Druck machen.",
+    "options": [
+     "I'd appreciate it if this could be sorted out quickly.",
+     "Do it now or I complain!",
+     "This is your problem, not mine."
+    ],
+    "answer": 0,
+    "explain": "I'd appreciate it if … = höflicher Druck."
    }
   ]
  },
@@ -966,6 +1175,39 @@
     ],
     "answer": 1,
     "explain": "Feste Wendung: at the end of the day."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst eine eigene Erfahrung einbringen.",
+    "options": [
+     "In my experience, …",
+     "In my experiences of me, …",
+     "From my experiencing, …"
+    ],
+    "answer": 0,
+    "explain": "In my experience = meiner Erfahrung nach."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst das Thema wechseln, weil es zu hitzig wird.",
+    "options": [
+     "Shall we change the subject?",
+     "Stop talking about this.",
+     "Let's speak other thing."
+    ],
+    "answer": 0,
+    "explain": "change the subject = das Thema wechseln."
+   },
+   {
+    "id": "6",
+    "prompt": "„Da hast du recht, aber …“",
+    "options": [
+     "You have a point, but …",
+     "You have right, but …",
+     "You are right point, but …"
+    ],
+    "answer": 0,
+    "explain": "Nie „you have right“."
    }
   ]
  },
@@ -1092,6 +1334,39 @@
     ],
     "answer": 0,
     "explain": "think it over = es sich überlegen; get back to sb = sich wieder melden."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob Haustiere erlaubt sind.",
+    "options": [
+     "Are pets allowed?",
+     "Can I have animals here, allowed?",
+     "Are animals permitted to live?"
+    ],
+    "answer": 0,
+    "explain": "pets = Haustiere."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst wissen, wann die Wohnung frei ist.",
+    "options": [
+     "When is the flat available from?",
+     "When the flat is free?",
+     "From when is free?"
+    ],
+    "answer": 0,
+    "explain": "available from = frei ab."
+   },
+   {
+    "id": "6",
+    "prompt": "„Möbliert“ heißt auf Englisch …",
+    "options": [
+     "furnished",
+     "furnitured",
+     "with furnitures"
+    ],
+    "answer": 0,
+    "explain": "furnished / unfurnished."
    }
   ]
  },
@@ -1206,6 +1481,39 @@
     ],
     "answer": 0,
     "explain": "Feste Wendung im Büro-Englisch: touch base."
+   },
+   {
+    "id": "4",
+    "prompt": "Du hast nicht verstanden und willst nachfragen.",
+    "options": [
+     "Sorry, could you clarify what you mean by that?",
+     "What? Say again.",
+     "I don't understand you."
+    ],
+    "answer": 0,
+    "explain": "clarify = erläutern."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst einen Punkt auf später verschieben.",
+    "options": [
+     "Shall we park that for now?",
+     "Stop this topic.",
+     "We do it later, okay?"
+    ],
+    "answer": 0,
+    "explain": "park something = etwas vertagen (Meeting-Sprache)."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fasst Aufgaben am Ende zusammen.",
+    "options": [
+     "So, just to recap: …",
+     "So, the end: …",
+     "Finally summary: …"
+    ],
+    "answer": 0,
+    "explain": "to recap = kurz zusammenfassen."
    }
   ]
  },
@@ -1320,6 +1628,39 @@
     ],
     "answer": 0,
     "explain": "in writing = schriftlich."
+   },
+   {
+    "id": "4",
+    "prompt": "Die Personalerin sagt: „That's the top of our range.“ Was heißt das?",
+    "options": [
+     "Mehr ist laut Gehaltsband nicht drin.",
+     "Das ist ein Spitzenangebot.",
+     "Du bist der beste Kandidat."
+    ],
+    "answer": 0,
+    "explain": "range = Gehaltsband."
+   },
+   {
+    "id": "5",
+    "prompt": "Du schlägst statt mehr Geld etwas anderes vor.",
+    "options": [
+     "Would you consider an extra week of holiday instead?",
+     "Then give me more holidays.",
+     "Okay, no money, but holidays."
+    ],
+    "answer": 0,
+    "explain": "Would you consider …? = diplomatischer Vorschlag."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst Bedenkzeit.",
+    "options": [
+     "Could I have a day or two to think it over?",
+     "I must think, wait.",
+     "Let me sleep on it, ok, bye."
+    ],
+    "answer": 0,
+    "explain": "think it over = es sich überlegen."
    }
   ]
  },
@@ -1434,6 +1775,39 @@
     ],
     "answer": 0,
     "explain": "Feste Wendung: To sum up / In summary."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst auf eine Folie verweisen.",
+    "options": [
+     "If you look at this slide, you'll see …",
+     "Look the slide, you see …",
+     "See on slide, there is …"
+    ],
+    "answer": 0,
+    "explain": "If you look at … you'll see …"
+   },
+   {
+    "id": "5",
+    "prompt": "Jemand unterbricht. Du willst die Frage ans Ende verschieben.",
+    "options": [
+     "If you don't mind, I'll come back to that at the end.",
+     "Wait, not now.",
+     "Later please, I'm talking."
+    ],
+    "answer": 0,
+    "explain": "Höflich auf später verschieben."
+   },
+   {
+    "id": "6",
+    "prompt": "Ein deutlicher Anstieg heißt …",
+    "options": [
+     "a significant increase",
+     "a strong growing",
+     "a big more"
+    ],
+    "answer": 0,
+    "explain": "significant increase."
    }
   ]
  },
@@ -1554,6 +1928,39 @@
     ],
     "answer": 0,
     "explain": "Gemeinsame Lösung statt Vorwurf."
+   },
+   {
+    "id": "4",
+    "prompt": "Chris erklärt, dass er private Probleme hat. Du reagierst einfühlsam.",
+    "options": [
+     "I'm sorry to hear that. Is there anything I can do?",
+     "That's not my problem.",
+     "Okay, but work is work."
+    ],
+    "answer": 0,
+    "explain": "Empathie zeigen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst ein konkretes Ziel vereinbaren.",
+    "options": [
+     "Can we agree that the next report will be ready by Friday?",
+     "You must be faster.",
+     "Do better next time."
+    ],
+    "answer": 0,
+    "explain": "Konkrete Vereinbarung."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst Feedback auf die Situation, nicht die Person beziehen.",
+    "options": [
+     "I noticed the last two deadlines were missed.",
+     "You are always late.",
+     "You never do your job."
+    ],
+    "answer": 0,
+    "explain": "Beobachtung statt Vorwurf."
    }
   ]
  },
@@ -1674,6 +2081,39 @@
     ],
     "answer": 0,
     "explain": "drop sb a message/line = kurz schreiben."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst dich verabschieden, ohne unhöflich zu wirken.",
+    "options": [
+     "It was great talking to you – I'd better grab a coffee before the next talk.",
+     "Bye, I go now.",
+     "I'm bored, see you."
+    ],
+    "answer": 0,
+    "explain": "Freundlicher Abschluss mit Grund."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst nach der Meinung zum letzten Vortrag.",
+    "options": [
+     "What did you make of the last talk?",
+     "How did you make the last talk?",
+     "What you think about talk?"
+    ],
+    "answer": 0,
+    "explain": "What did you make of …? = Wie fandest du …?"
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst eine Visitenkarte geben.",
+    "options": [
+     "Here's my card.",
+     "Here is my visit card.",
+     "Take my business paper."
+    ],
+    "answer": 0,
+    "explain": "card / business card."
    }
   ]
  },
@@ -1788,6 +2228,39 @@
     ],
     "answer": 0,
     "explain": "Feste Wendung."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst Zustimmung zu einem Teil zeigen.",
+    "options": [
+     "I agree with you up to a point.",
+     "I agree to you a bit.",
+     "Partly I agree you."
+    ],
+    "answer": 0,
+    "explain": "up to a point = bis zu einem gewissen Grad."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst Fakten fordern.",
+    "options": [
+     "Do we have any data to back that up?",
+     "Show me numbers now.",
+     "Where are the facts of you?"
+    ],
+    "answer": 0,
+    "explain": "back up = belegen."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst dem Kollegen das Gesicht wahren lassen.",
+    "options": [
+     "It's an interesting idea – let's look at the risks together.",
+     "Your idea is bad.",
+     "That will never work."
+    ],
+    "answer": 0,
+    "explain": "Konstruktiv bleiben."
    }
   ]
  },
@@ -1902,6 +2375,39 @@
     ],
     "answer": 0,
     "explain": "anything but = alles andere als."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst ein Argument entkräften: „Das hält einer Prüfung nicht stand.“",
+    "options": [
+     "That doesn't stand up to scrutiny.",
+     "That doesn't stand in the check.",
+     "That is not resisting the test."
+    ],
+    "answer": 0,
+    "explain": "stand up to scrutiny."
+   },
+   {
+    "id": "5",
+    "prompt": "Du räumst etwas ein, bevor du widersprichst.",
+    "options": [
+     "Granted, there are some benefits. However, …",
+     "Okay yes, but no.",
+     "Fine, but you're wrong."
+    ],
+    "answer": 0,
+    "explain": "Granted, … = Zugegeben, …"
+   },
+   {
+    "id": "6",
+    "prompt": "„Das ist ein Scheinargument“ (Strohmann).",
+    "options": [
+     "That's a straw man argument.",
+     "That's a hay man argument.",
+     "That's a false person argument."
+    ],
+    "answer": 0,
+    "explain": "straw man = Strohmann."
    }
   ]
  },
@@ -2016,6 +2522,39 @@
     ],
     "answer": 0,
     "explain": "Trockene Ironie spielt mit."
+   },
+   {
+    "id": "4",
+    "prompt": "Jemand sagt: „Not bad at all!“ über ein Essen. Was meint er meist?",
+    "options": [
+     "Es ist richtig gut.",
+     "Es ist mittelmäßig.",
+     "Es schmeckt schlecht."
+    ],
+    "answer": 0,
+    "explain": "Britisches Understatement: not bad = sehr gut."
+   },
+   {
+    "id": "5",
+    "prompt": "„I'll bear it in mind“ heißt oft eher …",
+    "options": [
+     "Ich werde es wahrscheinlich nicht tun.",
+     "Ich mache es sofort.",
+     "Ich bin begeistert."
+    ],
+    "answer": 0,
+    "explain": "Höfliche Ablehnung."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst selbstironisch zugeben, dass du schlecht im Grillen bist.",
+    "options": [
+     "Barbecuing isn't exactly my strong suit.",
+     "I am the worst griller.",
+     "Barbecue is my enemy."
+    ],
+    "answer": 0,
+    "explain": "not exactly my strong suit = nicht gerade meine Stärke."
    }
   ]
  },
@@ -2130,6 +2669,39 @@
     ],
     "answer": 0,
     "explain": "Inversion mit should = gehoben."
+   },
+   {
+    "id": "4",
+    "prompt": "Du nennst einen konkreten nächsten Schritt.",
+    "options": [
+     "You'll have a full report on your desk by Friday.",
+     "We will see what happens.",
+     "Maybe we can do something."
+    ],
+    "answer": 0,
+    "explain": "Konkret und verbindlich."
+   },
+   {
+    "id": "5",
+    "prompt": "Du bietest eine Entschädigung an.",
+    "options": [
+     "As a gesture of goodwill, we'd like to offer you a month free of charge.",
+     "Here, take some money.",
+     "We give you free, okay?"
+    ],
+    "answer": 0,
+    "explain": "gesture of goodwill = Kulanz."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Kunde droht zu kündigen. Du reagierst ruhig.",
+    "options": [
+     "I completely understand your frustration. Let me show you what we've changed.",
+     "Fine, go then.",
+     "That's your decision."
+    ],
+    "answer": 0,
+    "explain": "Verständnis + Lösung."
    }
   ]
  },
@@ -2250,6 +2822,39 @@
     ],
     "answer": 0,
     "explain": "burst out laughing = in Lachen ausbrechen."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst die Spannung steigern: „Und dann, aus heiterem Himmel …“",
+    "options": [
+     "And then, out of the blue, …",
+     "And then, from the blue sky, …",
+     "And then, of nowhere sky, …"
+    ],
+    "answer": 0,
+    "explain": "out of the blue = aus heiterem Himmel."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst sagen: „Ich wäre am liebsten im Boden versunken.“",
+    "options": [
+     "I wanted the ground to swallow me up.",
+     "I wanted to sink in the floor.",
+     "I wished to be under the ground."
+    ],
+    "answer": 0,
+    "explain": "Feste Redewendung."
+   },
+   {
+    "id": "6",
+    "prompt": "Zum Schluss: „Lange Rede, kurzer Sinn …“",
+    "options": [
+     "Long story short, …",
+     "Long talk, short sense, …",
+     "Short of long, …"
+    ],
+    "answer": 0,
+    "explain": "Long story short."
    }
   ]
  },
@@ -2364,6 +2969,39 @@
     ],
     "answer": 0,
     "explain": "Not only + do + Subjekt …, but … also."
+   },
+   {
+    "id": "4",
+    "prompt": "Ein Investor fragt nach dem Break-even. Du antwortest selbstbewusst.",
+    "options": [
+     "We expect to break even within 18 months.",
+     "Break-even is coming maybe.",
+     "We hope to be not losing soon."
+    ],
+    "answer": 0,
+    "explain": "break even = Gewinnschwelle erreichen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst die Marktgröße betonen.",
+    "options": [
+     "We're talking about a 2-billion-pound market.",
+     "The market is big very.",
+     "There are many market."
+    ],
+    "answer": 0,
+    "explain": "We're talking about … = Es geht um …"
+   },
+   {
+    "id": "6",
+    "prompt": "Zum Abschluss: höflich um Fragen bitten.",
+    "options": [
+     "I'd be happy to take any questions.",
+     "Ask me if you want, or not.",
+     "Questions now, go."
+    ],
+    "answer": 0,
+    "explain": "take questions = Fragen beantworten."
    }
   ]
  }
