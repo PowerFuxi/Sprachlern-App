@@ -22876,5 +22876,1238 @@
   "target": "to twiddle your thumbs",
   "example": "I sat there twiddling my thumbs.",
   "exampleDe": "Ich saß da und drehte Däumchen."
+ },
+ {
+  "id": "en-v2543",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "gut",
+  "target": "good",
+  "example": "That's a good idea.",
+  "exampleDe": "Das ist eine gute Idee."
+ },
+ {
+  "id": "en-v2544",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "schlecht",
+  "target": "bad",
+  "example": "The weather is bad.",
+  "exampleDe": "Das Wetter ist schlecht."
+ },
+ {
+  "id": "en-v2545",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "groß",
+  "target": "big",
+  "example": "It's a big house.",
+  "exampleDe": "Es ist ein großes Haus."
+ },
+ {
+  "id": "en-v2546",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "klein",
+  "target": "small",
+  "example": "It's a small flat.",
+  "exampleDe": "Es ist eine kleine Wohnung."
+ },
+ {
+  "id": "en-v2547",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "groß (Person)",
+  "target": "tall",
+  "example": "He's very tall.",
+  "exampleDe": "Er ist sehr groß."
+ },
+ {
+  "id": "en-v2548",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "klein (Person)",
+  "target": "short",
+  "example": "She's quite short.",
+  "exampleDe": "Sie ist ziemlich klein."
+ },
+ {
+  "id": "en-v2549",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "lang",
+  "target": "long",
+  "example": "It's a long story.",
+  "exampleDe": "Das ist eine lange Geschichte."
+ },
+ {
+  "id": "en-v2550",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "neu",
+  "target": "new",
+  "example": "I need a new phone.",
+  "exampleDe": "Ich brauche ein neues Handy."
+ },
+ {
+  "id": "en-v2551",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "alt",
+  "target": "old",
+  "example": "This is an old photo.",
+  "exampleDe": "Das ist ein altes Foto."
+ },
+ {
+  "id": "en-v2552",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "jung",
+  "target": "young",
+  "example": "She's very young.",
+  "exampleDe": "Sie ist sehr jung."
+ },
+ {
+  "id": "en-v2553",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "schön",
+  "target": "beautiful",
+  "example": "What a beautiful day!",
+  "exampleDe": "Was für ein schöner Tag!"
+ },
+ {
+  "id": "en-v2554",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "hässlich",
+  "target": "ugly",
+  "example": "That's an ugly building.",
+  "exampleDe": "Das ist ein hässliches Gebäude."
+ },
+ {
+  "id": "en-v2555",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "nett",
+  "target": "nice",
+  "example": "She's really nice.",
+  "exampleDe": "Sie ist wirklich nett."
+ },
+ {
+  "id": "en-v2556",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "freundlich",
+  "target": "kind",
+  "example": "That's very kind of you.",
+  "exampleDe": "Das ist sehr nett von dir."
+ },
+ {
+  "id": "en-v2557",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "heiß",
+  "target": "hot",
+  "example": "It's hot today.",
+  "exampleDe": "Heute ist es heiß."
+ },
+ {
+  "id": "en-v2558",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "warm",
+  "target": "warm",
+  "example": "It's nice and warm in here.",
+  "exampleDe": "Hier drin ist es schön warm."
+ },
+ {
+  "id": "en-v2559",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "schnell",
+  "target": "fast",
+  "example": "He drives too fast.",
+  "exampleDe": "Er fährt zu schnell."
+ },
+ {
+  "id": "en-v2560",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "langsam",
+  "target": "slow",
+  "example": "The internet is slow.",
+  "exampleDe": "Das Internet ist langsam."
+ },
+ {
+  "id": "en-v2561",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "lieb (Anrede im Brief)",
+  "target": "dear",
+  "example": "Dear Alex, …",
+  "exampleDe": "Lieber Alex, …"
+ },
+ {
+  "id": "en-v2562",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "richtig",
+  "target": "right",
+  "example": "That's right.",
+  "exampleDe": "Das ist richtig."
+ },
+ {
+  "id": "en-v2563",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "falsch",
+  "target": "wrong",
+  "example": "That's the wrong answer.",
+  "exampleDe": "Das ist die falsche Antwort."
+ },
+ {
+  "id": "en-v2564",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "wahr",
+  "target": "true",
+  "example": "Is it true?",
+  "exampleDe": "Ist das wahr?"
+ },
+ {
+  "id": "en-v2565",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "frei, kostenlos",
+  "target": "free",
+  "example": "Is this seat free?",
+  "exampleDe": "Ist dieser Platz frei?"
+ },
+ {
+  "id": "en-v2566",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "offen",
+  "target": "open",
+  "example": "The shop is open.",
+  "exampleDe": "Der Laden ist offen."
+ },
+ {
+  "id": "en-v2567",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "geschlossen",
+  "target": "closed",
+  "example": "The museum is closed on Mondays.",
+  "exampleDe": "Das Museum ist montags geschlossen."
+ },
+ {
+  "id": "en-v2568",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "wichtig",
+  "target": "important",
+  "example": "It's very important.",
+  "exampleDe": "Es ist sehr wichtig."
+ },
+ {
+  "id": "en-v2569",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "interessant",
+  "target": "interesting",
+  "example": "What an interesting idea!",
+  "exampleDe": "Was für eine interessante Idee!"
+ },
+ {
+  "id": "en-v2570",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "langweilig",
+  "target": "boring",
+  "example": "The film was boring.",
+  "exampleDe": "Der Film war langweilig."
+ },
+ {
+  "id": "en-v2571",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "lustig",
+  "target": "fun",
+  "example": "It was really fun.",
+  "exampleDe": "Es hat echt Spaß gemacht."
+ },
+ {
+  "id": "en-v2572",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "perfekt",
+  "target": "perfect",
+  "example": "It's perfect!",
+  "exampleDe": "Es ist perfekt!"
+ },
+ {
+  "id": "en-v2573",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "anders",
+  "target": "different",
+  "example": "It's different here.",
+  "exampleDe": "Hier ist es anders."
+ },
+ {
+  "id": "en-v2574",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "gleich",
+  "target": "same",
+  "example": "We have the same shoes.",
+  "exampleDe": "Wir haben die gleichen Schuhe."
+ },
+ {
+  "id": "en-v2575",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "nächste(r)",
+  "target": "next",
+  "example": "See you next time.",
+  "exampleDe": "Bis zum nächsten Mal."
+ },
+ {
+  "id": "en-v2576",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "letzte(r)",
+  "target": "last",
+  "example": "Last week I was in Rome.",
+  "exampleDe": "Letzte Woche war ich in Rom."
+ },
+ {
+  "id": "en-v2577",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "erste(r)",
+  "target": "first",
+  "example": "It's my first time here.",
+  "exampleDe": "Ich bin zum ersten Mal hier."
+ },
+ {
+  "id": "en-v2578",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "einzige(r)",
+  "target": "only",
+  "example": "You're the only one.",
+  "exampleDe": "Du bist der Einzige."
+ },
+ {
+  "id": "en-v2579",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "ganz",
+  "target": "whole",
+  "example": "I ate the whole cake.",
+  "exampleDe": "Ich habe den ganzen Kuchen gegessen."
+ },
+ {
+  "id": "en-v2580",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "krank",
+  "target": "sick",
+  "example": "I'm off sick today.",
+  "exampleDe": "Ich bin heute krankgeschrieben."
+ },
+ {
+  "id": "en-v2581",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "gesund",
+  "target": "well",
+  "example": "I'm not very well.",
+  "exampleDe": "Mir geht es nicht so gut."
+ },
+ {
+  "id": "en-v2582",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "reich",
+  "target": "rich",
+  "example": "They're very rich.",
+  "exampleDe": "Sie sind sehr reich."
+ },
+ {
+  "id": "en-v2583",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "arm",
+  "target": "poor",
+  "example": "It's a poor area.",
+  "exampleDe": "Es ist eine arme Gegend."
+ },
+ {
+  "id": "en-v2584",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "stark",
+  "target": "strong",
+  "example": "He's very strong.",
+  "exampleDe": "Er ist sehr stark."
+ },
+ {
+  "id": "en-v2585",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "schwach",
+  "target": "weak",
+  "example": "I feel weak.",
+  "exampleDe": "Ich fühle mich schwach."
+ },
+ {
+  "id": "en-v2586",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "einfach",
+  "target": "simple",
+  "example": "It's very simple.",
+  "exampleDe": "Es ist ganz einfach."
+ },
+ {
+  "id": "en-v2587",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "lebhaft, belebt",
+  "target": "lively",
+  "example": "It's a lively town.",
+  "exampleDe": "Es ist eine lebhafte Stadt."
+ },
+ {
+  "id": "en-v2588",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "fertig, bereit",
+  "target": "done",
+  "example": "Are you done?",
+  "exampleDe": "Bist du fertig?"
+ },
+ {
+  "id": "en-v2589",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "allein",
+  "target": "alone",
+  "example": "I live alone.",
+  "exampleDe": "Ich wohne allein."
+ },
+ {
+  "id": "en-v2590",
+  "topic": "Grundadjektive",
+  "level": "B1",
+  "de": "zusammen",
+  "target": "together",
+  "example": "Let's go together.",
+  "exampleDe": "Lass uns zusammen gehen."
+ },
+ {
+  "id": "en-v2591",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "auch",
+  "target": "also",
+  "example": "I also speak Italian.",
+  "exampleDe": "Ich spreche auch Italienisch."
+ },
+ {
+  "id": "en-v2592",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "auch (am Satzende)",
+  "target": "too",
+  "example": "Me too!",
+  "exampleDe": "Ich auch!"
+ },
+ {
+  "id": "en-v2593",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "auch nicht",
+  "target": "either",
+  "example": "I don't like it either.",
+  "exampleDe": "Ich mag es auch nicht."
+ },
+ {
+  "id": "en-v2594",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "sehr",
+  "target": "very",
+  "example": "It's very good.",
+  "exampleDe": "Es ist sehr gut."
+ },
+ {
+  "id": "en-v2595",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "zu (sehr)",
+  "target": "too (much)",
+  "example": "It's too expensive.",
+  "exampleDe": "Es ist zu teuer."
+ },
+ {
+  "id": "en-v2596",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "genug",
+  "target": "enough",
+  "example": "Have you had enough?",
+  "exampleDe": "Hast du genug?"
+ },
+ {
+  "id": "en-v2597",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "fast",
+  "target": "almost",
+  "example": "I'm almost ready.",
+  "exampleDe": "Ich bin fast fertig."
+ },
+ {
+  "id": "en-v2598",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "nur",
+  "target": "only (just)",
+  "example": "It's only five minutes.",
+  "exampleDe": "Es sind nur fünf Minuten."
+ },
+ {
+  "id": "en-v2599",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "sogar",
+  "target": "even",
+  "example": "Even my dad liked it.",
+  "exampleDe": "Sogar mein Vater mochte es."
+ },
+ {
+  "id": "en-v2600",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "wirklich",
+  "target": "really",
+  "example": "I really like it.",
+  "exampleDe": "Ich mag es wirklich."
+ },
+ {
+  "id": "en-v2601",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "vielleicht",
+  "target": "maybe",
+  "example": "Maybe tomorrow.",
+  "exampleDe": "Vielleicht morgen."
+ },
+ {
+  "id": "en-v2602",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "natürlich",
+  "target": "of course",
+  "example": "Of course you can.",
+  "exampleDe": "Natürlich darfst du."
+ },
+ {
+  "id": "en-v2603",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "sicher (gewiss)",
+  "target": "certainly",
+  "example": "I'll certainly come.",
+  "exampleDe": "Ich komme ganz sicher."
+ },
+ {
+  "id": "en-v2604",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "überall",
+  "target": "everywhere",
+  "example": "I looked everywhere.",
+  "exampleDe": "Ich habe überall gesucht."
+ },
+ {
+  "id": "en-v2605",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "nirgendwo",
+  "target": "nowhere",
+  "example": "There's nowhere to park.",
+  "exampleDe": "Es gibt nirgendwo einen Parkplatz."
+ },
+ {
+  "id": "en-v2606",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "irgendwo",
+  "target": "somewhere",
+  "example": "It's somewhere in my bag.",
+  "exampleDe": "Es ist irgendwo in meiner Tasche."
+ },
+ {
+  "id": "en-v2607",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "jemand",
+  "target": "someone",
+  "example": "Someone called you.",
+  "exampleDe": "Jemand hat dich angerufen."
+ },
+ {
+  "id": "en-v2608",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "niemand",
+  "target": "nobody",
+  "example": "Nobody knows.",
+  "exampleDe": "Niemand weiß es."
+ },
+ {
+  "id": "en-v2609",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "jeder",
+  "target": "everyone",
+  "example": "Everyone is here.",
+  "exampleDe": "Alle sind da."
+ },
+ {
+  "id": "en-v2610",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "etwas",
+  "target": "something",
+  "example": "I have something for you.",
+  "exampleDe": "Ich habe etwas für dich."
+ },
+ {
+  "id": "en-v2611",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "nichts",
+  "target": "nothing",
+  "example": "Nothing happened.",
+  "exampleDe": "Nichts ist passiert."
+ },
+ {
+  "id": "en-v2612",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "alles",
+  "target": "everything",
+  "example": "Everything is fine.",
+  "exampleDe": "Alles ist gut."
+ },
+ {
+  "id": "en-v2613",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "draußen",
+  "target": "outside",
+  "example": "Let's sit outside.",
+  "exampleDe": "Lass uns draußen sitzen."
+ },
+ {
+  "id": "en-v2614",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "drinnen",
+  "target": "inside",
+  "example": "It's warmer inside.",
+  "exampleDe": "Drinnen ist es wärmer."
+ },
+ {
+  "id": "en-v2615",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "oben",
+  "target": "upstairs",
+  "example": "The bathroom is upstairs.",
+  "exampleDe": "Das Bad ist oben."
+ },
+ {
+  "id": "en-v2616",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "unten",
+  "target": "downstairs",
+  "example": "The kitchen is downstairs.",
+  "exampleDe": "Die Küche ist unten."
+ },
+ {
+  "id": "en-v2617",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "hier",
+  "target": "here",
+  "example": "Come here!",
+  "exampleDe": "Komm her!"
+ },
+ {
+  "id": "en-v2618",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "dort",
+  "target": "there",
+  "example": "Put it over there.",
+  "exampleDe": "Leg es dort drüben hin."
+ },
+ {
+  "id": "en-v2619",
+  "topic": "Kleine Wörter",
+  "level": "B1",
+  "de": "weg",
+  "target": "away",
+  "example": "Go away!",
+  "exampleDe": "Geh weg!"
+ },
+ {
+  "id": "en-v2620",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Turnier",
+  "target": "tournament",
+  "example": "They won the tournament.",
+  "exampleDe": "Sie gewannen das Turnier."
+ },
+ {
+  "id": "en-v2621",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Meisterschaft",
+  "target": "championship",
+  "example": "The championship starts in May.",
+  "exampleDe": "Die Meisterschaft beginnt im Mai."
+ },
+ {
+  "id": "en-v2622",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Pokal",
+  "target": "trophy",
+  "example": "They lifted the trophy.",
+  "exampleDe": "Sie stemmten den Pokal."
+ },
+ {
+  "id": "en-v2623",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Tor (Fußball)",
+  "target": "goal (football)",
+  "example": "What a goal!",
+  "exampleDe": "Was für ein Tor!"
+ },
+ {
+  "id": "en-v2624",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "ein Tor schießen",
+  "target": "to score",
+  "example": "He scored twice.",
+  "exampleDe": "Er traf zweimal."
+ },
+ {
+  "id": "en-v2625",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Halbzeit",
+  "target": "half-time",
+  "example": "It's 1–0 at half-time.",
+  "exampleDe": "Zur Halbzeit steht es 1:0."
+ },
+ {
+  "id": "en-v2626",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Verlängerung",
+  "target": "extra time",
+  "example": "The match went to extra time.",
+  "exampleDe": "Das Spiel ging in die Verlängerung."
+ },
+ {
+  "id": "en-v2627",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Elfmeterschießen",
+  "target": "penalty shoot-out",
+  "example": "England lost on penalties again.",
+  "exampleDe": "England verlor wieder im Elfmeterschießen."
+ },
+ {
+  "id": "en-v2628",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Fan",
+  "target": "supporter",
+  "example": "He's a Liverpool supporter.",
+  "exampleDe": "Er ist Liverpool-Fan."
+ },
+ {
+  "id": "en-v2629",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Stadion",
+  "target": "stadium",
+  "example": "The stadium was packed.",
+  "exampleDe": "Das Stadion war voll."
+ },
+ {
+  "id": "en-v2630",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Spielfeld",
+  "target": "pitch",
+  "example": "The players ran onto the pitch.",
+  "exampleDe": "Die Spieler liefen aufs Spielfeld."
+ },
+ {
+  "id": "en-v2631",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Platz (Tennis)",
+  "target": "court",
+  "example": "Let's book a tennis court.",
+  "exampleDe": "Lass uns einen Tennisplatz buchen."
+ },
+ {
+  "id": "en-v2632",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Rennen",
+  "target": "race",
+  "example": "He won the race.",
+  "exampleDe": "Er hat das Rennen gewonnen."
+ },
+ {
+  "id": "en-v2633",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Ziellinie",
+  "target": "finish line",
+  "example": "She crossed the finish line first.",
+  "exampleDe": "Sie überquerte als Erste die Ziellinie."
+ },
+ {
+  "id": "en-v2634",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Rekord brechen",
+  "target": "to break a record",
+  "example": "She broke the world record.",
+  "exampleDe": "Sie brach den Weltrekord."
+ },
+ {
+  "id": "en-v2635",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Sportler(in)",
+  "target": "athlete",
+  "example": "He's a professional athlete.",
+  "exampleDe": "Er ist Profisportler."
+ },
+ {
+  "id": "en-v2636",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "trainieren (Sport)",
+  "target": "to train",
+  "example": "I train three times a week.",
+  "exampleDe": "Ich trainiere dreimal pro Woche."
+ },
+ {
+  "id": "en-v2637",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Ausrüstung",
+  "target": "equipment",
+  "example": "The gym has great equipment.",
+  "exampleDe": "Das Fitnessstudio hat tolle Geräte."
+ },
+ {
+  "id": "en-v2638",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Mannschaftskamerad(in)",
+  "target": "teammate",
+  "example": "My teammates are great.",
+  "exampleDe": "Meine Teamkollegen sind toll."
+ },
+ {
+  "id": "en-v2639",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Gegner(in)",
+  "target": "opponent",
+  "example": "Her opponent was tough.",
+  "exampleDe": "Ihre Gegnerin war stark."
+ },
+ {
+  "id": "en-v2640",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "besiegen",
+  "target": "to beat",
+  "example": "We beat them 3–0.",
+  "exampleDe": "Wir haben sie 3:0 geschlagen."
+ },
+ {
+  "id": "en-v2641",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "anfeuern",
+  "target": "to cheer on",
+  "example": "We cheered them on.",
+  "exampleDe": "Wir feuerten sie an."
+ },
+ {
+  "id": "en-v2642",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Wetten",
+  "target": "betting",
+  "example": "Sports betting is popular.",
+  "exampleDe": "Sportwetten sind beliebt."
+ },
+ {
+  "id": "en-v2643",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Mannschaftssport",
+  "target": "team sport",
+  "example": "I prefer team sports.",
+  "exampleDe": "Ich mag lieber Mannschaftssport."
+ },
+ {
+  "id": "en-v2644",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Kampfsport",
+  "target": "martial arts",
+  "example": "He does martial arts.",
+  "exampleDe": "Er macht Kampfsport."
+ },
+ {
+  "id": "en-v2645",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Bergsteigen",
+  "target": "climbing",
+  "example": "We go climbing in Wales.",
+  "exampleDe": "Wir gehen in Wales klettern."
+ },
+ {
+  "id": "en-v2646",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Segeln",
+  "target": "sailing",
+  "example": "Sailing is expensive.",
+  "exampleDe": "Segeln ist teuer."
+ },
+ {
+  "id": "en-v2647",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Surfen",
+  "target": "surfing",
+  "example": "Cornwall is great for surfing.",
+  "exampleDe": "Cornwall ist toll zum Surfen."
+ },
+ {
+  "id": "en-v2648",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Reiten",
+  "target": "horse riding",
+  "example": "She goes horse riding.",
+  "exampleDe": "Sie geht reiten."
+ },
+ {
+  "id": "en-v2649",
+  "topic": "Sport (B2)",
+  "level": "B2",
+  "de": "Kricket",
+  "target": "cricket",
+  "example": "I don't understand cricket.",
+  "exampleDe": "Ich verstehe Kricket nicht."
+ },
+ {
+  "id": "en-v2650",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Verhalten",
+  "target": "conduct",
+  "example": "His conduct was unacceptable.",
+  "exampleDe": "Sein Verhalten war inakzeptabel."
+ },
+ {
+  "id": "en-v2651",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Persönlichkeit",
+  "target": "personality",
+  "example": "She has a strong personality.",
+  "exampleDe": "Sie hat eine starke Persönlichkeit."
+ },
+ {
+  "id": "en-v2652",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Charakterzug",
+  "target": "trait",
+  "example": "Patience is a rare trait.",
+  "exampleDe": "Geduld ist eine seltene Eigenschaft."
+ },
+ {
+  "id": "en-v2653",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Motivation",
+  "target": "motivation",
+  "example": "I've lost my motivation.",
+  "exampleDe": "Ich habe meine Motivation verloren."
+ },
+ {
+  "id": "en-v2654",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Selbstwertgefühl",
+  "target": "self-esteem",
+  "example": "He has low self-esteem.",
+  "exampleDe": "Er hat ein geringes Selbstwertgefühl."
+ },
+ {
+  "id": "en-v2655",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Widerstandskraft",
+  "target": "resilience",
+  "example": "Resilience can be learned.",
+  "exampleDe": "Widerstandskraft kann man lernen."
+ },
+ {
+  "id": "en-v2656",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Bewältigungsstrategie",
+  "target": "coping mechanism",
+  "example": "Humour is a coping mechanism.",
+  "exampleDe": "Humor ist eine Bewältigungsstrategie."
+ },
+ {
+  "id": "en-v2657",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Gruppenzwang",
+  "target": "peer pressure",
+  "example": "Teenagers face peer pressure.",
+  "exampleDe": "Teenager stehen unter Gruppenzwang."
+ },
+ {
+  "id": "en-v2658",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Unterbewusstsein",
+  "target": "subconscious",
+  "example": "It's in your subconscious.",
+  "exampleDe": "Es ist in deinem Unterbewusstsein."
+ },
+ {
+  "id": "en-v2659",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Wahrnehmung",
+  "target": "awareness",
+  "example": "We need more awareness of the issue.",
+  "exampleDe": "Wir brauchen mehr Bewusstsein für das Thema."
+ },
+ {
+  "id": "en-v2660",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Achtsamkeit",
+  "target": "mindfulness",
+  "example": "I practise mindfulness.",
+  "exampleDe": "Ich übe Achtsamkeit."
+ },
+ {
+  "id": "en-v2661",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Angststörung",
+  "target": "anxiety disorder",
+  "example": "She has an anxiety disorder.",
+  "exampleDe": "Sie hat eine Angststörung."
+ },
+ {
+  "id": "en-v2662",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Depression",
+  "target": "depression",
+  "example": "Depression is an illness.",
+  "exampleDe": "Depression ist eine Krankheit."
+ },
+ {
+  "id": "en-v2663",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Trauma",
+  "target": "trauma",
+  "example": "He's dealing with trauma.",
+  "exampleDe": "Er verarbeitet ein Trauma."
+ },
+ {
+  "id": "en-v2664",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Sucht",
+  "target": "addiction",
+  "example": "Phone addiction is real.",
+  "exampleDe": "Handysucht gibt es wirklich."
+ },
+ {
+  "id": "en-v2665",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "süchtig nach",
+  "target": "addicted to",
+  "example": "He's addicted to coffee.",
+  "exampleDe": "Er ist kaffeesüchtig."
+ },
+ {
+  "id": "en-v2666",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Gewohnheit ablegen",
+  "target": "to kick a habit",
+  "example": "I finally kicked the habit.",
+  "exampleDe": "Ich habe es endlich geschafft aufzuhören."
+ },
+ {
+  "id": "en-v2667",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Rückfall",
+  "target": "relapse",
+  "example": "He had a relapse.",
+  "exampleDe": "Er hatte einen Rückfall."
+ },
+ {
+  "id": "en-v2668",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Belohnung",
+  "target": "reward",
+  "example": "Give yourself a reward.",
+  "exampleDe": "Belohne dich."
+ },
+ {
+  "id": "en-v2669",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Bestrafung",
+  "target": "punishment",
+  "example": "Punishment doesn't always work.",
+  "exampleDe": "Strafe funktioniert nicht immer."
+ },
+ {
+  "id": "en-v2670",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Zuwendung",
+  "target": "affection",
+  "example": "Children need affection.",
+  "exampleDe": "Kinder brauchen Zuneigung."
+ },
+ {
+  "id": "en-v2671",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Ablehnung",
+  "target": "rejection",
+  "example": "Nobody likes rejection.",
+  "exampleDe": "Niemand mag Zurückweisung."
+ },
+ {
+  "id": "en-v2672",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Unsicherheit (Gefühl)",
+  "target": "insecurity",
+  "example": "He hides his insecurity.",
+  "exampleDe": "Er versteckt seine Unsicherheit."
+ },
+ {
+  "id": "en-v2673",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Selbstzweifel",
+  "target": "self-doubt",
+  "example": "She's full of self-doubt.",
+  "exampleDe": "Sie ist voller Selbstzweifel."
+ },
+ {
+  "id": "en-v2674",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "Perfektionist(in)",
+  "target": "perfectionist",
+  "example": "I'm a perfectionist.",
+  "exampleDe": "Ich bin Perfektionist."
+ },
+ {
+  "id": "en-v2675",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "introvertiert",
+  "target": "introverted",
+  "example": "She's quite introverted.",
+  "exampleDe": "Sie ist ziemlich introvertiert."
+ },
+ {
+  "id": "en-v2676",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "extrovertiert",
+  "target": "extroverted",
+  "example": "He's very extroverted.",
+  "exampleDe": "Er ist sehr extrovertiert."
+ },
+ {
+  "id": "en-v2677",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "impulsiv",
+  "target": "impulsive",
+  "example": "It was an impulsive decision.",
+  "exampleDe": "Es war eine impulsive Entscheidung."
+ },
+ {
+  "id": "en-v2678",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "zwanghaft",
+  "target": "obsessive",
+  "example": "He's obsessive about cleaning.",
+  "exampleDe": "Er putzt zwanghaft."
+ },
+ {
+  "id": "en-v2679",
+  "topic": "Psychologie & Verhalten",
+  "level": "C1",
+  "de": "aufschieben (Gewohnheit)",
+  "target": "procrastination",
+  "example": "Procrastination is my biggest problem.",
+  "exampleDe": "Aufschieben ist mein größtes Problem."
  }
 ]
