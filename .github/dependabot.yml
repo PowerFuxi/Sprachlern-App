@@ -1,10 +1,10 @@
 # Automatische Update-Vorschläge (Pull Requests) von Dependabot.
-# Monatlich, gebündelt, Ziel-Branch dev. Die CI prüft jeden Vorschlag.
+# Monatlich, gebündelt, Ziel-Branch prod. Die CI prüft jeden Vorschlag.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
-    target-branch: dev
+    target-branch: prod
     schedule:
       interval: monthly
     open-pull-requests-limit: 3
@@ -22,7 +22,7 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
-    target-branch: dev
+    target-branch: prod
     schedule:
       interval: monthly
     groups:
