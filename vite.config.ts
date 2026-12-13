@@ -37,9 +37,24 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json}'],
+        // Die Lerninhalte sind groß; offline müssen sie trotzdem komplett verfügbar sein.
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
       },
     }),
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        // Inhalte je Sprache in eigene Dateien, damit Updates am Code nicht alles neu laden.
+        manualChunks(id) {
+          const m = id.match(/src\/content\/(en|it)\//);
+          if (m) return `content-${m[1]}`;
+          if (id.includes('node_modules')) return 'vendor';
+          return undefined;
+        },
+      },
+    },
+  },
   test: {
     environment: 'node',
   },
