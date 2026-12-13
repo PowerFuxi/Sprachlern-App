@@ -5,12 +5,14 @@ import { today, withDay } from '../lib/progress';
 import { href } from '../lib/route';
 import { dueItems, masteredCount, newItems, preview, Rating, review, whenAgain, type Grade } from '../lib/srs';
 import { speak } from '../lib/speech';
-import { BackLink, ProgressBar, RepeatButton, SpeakButton } from './common';
+import { BackLink, LevelHeading, LockedLevel, ProgressBar, RepeatButton, SpeakButton } from './common';
+import { groupByLevel, isUnlocked, learnable, unlockedLevel, type Level } from '../lib/levels';
 
 interface Props {
   content: LangContent;
   progress: Progress;
   updateLang: (lang: Lang, fn: (lp: LangProgress) => LangProgress) => void;
+  unlock: (level: Level) => void;
   sub?: string;
   param?: string;
 }
@@ -20,19 +22,24 @@ export function Vocab(props: Props) {
   return <Overview {...props} />;
 }
 
-function Overview({ content, progress }: Props) {
+function Overview({ content, progress, unlock }: Props) {
   const lp = progress.langs[content.lang];
   const due = dueItems(content.vocab, lp).length;
-  const fresh = newItems(content.vocab, lp).length;
+  const fresh = newItems(learnable(content, progress).vocab, lp).length;
+  const top = unlockedLevel(content, progress);
   const learned = Object.keys(lp.cards).length;
   const mastered = masteredCount(lp);
   const newLeft = Math.min(Math.max(0, progress.settings.newPerDay - today(lp).newCards), fresh);
 
-  const topics = useMemo(() => {
-    const m = new Map<string, VocabItem[]>();
-    for (const v of content.vocab) m.set(v.topic, [...(m.get(v.topic) ?? []), v]);
-    return [...m.entries()];
-  }, [content]);
+  const levels = useMemo(
+    () =>
+      groupByLevel(content.lang, content.vocab).map(([level, items]) => {
+        const m = new Map<string, VocabItem[]>();
+        for (const v of items) m.set(v.topic, [...(m.get(v.topic) ?? []), v]);
+        return [level, items, [...m.entries()]] as const;
+      }),
+    [content],
+  );
 
   return (
     <div className="page">
@@ -61,38 +68,48 @@ function Overview({ content, progress }: Props) {
         kommen erst nach ein paar Tagen wieder, und mit jedem Mal seltener.
       </div>
 
-      <h2>Themen</h2>
       <p className="muted small legend">
         <span><span className="dot new" /> neu</span>
         <span><span className="dot learn" /> am Lernen</span>
         <span><span className="dot weak" /> schon mal vergessen</span>
         <span><span className="dot good" /> sitzt sicher</span>
       </p>
-      {topics.map(([topic, items]) => {
-        const n = items.filter((v) => lp.cards[v.id]).length;
-        return (
-          <details key={topic} className="card topic">
-            <summary>
-              <span>{topic}</span>
-              <span className="muted small">{n}/{items.length}</span>
-            </summary>
-            <ProgressBar value={n} max={items.length} />
-            <ul className="wordlist">
-              {items.map((v) => {
-                const c = lp.cards[v.id];
-                return (
-                  <li key={v.id}>
-                    <span className={`dot ${!c ? 'new' : c.stability >= 21 ? 'good' : c.lapses > 0 ? 'weak' : 'learn'}`} />
-                    <span className="w-target">{v.target}</span>
-                    <span className="w-de muted">{v.de}</span>
-                    <SpeakButton text={v.target} lang={content.speechLang} rate={progress.settings.speechRate} />
-                  </li>
-                );
-              })}
-            </ul>
-          </details>
-        );
-      })}
+      {levels.map(([level, all, topics]) => (
+        <section key={level}>
+          <LevelHeading level={level} extra={`${all.filter((v) => lp.cards[v.id]).length}/${all.length} Wörter`} />
+          {isUnlocked(level, top) ? (
+            <>
+            {topics.map(([topic, items]) => {
+              const n = items.filter((v) => lp.cards[v.id]).length;
+              return (
+                <details key={topic} className="card topic">
+                  <summary>
+                    <span>{topic}</span>
+                    <span className="muted small">{n}/{items.length}</span>
+                  </summary>
+                  <ProgressBar value={n} max={items.length} />
+                  <ul className="wordlist">
+                    {items.map((v) => {
+                      const c = lp.cards[v.id];
+                      return (
+                        <li key={v.id}>
+                          <span className={`dot ${!c ? 'new' : c.stability >= 21 ? 'good' : c.lapses > 0 ? 'weak' : 'learn'}`} />
+                          <span className="w-target">{v.target}</span>
+                          <span className="w-de muted">{v.de}</span>
+                          <SpeakButton text={v.target} lang={content.speechLang} rate={progress.settings.speechRate} />
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </details>
+              );
+            })}
+            </>
+          ) : (
+            <LockedLevel content={content} progress={progress} level={level} what={`${all.length} Wörter`} onUnlock={unlock} />
+          )}
+        </section>
+      ))}
     </div>
   );
 }
@@ -147,7 +164,8 @@ type Mode = 'mix' | 'review' | 'new' | 'extra';
 function buildQueue(content: LangContent, progress: Progress, mode: Mode): VocabItem[] {
   const lp = progress.langs[content.lang];
   const due = dueItems(content.vocab, lp).slice(0, 100);
-  const fresh = newItems(content.vocab, lp);
+  // Neue Wörter nur aus freigeschalteten Niveaus, leichtestes zuerst
+  const fresh = newItems(learnable(content, progress).vocab, lp);
   const newLeft = Math.max(0, progress.settings.newPerDay - today(lp).newCards);
   const dueCount = due.length;
   const allowedNew = dueCount > 40 ? Math.min(newLeft, 3) : newLeft;

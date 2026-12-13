@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { canListen, canSpeak, listen, MicError, speak } from '../lib/speech';
 import { similarity } from '../lib/answer';
+import { LEVEL_INFO, levelProgress, previousLevel, UNLOCK_AT, type Level } from '../lib/levels';
+import type { LangContent } from '../types';
+import type { Progress } from '../lib/progress';
 
 export function SpeakButton({ text, lang, rate, label }: { text: string; lang: string; rate: number; label?: string }) {
   if (!canSpeak) return null;
@@ -79,5 +82,47 @@ export function BackLink({ to, label = 'Zurück' }: { to: string; label?: string
     <a className="back" href={to}>
       ‹ {label}
     </a>
+  );
+}
+
+/** Überschrift einer Niveau-Gruppe, z. B. „B2 · Gute Mittelstufe“. */
+export function LevelHeading({ level, extra }: { level: Level; extra?: string }) {
+  return (
+    <h2 className="level-head">
+      <span className="lvl">{level}</span> {LEVEL_INFO[level].name}
+      {extra && <span className="muted small"> · {extra}</span>}
+    </h2>
+  );
+}
+
+/** Gesperrtes Niveau: kurz sagen, wann es aufgeht, und Freischalten anbieten. */
+export function LockedLevel({
+  content,
+  progress,
+  level,
+  what,
+  onUnlock,
+}: {
+  content: LangContent;
+  progress: Progress;
+  level: Level;
+  what: string;
+  onUnlock: (level: Level) => void;
+}) {
+  const prev = previousLevel(content.lang, level);
+  const share = prev ? levelProgress(content, progress.langs[content.lang], prev).share : 0;
+  return (
+    <div className="card locked">
+      <p>
+        🔒 <strong>{what}</strong>
+      </p>
+      <p className="muted small">
+        {LEVEL_INFO[level].can}
+        {prev && ` Geht automatisch auf, wenn ${prev} zu ${Math.round(UNLOCK_AT * 100)} % geschafft ist (jetzt ${Math.round(share * 100)} %).`}
+      </p>
+      <button type="button" className="btn small" onClick={() => onUnlock(level)}>
+        Ich kann das schon – jetzt freischalten
+      </button>
+    </div>
   );
 }

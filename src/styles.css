@@ -259,3 +259,27 @@ main { padding: 0 16px; }
 .rec-then { font-size: 0.9rem; }
 .rec-info { margin-top: 6px; border-top: 1px solid var(--line); padding-top: 8px; font-size: 0.92rem; }
 .rec-info summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 6px 0; }
+
+/* Niveaus */
+.lvl {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 2.2em; padding: 1px 6px; border-radius: 8px;
+  background: var(--accent); color: #fff; font-weight: 800; font-size: 0.8rem; letter-spacing: 0;
+}
+.lang-en .lvl { background: var(--en); }
+.lang-it .lvl { background: var(--it); }
+.small-lvl { margin-left: 6px; font-size: 0.65rem; min-width: 0; padding: 0 5px; }
+.level-head { display: flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: 0; color: var(--text); }
+.level-chip {
+  display: inline-block; margin: 6px 0 2px; padding: 4px 10px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2); color: #fff; font-size: 0.85rem;
+}
+.card.locked { opacity: 0.85; border-style: dashed; }
+.card.locked p { margin: 0 0 8px; }
+.rec-level { font-weight: 600; margin: 6px 0; }
+.ladder { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-direction: column; gap: 10px; }
+.rung { display: flex; gap: 10px; align-items: flex-start; }
+.rung-body { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.rung.locked .lvl, .rung.locked strong, .rung.locked .muted { opacity: 0.6; }
+.rung .btn { width: fit-content; }
+.rung.current .rung-body strong::after { content: ' ← du bist hier'; color: var(--accent); font-weight: 600; font-size: 0.85rem; }

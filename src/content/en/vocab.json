@@ -736,5 +736,1418 @@
   "target": "injured",
   "example": "He was injured playing football.",
   "exampleDe": "Er hat sich beim Fußball verletzt."
+ },
+ {
+  "id": "en-v083",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "eine Frist einhalten",
+  "target": "to meet a deadline",
+  "example": "We worked late to meet the deadline.",
+  "exampleDe": "Wir haben lange gearbeitet, um die Frist einzuhalten."
+ },
+ {
+  "id": "en-v084",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "eine Gehaltserhöhung bekommen",
+  "target": "to get a pay rise",
+  "example": "She got a pay rise after her review.",
+  "exampleDe": "Sie hat nach dem Mitarbeitergespräch eine Gehaltserhöhung bekommen."
+ },
+ {
+  "id": "en-v085",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "Verantwortung übernehmen",
+  "target": "to take responsibility",
+  "example": "I take full responsibility for the mistake.",
+  "exampleDe": "Ich übernehme die volle Verantwortung für den Fehler."
+ },
+ {
+  "id": "en-v086",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "sich (auf eine Stelle) bewerben",
+  "target": "to apply for a job",
+  "example": "I've applied for three jobs this week.",
+  "exampleDe": "Ich habe mich diese Woche auf drei Stellen beworben."
+ },
+ {
+  "id": "en-v087",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "kündigen (selbst)",
+  "target": "to hand in your notice",
+  "example": "He handed in his notice on Friday.",
+  "exampleDe": "Er hat am Freitag gekündigt."
+ },
+ {
+  "id": "en-v088",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "eine Besprechung leiten",
+  "target": "to chair a meeting",
+  "example": "Could you chair the meeting tomorrow?",
+  "exampleDe": "Könntest du morgen die Besprechung leiten?"
+ },
+ {
+  "id": "en-v089",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "Arbeitsbelastung",
+  "target": "workload",
+  "example": "My workload has doubled since January.",
+  "exampleDe": "Meine Arbeitsbelastung hat sich seit Januar verdoppelt."
+ },
+ {
+  "id": "en-v090",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "Fachwissen, Know-how",
+  "target": "expertise",
+  "example": "We need someone with expertise in finance.",
+  "exampleDe": "Wir brauchen jemanden mit Fachwissen im Finanzbereich."
+ },
+ {
+  "id": "en-v091",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "zuständig sein für",
+  "target": "to be in charge of",
+  "example": "Who's in charge of the new project?",
+  "exampleDe": "Wer ist für das neue Projekt zuständig?"
+ },
+ {
+  "id": "en-v092",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "nachhaken, sich nochmal melden",
+  "target": "to follow up",
+  "example": "I'll follow up with an email tomorrow.",
+  "exampleDe": "Ich melde mich morgen nochmal per E-Mail."
+ },
+ {
+  "id": "en-v093",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "meiner Meinung nach",
+  "target": "in my view",
+  "example": "In my view, the plan is too risky.",
+  "exampleDe": "Meiner Meinung nach ist der Plan zu riskant."
+ },
+ {
+  "id": "en-v094",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Da ist was dran.",
+  "target": "You've got a point.",
+  "example": "You've got a point, but it's expensive.",
+  "exampleDe": "Da ist was dran, aber es ist teuer."
+ },
+ {
+  "id": "en-v095",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Ich sehe das ein bisschen anders.",
+  "target": "I see it a bit differently.",
+  "example": "I see it a bit differently, actually.",
+  "exampleDe": "Ich sehe das eigentlich ein bisschen anders."
+ },
+ {
+  "id": "en-v096",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "andererseits",
+  "target": "on the other hand",
+  "example": "On the other hand, it would save time.",
+  "exampleDe": "Andererseits würde es Zeit sparen."
+ },
+ {
+  "id": "en-v097",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "trotzdem, dennoch",
+  "target": "nevertheless",
+  "example": "It was raining. Nevertheless, we went out.",
+  "exampleDe": "Es regnete. Trotzdem gingen wir raus."
+ },
+ {
+  "id": "en-v098",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "zugeben",
+  "target": "to admit",
+  "example": "I must admit I was wrong.",
+  "exampleDe": "Ich muss zugeben, dass ich falsch lag."
+ },
+ {
+  "id": "en-v099",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "überzeugen",
+  "target": "to convince",
+  "example": "You've convinced me. Let's do it.",
+  "exampleDe": "Du hast mich überzeugt. Machen wir es."
+ },
+ {
+  "id": "en-v100",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Vor- und Nachteile",
+  "target": "pros and cons",
+  "example": "Let's weigh up the pros and cons.",
+  "exampleDe": "Lass uns die Vor- und Nachteile abwägen."
+ },
+ {
+  "id": "en-v101",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "es kommt darauf an",
+  "target": "it depends",
+  "example": "Would I move abroad? It depends on the job.",
+  "exampleDe": "Würde ich ins Ausland ziehen? Es kommt auf den Job an."
+ },
+ {
+  "id": "en-v102",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Ich verstehe, was du meinst, aber …",
+  "target": "I see what you mean, but …",
+  "example": "I see what you mean, but I'm not sure it would work.",
+  "exampleDe": "Ich verstehe, was du meinst, aber ich bin nicht sicher, ob es funktionieren würde."
+ },
+ {
+  "id": "en-v103",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "zuverlässig",
+  "target": "reliable",
+  "example": "She's the most reliable person on the team.",
+  "exampleDe": "Sie ist die zuverlässigste Person im Team."
+ },
+ {
+  "id": "en-v104",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "gespannt, neugierig",
+  "target": "curious",
+  "example": "I'm curious to know what happened.",
+  "exampleDe": "Ich bin gespannt, was passiert ist."
+ },
+ {
+  "id": "en-v105",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "dankbar",
+  "target": "grateful",
+  "example": "I'm really grateful for your help.",
+  "exampleDe": "Ich bin dir wirklich dankbar für deine Hilfe."
+ },
+ {
+  "id": "en-v106",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "frustriert",
+  "target": "frustrated",
+  "example": "I get frustrated when technology doesn't work.",
+  "exampleDe": "Ich bin frustriert, wenn die Technik nicht funktioniert."
+ },
+ {
+  "id": "en-v107",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "selbstbewusst",
+  "target": "confident",
+  "example": "You sound much more confident now.",
+  "exampleDe": "Du klingst jetzt viel selbstbewusster."
+ },
+ {
+  "id": "en-v108",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "stur",
+  "target": "stubborn",
+  "example": "My dad is as stubborn as a mule.",
+  "exampleDe": "Mein Vater ist stur wie ein Esel."
+ },
+ {
+  "id": "en-v109",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "rücksichtsvoll",
+  "target": "considerate",
+  "example": "It was very considerate of you to call.",
+  "exampleDe": "Es war sehr rücksichtsvoll von dir, anzurufen."
+ },
+ {
+  "id": "en-v110",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "überwältigt",
+  "target": "overwhelmed",
+  "example": "I felt overwhelmed in my first week.",
+  "exampleDe": "In meiner ersten Woche war ich überwältigt."
+ },
+ {
+  "id": "en-v111",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "sich auf etwas freuen",
+  "target": "to look forward to sth",
+  "example": "I'm really looking forward to the weekend.",
+  "exampleDe": "Ich freue mich echt aufs Wochenende."
+ },
+ {
+  "id": "en-v112",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "etwas bereuen",
+  "target": "to regret sth",
+  "example": "I regret not learning Italian earlier.",
+  "exampleDe": "Ich bereue, nicht früher Italienisch gelernt zu haben."
+ },
+ {
+  "id": "en-v113",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "herunterladen",
+  "target": "to download",
+  "example": "You can download the app for free.",
+  "exampleDe": "Du kannst die App kostenlos herunterladen."
+ },
+ {
+  "id": "en-v114",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "zuverlässige Quelle",
+  "target": "a reliable source",
+  "example": "Is that a reliable source?",
+  "exampleDe": "Ist das eine zuverlässige Quelle?"
+ },
+ {
+  "id": "en-v115",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "Schlagzeile",
+  "target": "headline",
+  "example": "Did you see the headlines this morning?",
+  "exampleDe": "Hast du heute Morgen die Schlagzeilen gesehen?"
+ },
+ {
+  "id": "en-v116",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "abstürzen (Computer)",
+  "target": "to crash",
+  "example": "My laptop crashed and I lost everything.",
+  "exampleDe": "Mein Laptop ist abgestürzt und ich habe alles verloren."
+ },
+ {
+  "id": "en-v117",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "ein Update installieren",
+  "target": "to install an update",
+  "example": "You need to install the latest update.",
+  "exampleDe": "Du musst das neueste Update installieren."
+ },
+ {
+  "id": "en-v118",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "Datenschutz",
+  "target": "privacy",
+  "example": "I'm worried about my privacy online.",
+  "exampleDe": "Ich mache mir Sorgen um meinen Datenschutz im Netz."
+ },
+ {
+  "id": "en-v119",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "abonnieren",
+  "target": "to subscribe (to)",
+  "example": "I've subscribed to a few podcasts.",
+  "exampleDe": "Ich habe ein paar Podcasts abonniert."
+ },
+ {
+  "id": "en-v120",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Vermieter/in",
+  "target": "landlord / landlady",
+  "example": "Our landlord fixed the heating quickly.",
+  "exampleDe": "Unser Vermieter hat die Heizung schnell repariert."
+ },
+ {
+  "id": "en-v121",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Nebenkosten",
+  "target": "utility bills",
+  "example": "Are utility bills included in the rent?",
+  "exampleDe": "Sind die Nebenkosten in der Miete enthalten?"
+ },
+ {
+  "id": "en-v122",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Kaution",
+  "target": "deposit",
+  "example": "We got our deposit back in full.",
+  "exampleDe": "Wir haben unsere Kaution komplett zurückbekommen."
+ },
+ {
+  "id": "en-v123",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Nachbarschaft, Viertel",
+  "target": "neighbourhood",
+  "example": "It's a quiet neighbourhood with lots of parks.",
+  "exampleDe": "Es ist ein ruhiges Viertel mit vielen Parks."
+ },
+ {
+  "id": "en-v124",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Besorgungen machen",
+  "target": "to run errands",
+  "example": "I spent the morning running errands.",
+  "exampleDe": "Ich habe den Vormittag mit Besorgungen verbracht."
+ },
+ {
+  "id": "en-v125",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "pendeln",
+  "target": "to commute",
+  "example": "I commute to work by train.",
+  "exampleDe": "Ich pendle mit dem Zug zur Arbeit."
+ },
+ {
+  "id": "en-v126",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "mithalten mit",
+  "target": "to keep up with",
+  "example": "It's hard to keep up with all the changes.",
+  "exampleDe": "Es ist schwer, mit allen Änderungen mitzuhalten."
+ },
+ {
+  "id": "en-v127",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "herausfinden",
+  "target": "to figure out",
+  "example": "I can't figure out how this works.",
+  "exampleDe": "Ich komme nicht dahinter, wie das funktioniert."
+ },
+ {
+  "id": "en-v128",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "weglassen",
+  "target": "to leave out",
+  "example": "Don't leave out any details.",
+  "exampleDe": "Lass keine Details weg."
+ },
+ {
+  "id": "en-v129",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "durchführen",
+  "target": "to carry out",
+  "example": "The survey was carried out last year.",
+  "exampleDe": "Die Umfrage wurde letztes Jahr durchgeführt."
+ },
+ {
+  "id": "en-v130",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "ablehnen (Angebot)",
+  "target": "to turn down",
+  "example": "She turned down the job offer.",
+  "exampleDe": "Sie hat das Jobangebot abgelehnt."
+ },
+ {
+  "id": "en-v131",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "ausfallen, kaputtgehen",
+  "target": "to break down",
+  "example": "Our car broke down on the motorway.",
+  "exampleDe": "Unser Auto ist auf der Autobahn liegen geblieben."
+ },
+ {
+  "id": "en-v132",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "sich auf etwas einlassen, übernehmen",
+  "target": "to take on",
+  "example": "I can't take on any more work.",
+  "exampleDe": "Ich kann keine weitere Arbeit übernehmen."
+ },
+ {
+  "id": "en-v133",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "zurechtkommen (mit jdm)",
+  "target": "to get on with sb",
+  "example": "I get on really well with my colleagues.",
+  "exampleDe": "Ich verstehe mich richtig gut mit meinen Kollegen."
+ },
+ {
+  "id": "en-v134",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "Das ist nicht mein Ding.",
+  "target": "It's not my cup of tea.",
+  "example": "Opera isn't really my cup of tea.",
+  "exampleDe": "Oper ist nicht so mein Ding."
+ },
+ {
+  "id": "en-v135",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "ganz leicht, ein Kinderspiel",
+  "target": "a piece of cake",
+  "example": "The test was a piece of cake.",
+  "exampleDe": "Der Test war ein Kinderspiel."
+ },
+ {
+  "id": "en-v136",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "Ich drück dir die Daumen.",
+  "target": "I'll keep my fingers crossed.",
+  "example": "Good luck tomorrow, I'll keep my fingers crossed!",
+  "exampleDe": "Viel Glück morgen, ich drück dir die Daumen!"
+ },
+ {
+  "id": "en-v137",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "ins Fettnäpfchen treten",
+  "target": "to put your foot in it",
+  "example": "I really put my foot in it at dinner.",
+  "exampleDe": "Ich bin beim Abendessen voll ins Fettnäpfchen getreten."
+ },
+ {
+  "id": "en-v138",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "Schluss für heute machen",
+  "target": "to call it a day",
+  "example": "It's late. Let's call it a day.",
+  "exampleDe": "Es ist spät. Lass uns Schluss für heute machen."
+ },
+ {
+  "id": "en-v139",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "einen Kompromiss finden",
+  "target": "to reach a compromise",
+  "example": "After hours of talks, we finally reached a compromise.",
+  "exampleDe": "Nach stundenlangen Gesprächen haben wir endlich einen Kompromiss gefunden."
+ },
+ {
+  "id": "en-v140",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "Spielraum (bei Verhandlungen)",
+  "target": "room for manoeuvre",
+  "example": "There isn't much room for manoeuvre on price.",
+  "exampleDe": "Beim Preis gibt es nicht viel Spielraum."
+ },
+ {
+  "id": "en-v141",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "etwas priorisieren",
+  "target": "to prioritise",
+  "example": "We need to prioritise the most urgent tasks.",
+  "exampleDe": "Wir müssen die dringendsten Aufgaben priorisieren."
+ },
+ {
+  "id": "en-v142",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "etwas umsetzen",
+  "target": "to implement",
+  "example": "The changes will be implemented next quarter.",
+  "exampleDe": "Die Änderungen werden im nächsten Quartal umgesetzt."
+ },
+ {
+  "id": "en-v143",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "die Bedenken ansprechen",
+  "target": "to address concerns",
+  "example": "I'd like to address a few concerns first.",
+  "exampleDe": "Ich möchte zuerst ein paar Bedenken ansprechen."
+ },
+ {
+  "id": "en-v144",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "Rückmeldung geben",
+  "target": "to give feedback",
+  "example": "Could you give me some honest feedback?",
+  "exampleDe": "Könntest du mir ehrliches Feedback geben?"
+ },
+ {
+  "id": "en-v145",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "delegieren",
+  "target": "to delegate",
+  "example": "A good manager knows how to delegate.",
+  "exampleDe": "Eine gute Führungskraft weiß, wie man delegiert."
+ },
+ {
+  "id": "en-v146",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "auf etwas eingehen, näher ausführen",
+  "target": "to elaborate on",
+  "example": "Could you elaborate on that point?",
+  "exampleDe": "Könnten Sie diesen Punkt näher ausführen?"
+ },
+ {
+  "id": "en-v147",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "übersehen",
+  "target": "to overlook",
+  "example": "I think we've overlooked an important detail.",
+  "exampleDe": "Ich glaube, wir haben ein wichtiges Detail übersehen."
+ },
+ {
+  "id": "en-v148",
+  "topic": "Beruf & Verhandeln",
+  "level": "C1",
+  "de": "Erwartungen steuern",
+  "target": "to manage expectations",
+  "example": "We need to manage the client's expectations.",
+  "exampleDe": "Wir müssen die Erwartungen des Kunden steuern."
+ },
+ {
+  "id": "en-v149",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "anscheinend, offenbar",
+  "target": "apparently",
+  "example": "Apparently, the meeting has been cancelled.",
+  "exampleDe": "Anscheinend wurde das Meeting abgesagt."
+ },
+ {
+  "id": "en-v150",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "es scheint, dass",
+  "target": "it would seem that",
+  "example": "It would seem that we've made a mistake.",
+  "exampleDe": "Es scheint, dass wir einen Fehler gemacht haben."
+ },
+ {
+  "id": "en-v151",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "in gewissem Maße",
+  "target": "to some extent",
+  "example": "I agree with you to some extent.",
+  "exampleDe": "Ich stimme dir bis zu einem gewissen Grad zu."
+ },
+ {
+  "id": "en-v152",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "eher, ziemlich",
+  "target": "rather",
+  "example": "The results were rather disappointing.",
+  "exampleDe": "Die Ergebnisse waren eher enttäuschend."
+ },
+ {
+  "id": "en-v153",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "neigen zu",
+  "target": "to tend to",
+  "example": "People tend to underestimate the risks.",
+  "exampleDe": "Menschen neigen dazu, die Risiken zu unterschätzen."
+ },
+ {
+  "id": "en-v154",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "soweit ich weiß",
+  "target": "as far as I know",
+  "example": "As far as I know, she's still in Spain.",
+  "exampleDe": "Soweit ich weiß, ist sie noch in Spanien."
+ },
+ {
+  "id": "en-v155",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "streng genommen",
+  "target": "strictly speaking",
+  "example": "Strictly speaking, that's not allowed.",
+  "exampleDe": "Streng genommen ist das nicht erlaubt."
+ },
+ {
+  "id": "en-v156",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "im Großen und Ganzen",
+  "target": "by and large",
+  "example": "By and large, the project was a success.",
+  "exampleDe": "Im Großen und Ganzen war das Projekt ein Erfolg."
+ },
+ {
+  "id": "en-v157",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "zugegebenermaßen",
+  "target": "admittedly",
+  "example": "Admittedly, I didn't read the whole report.",
+  "exampleDe": "Zugegeben, ich habe nicht den ganzen Bericht gelesen."
+ },
+ {
+  "id": "en-v158",
+  "topic": "Abschwächen & Nuancieren",
+  "level": "C1",
+  "de": "in Anbetracht",
+  "target": "given (that)",
+  "example": "Given the circumstances, we did well.",
+  "exampleDe": "Angesichts der Umstände haben wir uns gut geschlagen."
+ },
+ {
+  "id": "en-v159",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "außerdem, darüber hinaus",
+  "target": "furthermore",
+  "example": "Furthermore, the costs are lower.",
+  "exampleDe": "Darüber hinaus sind die Kosten niedriger."
+ },
+ {
+  "id": "en-v160",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "dennoch, allerdings",
+  "target": "however",
+  "example": "However, there is one problem.",
+  "exampleDe": "Allerdings gibt es ein Problem."
+ },
+ {
+  "id": "en-v161",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "folglich",
+  "target": "consequently",
+  "example": "Sales fell; consequently, jobs were cut.",
+  "exampleDe": "Der Umsatz sank; folglich wurden Stellen gestrichen."
+ },
+ {
+  "id": "en-v162",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "während, wohingegen",
+  "target": "whereas",
+  "example": "I love cities, whereas my partner prefers the countryside.",
+  "exampleDe": "Ich liebe Städte, wohingegen mein Partner das Land vorzieht."
+ },
+ {
+  "id": "en-v163",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "ungeachtet, trotz",
+  "target": "despite / in spite of",
+  "example": "Despite the rain, the event was a success.",
+  "exampleDe": "Trotz des Regens war die Veranstaltung ein Erfolg."
+ },
+ {
+  "id": "en-v164",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "vorausgesetzt, dass",
+  "target": "provided that",
+  "example": "You can borrow it, provided that you return it.",
+  "exampleDe": "Du kannst es leihen, vorausgesetzt, du gibst es zurück."
+ },
+ {
+  "id": "en-v165",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "was … betrifft",
+  "target": "as for / as regards",
+  "example": "As for the budget, we'll discuss it later.",
+  "exampleDe": "Was das Budget betrifft, besprechen wir das später."
+ },
+ {
+  "id": "en-v166",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "im Gegenteil",
+  "target": "on the contrary",
+  "example": "It isn't boring. On the contrary, it's fascinating.",
+  "exampleDe": "Es ist nicht langweilig. Im Gegenteil, es ist faszinierend."
+ },
+ {
+  "id": "en-v167",
+  "topic": "Verbinden & Argumentieren",
+  "level": "C1",
+  "de": "letztlich",
+  "target": "ultimately",
+  "example": "Ultimately, it's your decision.",
+  "exampleDe": "Letztlich ist es deine Entscheidung."
+ },
+ {
+  "id": "en-v168",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "eine Entscheidung treffen",
+  "target": "to make a decision",
+  "example": "We need to make a decision by Monday.",
+  "exampleDe": "Wir müssen bis Montag eine Entscheidung treffen."
+ },
+ {
+  "id": "en-v169",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "eine Rolle spielen",
+  "target": "to play a part / role",
+  "example": "Luck played a big part in it.",
+  "exampleDe": "Glück hat dabei eine große Rolle gespielt."
+ },
+ {
+  "id": "en-v170",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "Wert legen auf",
+  "target": "to attach importance to",
+  "example": "We attach great importance to quality.",
+  "exampleDe": "Wir legen großen Wert auf Qualität."
+ },
+ {
+  "id": "en-v171",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "ein Risiko eingehen",
+  "target": "to take a risk",
+  "example": "Sometimes you have to take a risk.",
+  "exampleDe": "Manchmal muss man ein Risiko eingehen."
+ },
+ {
+  "id": "en-v172",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "in Kraft treten",
+  "target": "to come into effect",
+  "example": "The new law comes into effect in May.",
+  "exampleDe": "Das neue Gesetz tritt im Mai in Kraft."
+ },
+ {
+  "id": "en-v173",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "Aufmerksamkeit erregen",
+  "target": "to attract attention",
+  "example": "The campaign attracted a lot of attention.",
+  "exampleDe": "Die Kampagne erregte viel Aufmerksamkeit."
+ },
+ {
+  "id": "en-v174",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "einen Eindruck hinterlassen",
+  "target": "to make an impression",
+  "example": "She made a great impression at the interview.",
+  "exampleDe": "Sie hat beim Vorstellungsgespräch einen tollen Eindruck hinterlassen."
+ },
+ {
+  "id": "en-v175",
+  "topic": "Kollokationen",
+  "level": "C1",
+  "de": "Bilanz ziehen",
+  "target": "to take stock",
+  "example": "Let's take stock of where we are.",
+  "exampleDe": "Lass uns Bilanz ziehen, wo wir stehen."
+ },
+ {
+  "id": "en-v176",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "schwanken, zögern",
+  "target": "to hesitate",
+  "example": "Don't hesitate to contact me.",
+  "exampleDe": "Zögern Sie nicht, mich zu kontaktieren."
+ },
+ {
+  "id": "en-v177",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "hervorheben, betonen",
+  "target": "to emphasise",
+  "example": "I want to emphasise how important this is.",
+  "exampleDe": "Ich möchte betonen, wie wichtig das ist."
+ },
+ {
+  "id": "en-v178",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "untergraben",
+  "target": "to undermine",
+  "example": "Constant criticism undermines confidence.",
+  "exampleDe": "Ständige Kritik untergräbt das Selbstvertrauen."
+ },
+ {
+  "id": "en-v179",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "bewältigen, fertig werden mit",
+  "target": "to cope with",
+  "example": "How do you cope with stress?",
+  "exampleDe": "Wie gehst du mit Stress um?"
+ },
+ {
+  "id": "en-v180",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "erreichen, vollbringen",
+  "target": "to accomplish",
+  "example": "We accomplished a lot this year.",
+  "exampleDe": "Wir haben dieses Jahr viel erreicht."
+ },
+ {
+  "id": "en-v181",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "verschärfen, schlimmer machen",
+  "target": "to aggravate",
+  "example": "Stress can aggravate the symptoms.",
+  "exampleDe": "Stress kann die Symptome verschlimmern."
+ },
+ {
+  "id": "en-v182",
+  "topic": "Ausdrucksstarke Verben",
+  "level": "C1",
+  "de": "ansprechen (Problem), angehen",
+  "target": "to tackle",
+  "example": "We need to tackle the problem head-on.",
+  "exampleDe": "Wir müssen das Problem direkt angehen."
+ },
+ {
+  "id": "en-v183",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "um den heißen Brei herumreden",
+  "target": "to beat around the bush",
+  "example": "Stop beating around the bush and tell me.",
+  "exampleDe": "Hör auf, um den heißen Brei herumzureden, und sag es mir."
+ },
+ {
+  "id": "en-v184",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "den Nagel auf den Kopf treffen",
+  "target": "to hit the nail on the head",
+  "example": "You've hit the nail on the head.",
+  "exampleDe": "Du hast den Nagel auf den Kopf getroffen."
+ },
+ {
+  "id": "en-v185",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "etwas im Auge behalten",
+  "target": "to keep an eye on",
+  "example": "Can you keep an eye on my bag?",
+  "exampleDe": "Kannst du kurz auf meine Tasche aufpassen?"
+ },
+ {
+  "id": "en-v186",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "die Nase vorn haben",
+  "target": "to be ahead of the game",
+  "example": "Our competitors are ahead of the game.",
+  "exampleDe": "Unsere Konkurrenz hat die Nase vorn."
+ },
+ {
+  "id": "en-v187",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "mit offenen Karten spielen",
+  "target": "to put your cards on the table",
+  "example": "Let me put my cards on the table.",
+  "exampleDe": "Lass mich mit offenen Karten spielen."
+ },
+ {
+  "id": "en-v188",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "unter vier Augen",
+  "target": "in private",
+  "example": "Could we talk in private?",
+  "exampleDe": "Könnten wir unter vier Augen sprechen?"
+ },
+ {
+  "id": "en-v189",
+  "topic": "Redewendungen",
+  "level": "C1",
+  "de": "Das ist der springende Punkt.",
+  "target": "That's the whole point.",
+  "example": "That's the whole point – it has to be simple.",
+  "exampleDe": "Das ist ja der springende Punkt – es muss einfach sein."
+ },
+ {
+  "id": "en-v190",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "unwillig, abgeneigt",
+  "target": "reluctant",
+  "example": "She was reluctant to admit she was wrong.",
+  "exampleDe": "Sie gab nur ungern zu, dass sie falsch lag."
+ },
+ {
+  "id": "en-v191",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "vorläufig, zaghaft",
+  "target": "tentative",
+  "example": "We've made some tentative plans for the summer.",
+  "exampleDe": "Wir haben ein paar vorläufige Pläne für den Sommer gemacht."
+ },
+ {
+  "id": "en-v192",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "eindeutig, unmissverständlich",
+  "target": "unequivocal",
+  "example": "The answer was an unequivocal no.",
+  "exampleDe": "Die Antwort war ein unmissverständliches Nein."
+ },
+ {
+  "id": "en-v193",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "subtil, kaum merklich",
+  "target": "subtle",
+  "example": "There's a subtle difference between the two.",
+  "exampleDe": "Es gibt einen feinen Unterschied zwischen den beiden."
+ },
+ {
+  "id": "en-v194",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "zweideutig",
+  "target": "ambiguous",
+  "example": "The wording of the contract is ambiguous.",
+  "exampleDe": "Der Wortlaut des Vertrags ist zweideutig."
+ },
+ {
+  "id": "en-v195",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "weit verbreitet",
+  "target": "pervasive",
+  "example": "There's a pervasive sense of uncertainty.",
+  "exampleDe": "Es herrscht ein weit verbreitetes Gefühl der Unsicherheit."
+ },
+ {
+  "id": "en-v196",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "schlau, gerissen",
+  "target": "shrewd",
+  "example": "She's a shrewd negotiator.",
+  "exampleDe": "Sie ist eine gewiefte Verhandlerin."
+ },
+ {
+  "id": "en-v197",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "pedantisch, kleinlich",
+  "target": "pedantic",
+  "example": "Sorry to be pedantic, but it's \"fewer\", not \"less\".",
+  "exampleDe": "Entschuldige die Pedanterie, aber es heißt „fewer“, nicht „less“."
+ },
+ {
+  "id": "en-v198",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "vergänglich, flüchtig",
+  "target": "fleeting",
+  "example": "It was just a fleeting moment of doubt.",
+  "exampleDe": "Es war nur ein flüchtiger Moment des Zweifels."
+ },
+ {
+  "id": "en-v199",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "unverblümt, direkt",
+  "target": "blunt",
+  "example": "To be blunt, the report isn't good enough.",
+  "exampleDe": "Um es unverblümt zu sagen: Der Bericht ist nicht gut genug."
+ },
+ {
+  "id": "en-v200",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "wortgewandt",
+  "target": "articulate",
+  "example": "He's very articulate for someone so young.",
+  "exampleDe": "Er ist sehr wortgewandt für jemanden, der so jung ist."
+ },
+ {
+  "id": "en-v201",
+  "topic": "Feine Unterschiede",
+  "level": "C2",
+  "de": "unbeschwert, sorglos",
+  "target": "carefree",
+  "example": "We spent a carefree summer by the lake.",
+  "exampleDe": "Wir verbrachten einen unbeschwerten Sommer am See."
+ },
+ {
+  "id": "en-v202",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "verschlimmern",
+  "target": "to exacerbate",
+  "example": "The delays only exacerbated the problem.",
+  "exampleDe": "Die Verzögerungen haben das Problem nur verschärft."
+ },
+ {
+  "id": "en-v203",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "lindern",
+  "target": "to alleviate",
+  "example": "The new road should alleviate traffic.",
+  "exampleDe": "Die neue Straße soll den Verkehr entlasten."
+ },
+ {
+  "id": "en-v204",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "beschönigen",
+  "target": "to gloss over",
+  "example": "The report glosses over the real issues.",
+  "exampleDe": "Der Bericht beschönigt die wahren Probleme."
+ },
+ {
+  "id": "en-v205",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "befürworten",
+  "target": "to advocate",
+  "example": "She advocates a four-day working week.",
+  "exampleDe": "Sie befürwortet eine Vier-Tage-Woche."
+ },
+ {
+  "id": "en-v206",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "verdeutlichen",
+  "target": "to illustrate",
+  "example": "Let me illustrate this with an example.",
+  "exampleDe": "Lassen Sie mich das an einem Beispiel verdeutlichen."
+ },
+ {
+  "id": "en-v207",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "anerkennen, einräumen",
+  "target": "to acknowledge",
+  "example": "He acknowledged that mistakes had been made.",
+  "exampleDe": "Er räumte ein, dass Fehler gemacht worden waren."
+ },
+ {
+  "id": "en-v208",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "untermauern",
+  "target": "to substantiate",
+  "example": "Can you substantiate that claim?",
+  "exampleDe": "Können Sie diese Behauptung belegen?"
+ },
+ {
+  "id": "en-v209",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "vorwegnehmen, rechnen mit",
+  "target": "to anticipate",
+  "example": "We didn't anticipate such a strong reaction.",
+  "exampleDe": "Mit einer so starken Reaktion haben wir nicht gerechnet."
+ },
+ {
+  "id": "en-v210",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "zusammenfassen",
+  "target": "to encapsulate",
+  "example": "That quote encapsulates the whole debate.",
+  "exampleDe": "Dieses Zitat fasst die ganze Debatte zusammen."
+ },
+ {
+  "id": "en-v211",
+  "topic": "Gehobener Stil",
+  "level": "C2",
+  "de": "Vorrang haben",
+  "target": "to take precedence",
+  "example": "Safety takes precedence over speed.",
+  "exampleDe": "Sicherheit hat Vorrang vor Geschwindigkeit."
+ },
+ {
+  "id": "en-v212",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "wohl, man könnte sagen",
+  "target": "arguably",
+  "example": "It's arguably the best film of the decade.",
+  "exampleDe": "Es ist wohl der beste Film des Jahrzehnts."
+ },
+ {
+  "id": "en-v213",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "zwangsläufig",
+  "target": "inevitably",
+  "example": "Inevitably, prices will rise.",
+  "exampleDe": "Zwangsläufig werden die Preise steigen."
+ },
+ {
+  "id": "en-v214",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "überflüssig zu sagen",
+  "target": "needless to say",
+  "example": "Needless to say, we were thrilled.",
+  "exampleDe": "Natürlich waren wir begeistert."
+ },
+ {
+  "id": "en-v215",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "vermutlich, angeblich",
+  "target": "supposedly",
+  "example": "It's supposedly the oldest pub in London.",
+  "exampleDe": "Es ist angeblich der älteste Pub Londons."
+ },
+ {
+  "id": "en-v216",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "bezeichnenderweise",
+  "target": "tellingly",
+  "example": "Tellingly, nobody asked any questions.",
+  "exampleDe": "Bezeichnenderweise stellte niemand Fragen."
+ },
+ {
+  "id": "en-v217",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "um es milde auszudrücken",
+  "target": "to put it mildly",
+  "example": "The meeting was tense, to put it mildly.",
+  "exampleDe": "Das Meeting war angespannt, um es milde auszudrücken."
+ },
+ {
+  "id": "en-v218",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "wenn man es genau nimmt",
+  "target": "when it comes down to it",
+  "example": "When it comes down to it, it's about trust.",
+  "exampleDe": "Wenn man es genau nimmt, geht es um Vertrauen."
+ },
+ {
+  "id": "en-v219",
+  "topic": "Stellung beziehen",
+  "level": "C2",
+  "de": "ohne Frage",
+  "target": "without a shadow of a doubt",
+  "example": "She is, without a shadow of a doubt, the best.",
+  "exampleDe": "Sie ist ohne jeden Zweifel die Beste."
+ },
+ {
+  "id": "en-v220",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "in den sauren Apfel beißen",
+  "target": "to bite the bullet",
+  "example": "I bit the bullet and booked the dentist.",
+  "exampleDe": "Ich habe in den sauren Apfel gebissen und einen Zahnarzttermin gemacht."
+ },
+ {
+  "id": "en-v221",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "das Kind mit dem Bade ausschütten",
+  "target": "to throw the baby out with the bathwater",
+  "example": "Let's fix the plan, not throw the baby out with the bathwater.",
+  "exampleDe": "Lass uns den Plan verbessern, nicht das Kind mit dem Bade ausschütten."
+ },
+ {
+  "id": "en-v222",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "jemandem reinen Wein einschenken",
+  "target": "to give it to sb straight",
+  "example": "Give it to me straight – is it serious?",
+  "exampleDe": "Sag es mir ehrlich – ist es ernst?"
+ },
+ {
+  "id": "en-v223",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "etwas in petto haben",
+  "target": "to have sth up your sleeve",
+  "example": "Don't worry, I've got a plan up my sleeve.",
+  "exampleDe": "Keine Sorge, ich habe einen Plan in petto."
+ },
+ {
+  "id": "en-v224",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "etwas auf die lange Bank schieben",
+  "target": "to kick sth into the long grass",
+  "example": "The proposal was kicked into the long grass.",
+  "exampleDe": "Der Vorschlag wurde auf die lange Bank geschoben."
+ },
+ {
+  "id": "en-v225",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "um ein Thema herumreden",
+  "target": "to skirt around the issue",
+  "example": "Politicians often skirt around the issue.",
+  "exampleDe": "Politiker reden oft um das Thema herum."
+ },
+ {
+  "id": "en-v226",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "den Ton angeben",
+  "target": "to call the shots",
+  "example": "In this house, the cat calls the shots.",
+  "exampleDe": "In diesem Haus hat die Katze das Sagen."
+ },
+ {
+  "id": "en-v227",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "zwischen den Zeilen lesen",
+  "target": "to read between the lines",
+  "example": "If you read between the lines, he's unhappy.",
+  "exampleDe": "Wenn man zwischen den Zeilen liest, ist er unzufrieden."
+ },
+ {
+  "id": "en-v228",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "nicht das Gelbe vom Ei",
+  "target": "not all it's cracked up to be",
+  "example": "The hotel wasn't all it was cracked up to be.",
+  "exampleDe": "Das Hotel war nicht das Gelbe vom Ei."
+ },
+ {
+  "id": "en-v229",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "ein zweischneidiges Schwert",
+  "target": "a double-edged sword",
+  "example": "Fame can be a double-edged sword.",
+  "exampleDe": "Ruhm kann ein zweischneidiges Schwert sein."
+ },
+ {
+  "id": "en-v230",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "alles auf eine Karte setzen",
+  "target": "to put all your eggs in one basket",
+  "example": "Don't put all your eggs in one basket.",
+  "exampleDe": "Setz nicht alles auf eine Karte."
+ },
+ {
+  "id": "en-v231",
+  "topic": "Redewendungen",
+  "level": "C2",
+  "de": "Haarspalterei betreiben",
+  "target": "to split hairs",
+  "example": "Now you're just splitting hairs.",
+  "exampleDe": "Jetzt betreibst du nur noch Haarspalterei."
+ },
+ {
+  "id": "en-v232",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "nicht schlecht (= sehr gut)",
+  "target": "not bad at all",
+  "example": "\"How was the concert?\" – \"Not bad at all.\"",
+  "exampleDe": "„Wie war das Konzert?“ – „Richtig gut.“"
+ },
+ {
+  "id": "en-v233",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "ein bisschen unglücklich (= Katastrophe)",
+  "target": "a bit unfortunate",
+  "example": "Losing the files was a bit unfortunate.",
+  "exampleDe": "Dass die Dateien weg sind, ist eine ziemliche Katastrophe."
+ },
+ {
+  "id": "en-v234",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "Ich höre, was du sagst (= Ich stimme nicht zu)",
+  "target": "I hear what you're saying",
+  "example": "I hear what you're saying, but we'll do it my way.",
+  "exampleDe": "Ich verstehe dich, aber wir machen es auf meine Art."
+ },
+ {
+  "id": "en-v235",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "Bei allem Respekt (= Du liegst falsch)",
+  "target": "with the greatest respect",
+  "example": "With the greatest respect, that's nonsense.",
+  "exampleDe": "Bei allem Respekt, das ist Unsinn."
+ },
+ {
+  "id": "en-v236",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "Ich werde es bedenken (= eher nein)",
+  "target": "I'll bear it in mind",
+  "example": "Thanks for the idea, I'll bear it in mind.",
+  "exampleDe": "Danke für die Idee, ich behalte sie im Hinterkopf."
+ },
+ {
+  "id": "en-v237",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "trockener Humor",
+  "target": "dry sense of humour",
+  "example": "He has a very dry sense of humour.",
+  "exampleDe": "Er hat einen sehr trockenen Humor."
+ },
+ {
+  "id": "en-v238",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "jemanden auf den Arm nehmen",
+  "target": "to pull sb's leg",
+  "example": "Relax, I'm just pulling your leg!",
+  "exampleDe": "Entspann dich, ich nehm dich nur auf den Arm!"
+ },
+ {
+  "id": "en-v239",
+  "topic": "Britischer Humor & Ton",
+  "level": "C2",
+  "de": "ironisch gemeint",
+  "target": "tongue-in-cheek",
+  "example": "It was a tongue-in-cheek remark.",
+  "exampleDe": "Das war eine augenzwinkernde Bemerkung."
  }
 ]

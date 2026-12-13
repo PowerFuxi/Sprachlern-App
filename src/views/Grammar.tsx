@@ -6,12 +6,14 @@ import { pickGrammar } from '../lib/plan';
 import type { LangProgress, Progress } from '../lib/progress';
 import { withDay } from '../lib/progress';
 import { href } from '../lib/route';
-import { BackLink, ProgressBar, SpeakButton } from './common';
+import { BackLink, LevelHeading, LockedLevel, ProgressBar, SpeakButton } from './common';
+import { groupByLevel, isUnlocked, learnable, unlockedLevel, type Level } from '../lib/levels';
 
 interface Props {
   content: LangContent;
   progress: Progress;
   updateLang: (lang: Lang, fn: (lp: LangProgress) => LangProgress) => void;
+  unlock: (level: Level) => void;
   sub?: string;
 }
 
@@ -21,32 +23,43 @@ export function Grammar(props: Props) {
   return <List {...props} />;
 }
 
-function List({ content, progress }: Props) {
+function List({ content, progress, unlock }: Props) {
   const stats = progress.langs[content.lang].grammar;
-  const rec = pickGrammar(content.grammar, progress, content.lang);
+  const rec = pickGrammar(learnable(content, progress).grammar, progress, content.lang);
+  const top = unlockedLevel(content, progress);
   return (
     <div className="page">
       <h1>Grammatik {content.flag}</h1>
       <p className="muted">Kurz erklärt auf Deutsch, dann direkt üben. Unter 80 % empfehle ich dir das Thema noch einmal.</p>
-      <ul className="list">
-        {content.grammar.map((g) => {
-          const st = stats[g.id];
-          return (
-            <li key={g.id}>
-              <a className="card list-item" href={href({ tab: 'grammar', sub: g.id })}>
-                <span className="li-body">
-                  <strong>{g.title}</strong>
-                  <span className="muted small">{g.summary}</span>
-                  {rec?.lesson.id === g.id && <span className="badge rec">Empfohlen</span>}
-                </span>
-                <span className={`score ${!st ? '' : st.lastScore >= 0.8 ? 'ok' : 'weak'}`}>
-                  {st ? `${Math.round(st.lastScore * 100)} %` : g.level}
-                </span>
-              </a>
-            </li>
-          );
-        })}
-      </ul>
+      {groupByLevel(content.lang, content.grammar).map(([level, lessons]) => {
+        const done = lessons.filter((g) => (stats[g.id]?.bestScore ?? 0) >= 0.8).length;
+        return (
+          <section key={level}>
+            <LevelHeading level={level} extra={`${done}/${lessons.length} sicher`} />
+            {isUnlocked(level, top) ? (
+              <ul className="list">
+                {lessons.map((g) => {
+                  const st = stats[g.id];
+                  return (
+                    <li key={g.id}>
+                      <a className="card list-item" href={href({ tab: 'grammar', sub: g.id })}>
+                        <span className="li-body">
+                          <strong>{g.title}</strong>
+                          <span className="muted small">{g.summary}</span>
+                          {rec?.lesson.id === g.id && <span className="badge rec">Empfohlen</span>}
+                        </span>
+                        <span className={`score ${!st ? '' : st.lastScore >= 0.8 ? 'ok' : 'weak'}`}>{st ? `${Math.round(st.lastScore * 100)} %` : 'neu'}</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : (
+              <LockedLevel content={content} progress={progress} level={level} what={`${lessons.length} Grammatikthemen`} onUnlock={unlock} />
+            )}
+          </section>
+        );
+      })}
     </div>
   );
 }

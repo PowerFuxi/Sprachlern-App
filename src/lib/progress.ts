@@ -1,5 +1,6 @@
 import type { Card } from 'ts-fsrs';
 import type { Lang } from '../types';
+import type { Level } from './levels';
 import { addDays, dayKey } from './dates';
 
 export interface GrammarStat {
@@ -36,6 +37,8 @@ export interface Settings {
   activeLang: Lang;
   newPerDay: number;
   speechRate: number;
+  /** Selbst freigeschaltetes Niveau je Sprache (wenn man schon weiter ist) */
+  unlocked?: Partial<Record<Lang, Level>>;
 }
 
 export interface Progress {

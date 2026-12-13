@@ -2,6 +2,7 @@ import type { Lang, LangContent } from '../types';
 import { dayKey, daysBetween } from './dates';
 import { buildPlan, type DailyPlan, type PlanStep } from './plan';
 import { lastActive, today, type LangProgress, type Progress } from './progress';
+import { COURSE, LEVEL_INFO, levelProgress, type Level } from './levels';
 
 /**
  * „Heute empfohlen“: genau EIN nächster Schritt über beide Sprachen hinweg,
@@ -25,6 +26,8 @@ export interface Recommendation {
   switchHint?: string;
   /** Was danach sinnvoll ist */
   then?: string;
+  /** Hinweis, wenn der Schritt das erste Mal ein neues Niveau betritt */
+  levelNote?: string;
 }
 
 const NAME: Record<Lang, string> = { en: 'Englisch', it: 'Italienisch' };
@@ -104,6 +107,11 @@ export function recommend(content: Record<Lang, LangContent>, p: Progress, now =
 
   const rec: Recommendation = { lang, step, why };
   const o = OTHER[lang];
+
+  const lvl = step.level as Level | undefined;
+  if (lvl && lvl !== COURSE[lang].start && step.kind !== 'review' && levelProgress(content[lang], p.langs[lang], lvl).share === 0) {
+    rec.levelNote = `Neu: Niveau ${lvl} (${LEVEL_INFO[lvl].name}). ${LEVEL_INFO[lvl].can}`;
+  }
 
   // Sprachwechsel: kam die letzte Übung heute aus der anderen Sprache?
   if (activeToday(p.langs[o], key) && lastTouch(p.langs[o]) > lastTouch(p.langs[lang])) {
