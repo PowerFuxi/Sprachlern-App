@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { Exercise, GrammarLesson, Lang, LangContent } from '../types';
 import { checkAnswer, shuffle, type Check } from '../lib/answer';
+import { pickRound, ROUND_SIZE } from '../lib/round';
 import { dayKey } from '../lib/dates';
 import { pickGrammar } from '../lib/plan';
 import type { LangProgress, Progress } from '../lib/progress';
@@ -66,7 +67,8 @@ function List({ content, progress, unlock }: Props) {
 
 function Lesson({ content, progress, updateLang, lesson }: Props & { lesson: GrammarLesson }) {
   const [phase, setPhase] = useState<'learn' | 'quiz' | 'result'>('learn');
-  const exercises = useMemo(() => shuffle(lesson.exercises), [lesson, phase === 'learn']);
+  const mistakes = progress.langs[content.lang].grammar[lesson.id]?.mistakes;
+  const exercises = useMemo(() => pickRound(lesson.exercises, mistakes), [lesson, phase === 'learn']);
   const [idx, setIdx] = useState(0);
   const [wrong, setWrong] = useState<string[]>([]);
   const rate = progress.settings.speechRate;
@@ -120,8 +122,11 @@ function Lesson({ content, progress, updateLang, lesson }: Props & { lesson: Gra
           ))}
         </ul>
         <button type="button" className="btn primary wide" onClick={() => { setIdx(0); setWrong([]); setPhase('quiz'); }}>
-          {lesson.exercises.length} Übungen starten
+          {Math.min(lesson.exercises.length, ROUND_SIZE)} Übungen starten
         </button>
+        {lesson.exercises.length > ROUND_SIZE && (
+          <p className="muted small center">Jede Runde mischt andere Aufgaben, deine Fehler kommen öfter dran.</p>
+        )}
       </div>
     );
   }
