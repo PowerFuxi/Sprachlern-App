@@ -2149,5 +2149,986 @@
   "target": "tongue-in-cheek",
   "example": "It was a tongue-in-cheek remark.",
   "exampleDe": "Das war eine augenzwinkernde Bemerkung."
+ },
+ {
+  "id": "en-v240",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "erreichen, schaffen",
+  "target": "to achieve",
+  "example": "She achieved her goal of running a marathon.",
+  "exampleDe": "Sie hat ihr Ziel erreicht, einen Marathon zu laufen."
+ },
+ {
+  "id": "en-v241",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "vermeiden",
+  "target": "to avoid",
+  "example": "Try to avoid the city centre at rush hour.",
+  "exampleDe": "Versuch, die Innenstadt zur Hauptverkehrszeit zu meiden."
+ },
+ {
+  "id": "en-v242",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich beschweren",
+  "target": "to complain",
+  "example": "He's always complaining about the weather.",
+  "exampleDe": "Er beschwert sich ständig über das Wetter."
+ },
+ {
+  "id": "en-v243",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "vergleichen",
+  "target": "to compare",
+  "example": "Don't compare yourself to others.",
+  "exampleDe": "Vergleich dich nicht mit anderen."
+ },
+ {
+  "id": "en-v244",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "beinhalten, einschließen",
+  "target": "to include",
+  "example": "Does the price include breakfast?",
+  "exampleDe": "Ist das Frühstück im Preis enthalten?"
+ },
+ {
+  "id": "en-v245",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "vorschlagen",
+  "target": "to suggest",
+  "example": "I suggest we meet at six.",
+  "exampleDe": "Ich schlage vor, wir treffen uns um sechs."
+ },
+ {
+  "id": "en-v246",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "empfehlen",
+  "target": "to recommend",
+  "example": "Can you recommend a good restaurant?",
+  "exampleDe": "Kannst du ein gutes Restaurant empfehlen?"
+ },
+ {
+  "id": "en-v247",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich verbessern",
+  "target": "to improve",
+  "example": "My English has improved a lot.",
+  "exampleDe": "Mein Englisch hat sich stark verbessert."
+ },
+ {
+  "id": "en-v248",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "erwarten",
+  "target": "to expect",
+  "example": "I didn't expect so many people.",
+  "exampleDe": "Ich habe nicht mit so vielen Leuten gerechnet."
+ },
+ {
+  "id": "en-v249",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "entscheiden",
+  "target": "to decide",
+  "example": "We decided to stay at home.",
+  "exampleDe": "Wir haben beschlossen, zu Hause zu bleiben."
+ },
+ {
+  "id": "en-v250",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "teilen",
+  "target": "to share",
+  "example": "Let's share a pizza.",
+  "exampleDe": "Lass uns eine Pizza teilen."
+ },
+ {
+  "id": "en-v251",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "leihen (verleihen)",
+  "target": "to lend",
+  "example": "Can you lend me your pen?",
+  "exampleDe": "Kannst du mir deinen Stift leihen?"
+ },
+ {
+  "id": "en-v252",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "(aus)leihen",
+  "target": "to borrow",
+  "example": "Can I borrow your umbrella?",
+  "exampleDe": "Kann ich deinen Schirm ausleihen?"
+ },
+ {
+  "id": "en-v253",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich leisten",
+  "target": "to afford",
+  "example": "We can't afford a new car.",
+  "exampleDe": "Wir können uns kein neues Auto leisten."
+ },
+ {
+  "id": "en-v254",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "überraschen",
+  "target": "to surprise",
+  "example": "Her answer surprised me.",
+  "exampleDe": "Ihre Antwort hat mich überrascht."
+ },
+ {
+  "id": "en-v255",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "erklären",
+  "target": "to explain",
+  "example": "Can you explain that again?",
+  "exampleDe": "Kannst du das nochmal erklären?"
+ },
+ {
+  "id": "en-v256",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "beschreiben",
+  "target": "to describe",
+  "example": "Describe the man you saw.",
+  "exampleDe": "Beschreib den Mann, den du gesehen hast."
+ },
+ {
+  "id": "en-v257",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich verhalten, benehmen",
+  "target": "to behave",
+  "example": "The kids behaved really well.",
+  "exampleDe": "Die Kinder haben sich richtig gut benommen."
+ },
+ {
+  "id": "en-v258",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich weigern",
+  "target": "to refuse",
+  "example": "He refused to answer.",
+  "exampleDe": "Er weigerte sich zu antworten."
+ },
+ {
+  "id": "en-v259",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "zustimmen",
+  "target": "to agree",
+  "example": "I totally agree with you.",
+  "exampleDe": "Ich stimme dir völlig zu."
+ },
+ {
+  "id": "en-v260",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "anbieten",
+  "target": "to offer",
+  "example": "They offered me a job.",
+  "exampleDe": "Sie haben mir einen Job angeboten."
+ },
+ {
+  "id": "en-v261",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "vorbereiten",
+  "target": "to prepare",
+  "example": "I need to prepare for the meeting.",
+  "exampleDe": "Ich muss mich auf das Meeting vorbereiten."
+ },
+ {
+  "id": "en-v262",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "vertrauen",
+  "target": "to trust",
+  "example": "I trust you completely.",
+  "exampleDe": "Ich vertraue dir vollkommen."
+ },
+ {
+  "id": "en-v263",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich entspannen",
+  "target": "to relax",
+  "example": "Just relax and enjoy it.",
+  "exampleDe": "Entspann dich einfach und genieß es."
+ },
+ {
+  "id": "en-v264",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "erinnern (jemanden)",
+  "target": "to remind",
+  "example": "Remind me to call my mum.",
+  "exampleDe": "Erinnere mich daran, meine Mutter anzurufen."
+ },
+ {
+  "id": "en-v265",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "erwähnen",
+  "target": "to mention",
+  "example": "She didn't mention it.",
+  "exampleDe": "Sie hat es nicht erwähnt."
+ },
+ {
+  "id": "en-v266",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sich (etwas) merken, sich erinnern",
+  "target": "to remember",
+  "example": "I can't remember his name.",
+  "exampleDe": "Ich kann mich nicht an seinen Namen erinnern."
+ },
+ {
+  "id": "en-v267",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "verschwenden",
+  "target": "to waste",
+  "example": "Don't waste your time.",
+  "exampleDe": "Verschwende nicht deine Zeit."
+ },
+ {
+  "id": "en-v268",
+  "topic": "Häufige Verben",
+  "level": "B1",
+  "de": "sparen, retten",
+  "target": "to save",
+  "example": "I'm saving for a holiday.",
+  "exampleDe": "Ich spare für einen Urlaub."
+ },
+ {
+  "id": "en-v269",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Gelegenheit, Chance",
+  "target": "opportunity",
+  "example": "It's a great opportunity.",
+  "exampleDe": "Das ist eine tolle Gelegenheit."
+ },
+ {
+  "id": "en-v270",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Entscheidung",
+  "target": "decision",
+  "example": "It was a difficult decision.",
+  "exampleDe": "Es war eine schwierige Entscheidung."
+ },
+ {
+  "id": "en-v271",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "der Vorteil",
+  "target": "advantage",
+  "example": "One advantage is the price.",
+  "exampleDe": "Ein Vorteil ist der Preis."
+ },
+ {
+  "id": "en-v272",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "der Nachteil",
+  "target": "disadvantage",
+  "example": "The main disadvantage is the noise.",
+  "exampleDe": "Der größte Nachteil ist der Lärm."
+ },
+ {
+  "id": "en-v273",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "der Grund",
+  "target": "reason",
+  "example": "What's the reason for the delay?",
+  "exampleDe": "Was ist der Grund für die Verspätung?"
+ },
+ {
+  "id": "en-v274",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Lösung",
+  "target": "solution",
+  "example": "We need a quick solution.",
+  "exampleDe": "Wir brauchen eine schnelle Lösung."
+ },
+ {
+  "id": "en-v275",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Ahnung",
+  "target": "clue",
+  "example": "I haven't got a clue.",
+  "exampleDe": "Ich habe keine Ahnung."
+ },
+ {
+  "id": "en-v276",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "das Verhalten",
+  "target": "behaviour",
+  "example": "His behaviour was strange.",
+  "exampleDe": "Sein Verhalten war seltsam."
+ },
+ {
+  "id": "en-v277",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Umwelt",
+  "target": "environment",
+  "example": "We should protect the environment.",
+  "exampleDe": "Wir sollten die Umwelt schützen."
+ },
+ {
+  "id": "en-v278",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Gesellschaft",
+  "target": "society",
+  "example": "Technology is changing society.",
+  "exampleDe": "Technologie verändert die Gesellschaft."
+ },
+ {
+  "id": "en-v279",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Regierung",
+  "target": "government",
+  "example": "The government announced new rules.",
+  "exampleDe": "Die Regierung hat neue Regeln angekündigt."
+ },
+ {
+  "id": "en-v280",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "das Gesetz",
+  "target": "law",
+  "example": "It's against the law.",
+  "exampleDe": "Das ist gesetzlich verboten."
+ },
+ {
+  "id": "en-v281",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Menge, Betrag",
+  "target": "amount",
+  "example": "A huge amount of money.",
+  "exampleDe": "Eine riesige Menge Geld."
+ },
+ {
+  "id": "en-v282",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "der Fortschritt",
+  "target": "progress",
+  "example": "You're making good progress.",
+  "exampleDe": "Du machst gute Fortschritte."
+ },
+ {
+  "id": "en-v283",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Werbung",
+  "target": "advertisement / ad",
+  "example": "I saw an ad for a cheap flight.",
+  "exampleDe": "Ich habe Werbung für einen billigen Flug gesehen."
+ },
+ {
+  "id": "en-v284",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Rechnung (Firma, Versorger)",
+  "target": "bill",
+  "example": "Have you paid the electricity bill?",
+  "exampleDe": "Hast du die Stromrechnung bezahlt?"
+ },
+ {
+  "id": "en-v285",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Rückerstattung",
+  "target": "refund",
+  "example": "I'd like a refund, please.",
+  "exampleDe": "Ich hätte gern mein Geld zurück."
+ },
+ {
+  "id": "en-v286",
+  "topic": "Häufige Nomen",
+  "level": "B1",
+  "de": "die Warteschlange",
+  "target": "queue",
+  "example": "There was a long queue at the post office.",
+  "exampleDe": "Bei der Post war eine lange Schlange."
+ },
+ {
+  "id": "en-v287",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "verfügbar, frei",
+  "target": "available",
+  "example": "Is this room available tonight?",
+  "exampleDe": "Ist dieses Zimmer heute Nacht frei?"
+ },
+ {
+  "id": "en-v288",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "üblich, verbreitet",
+  "target": "common",
+  "example": "It's a common mistake.",
+  "exampleDe": "Das ist ein häufiger Fehler."
+ },
+ {
+  "id": "en-v289",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "ähnlich",
+  "target": "similar",
+  "example": "Our ideas are very similar.",
+  "exampleDe": "Unsere Ideen sind sehr ähnlich."
+ },
+ {
+  "id": "en-v290",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "bequem",
+  "target": "comfortable",
+  "example": "These shoes are really comfortable.",
+  "exampleDe": "Diese Schuhe sind echt bequem."
+ },
+ {
+  "id": "en-v291",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "peinlich",
+  "target": "embarrassing",
+  "example": "That was so embarrassing!",
+  "exampleDe": "Das war so peinlich!"
+ },
+ {
+  "id": "en-v292",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "beeindruckend",
+  "target": "impressive",
+  "example": "Your English is impressive.",
+  "exampleDe": "Dein Englisch ist beeindruckend."
+ },
+ {
+  "id": "en-v293",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "ehrlich",
+  "target": "honest",
+  "example": "To be honest, I don't like it.",
+  "exampleDe": "Ehrlich gesagt mag ich es nicht."
+ },
+ {
+  "id": "en-v294",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "faul",
+  "target": "lazy",
+  "example": "I feel lazy today.",
+  "exampleDe": "Ich fühle mich heute faul."
+ },
+ {
+  "id": "en-v295",
+  "topic": "Häufige Adjektive",
+  "level": "B1",
+  "de": "geduldig",
+  "target": "patient",
+  "example": "Be patient, it takes time.",
+  "exampleDe": "Sei geduldig, das braucht Zeit."
+ },
+ {
+  "id": "en-v296",
+  "topic": "Häufige Adverbien",
+  "level": "B1",
+  "de": "hoffentlich",
+  "target": "hopefully",
+  "example": "Hopefully, it'll stop raining.",
+  "exampleDe": "Hoffentlich hört es auf zu regnen."
+ },
+ {
+  "id": "en-v297",
+  "topic": "Häufige Adverbien",
+  "level": "B1",
+  "de": "wahrscheinlich",
+  "target": "probably",
+  "example": "I'll probably be late.",
+  "exampleDe": "Ich komme wahrscheinlich zu spät."
+ },
+ {
+  "id": "en-v298",
+  "topic": "Häufige Adverbien",
+  "level": "B1",
+  "de": "schließlich, endlich",
+  "target": "eventually",
+  "example": "Eventually, we found the hotel.",
+  "exampleDe": "Schließlich fanden wir das Hotel."
+ },
+ {
+  "id": "en-v299",
+  "topic": "Häufige Adverbien",
+  "level": "B1",
+  "de": "sowieso",
+  "target": "anyway",
+  "example": "It doesn't matter anyway.",
+  "exampleDe": "Ist sowieso egal."
+ },
+ {
+  "id": "en-v300",
+  "topic": "Häufige Adverbien",
+  "level": "B1",
+  "de": "ziemlich",
+  "target": "quite",
+  "example": "It's quite cold today.",
+  "exampleDe": "Heute ist es ziemlich kalt."
+ },
+ {
+  "id": "en-v301",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "behaupten",
+  "target": "to claim",
+  "example": "He claims he saw a ghost.",
+  "exampleDe": "Er behauptet, einen Geist gesehen zu haben."
+ },
+ {
+  "id": "en-v302",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "abhängen von",
+  "target": "to depend on",
+  "example": "It depends on the weather.",
+  "exampleDe": "Das hängt vom Wetter ab."
+ },
+ {
+  "id": "en-v303",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "beeinflussen",
+  "target": "to influence",
+  "example": "Her parents influenced her a lot.",
+  "exampleDe": "Ihre Eltern haben sie stark beeinflusst."
+ },
+ {
+  "id": "en-v304",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "unterstützen",
+  "target": "to support",
+  "example": "My family has always supported me.",
+  "exampleDe": "Meine Familie hat mich immer unterstützt."
+ },
+ {
+  "id": "en-v305",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "ersetzen",
+  "target": "to replace",
+  "example": "We need to replace the battery.",
+  "exampleDe": "Wir müssen den Akku ersetzen."
+ },
+ {
+  "id": "en-v306",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "verringern",
+  "target": "to reduce",
+  "example": "We want to reduce costs.",
+  "exampleDe": "Wir wollen die Kosten senken."
+ },
+ {
+  "id": "en-v307",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "erhöhen, steigen",
+  "target": "to increase",
+  "example": "Prices have increased again.",
+  "exampleDe": "Die Preise sind wieder gestiegen."
+ },
+ {
+  "id": "en-v308",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "entwickeln",
+  "target": "to develop",
+  "example": "They're developing a new app.",
+  "exampleDe": "Sie entwickeln eine neue App."
+ },
+ {
+  "id": "en-v309",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "feststellen, merken",
+  "target": "to notice",
+  "example": "Did you notice anything strange?",
+  "exampleDe": "Ist dir etwas Seltsames aufgefallen?"
+ },
+ {
+  "id": "en-v310",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "sich weigern, ablehnen",
+  "target": "to reject",
+  "example": "They rejected our proposal.",
+  "exampleDe": "Sie haben unseren Vorschlag abgelehnt."
+ },
+ {
+  "id": "en-v311",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "überzeugen",
+  "target": "to persuade",
+  "example": "I persuaded him to come.",
+  "exampleDe": "Ich habe ihn überredet mitzukommen."
+ },
+ {
+  "id": "en-v312",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "bestehen auf",
+  "target": "to insist on",
+  "example": "She insisted on paying.",
+  "exampleDe": "Sie bestand darauf zu zahlen."
+ },
+ {
+  "id": "en-v313",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "sich konzentrieren auf",
+  "target": "to focus on",
+  "example": "Let's focus on the main problem.",
+  "exampleDe": "Konzentrieren wir uns aufs Hauptproblem."
+ },
+ {
+  "id": "en-v314",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "unterbrechen",
+  "target": "to interrupt",
+  "example": "Sorry to interrupt, but …",
+  "exampleDe": "Entschuldige die Unterbrechung, aber …"
+ },
+ {
+  "id": "en-v315",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "beschädigen",
+  "target": "to damage",
+  "example": "The storm damaged the roof.",
+  "exampleDe": "Der Sturm hat das Dach beschädigt."
+ },
+ {
+  "id": "en-v316",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "sich verlassen auf",
+  "target": "to rely on",
+  "example": "You can always rely on me.",
+  "exampleDe": "Du kannst dich immer auf mich verlassen."
+ },
+ {
+  "id": "en-v317",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "gewähren, erlauben",
+  "target": "to allow",
+  "example": "Dogs aren't allowed inside.",
+  "exampleDe": "Hunde sind drinnen nicht erlaubt."
+ },
+ {
+  "id": "en-v318",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "verhindern",
+  "target": "to prevent",
+  "example": "How can we prevent this?",
+  "exampleDe": "Wie können wir das verhindern?"
+ },
+ {
+  "id": "en-v319",
+  "topic": "Häufige Verben",
+  "level": "B2",
+  "de": "anpassen",
+  "target": "to adapt",
+  "example": "Kids adapt quickly.",
+  "exampleDe": "Kinder passen sich schnell an."
+ },
+ {
+  "id": "en-v320",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "die Wirkung, Auswirkung",
+  "target": "effect",
+  "example": "The medicine had no effect.",
+  "exampleDe": "Das Medikament hatte keine Wirkung."
+ },
+ {
+  "id": "en-v321",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Einfluss",
+  "target": "influence",
+  "example": "He's a bad influence on you.",
+  "exampleDe": "Er hat einen schlechten Einfluss auf dich."
+ },
+ {
+  "id": "en-v322",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "die Forschung",
+  "target": "research",
+  "example": "Research shows that sleep is crucial.",
+  "exampleDe": "Forschung zeigt, dass Schlaf entscheidend ist."
+ },
+ {
+  "id": "en-v323",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Beweis",
+  "target": "evidence",
+  "example": "There's no evidence for that.",
+  "exampleDe": "Dafür gibt es keinen Beweis."
+ },
+ {
+  "id": "en-v324",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "die Haltung, Einstellung",
+  "target": "attitude",
+  "example": "She has a positive attitude.",
+  "exampleDe": "Sie hat eine positive Einstellung."
+ },
+ {
+  "id": "en-v325",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Ruf",
+  "target": "reputation",
+  "example": "The hotel has a good reputation.",
+  "exampleDe": "Das Hotel hat einen guten Ruf."
+ },
+ {
+  "id": "en-v326",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "die Leistung",
+  "target": "performance",
+  "example": "Her performance was excellent.",
+  "exampleDe": "Ihre Leistung war ausgezeichnet."
+ },
+ {
+  "id": "en-v327",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Zweck",
+  "target": "purpose",
+  "example": "What's the purpose of this meeting?",
+  "exampleDe": "Was ist der Zweck dieses Meetings?"
+ },
+ {
+  "id": "en-v328",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "die Sorge, das Anliegen",
+  "target": "concern",
+  "example": "My main concern is safety.",
+  "exampleDe": "Meine größte Sorge ist die Sicherheit."
+ },
+ {
+  "id": "en-v329",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Anspruch, die Forderung",
+  "target": "demand",
+  "example": "There's a high demand for nurses.",
+  "exampleDe": "Es gibt eine hohe Nachfrage nach Pflegekräften."
+ },
+ {
+  "id": "en-v330",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Bedarf, Nachfrage",
+  "target": "need",
+  "example": "There's no need to hurry.",
+  "exampleDe": "Es gibt keinen Grund zur Eile."
+ },
+ {
+  "id": "en-v331",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "der Zusammenhang, Kontext",
+  "target": "context",
+  "example": "It depends on the context.",
+  "exampleDe": "Das hängt vom Kontext ab."
+ },
+ {
+  "id": "en-v332",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "das Ausmaß",
+  "target": "extent",
+  "example": "To what extent do you agree?",
+  "exampleDe": "Inwieweit stimmst du zu?"
+ },
+ {
+  "id": "en-v333",
+  "topic": "Häufige Nomen",
+  "level": "B2",
+  "de": "die Folge",
+  "target": "consequence",
+  "example": "Think about the consequences.",
+  "exampleDe": "Denk an die Folgen."
+ },
+ {
+  "id": "en-v334",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "zuverlässig, beständig",
+  "target": "consistent",
+  "example": "Her work is very consistent.",
+  "exampleDe": "Ihre Arbeit ist sehr beständig."
+ },
+ {
+  "id": "en-v335",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "bewusst",
+  "target": "aware",
+  "example": "I wasn't aware of the problem.",
+  "exampleDe": "Mir war das Problem nicht bewusst."
+ },
+ {
+  "id": "en-v336",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "vernünftig",
+  "target": "reasonable",
+  "example": "That sounds reasonable.",
+  "exampleDe": "Das klingt vernünftig."
+ },
+ {
+  "id": "en-v337",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "empfindlich, sensibel",
+  "target": "sensitive",
+  "example": "It's a sensitive topic.",
+  "exampleDe": "Das ist ein heikles Thema."
+ },
+ {
+  "id": "en-v338",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "vernünftig, sinnvoll",
+  "target": "sensible",
+  "example": "That's a sensible decision.",
+  "exampleDe": "Das ist eine vernünftige Entscheidung."
+ },
+ {
+  "id": "en-v339",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "erheblich",
+  "target": "significant",
+  "example": "There's a significant difference.",
+  "exampleDe": "Es gibt einen erheblichen Unterschied."
+ },
+ {
+  "id": "en-v340",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "mögliche, potenziell",
+  "target": "potential",
+  "example": "There are potential risks.",
+  "exampleDe": "Es gibt mögliche Risiken."
+ },
+ {
+  "id": "en-v341",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "offensichtlich",
+  "target": "obvious",
+  "example": "The answer is obvious.",
+  "exampleDe": "Die Antwort liegt auf der Hand."
+ },
+ {
+  "id": "en-v342",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "unerwartet",
+  "target": "unexpected",
+  "example": "We had an unexpected visitor.",
+  "exampleDe": "Wir hatten unerwarteten Besuch."
+ },
+ {
+  "id": "en-v343",
+  "topic": "Häufige Adjektive",
+  "level": "B2",
+  "de": "vorsichtig",
+  "target": "cautious",
+  "example": "Be cautious with strangers online.",
+  "exampleDe": "Sei vorsichtig mit Fremden im Netz."
+ },
+ {
+  "id": "en-v344",
+  "topic": "Häufige Adverbien",
+  "level": "B2",
+  "de": "eher, sondern",
+  "target": "rather than",
+  "example": "I'd walk rather than take the bus.",
+  "exampleDe": "Ich würde eher laufen als den Bus nehmen."
+ },
+ {
+  "id": "en-v345",
+  "topic": "Häufige Adverbien",
+  "level": "B2",
+  "de": "ansonsten",
+  "target": "otherwise",
+  "example": "Hurry up, otherwise we'll be late.",
+  "exampleDe": "Beeil dich, sonst kommen wir zu spät."
+ },
+ {
+  "id": "en-v346",
+  "topic": "Häufige Adverbien",
+  "level": "B2",
+  "de": "jedenfalls",
+  "target": "at least",
+  "example": "At least it's not raining.",
+  "exampleDe": "Wenigstens regnet es nicht."
+ },
+ {
+  "id": "en-v347",
+  "topic": "Häufige Adverbien",
+  "level": "B2",
+  "de": "kaum",
+  "target": "hardly",
+  "example": "I could hardly hear you.",
+  "exampleDe": "Ich konnte dich kaum hören."
+ },
+ {
+  "id": "en-v348",
+  "topic": "Häufige Adverbien",
+  "level": "B2",
+  "de": "allmählich",
+  "target": "gradually",
+  "example": "Things are gradually getting better.",
+  "exampleDe": "Es wird allmählich besser."
  }
 ]
