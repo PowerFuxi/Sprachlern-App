@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CONTENT } from '../content';
-import { courseLevels, currentLevel, learnable, levelProgress, unlockedLevel } from './levels';
+import { courseLevels, currentLevel, learnable, levelProgress, rememberUnlocked, unlockedLevel } from './levels';
 import { buildPlan } from './plan';
 import { emptyProgress } from './progress';
 import { Rating, review } from './srs';
@@ -60,5 +60,20 @@ describe('Niveaus', () => {
     expect(open.vocab[0].level).toBe('B1');
     expect(open.vocab.some((v) => v.level === 'C1')).toBe(true);
     expect(open.vocab.some((v) => v.level === 'C2')).toBe(false);
+  });
+
+  it('merkt sich ein erreichtes Niveau, damit neue Wörter es nicht wieder sperren', () => {
+    const p = emptyProgress();
+    expect(rememberUnlocked(CONTENT, p)).toBeUndefined();
+    finishLevel(p, 'it', 'A1');
+    const saved = rememberUnlocked(CONTENT, p);
+    expect(saved).toEqual({ it: 'A2' });
+    // Inhalte wachsen: A1 ist plötzlich nur noch halb geschafft
+    const a1 = CONTENT.it.vocab.filter((v) => v.level === 'A1');
+    const copies = ['x', 'y', 'z'].flatMap((k) => a1.map((v) => ({ ...v, id: v.id + k, target: v.target + k })));
+    const grown = { ...CONTENT.it, vocab: [...CONTENT.it.vocab, ...copies] };
+    p.settings.unlocked = saved;
+    expect(levelProgress(grown, p.langs.it, 'A1').share).toBeLessThan(0.7);
+    expect(unlockedLevel(grown, p)).toBe('A2');
   });
 });
