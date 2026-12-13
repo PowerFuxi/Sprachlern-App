@@ -12445,5 +12445,1337 @@
   "target": "to get out of hand",
   "example": "The party got out of hand.",
   "exampleDe": "Die Party geriet außer Kontrolle."
+ },
+ {
+  "id": "en-v1384",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Kasse (Supermarkt)",
+  "target": "checkout",
+  "example": "Pay at the checkout.",
+  "exampleDe": "Zahl an der Kasse."
+ },
+ {
+  "id": "en-v1385",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Einkaufswagen",
+  "target": "shopping trolley",
+  "example": "Grab a shopping trolley.",
+  "exampleDe": "Nimm einen Einkaufswagen."
+ },
+ {
+  "id": "en-v1386",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Korb",
+  "target": "basket",
+  "example": "I only need a basket.",
+  "exampleDe": "Ich brauche nur einen Korb."
+ },
+ {
+  "id": "en-v1387",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Gang (Laden)",
+  "target": "aisle",
+  "example": "Bread is in aisle 5.",
+  "exampleDe": "Brot ist in Gang 5."
+ },
+ {
+  "id": "en-v1388",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Verkäufer(in)",
+  "target": "shop assistant",
+  "example": "Ask a shop assistant.",
+  "exampleDe": "Frag einen Verkäufer."
+ },
+ {
+  "id": "en-v1389",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Preisschild",
+  "target": "price tag",
+  "example": "There's no price tag on it.",
+  "exampleDe": "Es hat kein Preisschild."
+ },
+ {
+  "id": "en-v1390",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "teuer",
+  "target": "expensive",
+  "example": "It's too expensive.",
+  "exampleDe": "Es ist zu teuer."
+ },
+ {
+  "id": "en-v1391",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "billig",
+  "target": "cheap",
+  "example": "It was really cheap.",
+  "exampleDe": "Es war richtig billig."
+ },
+ {
+  "id": "en-v1392",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "kostenlos",
+  "target": "free of charge",
+  "example": "Delivery is free of charge.",
+  "exampleDe": "Die Lieferung ist kostenlos."
+ },
+ {
+  "id": "en-v1393",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Bargeld",
+  "target": "cash",
+  "example": "Do you take cash?",
+  "exampleDe": "Nehmen Sie Bargeld?"
+ },
+ {
+  "id": "en-v1394",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Karte (Bank)",
+  "target": "card",
+  "example": "Can I pay by card?",
+  "exampleDe": "Kann ich mit Karte zahlen?"
+ },
+ {
+  "id": "en-v1395",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Wechselgeld",
+  "target": "change (money)",
+  "example": "Keep the change.",
+  "exampleDe": "Behalten Sie das Wechselgeld."
+ },
+ {
+  "id": "en-v1396",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "umtauschen",
+  "target": "to exchange an item",
+  "example": "Can I exchange this for a bigger size?",
+  "exampleDe": "Kann ich das gegen eine größere Größe umtauschen?"
+ },
+ {
+  "id": "en-v1397",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "passen (Größe)",
+  "target": "to fit (size)",
+  "example": "These jeans don't fit.",
+  "exampleDe": "Diese Jeans passt nicht."
+ },
+ {
+  "id": "en-v1398",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "stehen (aussehen)",
+  "target": "to look good on",
+  "example": "That colour looks good on you.",
+  "exampleDe": "Die Farbe steht dir."
+ },
+ {
+  "id": "en-v1399",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "eng",
+  "target": "tight",
+  "example": "The shoes are too tight.",
+  "exampleDe": "Die Schuhe sind zu eng."
+ },
+ {
+  "id": "en-v1400",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "weit, locker",
+  "target": "loose",
+  "example": "The shirt is a bit loose.",
+  "exampleDe": "Das Hemd ist etwas weit."
+ },
+ {
+  "id": "en-v1401",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Jacke",
+  "target": "jacket",
+  "example": "Take a jacket, it's cold.",
+  "exampleDe": "Nimm eine Jacke mit, es ist kalt."
+ },
+ {
+  "id": "en-v1402",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Mantel",
+  "target": "coat",
+  "example": "Where's my coat?",
+  "exampleDe": "Wo ist mein Mantel?"
+ },
+ {
+  "id": "en-v1403",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Pullover",
+  "target": "jumper (UK) / sweater (US)",
+  "example": "I need a warm jumper.",
+  "exampleDe": "Ich brauche einen warmen Pulli."
+ },
+ {
+  "id": "en-v1404",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Hemd",
+  "target": "shirt",
+  "example": "He's wearing a white shirt.",
+  "exampleDe": "Er trägt ein weißes Hemd."
+ },
+ {
+  "id": "en-v1405",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Kleid",
+  "target": "dress",
+  "example": "What a beautiful dress!",
+  "exampleDe": "Was für ein schönes Kleid!"
+ },
+ {
+  "id": "en-v1406",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Rock",
+  "target": "skirt",
+  "example": "She's wearing a long skirt.",
+  "exampleDe": "Sie trägt einen langen Rock."
+ },
+ {
+  "id": "en-v1407",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Hose",
+  "target": "trousers (UK) / pants (US)",
+  "example": "These trousers are too long.",
+  "exampleDe": "Diese Hose ist zu lang."
+ },
+ {
+  "id": "en-v1408",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Anzug",
+  "target": "suit",
+  "example": "He wore a suit to the wedding.",
+  "exampleDe": "Er trug einen Anzug zur Hochzeit."
+ },
+ {
+  "id": "en-v1409",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Krawatte",
+  "target": "tie",
+  "example": "Do I need to wear a tie?",
+  "exampleDe": "Muss ich eine Krawatte tragen?"
+ },
+ {
+  "id": "en-v1410",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Stiefel",
+  "target": "boots",
+  "example": "I bought new boots.",
+  "exampleDe": "Ich habe neue Stiefel gekauft."
+ },
+ {
+  "id": "en-v1411",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Schal",
+  "target": "scarf",
+  "example": "Wear a scarf, it's freezing.",
+  "exampleDe": "Trag einen Schal, es ist eiskalt."
+ },
+ {
+  "id": "en-v1412",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Handschuhe",
+  "target": "gloves",
+  "example": "I lost my gloves.",
+  "exampleDe": "Ich habe meine Handschuhe verloren."
+ },
+ {
+  "id": "en-v1413",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Mütze",
+  "target": "hat",
+  "example": "Put your hat on.",
+  "exampleDe": "Setz deine Mütze auf."
+ },
+ {
+  "id": "en-v1414",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Schlafanzug",
+  "target": "pyjamas",
+  "example": "I'm still in my pyjamas.",
+  "exampleDe": "Ich bin noch im Schlafanzug."
+ },
+ {
+  "id": "en-v1415",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Badeanzug, Badehose",
+  "target": "swimsuit / swimming trunks",
+  "example": "Don't forget your swimsuit.",
+  "exampleDe": "Vergiss deinen Badeanzug nicht."
+ },
+ {
+  "id": "en-v1416",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Rucksack",
+  "target": "backpack / rucksack",
+  "example": "Put it in my backpack.",
+  "exampleDe": "Pack es in meinen Rucksack."
+ },
+ {
+  "id": "en-v1417",
+  "topic": "Einkaufen (2)",
+  "level": "B1",
+  "de": "Handtasche",
+  "target": "handbag",
+  "example": "Her handbag was stolen.",
+  "exampleDe": "Ihre Handtasche wurde gestohlen."
+ },
+ {
+  "id": "en-v1418",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Kopf",
+  "target": "head",
+  "example": "My head hurts.",
+  "exampleDe": "Mir tut der Kopf weh."
+ },
+ {
+  "id": "en-v1419",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Hals",
+  "target": "neck",
+  "example": "I've got a stiff neck.",
+  "exampleDe": "Ich habe einen steifen Nacken."
+ },
+ {
+  "id": "en-v1420",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Schulter",
+  "target": "shoulder",
+  "example": "My shoulder hurts.",
+  "exampleDe": "Meine Schulter tut weh."
+ },
+ {
+  "id": "en-v1421",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Rücken",
+  "target": "back",
+  "example": "I've got back pain.",
+  "exampleDe": "Ich habe Rückenschmerzen."
+ },
+ {
+  "id": "en-v1422",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Bauch, Magen",
+  "target": "stomach",
+  "example": "I've got a stomach ache.",
+  "exampleDe": "Ich habe Bauchschmerzen."
+ },
+ {
+  "id": "en-v1423",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Knie",
+  "target": "knee",
+  "example": "I hurt my knee.",
+  "exampleDe": "Ich habe mir das Knie verletzt."
+ },
+ {
+  "id": "en-v1424",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Knöchel",
+  "target": "ankle",
+  "example": "I sprained my ankle.",
+  "exampleDe": "Ich habe mir den Knöchel verstaucht."
+ },
+ {
+  "id": "en-v1425",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Handgelenk",
+  "target": "wrist",
+  "example": "She broke her wrist.",
+  "exampleDe": "Sie hat sich das Handgelenk gebrochen."
+ },
+ {
+  "id": "en-v1426",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Ellbogen",
+  "target": "elbow",
+  "example": "I banged my elbow.",
+  "exampleDe": "Ich habe mir den Ellbogen gestoßen."
+ },
+ {
+  "id": "en-v1427",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Finger",
+  "target": "finger",
+  "example": "I cut my finger.",
+  "exampleDe": "Ich habe mir in den Finger geschnitten."
+ },
+ {
+  "id": "en-v1428",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Zeh",
+  "target": "toe",
+  "example": "I stubbed my toe.",
+  "exampleDe": "Ich habe mir den Zeh gestoßen."
+ },
+ {
+  "id": "en-v1429",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Zahn",
+  "target": "tooth (Pl. teeth)",
+  "example": "I've got toothache.",
+  "exampleDe": "Ich habe Zahnschmerzen."
+ },
+ {
+  "id": "en-v1430",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Haut",
+  "target": "skin",
+  "example": "I have sensitive skin.",
+  "exampleDe": "Ich habe empfindliche Haut."
+ },
+ {
+  "id": "en-v1431",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Blut",
+  "target": "blood",
+  "example": "I can't stand the sight of blood.",
+  "exampleDe": "Ich kann kein Blut sehen."
+ },
+ {
+  "id": "en-v1432",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Herz",
+  "target": "heart",
+  "example": "He has a weak heart.",
+  "exampleDe": "Er hat ein schwaches Herz."
+ },
+ {
+  "id": "en-v1433",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Fieber",
+  "target": "temperature (fever)",
+  "example": "I've got a temperature.",
+  "exampleDe": "Ich habe Fieber."
+ },
+ {
+  "id": "en-v1434",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Erkältung",
+  "target": "cold",
+  "example": "I've got a cold.",
+  "exampleDe": "Ich bin erkältet."
+ },
+ {
+  "id": "en-v1435",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Grippe",
+  "target": "flu",
+  "example": "She's got the flu.",
+  "exampleDe": "Sie hat die Grippe."
+ },
+ {
+  "id": "en-v1436",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Schnupfen, laufende Nase",
+  "target": "runny nose",
+  "example": "I've got a runny nose.",
+  "exampleDe": "Mir läuft die Nase."
+ },
+ {
+  "id": "en-v1437",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Allergie",
+  "target": "allergy",
+  "example": "Do you have any allergies?",
+  "exampleDe": "Hast du Allergien?"
+ },
+ {
+  "id": "en-v1438",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Tablette",
+  "target": "pill",
+  "example": "Take one pill a day.",
+  "exampleDe": "Nimm eine Tablette pro Tag."
+ },
+ {
+  "id": "en-v1439",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Zahnarzt",
+  "target": "dentist",
+  "example": "I'm going to the dentist.",
+  "exampleDe": "Ich gehe zum Zahnarzt."
+ },
+ {
+  "id": "en-v1440",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "Krankenschwester, Pfleger",
+  "target": "nurse",
+  "example": "The nurse was very kind.",
+  "exampleDe": "Die Krankenschwester war sehr nett."
+ },
+ {
+  "id": "en-v1441",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "krank",
+  "target": "ill",
+  "example": "I feel ill.",
+  "exampleDe": "Ich fühle mich krank."
+ },
+ {
+  "id": "en-v1442",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "sich besser fühlen",
+  "target": "to feel better",
+  "example": "I hope you feel better soon.",
+  "exampleDe": "Ich hoffe, es geht dir bald besser."
+ },
+ {
+  "id": "en-v1443",
+  "topic": "Körper & Gesundheit (2)",
+  "level": "B1",
+  "de": "wehtun",
+  "target": "to hurt",
+  "example": "Where does it hurt?",
+  "exampleDe": "Wo tut es weh?"
+ },
+ {
+  "id": "en-v1444",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Landschaft",
+  "target": "landscape",
+  "example": "The landscape is stunning.",
+  "exampleDe": "Die Landschaft ist atemberaubend."
+ },
+ {
+  "id": "en-v1445",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Landschaft (Gegend)",
+  "target": "countryside",
+  "example": "I love the English countryside.",
+  "exampleDe": "Ich liebe die englische Landschaft."
+ },
+ {
+  "id": "en-v1446",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Hügel",
+  "target": "hill",
+  "example": "We walked up the hill.",
+  "exampleDe": "Wir gingen den Hügel hinauf."
+ },
+ {
+  "id": "en-v1447",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Tal",
+  "target": "valley",
+  "example": "There's a village in the valley.",
+  "exampleDe": "Im Tal liegt ein Dorf."
+ },
+ {
+  "id": "en-v1448",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Klippe",
+  "target": "cliff",
+  "example": "The cliffs of Dover are white.",
+  "exampleDe": "Die Klippen von Dover sind weiß."
+ },
+ {
+  "id": "en-v1449",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Küste",
+  "target": "coast",
+  "example": "We drove along the coast.",
+  "exampleDe": "Wir fuhren an der Küste entlang."
+ },
+ {
+  "id": "en-v1450",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Ufer",
+  "target": "shore",
+  "example": "We walked along the shore.",
+  "exampleDe": "Wir gingen am Ufer entlang."
+ },
+ {
+  "id": "en-v1451",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Strom (Fluss)",
+  "target": "stream",
+  "example": "There's a stream behind the house.",
+  "exampleDe": "Hinter dem Haus fließt ein Bach."
+ },
+ {
+  "id": "en-v1452",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Wüste",
+  "target": "desert",
+  "example": "It hardly ever rains in the desert.",
+  "exampleDe": "In der Wüste regnet es kaum."
+ },
+ {
+  "id": "en-v1453",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Dschungel, Regenwald",
+  "target": "rainforest",
+  "example": "The rainforest is disappearing.",
+  "exampleDe": "Der Regenwald verschwindet."
+ },
+ {
+  "id": "en-v1454",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Ast",
+  "target": "branch (tree)",
+  "example": "A branch fell on the car.",
+  "exampleDe": "Ein Ast fiel aufs Auto."
+ },
+ {
+  "id": "en-v1455",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Wurzel",
+  "target": "root",
+  "example": "The tree has deep roots.",
+  "exampleDe": "Der Baum hat tiefe Wurzeln."
+ },
+ {
+  "id": "en-v1456",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Samen",
+  "target": "seed",
+  "example": "Plant the seeds in spring.",
+  "exampleDe": "Säe die Samen im Frühling."
+ },
+ {
+  "id": "en-v1457",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "blühen",
+  "target": "to bloom",
+  "example": "The roses are blooming.",
+  "exampleDe": "Die Rosen blühen."
+ },
+ {
+  "id": "en-v1458",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Haustier",
+  "target": "pet",
+  "example": "Do you have any pets?",
+  "exampleDe": "Hast du Haustiere?"
+ },
+ {
+  "id": "en-v1459",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Welpe",
+  "target": "puppy",
+  "example": "What a cute puppy!",
+  "exampleDe": "Was für ein süßer Welpe!"
+ },
+ {
+  "id": "en-v1460",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Kätzchen",
+  "target": "kitten",
+  "example": "The kitten is asleep.",
+  "exampleDe": "Das Kätzchen schläft."
+ },
+ {
+  "id": "en-v1461",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "bellen",
+  "target": "to bark",
+  "example": "The dog barks all night.",
+  "exampleDe": "Der Hund bellt die ganze Nacht."
+ },
+ {
+  "id": "en-v1462",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Gassi gehen",
+  "target": "to walk the dog",
+  "example": "I walk the dog every morning.",
+  "exampleDe": "Ich gehe jeden Morgen mit dem Hund raus."
+ },
+ {
+  "id": "en-v1463",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Bauernhof",
+  "target": "farm",
+  "example": "They live on a farm.",
+  "exampleDe": "Sie leben auf einem Bauernhof."
+ },
+ {
+  "id": "en-v1464",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Kuh",
+  "target": "cow",
+  "example": "The cows are in the field.",
+  "exampleDe": "Die Kühe stehen auf der Weide."
+ },
+ {
+  "id": "en-v1465",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Schaf",
+  "target": "sheep (Pl. sheep)",
+  "example": "There are more sheep than people here.",
+  "exampleDe": "Hier gibt es mehr Schafe als Menschen."
+ },
+ {
+  "id": "en-v1466",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Schwein",
+  "target": "pig",
+  "example": "The pigs are in the mud.",
+  "exampleDe": "Die Schweine sind im Schlamm."
+ },
+ {
+  "id": "en-v1467",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Huhn",
+  "target": "chicken",
+  "example": "We keep chickens.",
+  "exampleDe": "Wir halten Hühner."
+ },
+ {
+  "id": "en-v1468",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Feld",
+  "target": "field",
+  "example": "We walked across the field.",
+  "exampleDe": "Wir gingen über das Feld."
+ },
+ {
+  "id": "en-v1469",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Ernte",
+  "target": "harvest",
+  "example": "The harvest was good this year.",
+  "exampleDe": "Die Ernte war dieses Jahr gut."
+ },
+ {
+  "id": "en-v1470",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Insekt",
+  "target": "insect",
+  "example": "I hate insects.",
+  "exampleDe": "Ich hasse Insekten."
+ },
+ {
+  "id": "en-v1471",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Biene",
+  "target": "bee",
+  "example": "I was stung by a bee.",
+  "exampleDe": "Ich wurde von einer Biene gestochen."
+ },
+ {
+  "id": "en-v1472",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Mücke",
+  "target": "mosquito",
+  "example": "The mosquitoes are terrible here.",
+  "exampleDe": "Die Mücken sind hier schlimm."
+ },
+ {
+  "id": "en-v1473",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Spinne",
+  "target": "spider",
+  "example": "There's a spider in the bath!",
+  "exampleDe": "In der Badewanne ist eine Spinne!"
+ },
+ {
+  "id": "en-v1474",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Wildtiere",
+  "target": "wildlife",
+  "example": "The area is rich in wildlife.",
+  "exampleDe": "Die Gegend ist reich an Wildtieren."
+ },
+ {
+  "id": "en-v1475",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Vogel",
+  "target": "bird",
+  "example": "Listen to the birds.",
+  "exampleDe": "Hör den Vögeln zu."
+ },
+ {
+  "id": "en-v1476",
+  "topic": "Natur & Tiere",
+  "level": "B2",
+  "de": "Nest",
+  "target": "nest",
+  "example": "There's a nest in the tree.",
+  "exampleDe": "Im Baum ist ein Nest."
+ },
+ {
+  "id": "en-v1477",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Ersparnisse",
+  "target": "savings",
+  "example": "I spent all my savings.",
+  "exampleDe": "Ich habe alle Ersparnisse ausgegeben."
+ },
+ {
+  "id": "en-v1478",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Bankkonto",
+  "target": "bank account",
+  "example": "I opened a bank account.",
+  "exampleDe": "Ich habe ein Bankkonto eröffnet."
+ },
+ {
+  "id": "en-v1479",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "überweisen",
+  "target": "to transfer",
+  "example": "I'll transfer the money tonight.",
+  "exampleDe": "Ich überweise das Geld heute Abend."
+ },
+ {
+  "id": "en-v1480",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "abheben (Geld)",
+  "target": "to withdraw",
+  "example": "I need to withdraw some cash.",
+  "exampleDe": "Ich muss Bargeld abheben."
+ },
+ {
+  "id": "en-v1481",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "einzahlen",
+  "target": "to pay in",
+  "example": "I paid in a cheque.",
+  "exampleDe": "Ich habe einen Scheck eingezahlt."
+ },
+ {
+  "id": "en-v1482",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Kontoauszug",
+  "target": "bank statement",
+  "example": "Check your bank statement.",
+  "exampleDe": "Prüf deinen Kontoauszug."
+ },
+ {
+  "id": "en-v1483",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "überzogen (Konto)",
+  "target": "overdrawn",
+  "example": "I'm overdrawn again.",
+  "exampleDe": "Ich bin schon wieder im Minus."
+ },
+ {
+  "id": "en-v1484",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Dispokredit",
+  "target": "overdraft",
+  "example": "I have a small overdraft.",
+  "exampleDe": "Ich habe einen kleinen Dispo."
+ },
+ {
+  "id": "en-v1485",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Hypothek",
+  "target": "mortgage",
+  "example": "We took out a mortgage.",
+  "exampleDe": "Wir haben eine Hypothek aufgenommen."
+ },
+ {
+  "id": "en-v1486",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Zinsen",
+  "target": "interest",
+  "example": "The interest rate is 5%.",
+  "exampleDe": "Der Zinssatz liegt bei 5 %."
+ },
+ {
+  "id": "en-v1487",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Versicherung",
+  "target": "insurance",
+  "example": "Do you have travel insurance?",
+  "exampleDe": "Hast du eine Reiseversicherung?"
+ },
+ {
+  "id": "en-v1488",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "sich verschulden",
+  "target": "to get into debt",
+  "example": "Don't get into debt.",
+  "exampleDe": "Verschulde dich nicht."
+ },
+ {
+  "id": "en-v1489",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "knapp bei Kasse",
+  "target": "short of money",
+  "example": "I'm a bit short of money.",
+  "exampleDe": "Ich bin etwas knapp bei Kasse."
+ },
+ {
+  "id": "en-v1490",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "sparsam",
+  "target": "thrifty",
+  "example": "My grandparents were very thrifty.",
+  "exampleDe": "Meine Großeltern waren sehr sparsam."
+ },
+ {
+  "id": "en-v1491",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "wohlhabend",
+  "target": "well-off",
+  "example": "They're quite well-off.",
+  "exampleDe": "Sie sind ziemlich wohlhabend."
+ },
+ {
+  "id": "en-v1492",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Haushaltsplan machen",
+  "target": "to budget",
+  "example": "We need to budget carefully.",
+  "exampleDe": "Wir müssen gut haushalten."
+ },
+ {
+  "id": "en-v1493",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Währung",
+  "target": "currency",
+  "example": "What's the local currency?",
+  "exampleDe": "Was ist die Landeswährung?"
+ },
+ {
+  "id": "en-v1494",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Wechselkurs",
+  "target": "exchange rate",
+  "example": "The exchange rate is good.",
+  "exampleDe": "Der Wechselkurs ist gut."
+ },
+ {
+  "id": "en-v1495",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Inflation",
+  "target": "inflation",
+  "example": "Inflation is rising.",
+  "exampleDe": "Die Inflation steigt."
+ },
+ {
+  "id": "en-v1496",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Preisanstieg",
+  "target": "price rise",
+  "example": "Another price rise!",
+  "exampleDe": "Schon wieder eine Preiserhöhung!"
+ },
+ {
+  "id": "en-v1497",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Aktie",
+  "target": "share",
+  "example": "He invested in shares.",
+  "exampleDe": "Er hat in Aktien investiert."
+ },
+ {
+  "id": "en-v1498",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "bar zahlen",
+  "target": "to pay in cash",
+  "example": "I'd rather pay in cash.",
+  "exampleDe": "Ich zahle lieber bar."
+ },
+ {
+  "id": "en-v1499",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "in Raten zahlen",
+  "target": "to pay in instalments",
+  "example": "You can pay in instalments.",
+  "exampleDe": "Sie können in Raten zahlen."
+ },
+ {
+  "id": "en-v1500",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "sich etwas gönnen",
+  "target": "to treat yourself",
+  "example": "Treat yourself!",
+  "exampleDe": "Gönn dir was!"
+ },
+ {
+  "id": "en-v1501",
+  "topic": "Geld & Finanzen",
+  "level": "B2",
+  "de": "Abzocke",
+  "target": "rip-off",
+  "example": "£10 for a coffee? What a rip-off!",
+  "exampleDe": "10 Pfund für einen Kaffee? Abzocke!"
+ },
+ {
+  "id": "en-v1502",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Gesetzgebung",
+  "target": "legislation",
+  "example": "New legislation was passed.",
+  "exampleDe": "Ein neues Gesetz wurde verabschiedet."
+ },
+ {
+  "id": "en-v1503",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Wählerschaft",
+  "target": "electorate",
+  "example": "The electorate is divided.",
+  "exampleDe": "Die Wählerschaft ist gespalten."
+ },
+ {
+  "id": "en-v1504",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Wahlkreis",
+  "target": "constituency",
+  "example": "He represents a rural constituency.",
+  "exampleDe": "Er vertritt einen ländlichen Wahlkreis."
+ },
+ {
+  "id": "en-v1505",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Abgeordnete(r)",
+  "target": "MP (Member of Parliament)",
+  "example": "Write to your MP.",
+  "exampleDe": "Schreib deinem Abgeordneten."
+ },
+ {
+  "id": "en-v1506",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Opposition",
+  "target": "opposition",
+  "example": "The opposition criticised the plan.",
+  "exampleDe": "Die Opposition kritisierte den Plan."
+ },
+ {
+  "id": "en-v1507",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Volksabstimmung",
+  "target": "referendum",
+  "example": "They held a referendum.",
+  "exampleDe": "Sie hielten eine Volksabstimmung ab."
+ },
+ {
+  "id": "en-v1508",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Wahlkampf",
+  "target": "campaign",
+  "example": "The campaign starts tomorrow.",
+  "exampleDe": "Der Wahlkampf beginnt morgen."
+ },
+ {
+  "id": "en-v1509",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Politik (Richtlinie)",
+  "target": "policy",
+  "example": "What's the company's policy?",
+  "exampleDe": "Was ist die Firmenrichtlinie?"
+ },
+ {
+  "id": "en-v1510",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Sparpolitik",
+  "target": "austerity",
+  "example": "Years of austerity.",
+  "exampleDe": "Jahre der Sparpolitik."
+ },
+ {
+  "id": "en-v1511",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Sozialstaat",
+  "target": "welfare state",
+  "example": "The welfare state is under pressure.",
+  "exampleDe": "Der Sozialstaat steht unter Druck."
+ },
+ {
+  "id": "en-v1512",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Ungleichheit",
+  "target": "inequality",
+  "example": "Inequality is growing.",
+  "exampleDe": "Die Ungleichheit wächst."
+ },
+ {
+  "id": "en-v1513",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Diskriminierung",
+  "target": "discrimination",
+  "example": "Discrimination is illegal.",
+  "exampleDe": "Diskriminierung ist verboten."
+ },
+ {
+  "id": "en-v1514",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Menschenrechte",
+  "target": "human rights",
+  "example": "They campaign for human rights.",
+  "exampleDe": "Sie setzen sich für Menschenrechte ein."
+ },
+ {
+  "id": "en-v1515",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Meinungsfreiheit",
+  "target": "freedom of speech",
+  "example": "Freedom of speech is essential.",
+  "exampleDe": "Meinungsfreiheit ist unerlässlich."
+ },
+ {
+  "id": "en-v1516",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Korruption",
+  "target": "corruption",
+  "example": "Corruption is widespread.",
+  "exampleDe": "Korruption ist weit verbreitet."
+ },
+ {
+  "id": "en-v1517",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Skandal",
+  "target": "scandal",
+  "example": "The scandal hit the headlines.",
+  "exampleDe": "Der Skandal machte Schlagzeilen."
+ },
+ {
+  "id": "en-v1518",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "zurücktreten",
+  "target": "to resign",
+  "example": "The minister resigned.",
+  "exampleDe": "Der Minister trat zurück."
+ },
+ {
+  "id": "en-v1519",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Rücktritt",
+  "target": "resignation",
+  "example": "He handed in his resignation.",
+  "exampleDe": "Er reichte seinen Rücktritt ein."
+ },
+ {
+  "id": "en-v1520",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Sprecher(in)",
+  "target": "spokesperson",
+  "example": "A spokesperson declined to comment.",
+  "exampleDe": "Ein Sprecher wollte sich nicht äußern."
+ },
+ {
+  "id": "en-v1521",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Umfrage",
+  "target": "poll",
+  "example": "The latest poll shows a tight race.",
+  "exampleDe": "Die neueste Umfrage zeigt ein knappes Rennen."
+ },
+ {
+  "id": "en-v1522",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Ideologie",
+  "target": "ideology",
+  "example": "They have different ideologies.",
+  "exampleDe": "Sie haben unterschiedliche Ideologien."
+ },
+ {
+  "id": "en-v1523",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Polarisierung",
+  "target": "polarisation",
+  "example": "Social media increases polarisation.",
+  "exampleDe": "Soziale Medien verstärken die Polarisierung."
+ },
+ {
+  "id": "en-v1524",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Einwanderer",
+  "target": "immigrant",
+  "example": "Many immigrants work in healthcare.",
+  "exampleDe": "Viele Einwanderer arbeiten im Gesundheitswesen."
+ },
+ {
+  "id": "en-v1525",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Asyl",
+  "target": "asylum",
+  "example": "They applied for asylum.",
+  "exampleDe": "Sie beantragten Asyl."
+ },
+ {
+  "id": "en-v1526",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Grenze",
+  "target": "border",
+  "example": "We crossed the border.",
+  "exampleDe": "Wir überquerten die Grenze."
+ },
+ {
+  "id": "en-v1527",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Vertrag (Staaten)",
+  "target": "treaty",
+  "example": "They signed a peace treaty.",
+  "exampleDe": "Sie unterzeichneten einen Friedensvertrag."
+ },
+ {
+  "id": "en-v1528",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Sanktionen",
+  "target": "sanctions",
+  "example": "New sanctions were imposed.",
+  "exampleDe": "Neue Sanktionen wurden verhängt."
+ },
+ {
+  "id": "en-v1529",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Verhandlungen",
+  "target": "negotiations",
+  "example": "Negotiations broke down.",
+  "exampleDe": "Die Verhandlungen scheiterten."
+ },
+ {
+  "id": "en-v1530",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Zuständigkeit",
+  "target": "jurisdiction",
+  "example": "That's outside our jurisdiction.",
+  "exampleDe": "Das fällt nicht in unsere Zuständigkeit."
+ },
+ {
+  "id": "en-v1531",
+  "topic": "Gesellschaft & Politik C1",
+  "level": "C1",
+  "de": "Bürokratie",
+  "target": "red tape",
+  "example": "There's too much red tape.",
+  "exampleDe": "Es gibt zu viel Bürokratie."
  }
 ]
