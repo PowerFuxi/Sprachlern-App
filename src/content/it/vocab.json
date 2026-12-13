@@ -15712,5 +15712,1463 @@
   "target": "riservato",
   "example": "È una persona riservata.",
   "exampleDe": "Er ist ein zurückhaltender Mensch."
+ },
+ {
+  "id": "it-v1747",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Kochtopf",
+  "target": "la pentola",
+  "example": "Metti l'acqua nella pentola.",
+  "exampleDe": "Gib das Wasser in den Kochtopf."
+ },
+ {
+  "id": "it-v1748",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Pfanne",
+  "target": "la padella",
+  "example": "Scalda l'olio in padella.",
+  "exampleDe": "Erhitze das Öl in der Pfanne."
+ },
+ {
+  "id": "it-v1749",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Deckel",
+  "target": "il coperchio",
+  "example": "Metti il coperchio.",
+  "exampleDe": "Leg den Deckel drauf."
+ },
+ {
+  "id": "it-v1750",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Schneidebrett",
+  "target": "il tagliere",
+  "example": "Usa il tagliere di legno.",
+  "exampleDe": "Nimm das Holzbrett."
+ },
+ {
+  "id": "it-v1751",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Schüssel",
+  "target": "la ciotola",
+  "example": "Mescola in una ciotola.",
+  "exampleDe": "Verrühre es in einer Schüssel."
+ },
+ {
+  "id": "it-v1752",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Teller (tief)",
+  "target": "il piatto fondo",
+  "example": "La minestra va nel piatto fondo.",
+  "exampleDe": "Die Suppe kommt in den tiefen Teller."
+ },
+ {
+  "id": "it-v1753",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Tasse",
+  "target": "la tazza",
+  "example": "Una tazza di tè?",
+  "exampleDe": "Eine Tasse Tee?"
+ },
+ {
+  "id": "it-v1754",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Serviette",
+  "target": "il tovagliolo",
+  "example": "Mi passi un tovagliolo?",
+  "exampleDe": "Gibst du mir eine Serviette?"
+ },
+ {
+  "id": "it-v1755",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Tischdecke",
+  "target": "la tovaglia",
+  "example": "Metti la tovaglia bianca.",
+  "exampleDe": "Leg die weiße Tischdecke auf."
+ },
+ {
+  "id": "it-v1756",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Korkenzieher",
+  "target": "il cavatappi",
+  "example": "Dov'è il cavatappi?",
+  "exampleDe": "Wo ist der Korkenzieher?"
+ },
+ {
+  "id": "it-v1757",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "schälen",
+  "target": "sbucciare",
+  "example": "Sbuccia le patate.",
+  "exampleDe": "Schäl die Kartoffeln."
+ },
+ {
+  "id": "it-v1758",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "reiben",
+  "target": "grattugiare",
+  "example": "Grattugia il parmigiano.",
+  "exampleDe": "Reib den Parmesan."
+ },
+ {
+  "id": "it-v1759",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "hacken, klein schneiden",
+  "target": "tritare",
+  "example": "Trita la cipolla.",
+  "exampleDe": "Hack die Zwiebel klein."
+ },
+ {
+  "id": "it-v1760",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "abgießen",
+  "target": "scolare",
+  "example": "Scola la pasta al dente.",
+  "exampleDe": "Gieß die Nudeln bissfest ab."
+ },
+ {
+  "id": "it-v1761",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "anbraten",
+  "target": "rosolare",
+  "example": "Rosola l'aglio nell'olio.",
+  "exampleDe": "Brate den Knoblauch im Öl an."
+ },
+ {
+  "id": "it-v1762",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "backen (im Ofen)",
+  "target": "cuocere in forno",
+  "example": "Cuoci in forno per venti minuti.",
+  "exampleDe": "Zwanzig Minuten im Ofen backen."
+ },
+ {
+  "id": "it-v1763",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "grillen",
+  "target": "grigliare",
+  "example": "Grigliamo la carne.",
+  "exampleDe": "Wir grillen das Fleisch."
+ },
+ {
+  "id": "it-v1764",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "würzen",
+  "target": "condire",
+  "example": "Condisci l'insalata.",
+  "exampleDe": "Mach das Dressing an den Salat."
+ },
+ {
+  "id": "it-v1765",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "abschmecken",
+  "target": "aggiustare di sale",
+  "example": "Aggiusta di sale.",
+  "exampleDe": "Mit Salz abschmecken."
+ },
+ {
+  "id": "it-v1766",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "aufwärmen",
+  "target": "riscaldare",
+  "example": "Riscaldo gli avanzi.",
+  "exampleDe": "Ich wärme die Reste auf."
+ },
+ {
+  "id": "it-v1767",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Reste",
+  "target": "gli avanzi",
+  "example": "Mangiamo gli avanzi di ieri.",
+  "exampleDe": "Wir essen die Reste von gestern."
+ },
+ {
+  "id": "it-v1768",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "bissfest",
+  "target": "al dente",
+  "example": "La pasta deve essere al dente.",
+  "exampleDe": "Die Nudeln müssen bissfest sein."
+ },
+ {
+  "id": "it-v1769",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Zutat",
+  "target": "l'ingrediente",
+  "example": "Quali ingredienti servono?",
+  "exampleDe": "Welche Zutaten braucht man?"
+ },
+ {
+  "id": "it-v1770",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Prise",
+  "target": "il pizzico",
+  "example": "Un pizzico di sale.",
+  "exampleDe": "Eine Prise Salz."
+ },
+ {
+  "id": "it-v1771",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Löffel (Ess-)",
+  "target": "il cucchiaio da tavola",
+  "example": "Due cucchiai di zucchero.",
+  "exampleDe": "Zwei Esslöffel Zucker."
+ },
+ {
+  "id": "it-v1772",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Basilikum",
+  "target": "il basilico",
+  "example": "Aggiungi qualche foglia di basilico.",
+  "exampleDe": "Gib ein paar Basilikumblätter dazu."
+ },
+ {
+  "id": "it-v1773",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Petersilie",
+  "target": "il prezzemolo",
+  "example": "Spolvera con prezzemolo.",
+  "exampleDe": "Mit Petersilie bestreuen."
+ },
+ {
+  "id": "it-v1774",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Rosmarin",
+  "target": "il rosmarino",
+  "example": "Patate al rosmarino.",
+  "exampleDe": "Rosmarinkartoffeln."
+ },
+ {
+  "id": "it-v1775",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Chilischote",
+  "target": "il peperoncino",
+  "example": "Ci metto un po' di peperoncino.",
+  "exampleDe": "Ich gebe etwas Chili dazu."
+ },
+ {
+  "id": "it-v1776",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Olivenöl (extra)",
+  "target": "l'olio extravergine",
+  "example": "Usa olio extravergine d'oliva.",
+  "exampleDe": "Nimm natives Olivenöl extra."
+ },
+ {
+  "id": "it-v1777",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Essig",
+  "target": "l'aceto",
+  "example": "Olio e aceto, per favore.",
+  "exampleDe": "Öl und Essig, bitte."
+ },
+ {
+  "id": "it-v1778",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Brühe",
+  "target": "il brodo",
+  "example": "I tortellini in brodo.",
+  "exampleDe": "Tortellini in Brühe."
+ },
+ {
+  "id": "it-v1779",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Suppe",
+  "target": "la minestra",
+  "example": "Stasera minestra di verdure.",
+  "exampleDe": "Heute Abend gibt es Gemüsesuppe."
+ },
+ {
+  "id": "it-v1780",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Rindfleisch",
+  "target": "il manzo",
+  "example": "Un chilo di manzo.",
+  "exampleDe": "Ein Kilo Rindfleisch."
+ },
+ {
+  "id": "it-v1781",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Kalbfleisch",
+  "target": "il vitello",
+  "example": "Scaloppine di vitello.",
+  "exampleDe": "Kalbsschnitzel."
+ },
+ {
+  "id": "it-v1782",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Hackfleisch",
+  "target": "la carne macinata",
+  "example": "Ci serve la carne macinata per il ragù.",
+  "exampleDe": "Wir brauchen Hackfleisch für das Ragù."
+ },
+ {
+  "id": "it-v1783",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Thunfisch",
+  "target": "il tonno",
+  "example": "Insalata con tonno.",
+  "exampleDe": "Salat mit Thunfisch."
+ },
+ {
+  "id": "it-v1784",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Garnelen",
+  "target": "i gamberi",
+  "example": "Spaghetti ai gamberi.",
+  "exampleDe": "Spaghetti mit Garnelen."
+ },
+ {
+  "id": "it-v1785",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Muscheln",
+  "target": "le cozze",
+  "example": "Un piatto di cozze.",
+  "exampleDe": "Ein Teller Miesmuscheln."
+ },
+ {
+  "id": "it-v1786",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Sardellen",
+  "target": "le acciughe",
+  "example": "La pizza con le acciughe.",
+  "exampleDe": "Pizza mit Sardellen."
+ },
+ {
+  "id": "it-v1787",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Spinat",
+  "target": "gli spinaci",
+  "example": "Ravioli ricotta e spinaci.",
+  "exampleDe": "Ravioli mit Ricotta und Spinat."
+ },
+ {
+  "id": "it-v1788",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Kürbis",
+  "target": "la zucca",
+  "example": "Risotto alla zucca.",
+  "exampleDe": "Kürbisrisotto."
+ },
+ {
+  "id": "it-v1789",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Artischocke",
+  "target": "il carciofo",
+  "example": "I carciofi alla romana.",
+  "exampleDe": "Artischocken nach römischer Art."
+ },
+ {
+  "id": "it-v1790",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Salat (Kopf)",
+  "target": "la lattuga",
+  "example": "Lava la lattuga.",
+  "exampleDe": "Wasch den Kopfsalat."
+ },
+ {
+  "id": "it-v1791",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Linsen",
+  "target": "le lenticchie",
+  "example": "A Capodanno si mangiano le lenticchie.",
+  "exampleDe": "An Silvester isst man Linsen."
+ },
+ {
+  "id": "it-v1792",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Kichererbsen",
+  "target": "i ceci",
+  "example": "Pasta e ceci.",
+  "exampleDe": "Nudeln mit Kichererbsen."
+ },
+ {
+  "id": "it-v1793",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Nuss",
+  "target": "la noce",
+  "example": "Una torta alle noci.",
+  "exampleDe": "Ein Walnusskuchen."
+ },
+ {
+  "id": "it-v1794",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Mandel",
+  "target": "la mandorla",
+  "example": "Latte di mandorla.",
+  "exampleDe": "Mandelmilch."
+ },
+ {
+  "id": "it-v1795",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Kirsche",
+  "target": "la ciliegia",
+  "example": "Le ciliegie sono mature.",
+  "exampleDe": "Die Kirschen sind reif."
+ },
+ {
+  "id": "it-v1796",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Feige",
+  "target": "il fico",
+  "example": "I fichi freschi sono buonissimi.",
+  "exampleDe": "Frische Feigen sind köstlich."
+ },
+ {
+  "id": "it-v1797",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "die Aprikose",
+  "target": "l'albicocca",
+  "example": "Marmellata di albicocche.",
+  "exampleDe": "Aprikosenmarmelade."
+ },
+ {
+  "id": "it-v1798",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der frisch gepresste Saft",
+  "target": "la spremuta",
+  "example": "Una spremuta d'arancia, per favore.",
+  "exampleDe": "Einen frisch gepressten O-Saft, bitte."
+ },
+ {
+  "id": "it-v1799",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Cappuccino",
+  "target": "il cappuccino",
+  "example": "Un cappuccino e un cornetto.",
+  "exampleDe": "Einen Cappuccino und ein Hörnchen."
+ },
+ {
+  "id": "it-v1800",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Hörnchen",
+  "target": "il cornetto",
+  "example": "Il cornetto alla crema.",
+  "exampleDe": "Das Hörnchen mit Vanillecreme."
+ },
+ {
+  "id": "it-v1801",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Espresso (doppelt)",
+  "target": "il caffè doppio",
+  "example": "Un caffè doppio, per favore.",
+  "exampleDe": "Einen doppelten Espresso, bitte."
+ },
+ {
+  "id": "it-v1802",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Espresso mit Schuss (Schnaps)",
+  "target": "il caffè corretto",
+  "example": "Un caffè corretto alla grappa.",
+  "exampleDe": "Einen Espresso mit Grappa."
+ },
+ {
+  "id": "it-v1803",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "das Leitungswasser",
+  "target": "l'acqua del rubinetto",
+  "example": "L'acqua del rubinetto è buona.",
+  "exampleDe": "Das Leitungswasser ist gut."
+ },
+ {
+  "id": "it-v1804",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "stilles Wasser",
+  "target": "l'acqua naturale",
+  "example": "Una bottiglia d'acqua naturale.",
+  "exampleDe": "Eine Flasche stilles Wasser."
+ },
+ {
+  "id": "it-v1805",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Rotwein",
+  "target": "il vino rosso",
+  "example": "Un bicchiere di vino rosso.",
+  "exampleDe": "Ein Glas Rotwein."
+ },
+ {
+  "id": "it-v1806",
+  "topic": "Essen & Kochen B1",
+  "level": "B1",
+  "de": "der Hauswein",
+  "target": "il vino della casa",
+  "example": "Prendiamo il vino della casa.",
+  "exampleDe": "Wir nehmen den Hauswein."
+ },
+ {
+  "id": "it-v1807",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Sache, Angelegenheit",
+  "target": "la faccenda",
+  "example": "È una faccenda complicata.",
+  "exampleDe": "Das ist eine komplizierte Angelegenheit."
+ },
+ {
+  "id": "it-v1808",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Teil (Stück)",
+  "target": "il pezzo",
+  "example": "Vuoi un pezzo di torta?",
+  "exampleDe": "Willst du ein Stück Kuchen?"
+ },
+ {
+  "id": "it-v1809",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Hälfte",
+  "target": "la metà",
+  "example": "Ne voglio solo la metà.",
+  "exampleDe": "Ich will nur die Hälfte davon."
+ },
+ {
+  "id": "it-v1810",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "das Paar",
+  "target": "il paio (Pl. le paia)",
+  "example": "Un paio di scarpe.",
+  "exampleDe": "Ein Paar Schuhe."
+ },
+ {
+  "id": "it-v1811",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Menge",
+  "target": "la quantità",
+  "example": "Una grande quantità di cibo.",
+  "exampleDe": "Eine große Menge Essen."
+ },
+ {
+  "id": "it-v1812",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Anzahl",
+  "target": "il numero",
+  "example": "Il numero di turisti è aumentato.",
+  "exampleDe": "Die Zahl der Touristen ist gestiegen."
+ },
+ {
+  "id": "it-v1813",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Grund",
+  "target": "il motivo",
+  "example": "Per quale motivo?",
+  "exampleDe": "Aus welchem Grund?"
+ },
+ {
+  "id": "it-v1814",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "das Ziel (Ort)",
+  "target": "la destinazione",
+  "example": "Siamo arrivati a destinazione.",
+  "exampleDe": "Wir sind am Ziel angekommen."
+ },
+ {
+  "id": "it-v1815",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Richtung",
+  "target": "la direzione",
+  "example": "È la direzione sbagliata.",
+  "exampleDe": "Das ist die falsche Richtung."
+ },
+ {
+  "id": "it-v1816",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Gegend",
+  "target": "la zona",
+  "example": "Abito in una zona tranquilla.",
+  "exampleDe": "Ich wohne in einer ruhigen Gegend."
+ },
+ {
+  "id": "it-v1817",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Platz (Raum)",
+  "target": "lo spazio",
+  "example": "Non c'è spazio in macchina.",
+  "exampleDe": "Im Auto ist kein Platz."
+ },
+ {
+  "id": "it-v1818",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Art (Weise)",
+  "target": "il tipo",
+  "example": "Che tipo di musica ascolti?",
+  "exampleDe": "Welche Art Musik hörst du?"
+ },
+ {
+  "id": "it-v1819",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "das Beispiel",
+  "target": "l'esempio",
+  "example": "Fammi un esempio.",
+  "exampleDe": "Gib mir ein Beispiel."
+ },
+ {
+  "id": "it-v1820",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Fall",
+  "target": "il caso",
+  "example": "In questo caso, aspettiamo.",
+  "exampleDe": "In diesem Fall warten wir."
+ },
+ {
+  "id": "it-v1821",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Gelegenheit",
+  "target": "l'occasione",
+  "example": "È un'occasione unica.",
+  "exampleDe": "Das ist eine einmalige Gelegenheit."
+ },
+ {
+  "id": "it-v1822",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Versuch",
+  "target": "il tentativo",
+  "example": "Al primo tentativo!",
+  "exampleDe": "Beim ersten Versuch!"
+ },
+ {
+  "id": "it-v1823",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Mühe",
+  "target": "la fatica",
+  "example": "Che fatica!",
+  "exampleDe": "Wie anstrengend!"
+ },
+ {
+  "id": "it-v1824",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Wahrheit",
+  "target": "la verità",
+  "example": "Dimmi la verità.",
+  "exampleDe": "Sag mir die Wahrheit."
+ },
+ {
+  "id": "it-v1825",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Lüge",
+  "target": "la bugia",
+  "example": "È una bugia!",
+  "exampleDe": "Das ist eine Lüge!"
+ },
+ {
+  "id": "it-v1826",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "das Geheimnis",
+  "target": "il segreto",
+  "example": "Sai mantenere un segreto?",
+  "exampleDe": "Kannst du ein Geheimnis bewahren?"
+ },
+ {
+  "id": "it-v1827",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Überraschung",
+  "target": "la sorpresa",
+  "example": "Che bella sorpresa!",
+  "exampleDe": "Was für eine schöne Überraschung!"
+ },
+ {
+  "id": "it-v1828",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Witz",
+  "target": "la barzelletta",
+  "example": "Raccontami una barzelletta.",
+  "exampleDe": "Erzähl mir einen Witz."
+ },
+ {
+  "id": "it-v1829",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Spaß",
+  "target": "il divertimento",
+  "example": "Che divertimento!",
+  "exampleDe": "Was für ein Spaß!"
+ },
+ {
+  "id": "it-v1830",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "das Glück (Zufriedenheit)",
+  "target": "la felicità",
+  "example": "La felicità è nelle piccole cose.",
+  "exampleDe": "Das Glück liegt in den kleinen Dingen."
+ },
+ {
+  "id": "it-v1831",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "das Pech",
+  "target": "la sfortuna",
+  "example": "Che sfortuna!",
+  "exampleDe": "So ein Pech!"
+ },
+ {
+  "id": "it-v1832",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der unvorhergesehene Zwischenfall",
+  "target": "l'imprevisto",
+  "example": "C'è stato un imprevisto.",
+  "exampleDe": "Es ist etwas dazwischengekommen."
+ },
+ {
+  "id": "it-v1833",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Streit",
+  "target": "il litigio",
+  "example": "Abbiamo avuto un litigio.",
+  "exampleDe": "Wir hatten einen Streit."
+ },
+ {
+  "id": "it-v1834",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Entschuldigung",
+  "target": "le scuse",
+  "example": "Ti devo delle scuse.",
+  "exampleDe": "Ich schulde dir eine Entschuldigung."
+ },
+ {
+  "id": "it-v1835",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Vorschlag",
+  "target": "la proposta",
+  "example": "Ho una proposta.",
+  "exampleDe": "Ich habe einen Vorschlag."
+ },
+ {
+  "id": "it-v1836",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Einladung",
+  "target": "l'invito",
+  "example": "Grazie dell'invito.",
+  "exampleDe": "Danke für die Einladung."
+ },
+ {
+  "id": "it-v1837",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "die Feier",
+  "target": "la festa di compleanno",
+  "example": "Vieni alla mia festa di compleanno?",
+  "exampleDe": "Kommst du zu meiner Geburtstagsfeier?"
+ },
+ {
+  "id": "it-v1838",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Besuch",
+  "target": "la visita",
+  "example": "Grazie per la visita.",
+  "exampleDe": "Danke für den Besuch."
+ },
+ {
+  "id": "it-v1839",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Ausflug (Tag)",
+  "target": "la gita fuori porta",
+  "example": "Facciamo una gita fuori porta?",
+  "exampleDe": "Machen wir einen Tagesausflug?"
+ },
+ {
+  "id": "it-v1840",
+  "topic": "Häufige Nomen B1",
+  "level": "B1",
+  "de": "der Plan",
+  "target": "il piano (progetto)",
+  "example": "Qual è il piano?",
+  "exampleDe": "Was ist der Plan?"
+ },
+ {
+  "id": "it-v1841",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "der Stress",
+  "target": "lo stress",
+  "example": "Soffro di stress.",
+  "exampleDe": "Ich leide unter Stress."
+ },
+ {
+  "id": "it-v1842",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "gestresst",
+  "target": "stressato",
+  "example": "Sono stressato dal lavoro.",
+  "exampleDe": "Ich bin von der Arbeit gestresst."
+ },
+ {
+  "id": "it-v1843",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Angststörung",
+  "target": "l'ansia",
+  "example": "Soffre d'ansia.",
+  "exampleDe": "Sie leidet unter Angstzuständen."
+ },
+ {
+  "id": "it-v1844",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Depression",
+  "target": "la depressione",
+  "example": "La depressione è una malattia.",
+  "exampleDe": "Depression ist eine Krankheit."
+ },
+ {
+  "id": "it-v1845",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Schlaflosigkeit",
+  "target": "l'insonnia",
+  "example": "Soffro d'insonnia.",
+  "exampleDe": "Ich leide unter Schlaflosigkeit."
+ },
+ {
+  "id": "it-v1846",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Erschöpfung",
+  "target": "la stanchezza",
+  "example": "Sento una grande stanchezza.",
+  "exampleDe": "Ich fühle eine große Erschöpfung."
+ },
+ {
+  "id": "it-v1847",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "das Wohlbefinden",
+  "target": "il benessere",
+  "example": "Il benessere è importante.",
+  "exampleDe": "Das Wohlbefinden ist wichtig."
+ },
+ {
+  "id": "it-v1848",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Entspannung",
+  "target": "il relax",
+  "example": "Un weekend di relax.",
+  "exampleDe": "Ein Wochenende zum Entspannen."
+ },
+ {
+  "id": "it-v1849",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Meditation",
+  "target": "la meditazione",
+  "example": "Faccio meditazione ogni mattina.",
+  "exampleDe": "Ich meditiere jeden Morgen."
+ },
+ {
+  "id": "it-v1850",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "der Psychologe",
+  "target": "lo psicologo",
+  "example": "Va dallo psicologo.",
+  "exampleDe": "Er geht zum Psychologen."
+ },
+ {
+  "id": "it-v1851",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Therapie",
+  "target": "la terapia",
+  "example": "La terapia mi ha aiutato.",
+  "exampleDe": "Die Therapie hat mir geholfen."
+ },
+ {
+  "id": "it-v1852",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "das Selbstwertgefühl",
+  "target": "l'autostima",
+  "example": "Ha poca autostima.",
+  "exampleDe": "Er hat wenig Selbstwertgefühl."
+ },
+ {
+  "id": "it-v1853",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "das Selbstvertrauen",
+  "target": "la fiducia in se stessi",
+  "example": "Devi avere più fiducia in te stesso.",
+  "exampleDe": "Du musst mehr Selbstvertrauen haben."
+ },
+ {
+  "id": "it-v1854",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Motivation",
+  "target": "la motivazione",
+  "example": "Mi manca la motivazione.",
+  "exampleDe": "Mir fehlt die Motivation."
+ },
+ {
+  "id": "it-v1855",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "die Gewohnheit (Routine)",
+  "target": "la routine",
+  "example": "Ho bisogno di una routine.",
+  "exampleDe": "Ich brauche eine Routine."
+ },
+ {
+  "id": "it-v1856",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "überfordert",
+  "target": "sopraffatto",
+  "example": "Mi sento sopraffatto.",
+  "exampleDe": "Ich fühle mich überfordert."
+ },
+ {
+  "id": "it-v1857",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "abschalten (Kopf)",
+  "target": "svagarsi",
+  "example": "Ho bisogno di svagarmi.",
+  "exampleDe": "Ich muss mich ablenken."
+ },
+ {
+  "id": "it-v1858",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "sich Sorgen machen (zu viel)",
+  "target": "farsi troppi problemi",
+  "example": "Ti fai troppi problemi.",
+  "exampleDe": "Du machst dir zu viele Gedanken."
+ },
+ {
+  "id": "it-v1859",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "ausgeglichen",
+  "target": "equilibrato",
+  "example": "È una persona equilibrata.",
+  "exampleDe": "Sie ist ein ausgeglichener Mensch."
+ },
+ {
+  "id": "it-v1860",
+  "topic": "Psyche & Wohlbefinden",
+  "level": "B2",
+  "de": "positiv denken",
+  "target": "pensare positivo",
+  "example": "Cerca di pensare positivo.",
+  "exampleDe": "Versuch, positiv zu denken."
+ },
+ {
+  "id": "it-v1861",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Antrag",
+  "target": "la domanda (ufficiale)",
+  "example": "Ho presentato la domanda in comune.",
+  "exampleDe": "Ich habe den Antrag bei der Gemeinde gestellt."
+ },
+ {
+  "id": "it-v1862",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Genehmigung",
+  "target": "il permesso",
+  "example": "Serve un permesso.",
+  "exampleDe": "Man braucht eine Genehmigung."
+ },
+ {
+  "id": "it-v1863",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Aufenthaltsgenehmigung",
+  "target": "il permesso di soggiorno",
+  "example": "Ha il permesso di soggiorno.",
+  "exampleDe": "Er hat eine Aufenthaltsgenehmigung."
+ },
+ {
+  "id": "it-v1864",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Personalausweis",
+  "target": "la carta d'identità",
+  "example": "Mi serve la carta d'identità.",
+  "exampleDe": "Ich brauche den Personalausweis."
+ },
+ {
+  "id": "it-v1865",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Wohnsitz",
+  "target": "la residenza",
+  "example": "Ho spostato la residenza.",
+  "exampleDe": "Ich habe meinen Wohnsitz verlegt."
+ },
+ {
+  "id": "it-v1866",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Bescheinigung",
+  "target": "il certificato",
+  "example": "Mi serve un certificato medico.",
+  "exampleDe": "Ich brauche ein ärztliches Attest."
+ },
+ {
+  "id": "it-v1867",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Unterschrift",
+  "target": "la firma",
+  "example": "Manca la firma.",
+  "exampleDe": "Die Unterschrift fehlt."
+ },
+ {
+  "id": "it-v1868",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Stempel",
+  "target": "il timbro",
+  "example": "Ci vuole il timbro.",
+  "exampleDe": "Es braucht einen Stempel."
+ },
+ {
+  "id": "it-v1869",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "das Amt, die Behörde",
+  "target": "l'ufficio pubblico",
+  "example": "Gli uffici pubblici chiudono presto.",
+  "exampleDe": "Die Ämter schließen früh."
+ },
+ {
+  "id": "it-v1870",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Schalter",
+  "target": "lo sportello",
+  "example": "Si rivolga allo sportello 3.",
+  "exampleDe": "Wenden Sie sich an Schalter 3."
+ },
+ {
+  "id": "it-v1871",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Wartenummer",
+  "target": "il numerino",
+  "example": "Prendi il numerino.",
+  "exampleDe": "Zieh eine Nummer."
+ },
+ {
+  "id": "it-v1872",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Sprechzeiten",
+  "target": "l'orario di apertura",
+  "example": "Qual è l'orario di apertura?",
+  "exampleDe": "Wann sind die Öffnungszeiten?"
+ },
+ {
+  "id": "it-v1873",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Frist (Ablauf)",
+  "target": "il termine",
+  "example": "Il termine scade venerdì.",
+  "exampleDe": "Die Frist läuft Freitag ab."
+ },
+ {
+  "id": "it-v1874",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "verlängern",
+  "target": "rinnovare",
+  "example": "Devo rinnovare il passaporto.",
+  "exampleDe": "Ich muss meinen Pass verlängern."
+ },
+ {
+  "id": "it-v1875",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "beantragen",
+  "target": "richiedere (documento)",
+  "example": "Ho richiesto il nuovo passaporto.",
+  "exampleDe": "Ich habe den neuen Pass beantragt."
+ },
+ {
+  "id": "it-v1876",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Anwalt (Notar)",
+  "target": "il notaio",
+  "example": "Abbiamo firmato dal notaio.",
+  "exampleDe": "Wir haben beim Notar unterschrieben."
+ },
+ {
+  "id": "it-v1877",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "das Testament",
+  "target": "il testamento",
+  "example": "Ha fatto testamento.",
+  "exampleDe": "Er hat ein Testament gemacht."
+ },
+ {
+  "id": "it-v1878",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "erben",
+  "target": "ereditare",
+  "example": "Ha ereditato la casa.",
+  "exampleDe": "Er hat das Haus geerbt."
+ },
+ {
+  "id": "it-v1879",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "die Anzeige (Polizei)",
+  "target": "la denuncia",
+  "example": "Ho fatto denuncia.",
+  "exampleDe": "Ich habe Anzeige erstattet."
+ },
+ {
+  "id": "it-v1880",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Diebstahl",
+  "target": "il furto",
+  "example": "Vorrei denunciare un furto.",
+  "exampleDe": "Ich möchte einen Diebstahl anzeigen."
+ },
+ {
+  "id": "it-v1881",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Betrug",
+  "target": "la truffa",
+  "example": "È una truffa!",
+  "exampleDe": "Das ist Betrug!"
+ },
+ {
+  "id": "it-v1882",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "der Beweis",
+  "target": "la prova",
+  "example": "Non ci sono prove.",
+  "exampleDe": "Es gibt keine Beweise."
+ },
+ {
+  "id": "it-v1883",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "schuldig",
+  "target": "colpevole",
+  "example": "È stato dichiarato colpevole.",
+  "exampleDe": "Er wurde für schuldig erklärt."
+ },
+ {
+  "id": "it-v1884",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "unschuldig",
+  "target": "innocente",
+  "example": "Sono innocente!",
+  "exampleDe": "Ich bin unschuldig!"
+ },
+ {
+  "id": "it-v1885",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "das Urteil",
+  "target": "la sentenza",
+  "example": "La sentenza arriverà domani.",
+  "exampleDe": "Das Urteil kommt morgen."
+ },
+ {
+  "id": "it-v1886",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "das Gefängnis",
+  "target": "il carcere",
+  "example": "È finito in carcere.",
+  "exampleDe": "Er ist im Gefängnis gelandet."
+ },
+ {
+  "id": "it-v1887",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "gesetzlich",
+  "target": "legale",
+  "example": "È tutto legale.",
+  "exampleDe": "Es ist alles legal."
+ },
+ {
+  "id": "it-v1888",
+  "topic": "Recht & Verwaltung",
+  "level": "B2",
+  "de": "illegal",
+  "target": "illegale",
+  "example": "È illegale parcheggiare qui.",
+  "exampleDe": "Es ist verboten, hier zu parken."
+ },
+ {
+  "id": "it-v1889",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "Daumen drücken",
+  "target": "tenere le dita incrociate",
+  "example": "Teniamo le dita incrociate!",
+  "exampleDe": "Drücken wir die Daumen!"
+ },
+ {
+  "id": "it-v1890",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "in den sauren Apfel beißen",
+  "target": "ingoiare il rospo",
+  "example": "Ho dovuto ingoiare il rospo.",
+  "exampleDe": "Ich musste in den sauren Apfel beißen."
+ },
+ {
+  "id": "it-v1891",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "die Hände in den Schoß legen",
+  "target": "stare con le mani in mano",
+  "example": "Non stare con le mani in mano!",
+  "exampleDe": "Leg nicht die Hände in den Schoß!"
+ },
+ {
+  "id": "it-v1892",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "den Braten riechen",
+  "target": "sentire puzza di bruciato",
+  "example": "Sento puzza di bruciato.",
+  "exampleDe": "Hier ist was faul."
+ },
+ {
+  "id": "it-v1893",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "auf großem Fuß leben",
+  "target": "vivere alla grande",
+  "example": "Vivono alla grande.",
+  "exampleDe": "Sie leben auf großem Fuß."
+ },
+ {
+  "id": "it-v1894",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "jemandem einen Bären aufbinden",
+  "target": "darla a bere",
+  "example": "Non me la dai a bere!",
+  "exampleDe": "Das kannst du mir nicht weismachen!"
+ },
+ {
+  "id": "it-v1895",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "ins Fettnäpfchen treten",
+  "target": "fare una figuraccia",
+  "example": "Ho fatto una figuraccia.",
+  "exampleDe": "Ich habe mich blamiert."
+ },
+ {
+  "id": "it-v1896",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "jemanden auf den Arm nehmen",
+  "target": "prendere in giro",
+  "example": "Mi stai prendendo in giro?",
+  "exampleDe": "Nimmst du mich auf den Arm?"
+ },
+ {
+  "id": "it-v1897",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "Hals über Kopf",
+  "target": "a rotta di collo",
+  "example": "È partito a rotta di collo.",
+  "exampleDe": "Er ist Hals über Kopf losgefahren."
+ },
+ {
+  "id": "it-v1898",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "auf Wolke sieben schweben",
+  "target": "toccare il cielo con un dito",
+  "example": "Tocco il cielo con un dito.",
+  "exampleDe": "Ich bin im siebten Himmel."
+ },
+ {
+  "id": "it-v1899",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "kein Blatt vor den Mund nehmen",
+  "target": "non avere peli sulla lingua",
+  "example": "Non ha peli sulla lingua.",
+  "exampleDe": "Er nimmt kein Blatt vor den Mund."
+ },
+ {
+  "id": "it-v1900",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "blau machen",
+  "target": "marinare la scuola",
+  "example": "Ha marinato la scuola.",
+  "exampleDe": "Er hat die Schule geschwänzt."
+ },
+ {
+  "id": "it-v1901",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "wie Pech und Schwefel",
+  "target": "pappa e ciccia (ugs.)",
+  "example": "Quei due sono pappa e ciccia.",
+  "exampleDe": "Die beiden sind ein Herz und eine Seele."
+ },
+ {
+  "id": "it-v1902",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "alle Hände voll zu tun haben",
+  "target": "avere molto da fare",
+  "example": "Ho molto da fare oggi.",
+  "exampleDe": "Ich habe heute alle Hände voll zu tun."
+ },
+ {
+  "id": "it-v1903",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "es ist nicht alles Gold, was glänzt",
+  "target": "non è tutto oro quel che luccica",
+  "example": "Attento: non è tutto oro quel che luccica.",
+  "exampleDe": "Vorsicht: Es ist nicht alles Gold, was glänzt."
+ },
+ {
+  "id": "it-v1904",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "aus Fehlern lernt man",
+  "target": "sbagliando s'impara",
+  "example": "Non preoccuparti, sbagliando s'impara.",
+  "exampleDe": "Keine Sorge, aus Fehlern lernt man."
+ },
+ {
+  "id": "it-v1905",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "Morgenstund hat Gold im Mund",
+  "target": "il mattino ha l'oro in bocca",
+  "example": "Alzati! Il mattino ha l'oro in bocca.",
+  "exampleDe": "Steh auf! Morgenstund hat Gold im Mund."
+ },
+ {
+  "id": "it-v1906",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "wer zu spät kommt, den bestraft das Leben",
+  "target": "chi tardi arriva male alloggia",
+  "example": "Chi tardi arriva male alloggia.",
+  "exampleDe": "Wer zu spät kommt, den bestraft das Leben."
+ },
+ {
+  "id": "it-v1907",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "aus den Augen, aus dem Sinn",
+  "target": "lontano dagli occhi, lontano dal cuore",
+  "example": "Lontano dagli occhi, lontano dal cuore.",
+  "exampleDe": "Aus den Augen, aus dem Sinn."
+ },
+ {
+  "id": "it-v1908",
+  "topic": "Redewendungen C1",
+  "level": "C1",
+  "de": "Tacheles reden",
+  "target": "parlare chiaro",
+  "example": "Parliamo chiaro.",
+  "exampleDe": "Reden wir Klartext."
  }
 ]
