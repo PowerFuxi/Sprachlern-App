@@ -21022,5 +21022,1103 @@
   "target": "di gran lunga",
   "example": "È di gran lunga il migliore.",
   "exampleDe": "Er ist bei weitem der Beste."
+ },
+ {
+  "id": "it-v2337",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Urlaub (Ferien)",
+  "target": "la villeggiatura",
+  "example": "Andiamo in villeggiatura in montagna.",
+  "exampleDe": "Wir fahren in die Sommerfrische in die Berge."
+ },
+ {
+  "id": "it-v2338",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Tourist",
+  "target": "il turista",
+  "example": "D'estate ci sono tanti turisti.",
+  "exampleDe": "Im Sommer gibt es viele Touristen."
+ },
+ {
+  "id": "it-v2339",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Reiseführer (Person)",
+  "target": "la guida turistica",
+  "example": "La guida turistica parla tedesco.",
+  "exampleDe": "Die Reiseführerin spricht Deutsch."
+ },
+ {
+  "id": "it-v2340",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Fremdenverkehrsamt",
+  "target": "l'ufficio turistico",
+  "example": "Chiedi all'ufficio turistico.",
+  "exampleDe": "Frag beim Fremdenverkehrsamt."
+ },
+ {
+  "id": "it-v2341",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Sehenswürdigkeiten",
+  "target": "le attrazioni",
+  "example": "Quali sono le attrazioni principali?",
+  "exampleDe": "Was sind die wichtigsten Sehenswürdigkeiten?"
+ },
+ {
+  "id": "it-v2342",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "besichtigen",
+  "target": "visitare (città)",
+  "example": "Abbiamo visitato i musei.",
+  "exampleDe": "Wir haben die Museen besichtigt."
+ },
+ {
+  "id": "it-v2343",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Eintritt (frei)",
+  "target": "l'ingresso gratuito",
+  "example": "L'ingresso è gratuito la domenica.",
+  "exampleDe": "Sonntags ist der Eintritt frei."
+ },
+ {
+  "id": "it-v2344",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Öffnungszeiten",
+  "target": "gli orari di apertura",
+  "example": "Quali sono gli orari di apertura?",
+  "exampleDe": "Wie sind die Öffnungszeiten?"
+ },
+ {
+  "id": "it-v2345",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "geöffnet",
+  "target": "aperto al pubblico",
+  "example": "Il castello è aperto al pubblico.",
+  "exampleDe": "Das Schloss ist für Besucher geöffnet."
+ },
+ {
+  "id": "it-v2346",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Ruine",
+  "target": "le rovine",
+  "example": "Le rovine romane.",
+  "exampleDe": "Die römischen Ruinen."
+ },
+ {
+  "id": "it-v2347",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Ausgrabungen",
+  "target": "gli scavi",
+  "example": "Gli scavi di Pompei.",
+  "exampleDe": "Die Ausgrabungen von Pompeji."
+ },
+ {
+  "id": "it-v2348",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Dom",
+  "target": "il duomo",
+  "example": "Saliamo sul Duomo.",
+  "exampleDe": "Steigen wir auf den Dom."
+ },
+ {
+  "id": "it-v2349",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Palast",
+  "target": "il palazzo",
+  "example": "Il palazzo è del Seicento.",
+  "exampleDe": "Der Palast stammt aus dem 17. Jahrhundert."
+ },
+ {
+  "id": "it-v2350",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Platz (zentral)",
+  "target": "la piazza principale",
+  "example": "Ci vediamo in piazza principale.",
+  "exampleDe": "Wir treffen uns am Hauptplatz."
+ },
+ {
+  "id": "it-v2351",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Hafen (klein)",
+  "target": "il porticciolo",
+  "example": "Il porticciolo è pieno di barche.",
+  "exampleDe": "Der kleine Hafen ist voller Boote."
+ },
+ {
+  "id": "it-v2352",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Leuchtturm",
+  "target": "il faro",
+  "example": "Passeggiamo fino al faro.",
+  "exampleDe": "Wir spazieren bis zum Leuchtturm."
+ },
+ {
+  "id": "it-v2353",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Bucht",
+  "target": "la baia",
+  "example": "Una baia meravigliosa.",
+  "exampleDe": "Eine wunderschöne Bucht."
+ },
+ {
+  "id": "it-v2354",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Liege",
+  "target": "il lettino",
+  "example": "Due lettini e un ombrellone.",
+  "exampleDe": "Zwei Liegen und ein Sonnenschirm."
+ },
+ {
+  "id": "it-v2355",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Strandbad",
+  "target": "lo stabilimento balneare",
+  "example": "Andiamo allo stabilimento balneare.",
+  "exampleDe": "Gehen wir ins Strandbad."
+ },
+ {
+  "id": "it-v2356",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Sonnencreme",
+  "target": "la crema solare",
+  "example": "Mettiti la crema solare!",
+  "exampleDe": "Creme dich mit Sonnencreme ein!"
+ },
+ {
+  "id": "it-v2357",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Sonnenbrand",
+  "target": "la scottatura",
+  "example": "Ho una scottatura sulle spalle.",
+  "exampleDe": "Ich habe einen Sonnenbrand auf den Schultern."
+ },
+ {
+  "id": "it-v2358",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "braun werden",
+  "target": "abbronzarsi",
+  "example": "Mi abbronzo facilmente.",
+  "exampleDe": "Ich werde schnell braun."
+ },
+ {
+  "id": "it-v2359",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "baden (im Meer)",
+  "target": "fare il bagno",
+  "example": "Facciamo il bagno!",
+  "exampleDe": "Gehen wir baden!"
+ },
+ {
+  "id": "it-v2360",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Campingplatz",
+  "target": "il campeggio",
+  "example": "Dormiamo in campeggio.",
+  "exampleDe": "Wir schlafen auf dem Campingplatz."
+ },
+ {
+  "id": "it-v2361",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Zelt",
+  "target": "la tenda (campeggio)",
+  "example": "Montiamo la tenda.",
+  "exampleDe": "Bauen wir das Zelt auf."
+ },
+ {
+  "id": "it-v2362",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "der Wohnwagen",
+  "target": "il camper",
+  "example": "Viaggiamo in camper.",
+  "exampleDe": "Wir reisen mit dem Wohnmobil."
+ },
+ {
+  "id": "it-v2363",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Postkarte",
+  "target": "la cartolina",
+  "example": "Ti mando una cartolina.",
+  "exampleDe": "Ich schicke dir eine Postkarte."
+ },
+ {
+  "id": "it-v2364",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Andenken",
+  "target": "il souvenir",
+  "example": "Compriamo un souvenir.",
+  "exampleDe": "Kaufen wir ein Andenken."
+ },
+ {
+  "id": "it-v2365",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Reservierung",
+  "target": "la prenotazione",
+  "example": "Ho una prenotazione a nome Alex.",
+  "exampleDe": "Ich habe eine Reservierung auf den Namen Alex."
+ },
+ {
+  "id": "it-v2366",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Zimmer mit Meerblick",
+  "target": "la camera vista mare",
+  "example": "Vorrei una camera vista mare.",
+  "exampleDe": "Ich hätte gern ein Zimmer mit Meerblick."
+ },
+ {
+  "id": "it-v2367",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Einzelzimmer",
+  "target": "la camera singola",
+  "example": "Una camera singola per tre notti.",
+  "exampleDe": "Ein Einzelzimmer für drei Nächte."
+ },
+ {
+  "id": "it-v2368",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "das Doppelzimmer",
+  "target": "la camera matrimoniale",
+  "example": "Avete una camera matrimoniale?",
+  "exampleDe": "Haben Sie ein Doppelzimmer?"
+ },
+ {
+  "id": "it-v2369",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Rezeption",
+  "target": "la reception",
+  "example": "Lascia la chiave alla reception.",
+  "exampleDe": "Gib den Schlüssel an der Rezeption ab."
+ },
+ {
+  "id": "it-v2370",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "auschecken",
+  "target": "lasciare la camera",
+  "example": "Dobbiamo lasciare la camera alle undici.",
+  "exampleDe": "Wir müssen um elf auschecken."
+ },
+ {
+  "id": "it-v2371",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "die Ortstaxe",
+  "target": "la tassa di soggiorno",
+  "example": "La tassa di soggiorno si paga a parte.",
+  "exampleDe": "Die Kurtaxe zahlt man extra."
+ },
+ {
+  "id": "it-v2372",
+  "topic": "Urlaub & Reisen B1",
+  "level": "B1",
+  "de": "sich erholen (Urlaub)",
+  "target": "ricaricare le batterie",
+  "example": "Ho bisogno di ricaricare le batterie.",
+  "exampleDe": "Ich muss meine Akkus aufladen."
+ },
+ {
+  "id": "it-v2373",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Stellenanzeige",
+  "target": "l'offerta di lavoro",
+  "example": "Ho visto un'offerta di lavoro interessante.",
+  "exampleDe": "Ich habe eine interessante Stellenanzeige gesehen."
+ },
+ {
+  "id": "it-v2374",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "das Anschreiben",
+  "target": "la lettera di presentazione",
+  "example": "Scrivi una lettera di presentazione.",
+  "exampleDe": "Schreib ein Anschreiben."
+ },
+ {
+  "id": "it-v2375",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Referenzen",
+  "target": "le referenze",
+  "example": "Ha buone referenze.",
+  "exampleDe": "Er hat gute Referenzen."
+ },
+ {
+  "id": "it-v2376",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Anforderungen",
+  "target": "i requisiti",
+  "example": "Hai tutti i requisiti.",
+  "exampleDe": "Du erfüllst alle Anforderungen."
+ },
+ {
+  "id": "it-v2377",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Stärke",
+  "target": "il punto di forza",
+  "example": "Qual è il tuo punto di forza?",
+  "exampleDe": "Was ist deine Stärke?"
+ },
+ {
+  "id": "it-v2378",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Schwäche",
+  "target": "il punto debole",
+  "example": "Il mio punto debole è la pazienza.",
+  "exampleDe": "Meine Schwäche ist die Geduld."
+ },
+ {
+  "id": "it-v2379",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Teamfähigkeit",
+  "target": "il lavoro di squadra",
+  "example": "Il lavoro di squadra è fondamentale.",
+  "exampleDe": "Teamarbeit ist grundlegend."
+ },
+ {
+  "id": "it-v2380",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Fremdsprachenkenntnisse",
+  "target": "la conoscenza delle lingue",
+  "example": "Richiediamo la conoscenza delle lingue.",
+  "exampleDe": "Wir setzen Fremdsprachenkenntnisse voraus."
+ },
+ {
+  "id": "it-v2381",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "das Gehalt (brutto)",
+  "target": "lo stipendio lordo",
+  "example": "Lo stipendio lordo è di 2000 euro.",
+  "exampleDe": "Das Bruttogehalt beträgt 2000 Euro."
+ },
+ {
+  "id": "it-v2382",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "netto",
+  "target": "netto",
+  "example": "Quanto prendi netto?",
+  "exampleDe": "Wie viel bekommst du netto?"
+ },
+ {
+  "id": "it-v2383",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Arbeitsbedingungen",
+  "target": "le condizioni di lavoro",
+  "example": "Le condizioni di lavoro sono buone.",
+  "exampleDe": "Die Arbeitsbedingungen sind gut."
+ },
+ {
+  "id": "it-v2384",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Karriere",
+  "target": "la carriera",
+  "example": "Ha fatto carriera.",
+  "exampleDe": "Sie hat Karriere gemacht."
+ },
+ {
+  "id": "it-v2385",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Weiterbildung",
+  "target": "la formazione",
+  "example": "L'azienda offre formazione.",
+  "exampleDe": "Die Firma bietet Weiterbildung an."
+ },
+ {
+  "id": "it-v2386",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "der Lehrgang",
+  "target": "il corso di formazione",
+  "example": "Ho fatto un corso di formazione.",
+  "exampleDe": "Ich habe einen Lehrgang gemacht."
+ },
+ {
+  "id": "it-v2387",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Kündigungsfrist",
+  "target": "il preavviso",
+  "example": "Il preavviso è di un mese.",
+  "exampleDe": "Die Kündigungsfrist beträgt einen Monat."
+ },
+ {
+  "id": "it-v2388",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Abfindung",
+  "target": "la liquidazione",
+  "example": "Ha ricevuto la liquidazione.",
+  "exampleDe": "Er hat die Abfindung bekommen."
+ },
+ {
+  "id": "it-v2389",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "das Arbeitslosengeld",
+  "target": "il sussidio di disoccupazione",
+  "example": "Riceve il sussidio di disoccupazione.",
+  "exampleDe": "Er bekommt Arbeitslosengeld."
+ },
+ {
+  "id": "it-v2390",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "der Lebenslauf (europäisch)",
+  "target": "il CV europeo",
+  "example": "Allega il CV europeo.",
+  "exampleDe": "Füge den europäischen Lebenslauf bei."
+ },
+ {
+  "id": "it-v2391",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Berufserfahrung (Jahre)",
+  "target": "l'anzianità",
+  "example": "Ha vent'anni di anzianità.",
+  "exampleDe": "Er hat zwanzig Dienstjahre."
+ },
+ {
+  "id": "it-v2392",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "sich selbstständig machen",
+  "target": "mettersi in proprio",
+  "example": "Ha deciso di mettersi in proprio.",
+  "exampleDe": "Er hat beschlossen, sich selbstständig zu machen."
+ },
+ {
+  "id": "it-v2393",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "gründen",
+  "target": "fondare",
+  "example": "Ha fondato un'azienda.",
+  "exampleDe": "Er hat eine Firma gegründet."
+ },
+ {
+  "id": "it-v2394",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "leiten (Firma)",
+  "target": "dirigere",
+  "example": "Dirige un'azienda di cento persone.",
+  "exampleDe": "Er leitet eine Firma mit hundert Leuten."
+ },
+ {
+  "id": "it-v2395",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "zusammenarbeiten",
+  "target": "collaborare",
+  "example": "Collaboriamo da anni.",
+  "exampleDe": "Wir arbeiten seit Jahren zusammen."
+ },
+ {
+  "id": "it-v2396",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "die Zusammenarbeit",
+  "target": "la collaborazione",
+  "example": "Grazie per la collaborazione.",
+  "exampleDe": "Danke für die Zusammenarbeit."
+ },
+ {
+  "id": "it-v2397",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "delegieren",
+  "target": "delegare",
+  "example": "Bisogna saper delegare.",
+  "exampleDe": "Man muss delegieren können."
+ },
+ {
+  "id": "it-v2398",
+  "topic": "Bewerbung & Beruf",
+  "level": "B2",
+  "de": "organisieren (Treffen)",
+  "target": "fissare una riunione",
+  "example": "Fissiamo una riunione per lunedì.",
+  "exampleDe": "Setzen wir für Montag ein Treffen an."
+ },
+ {
+  "id": "it-v2399",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "annehmen (vermuten)",
+  "target": "presumere",
+  "example": "Presumo che tu abbia ragione.",
+  "exampleDe": "Ich nehme an, dass du recht hast."
+ },
+ {
+  "id": "it-v2400",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "bezweifeln",
+  "target": "dubitare",
+  "example": "Dubito che venga.",
+  "exampleDe": "Ich bezweifle, dass er kommt."
+ },
+ {
+  "id": "it-v2401",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "befürchten",
+  "target": "temere",
+  "example": "Temo che sia troppo tardi.",
+  "exampleDe": "Ich befürchte, dass es zu spät ist."
+ },
+ {
+  "id": "it-v2402",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "erwarten",
+  "target": "aspettarsi",
+  "example": "Non me l'aspettavo.",
+  "exampleDe": "Das habe ich nicht erwartet."
+ },
+ {
+  "id": "it-v2403",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "fordern",
+  "target": "pretendere",
+  "example": "Pretende troppo.",
+  "exampleDe": "Er verlangt zu viel."
+ },
+ {
+  "id": "it-v2404",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "leugnen",
+  "target": "negare il fatto",
+  "example": "Ha negato tutto.",
+  "exampleDe": "Er hat alles geleugnet."
+ },
+ {
+  "id": "it-v2405",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "klären",
+  "target": "chiarire",
+  "example": "Dobbiamo chiarire la situazione.",
+  "exampleDe": "Wir müssen die Situation klären."
+ },
+ {
+  "id": "it-v2406",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "sich entscheiden",
+  "target": "decidersi",
+  "example": "Non riesco a decidermi.",
+  "exampleDe": "Ich kann mich nicht entscheiden."
+ },
+ {
+  "id": "it-v2407",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "sich beschweren (offiziell)",
+  "target": "reclamare",
+  "example": "Ho reclamato al servizio clienti.",
+  "exampleDe": "Ich habe mich beim Kundenservice beschwert."
+ },
+ {
+  "id": "it-v2408",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "warnen",
+  "target": "mettere in guardia",
+  "example": "Ti metto in guardia.",
+  "exampleDe": "Ich warne dich."
+ },
+ {
+  "id": "it-v2409",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "verhandeln",
+  "target": "trattare (prezzo)",
+  "example": "Abbiamo trattato sul prezzo.",
+  "exampleDe": "Wir haben über den Preis verhandelt."
+ },
+ {
+  "id": "it-v2410",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "überreden",
+  "target": "persuadere",
+  "example": "L'ho persuaso a venire.",
+  "exampleDe": "Ich habe ihn überredet mitzukommen."
+ },
+ {
+  "id": "it-v2411",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "ablehnen (höflich)",
+  "target": "declinare",
+  "example": "Ho declinato l'invito.",
+  "exampleDe": "Ich habe die Einladung abgelehnt."
+ },
+ {
+  "id": "it-v2412",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "annehmen (Angebot)",
+  "target": "accettare l'offerta",
+  "example": "Ha accettato l'offerta.",
+  "exampleDe": "Er hat das Angebot angenommen."
+ },
+ {
+  "id": "it-v2413",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "übernehmen (Verantwortung)",
+  "target": "assumersi",
+  "example": "Mi assumo la responsabilità.",
+  "exampleDe": "Ich übernehme die Verantwortung."
+ },
+ {
+  "id": "it-v2414",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "abhängen von",
+  "target": "dipendere soltanto da",
+  "example": "Dipende soltanto da te.",
+  "exampleDe": "Es hängt nur von dir ab."
+ },
+ {
+  "id": "it-v2415",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "sich lohnen",
+  "target": "convenire",
+  "example": "Conviene prendere il treno.",
+  "exampleDe": "Es lohnt sich, den Zug zu nehmen."
+ },
+ {
+  "id": "it-v2416",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "nachgeben",
+  "target": "cedere",
+  "example": "Alla fine ha ceduto.",
+  "exampleDe": "Am Ende hat er nachgegeben."
+ },
+ {
+  "id": "it-v2417",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "durchhalten",
+  "target": "resistere",
+  "example": "Resisti ancora un po'!",
+  "exampleDe": "Halte noch ein bisschen durch!"
+ },
+ {
+  "id": "it-v2418",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "sich daran gewöhnen",
+  "target": "farci l'abitudine",
+  "example": "Non ti preoccupare, ci farai l'abitudine.",
+  "exampleDe": "Keine Sorge, du wirst dich daran gewöhnen."
+ },
+ {
+  "id": "it-v2419",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "vertreten",
+  "target": "rappresentare (sostituire)",
+  "example": "Rappresenta l'azienda alla fiera.",
+  "exampleDe": "Er vertritt die Firma auf der Messe."
+ },
+ {
+  "id": "it-v2420",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "unterscheiden",
+  "target": "distinguere",
+  "example": "Non riesco a distinguerli.",
+  "exampleDe": "Ich kann sie nicht unterscheiden."
+ },
+ {
+  "id": "it-v2421",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "verwechseln",
+  "target": "confondere",
+  "example": "Ti ho confuso con tuo fratello.",
+  "exampleDe": "Ich habe dich mit deinem Bruder verwechselt."
+ },
+ {
+  "id": "it-v2422",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "verbinden",
+  "target": "collegare",
+  "example": "Collega il cavo.",
+  "exampleDe": "Schließ das Kabel an."
+ },
+ {
+  "id": "it-v2423",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "trennen",
+  "target": "separare",
+  "example": "Separa i rifiuti.",
+  "exampleDe": "Trenn den Müll."
+ },
+ {
+  "id": "it-v2424",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "wählen (aussuchen)",
+  "target": "selezionare",
+  "example": "Seleziona la lingua.",
+  "exampleDe": "Wähl die Sprache aus."
+ },
+ {
+  "id": "it-v2425",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "anstreben",
+  "target": "aspirare a",
+  "example": "Aspira a diventare medico.",
+  "exampleDe": "Er strebt an, Arzt zu werden."
+ },
+ {
+  "id": "it-v2426",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "erfüllen (Traum)",
+  "target": "realizzare",
+  "example": "Ha realizzato il suo sogno.",
+  "exampleDe": "Er hat sich seinen Traum erfüllt."
+ },
+ {
+  "id": "it-v2427",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "sich ereignen",
+  "target": "verificarsi",
+  "example": "Si è verificato un incidente.",
+  "exampleDe": "Es hat sich ein Unfall ereignet."
+ },
+ {
+  "id": "it-v2428",
+  "topic": "Verben B2 (2)",
+  "level": "B2",
+  "de": "stattfinden",
+  "target": "avere luogo",
+  "example": "La festa avrà luogo in piazza.",
+  "exampleDe": "Das Fest findet auf dem Platz statt."
+ },
+ {
+  "id": "it-v2429",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Globalisierung",
+  "target": "la globalizzazione",
+  "example": "La globalizzazione ha cambiato tutto.",
+  "exampleDe": "Die Globalisierung hat alles verändert."
+ },
+ {
+  "id": "it-v2430",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Wohlstand",
+  "target": "il benessere economico",
+  "example": "Il benessere economico è cresciuto.",
+  "exampleDe": "Der Wohlstand ist gewachsen."
+ },
+ {
+  "id": "it-v2431",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Ungleichheit",
+  "target": "la disparità",
+  "example": "La disparità tra Nord e Sud.",
+  "exampleDe": "Die Ungleichheit zwischen Nord und Süd."
+ },
+ {
+  "id": "it-v2432",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Überalterung",
+  "target": "l'invecchiamento della popolazione",
+  "example": "L'invecchiamento della popolazione è un problema.",
+  "exampleDe": "Die Überalterung der Bevölkerung ist ein Problem."
+ },
+ {
+  "id": "it-v2433",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Geburtenrate",
+  "target": "il tasso di natalità",
+  "example": "Il tasso di natalità è basso.",
+  "exampleDe": "Die Geburtenrate ist niedrig."
+ },
+ {
+  "id": "it-v2434",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Abwanderung",
+  "target": "lo spopolamento",
+  "example": "Lo spopolamento dei paesi di montagna.",
+  "exampleDe": "Die Abwanderung aus den Bergdörfern."
+ },
+ {
+  "id": "it-v2435",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Mafia",
+  "target": "la criminalità organizzata",
+  "example": "La lotta alla criminalità organizzata.",
+  "exampleDe": "Der Kampf gegen das organisierte Verbrechen."
+ },
+ {
+  "id": "it-v2436",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Vetternwirtschaft",
+  "target": "il clientelismo",
+  "example": "Il clientelismo è un problema antico.",
+  "exampleDe": "Vetternwirtschaft ist ein altes Problem."
+ },
+ {
+  "id": "it-v2437",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Empfehlung (Beziehungen)",
+  "target": "la raccomandazione",
+  "example": "Ha trovato lavoro con una raccomandazione.",
+  "exampleDe": "Er hat die Stelle über Beziehungen bekommen."
+ },
+ {
+  "id": "it-v2438",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "das Bürgertum",
+  "target": "la borghesia",
+  "example": "La borghesia milanese.",
+  "exampleDe": "Das Mailänder Bürgertum."
+ },
+ {
+  "id": "it-v2439",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Lebensstil",
+  "target": "lo stile di vita",
+  "example": "Uno stile di vita sano.",
+  "exampleDe": "Ein gesunder Lebensstil."
+ },
+ {
+  "id": "it-v2440",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Gewohnheiten",
+  "target": "le abitudini",
+  "example": "Le abitudini degli italiani.",
+  "exampleDe": "Die Gewohnheiten der Italiener."
+ },
+ {
+  "id": "it-v2441",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "das Klischee",
+  "target": "il luogo comune",
+  "example": "È solo un luogo comune.",
+  "exampleDe": "Das ist nur ein Klischee."
+ },
+ {
+  "id": "it-v2442",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Identität",
+  "target": "l'identità",
+  "example": "L'identità regionale è forte.",
+  "exampleDe": "Die regionale Identität ist stark."
+ },
+ {
+  "id": "it-v2443",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "das Zugehörigkeitsgefühl",
+  "target": "il senso di appartenenza",
+  "example": "Un forte senso di appartenenza.",
+  "exampleDe": "Ein starkes Zugehörigkeitsgefühl."
+ },
+ {
+  "id": "it-v2444",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Lokalpatriotismus",
+  "target": "il campanilismo",
+  "example": "Il campanilismo è tipico italiano.",
+  "exampleDe": "Lokalpatriotismus ist typisch italienisch."
+ },
+ {
+  "id": "it-v2445",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Religion",
+  "target": "la religione",
+  "example": "La religione ha un ruolo importante.",
+  "exampleDe": "Religion spielt eine wichtige Rolle."
+ },
+ {
+  "id": "it-v2446",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Glaube",
+  "target": "la fede",
+  "example": "Ha una fede profonda.",
+  "exampleDe": "Sie hat einen tiefen Glauben."
+ },
+ {
+  "id": "it-v2447",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "weltlich",
+  "target": "laico",
+  "example": "Lo Stato è laico.",
+  "exampleDe": "Der Staat ist weltlich."
+ },
+ {
+  "id": "it-v2448",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Werte",
+  "target": "i valori",
+  "example": "Condividiamo gli stessi valori.",
+  "exampleDe": "Wir teilen dieselben Werte."
+ },
+ {
+  "id": "it-v2449",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Toleranz",
+  "target": "la tolleranza",
+  "example": "Serve più tolleranza.",
+  "exampleDe": "Es braucht mehr Toleranz."
+ },
+ {
+  "id": "it-v2450",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Vielfalt",
+  "target": "la diversità",
+  "example": "La diversità è una ricchezza.",
+  "exampleDe": "Vielfalt ist ein Reichtum."
+ },
+ {
+  "id": "it-v2451",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Solidarität",
+  "target": "la solidarietà",
+  "example": "Grazie per la solidarietà.",
+  "exampleDe": "Danke für die Solidarität."
+ },
+ {
+  "id": "it-v2452",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "das Ehrenamt",
+  "target": "l'impegno civico",
+  "example": "L'impegno civico è importante.",
+  "exampleDe": "Bürgerschaftliches Engagement ist wichtig."
+ },
+ {
+  "id": "it-v2453",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Nachhaltigkeit",
+  "target": "la sostenibilità",
+  "example": "Puntiamo sulla sostenibilità.",
+  "exampleDe": "Wir setzen auf Nachhaltigkeit."
+ },
+ {
+  "id": "it-v2454",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Massentourismus",
+  "target": "il turismo di massa",
+  "example": "Il turismo di massa rovina Venezia.",
+  "exampleDe": "Massentourismus ruiniert Venedig."
+ },
+ {
+  "id": "it-v2455",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Denkmalschutz",
+  "target": "la tutela dei beni culturali",
+  "example": "La tutela dei beni culturali costa.",
+  "exampleDe": "Denkmalschutz kostet Geld."
+ },
+ {
+  "id": "it-v2456",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "das Kulturerbe (UNESCO)",
+  "target": "il patrimonio dell'umanità",
+  "example": "È patrimonio dell'umanità.",
+  "exampleDe": "Es ist Weltkulturerbe."
+ },
+ {
+  "id": "it-v2457",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "der Aberglaube",
+  "target": "la superstizione",
+  "example": "Gli italiani e la superstizione.",
+  "exampleDe": "Die Italiener und der Aberglaube."
+ },
+ {
+  "id": "it-v2458",
+  "topic": "Gesellschaft & Kultur C1",
+  "level": "C1",
+  "de": "die Gestik",
+  "target": "la gestualità",
+  "example": "La gestualità italiana è famosa.",
+  "exampleDe": "Die italienische Gestik ist berühmt."
  }
 ]

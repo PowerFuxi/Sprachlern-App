@@ -17620,5 +17620,1040 @@
   "target": "company car",
   "example": "The job comes with a company car.",
   "exampleDe": "Zur Stelle gehört ein Firmenwagen."
+ },
+ {
+  "id": "en-v1959",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "sich freuen auf",
+  "target": "to look forward to",
+  "example": "I'm looking forward to the holiday.",
+  "exampleDe": "Ich freue mich auf den Urlaub."
+ },
+ {
+  "id": "en-v1960",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Spaß haben",
+  "target": "to have fun",
+  "example": "Have fun!",
+  "exampleDe": "Viel Spaß!"
+ },
+ {
+  "id": "en-v1961",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "genießen",
+  "target": "to enjoy",
+  "example": "Did you enjoy the film?",
+  "exampleDe": "Hat dir der Film gefallen?"
+ },
+ {
+  "id": "en-v1962",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "hassen",
+  "target": "to hate",
+  "example": "I hate waiting.",
+  "exampleDe": "Ich hasse Warten."
+ },
+ {
+  "id": "en-v1963",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "nicht leiden können",
+  "target": "can't stand",
+  "example": "I can't stand rude people.",
+  "exampleDe": "Ich kann unhöfliche Leute nicht leiden."
+ },
+ {
+  "id": "en-v1964",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "bevorzugen",
+  "target": "to prefer",
+  "example": "I prefer tea to coffee.",
+  "exampleDe": "Ich mag Tee lieber als Kaffee."
+ },
+ {
+  "id": "en-v1965",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "interessiert an",
+  "target": "interested in",
+  "example": "Are you interested in art?",
+  "exampleDe": "Interessierst du dich für Kunst?"
+ },
+ {
+  "id": "en-v1966",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "begeistert von",
+  "target": "keen on",
+  "example": "I'm not keen on football.",
+  "exampleDe": "Ich bin kein großer Fußballfan."
+ },
+ {
+  "id": "en-v1967",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "verrückt nach",
+  "target": "crazy about",
+  "example": "She's crazy about horses.",
+  "exampleDe": "Sie ist verrückt nach Pferden."
+ },
+ {
+  "id": "en-v1968",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Angst haben vor",
+  "target": "afraid of",
+  "example": "I'm afraid of spiders.",
+  "exampleDe": "Ich habe Angst vor Spinnen."
+ },
+ {
+  "id": "en-v1969",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "genervt von",
+  "target": "fed up with",
+  "example": "I'm fed up with this weather.",
+  "exampleDe": "Ich habe genug von diesem Wetter."
+ },
+ {
+  "id": "en-v1970",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "zufrieden mit",
+  "target": "happy with",
+  "example": "Are you happy with the result?",
+  "exampleDe": "Bist du mit dem Ergebnis zufrieden?"
+ },
+ {
+  "id": "en-v1971",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "glücklich",
+  "target": "happy",
+  "example": "I'm so happy for you!",
+  "exampleDe": "Ich freue mich so für dich!"
+ },
+ {
+  "id": "en-v1972",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "traurig",
+  "target": "sad",
+  "example": "It's a sad story.",
+  "exampleDe": "Es ist eine traurige Geschichte."
+ },
+ {
+  "id": "en-v1973",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "müde",
+  "target": "tired",
+  "example": "I'm too tired to go out.",
+  "exampleDe": "Ich bin zu müde zum Ausgehen."
+ },
+ {
+  "id": "en-v1974",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "nervös",
+  "target": "nervous",
+  "example": "I'm nervous about the interview.",
+  "exampleDe": "Ich bin wegen des Vorstellungsgesprächs nervös."
+ },
+ {
+  "id": "en-v1975",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "entspannt",
+  "target": "relaxed",
+  "example": "I feel very relaxed.",
+  "exampleDe": "Ich fühle mich sehr entspannt."
+ },
+ {
+  "id": "en-v1976",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Ich finde, dass …",
+  "target": "I think that …",
+  "example": "I think that's a great idea.",
+  "exampleDe": "Ich finde, das ist eine tolle Idee."
+ },
+ {
+  "id": "en-v1977",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Ich glaube nicht.",
+  "target": "I don't think so.",
+  "example": "Is it going to rain? – I don't think so.",
+  "exampleDe": "Wird es regnen? – Ich glaube nicht."
+ },
+ {
+  "id": "en-v1978",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Ich hoffe es.",
+  "target": "I hope so.",
+  "example": "Will you come? – I hope so.",
+  "exampleDe": "Kommst du? – Ich hoffe es."
+ },
+ {
+  "id": "en-v1979",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Das stimmt.",
+  "target": "That's true.",
+  "example": "That's true, I agree.",
+  "exampleDe": "Das stimmt, da hast du recht."
+ },
+ {
+  "id": "en-v1980",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Du hast recht.",
+  "target": "You're right.",
+  "example": "You're right, sorry.",
+  "exampleDe": "Du hast recht, sorry."
+ },
+ {
+  "id": "en-v1981",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Ich bin mir nicht sicher.",
+  "target": "I'm not so sure.",
+  "example": "I'm not so sure about that.",
+  "exampleDe": "Da bin ich mir nicht so sicher."
+ },
+ {
+  "id": "en-v1982",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Meiner Meinung nach",
+  "target": "If you ask me, …",
+  "example": "If you ask me, it's too expensive.",
+  "exampleDe": "Wenn du mich fragst, ist es zu teuer."
+ },
+ {
+  "id": "en-v1983",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Keine Ahnung.",
+  "target": "No idea.",
+  "example": "Where is he? – No idea.",
+  "exampleDe": "Wo ist er? – Keine Ahnung."
+ },
+ {
+  "id": "en-v1984",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Egal.",
+  "target": "Whatever.",
+  "example": "Pizza or pasta? – Whatever, I don't mind.",
+  "exampleDe": "Pizza oder Pasta? – Egal, mir ist beides recht."
+ },
+ {
+  "id": "en-v1985",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Mir ist es egal.",
+  "target": "I don't mind.",
+  "example": "I don't mind where we go.",
+  "exampleDe": "Mir ist egal, wohin wir gehen."
+ },
+ {
+  "id": "en-v1986",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Schade!",
+  "target": "What a pity!",
+  "example": "You can't come? What a pity!",
+  "exampleDe": "Du kannst nicht kommen? Schade!"
+ },
+ {
+  "id": "en-v1987",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Gute Idee!",
+  "target": "Good idea!",
+  "example": "Let's go to the beach. – Good idea!",
+  "exampleDe": "Lass uns an den Strand gehen. – Gute Idee!"
+ },
+ {
+  "id": "en-v1988",
+  "topic": "Gefühle & Meinungen (B1)",
+  "level": "B1",
+  "de": "Kein Wunder!",
+  "target": "No wonder!",
+  "example": "You're tired? No wonder!",
+  "exampleDe": "Du bist müde? Kein Wunder!"
+ },
+ {
+  "id": "en-v1989",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Wie bitte?",
+  "target": "Pardon?",
+  "example": "Pardon? I didn't hear you.",
+  "exampleDe": "Wie bitte? Ich habe dich nicht gehört."
+ },
+ {
+  "id": "en-v1990",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Entschuldigung (Aufmerksamkeit)",
+  "target": "Excuse me.",
+  "example": "Excuse me, is this seat free?",
+  "exampleDe": "Entschuldigung, ist der Platz frei?"
+ },
+ {
+  "id": "en-v1991",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Keine Ursache.",
+  "target": "Don't mention it.",
+  "example": "Thanks! – Don't mention it.",
+  "exampleDe": "Danke! – Keine Ursache."
+ },
+ {
+  "id": "en-v1992",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Gern geschehen.",
+  "target": "You're welcome.",
+  "example": "Thank you! – You're welcome.",
+  "exampleDe": "Danke! – Gern geschehen."
+ },
+ {
+  "id": "en-v1993",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Bitte sehr (beim Geben).",
+  "target": "Here you are.",
+  "example": "Here you are – your coffee.",
+  "exampleDe": "Bitte sehr – Ihr Kaffee."
+ },
+ {
+  "id": "en-v1994",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Nach dir!",
+  "target": "After you!",
+  "example": "After you! – Thanks.",
+  "exampleDe": "Nach dir! – Danke."
+ },
+ {
+  "id": "en-v1995",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Pass auf dich auf!",
+  "target": "Take care!",
+  "example": "Bye, take care!",
+  "exampleDe": "Tschüss, pass auf dich auf!"
+ },
+ {
+  "id": "en-v1996",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Bis später!",
+  "target": "See you later!",
+  "example": "See you later!",
+  "exampleDe": "Bis später!"
+ },
+ {
+  "id": "en-v1997",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Bis morgen!",
+  "target": "See you tomorrow!",
+  "example": "See you tomorrow!",
+  "exampleDe": "Bis morgen!"
+ },
+ {
+  "id": "en-v1998",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Gute Reise!",
+  "target": "Have a safe trip!",
+  "example": "Have a safe trip!",
+  "exampleDe": "Gute Reise!"
+ },
+ {
+  "id": "en-v1999",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Viel Glück!",
+  "target": "Good luck!",
+  "example": "Good luck with your exam!",
+  "exampleDe": "Viel Glück bei der Prüfung!"
+ },
+ {
+  "id": "en-v2000",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Herzlichen Glückwunsch!",
+  "target": "Congratulations!",
+  "example": "Congratulations on your new job!",
+  "exampleDe": "Herzlichen Glückwunsch zum neuen Job!"
+ },
+ {
+  "id": "en-v2001",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Gute Besserung!",
+  "target": "Get well soon!",
+  "example": "Get well soon!",
+  "exampleDe": "Gute Besserung!"
+ },
+ {
+  "id": "en-v2002",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Gesundheit!",
+  "target": "Bless you!",
+  "example": "Atchoo! – Bless you!",
+  "exampleDe": "Hatschi! – Gesundheit!"
+ },
+ {
+  "id": "en-v2003",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Prost!",
+  "target": "Cheers!",
+  "example": "Cheers, everyone!",
+  "exampleDe": "Prost, alle zusammen!"
+ },
+ {
+  "id": "en-v2004",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Ich hab's eilig.",
+  "target": "I'm in a hurry.",
+  "example": "Sorry, I'm in a hurry.",
+  "exampleDe": "Sorry, ich hab's eilig."
+ },
+ {
+  "id": "en-v2005",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Macht nichts.",
+  "target": "Never mind.",
+  "example": "I forgot the milk. – Never mind.",
+  "exampleDe": "Ich habe die Milch vergessen. – Macht nichts."
+ },
+ {
+  "id": "en-v2006",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Das macht nichts.",
+  "target": "It doesn't matter.",
+  "example": "It doesn't matter if you're late.",
+  "exampleDe": "Es macht nichts, wenn du zu spät kommst."
+ },
+ {
+  "id": "en-v2007",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Wie schön!",
+  "target": "How lovely!",
+  "example": "How lovely to see you!",
+  "exampleDe": "Wie schön, dich zu sehen!"
+ },
+ {
+  "id": "en-v2008",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Was ist los?",
+  "target": "What's wrong?",
+  "example": "You look sad. What's wrong?",
+  "exampleDe": "Du siehst traurig aus. Was ist los?"
+ },
+ {
+  "id": "en-v2009",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Was gibt's Neues?",
+  "target": "What's new?",
+  "example": "Hi! What's new?",
+  "exampleDe": "Hi! Was gibt's Neues?"
+ },
+ {
+  "id": "en-v2010",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Lange her!",
+  "target": "It's been ages!",
+  "example": "It's been ages! How are you?",
+  "exampleDe": "Lange nicht gesehen! Wie geht's?"
+ },
+ {
+  "id": "en-v2011",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Sag Bescheid.",
+  "target": "Let me know.",
+  "example": "Let me know if you need anything.",
+  "exampleDe": "Sag Bescheid, wenn du etwas brauchst."
+ },
+ {
+  "id": "en-v2012",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Kein Stress.",
+  "target": "No rush.",
+  "example": "No rush, take your time.",
+  "exampleDe": "Kein Stress, lass dir Zeit."
+ },
+ {
+  "id": "en-v2013",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Lass dir Zeit.",
+  "target": "Take your time.",
+  "example": "Take your time.",
+  "exampleDe": "Lass dir Zeit."
+ },
+ {
+  "id": "en-v2014",
+  "topic": "Alltagsausdrücke (B1)",
+  "level": "B1",
+  "de": "Hört sich gut an!",
+  "target": "Sounds great!",
+  "example": "Dinner at eight? – Sounds great!",
+  "exampleDe": "Abendessen um acht? – Klingt super!"
+ },
+ {
+  "id": "en-v2015",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Streit, Auseinandersetzung",
+  "target": "row",
+  "example": "They had a row about money.",
+  "exampleDe": "Sie hatten einen Streit wegen Geld."
+ },
+ {
+  "id": "en-v2016",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Meinungsverschiedenheit",
+  "target": "disagreement",
+  "example": "We had a small disagreement.",
+  "exampleDe": "Wir hatten eine kleine Meinungsverschiedenheit."
+ },
+ {
+  "id": "en-v2017",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Konflikt",
+  "target": "conflict",
+  "example": "How do you deal with conflict?",
+  "exampleDe": "Wie gehst du mit Konflikten um?"
+ },
+ {
+  "id": "en-v2018",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Kompromiss",
+  "target": "compromise",
+  "example": "We need to find a compromise.",
+  "exampleDe": "Wir müssen einen Kompromiss finden."
+ },
+ {
+  "id": "en-v2019",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Einigung",
+  "target": "agreement",
+  "example": "We reached an agreement.",
+  "exampleDe": "Wir haben uns geeinigt."
+ },
+ {
+  "id": "en-v2020",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Standpunkt",
+  "target": "point of view",
+  "example": "From my point of view…",
+  "exampleDe": "Aus meiner Sicht …"
+ },
+ {
+  "id": "en-v2021",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Gegenargument",
+  "target": "counter-argument",
+  "example": "That's a good counter-argument.",
+  "exampleDe": "Das ist ein gutes Gegenargument."
+ },
+ {
+  "id": "en-v2022",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Debatte",
+  "target": "debate",
+  "example": "There's a heated debate.",
+  "exampleDe": "Es gibt eine hitzige Debatte."
+ },
+ {
+  "id": "en-v2023",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "hitzig",
+  "target": "heated",
+  "example": "It was a heated discussion.",
+  "exampleDe": "Es war eine hitzige Diskussion."
+ },
+ {
+  "id": "en-v2024",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "sich einigen",
+  "target": "to come to an agreement",
+  "example": "We finally came to an agreement.",
+  "exampleDe": "Wir haben uns endlich geeinigt."
+ },
+ {
+  "id": "en-v2025",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "nachgeben",
+  "target": "to give way (argument)",
+  "example": "Neither of them would give way.",
+  "exampleDe": "Keiner der beiden wollte nachgeben."
+ },
+ {
+  "id": "en-v2026",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "beschuldigen",
+  "target": "to blame",
+  "example": "Don't blame me!",
+  "exampleDe": "Gib nicht mir die Schuld!"
+ },
+ {
+  "id": "en-v2027",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "vorwerfen",
+  "target": "to accuse",
+  "example": "He accused me of lying.",
+  "exampleDe": "Er warf mir vor zu lügen."
+ },
+ {
+  "id": "en-v2028",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "sich verteidigen",
+  "target": "to defend yourself",
+  "example": "She defended herself well.",
+  "exampleDe": "Sie hat sich gut verteidigt."
+ },
+ {
+  "id": "en-v2029",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "die Fassung verlieren",
+  "target": "to lose your temper",
+  "example": "He lost his temper.",
+  "exampleDe": "Er verlor die Fassung."
+ },
+ {
+  "id": "en-v2030",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "ruhig bleiben",
+  "target": "to keep calm",
+  "example": "Keep calm and carry on.",
+  "exampleDe": "Ruhig bleiben und weitermachen."
+ },
+ {
+  "id": "en-v2031",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "sich beruhigen",
+  "target": "to cool down",
+  "example": "Let's wait until he cools down.",
+  "exampleDe": "Warten wir, bis er sich beruhigt."
+ },
+ {
+  "id": "en-v2032",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "klarstellen",
+  "target": "to make it clear",
+  "example": "Let me make it clear.",
+  "exampleDe": "Lass mich das klarstellen."
+ },
+ {
+  "id": "en-v2033",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "missverstehen",
+  "target": "to get the wrong end of the stick",
+  "example": "You've got the wrong end of the stick.",
+  "exampleDe": "Du hast das falsch verstanden."
+ },
+ {
+  "id": "en-v2034",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "übertreiben",
+  "target": "to blow out of proportion",
+  "example": "Don't blow it out of proportion.",
+  "exampleDe": "Bausch es nicht auf."
+ },
+ {
+  "id": "en-v2035",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "nachtragend",
+  "target": "to hold a grudge",
+  "example": "She still holds a grudge.",
+  "exampleDe": "Sie ist immer noch nachtragend."
+ },
+ {
+  "id": "en-v2036",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Frieden schließen",
+  "target": "to make peace",
+  "example": "They made peace.",
+  "exampleDe": "Sie schlossen Frieden."
+ },
+ {
+  "id": "en-v2037",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "Schuld",
+  "target": "fault",
+  "example": "It's not your fault.",
+  "exampleDe": "Es ist nicht deine Schuld."
+ },
+ {
+  "id": "en-v2038",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "fair",
+  "target": "fair",
+  "example": "That's not fair!",
+  "exampleDe": "Das ist nicht fair!"
+ },
+ {
+  "id": "en-v2039",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "unfair",
+  "target": "unfair",
+  "example": "It's unfair on the kids.",
+  "exampleDe": "Es ist unfair den Kindern gegenüber."
+ },
+ {
+  "id": "en-v2040",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "berechtigt",
+  "target": "justified",
+  "example": "Your anger is justified.",
+  "exampleDe": "Dein Ärger ist berechtigt."
+ },
+ {
+  "id": "en-v2041",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "überzeugend",
+  "target": "convincing",
+  "example": "That's not very convincing.",
+  "exampleDe": "Das ist nicht sehr überzeugend."
+ },
+ {
+  "id": "en-v2042",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "stichhaltig",
+  "target": "valid",
+  "example": "That's a valid point.",
+  "exampleDe": "Das ist ein berechtigter Punkt."
+ },
+ {
+  "id": "en-v2043",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "einseitig",
+  "target": "one-sided",
+  "example": "The report is one-sided.",
+  "exampleDe": "Der Bericht ist einseitig."
+ },
+ {
+  "id": "en-v2044",
+  "topic": "Konflikt & Diskussion",
+  "level": "B2",
+  "de": "objektiv",
+  "target": "objective",
+  "example": "Try to be objective.",
+  "exampleDe": "Versuch, objektiv zu sein."
+ },
+ {
+  "id": "en-v2045",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Klage",
+  "target": "lawsuit",
+  "example": "They filed a lawsuit.",
+  "exampleDe": "Sie reichten Klage ein."
+ },
+ {
+  "id": "en-v2046",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "verklagen",
+  "target": "to sue",
+  "example": "She sued the company.",
+  "exampleDe": "Sie verklagte die Firma."
+ },
+ {
+  "id": "en-v2047",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Angeklagte(r)",
+  "target": "defendant",
+  "example": "The defendant pleaded guilty.",
+  "exampleDe": "Der Angeklagte bekannte sich schuldig."
+ },
+ {
+  "id": "en-v2048",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Kläger(in)",
+  "target": "plaintiff",
+  "example": "The plaintiff won.",
+  "exampleDe": "Der Kläger gewann."
+ },
+ {
+  "id": "en-v2049",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Staatsanwalt",
+  "target": "prosecutor",
+  "example": "The prosecutor asked for ten years.",
+  "exampleDe": "Der Staatsanwalt forderte zehn Jahre."
+ },
+ {
+  "id": "en-v2050",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Verteidiger(in)",
+  "target": "defence lawyer",
+  "example": "His defence lawyer was brilliant.",
+  "exampleDe": "Sein Verteidiger war brillant."
+ },
+ {
+  "id": "en-v2051",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Geschworene",
+  "target": "jury",
+  "example": "The jury found him guilty.",
+  "exampleDe": "Die Geschworenen sprachen ihn schuldig."
+ },
+ {
+  "id": "en-v2052",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Urteil",
+  "target": "verdict",
+  "example": "The verdict is expected today.",
+  "exampleDe": "Das Urteil wird heute erwartet."
+ },
+ {
+  "id": "en-v2053",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Strafmaß",
+  "target": "sentence",
+  "example": "He received a two-year sentence.",
+  "exampleDe": "Er bekam zwei Jahre."
+ },
+ {
+  "id": "en-v2054",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Bewährung",
+  "target": "probation",
+  "example": "He's on probation.",
+  "exampleDe": "Er ist auf Bewährung."
+ },
+ {
+  "id": "en-v2055",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Kaution (Haft)",
+  "target": "bail",
+  "example": "He was released on bail.",
+  "exampleDe": "Er wurde gegen Kaution freigelassen."
+ },
+ {
+  "id": "en-v2056",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "freisprechen",
+  "target": "to acquit",
+  "example": "She was acquitted.",
+  "exampleDe": "Sie wurde freigesprochen."
+ },
+ {
+  "id": "en-v2057",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "verurteilen",
+  "target": "to convict",
+  "example": "He was convicted of fraud.",
+  "exampleDe": "Er wurde wegen Betrugs verurteilt."
+ },
+ {
+  "id": "en-v2058",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Berufung einlegen",
+  "target": "to appeal",
+  "example": "They will appeal the decision.",
+  "exampleDe": "Sie werden Berufung einlegen."
+ },
+ {
+  "id": "en-v2059",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Beweismittel",
+  "target": "exhibit",
+  "example": "Exhibit A is a knife.",
+  "exampleDe": "Beweisstück A ist ein Messer."
+ },
+ {
+  "id": "en-v2060",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Aussage",
+  "target": "testimony",
+  "example": "Her testimony was convincing.",
+  "exampleDe": "Ihre Aussage war überzeugend."
+ },
+ {
+  "id": "en-v2061",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Meineid",
+  "target": "perjury",
+  "example": "He was charged with perjury.",
+  "exampleDe": "Er wurde wegen Meineids angeklagt."
+ },
+ {
+  "id": "en-v2062",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "festnehmen",
+  "target": "to arrest",
+  "example": "The police arrested two men.",
+  "exampleDe": "Die Polizei nahm zwei Männer fest."
+ },
+ {
+  "id": "en-v2063",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Verdächtige(r)",
+  "target": "suspect",
+  "example": "The suspect was released.",
+  "exampleDe": "Der Verdächtige wurde freigelassen."
+ },
+ {
+  "id": "en-v2064",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Ermittlung",
+  "target": "investigation",
+  "example": "The investigation is ongoing.",
+  "exampleDe": "Die Ermittlungen laufen."
+ },
+ {
+  "id": "en-v2065",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Betrug",
+  "target": "fraud",
+  "example": "It's a case of fraud.",
+  "exampleDe": "Es ist ein Betrugsfall."
+ },
+ {
+  "id": "en-v2066",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Diebstahl",
+  "target": "theft",
+  "example": "Theft is common here.",
+  "exampleDe": "Diebstahl ist hier häufig."
+ },
+ {
+  "id": "en-v2067",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Einbruch",
+  "target": "burglary",
+  "example": "There was a burglary next door.",
+  "exampleDe": "Nebenan wurde eingebrochen."
+ },
+ {
+  "id": "en-v2068",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Vandalismus",
+  "target": "vandalism",
+  "example": "Vandalism is a problem.",
+  "exampleDe": "Vandalismus ist ein Problem."
+ },
+ {
+  "id": "en-v2069",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "haftbar",
+  "target": "liable",
+  "example": "You'll be liable for the damage.",
+  "exampleDe": "Du haftest für den Schaden."
+ },
+ {
+  "id": "en-v2070",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Haftung",
+  "target": "liability",
+  "example": "We accept no liability.",
+  "exampleDe": "Wir übernehmen keine Haftung."
+ },
+ {
+  "id": "en-v2071",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Vergleich (Recht)",
+  "target": "settlement",
+  "example": "They reached a settlement.",
+  "exampleDe": "Sie einigten sich auf einen Vergleich."
+ },
+ {
+  "id": "en-v2072",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "rechtmäßig",
+  "target": "lawful",
+  "example": "It's a lawful decision.",
+  "exampleDe": "Es ist eine rechtmäßige Entscheidung."
+ },
+ {
+  "id": "en-v2073",
+  "topic": "Recht & Justiz",
+  "level": "C1",
+  "de": "Rechtsprechung",
+  "target": "case law",
+  "example": "This is based on case law.",
+  "exampleDe": "Das beruht auf Rechtsprechung."
  }
 ]
