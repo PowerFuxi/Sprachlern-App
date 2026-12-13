@@ -1208,5 +1208,587 @@
     "explain": "Feste Wendung im Büro-Englisch: touch base."
    }
   ]
+ },
+ {
+  "id": "en-s-salary",
+  "title": "Gehalt verhandeln",
+  "level": "C1",
+  "setting": "Du hast ein Jobangebot bekommen und sprichst mit der Personalleiterin über das Gehalt.",
+  "goal": "Selbstbewusst, aber freundlich ein besseres Angebot erreichen.",
+  "lines": [
+   {
+    "speaker": "HR Manager",
+    "you": false,
+    "text": "We're delighted to offer you the position. The starting salary would be fifty-two thousand.",
+    "de": "Wir freuen uns, Ihnen die Stelle anzubieten. Das Einstiegsgehalt läge bei zweiundfünfzigtausend."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thank you, I'm really excited about the role. I was hoping for something closer to fifty-eight, though.",
+    "de": "Danke, ich freue mich sehr auf die Stelle. Ich hatte allerdings auf etwas näher an achtundfünfzig gehofft."
+   },
+   {
+    "speaker": "HR Manager",
+    "you": false,
+    "text": "I see. That's above our budget for this position, I'm afraid.",
+    "de": "Verstehe. Das liegt leider über unserem Budget für diese Stelle."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I understand. Given my experience in leading international teams, I think it's justified. Is there any room for manoeuvre?",
+    "de": "Ich verstehe. Angesichts meiner Erfahrung in der Leitung internationaler Teams halte ich es für gerechtfertigt. Gibt es Spielraum?"
+   },
+   {
+    "speaker": "HR Manager",
+    "you": false,
+    "text": "We could go up to fifty-five, plus a performance bonus.",
+    "de": "Wir könnten auf fünfundfünfzig gehen, plus einen Leistungsbonus."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a step in the right direction. Would you also consider an extra week of holiday?",
+    "de": "Das ist ein Schritt in die richtige Richtung. Würden Sie auch eine zusätzliche Urlaubswoche in Betracht ziehen?"
+   },
+   {
+    "speaker": "HR Manager",
+    "you": false,
+    "text": "I'd need to check, but I think that could be arranged.",
+    "de": "Das müsste ich prüfen, aber ich denke, das lässt sich einrichten."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great. If you could send me the revised offer in writing, I'd be happy to accept.",
+    "de": "Super. Wenn Sie mir das überarbeitete Angebot schriftlich schicken könnten, nehme ich gern an."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I was hoping for something closer to …",
+    "de": "Ich hatte auf etwas näher an … gehofft."
+   },
+   {
+    "target": "Given my experience in …",
+    "de": "Angesichts meiner Erfahrung in …"
+   },
+   {
+    "target": "Is there any room for manoeuvre?",
+    "de": "Gibt es Spielraum?"
+   },
+   {
+    "target": "That's a step in the right direction.",
+    "de": "Das ist ein Schritt in die richtige Richtung."
+   },
+   {
+    "target": "Would you consider …?",
+    "de": "Würden Sie … in Betracht ziehen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst mehr Gehalt, ohne fordernd zu wirken.",
+    "options": [
+     "I was hoping for something closer to 58.",
+     "I want 58, minimum.",
+     "This is too little."
+    ],
+    "answer": 0,
+    "explain": "Vergangenheitsform („was hoping“) wirkt weicher."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst nach Verhandlungsspielraum.",
+    "options": [
+     "Is there any room for manoeuvre?",
+     "Is there any space for moving?",
+     "Can we play?"
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung: room for manoeuvre."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst das Angebot schriftlich.",
+    "options": [
+     "Could you send me the revised offer in writing?",
+     "Write it.",
+     "Please make a letter."
+    ],
+    "answer": 0,
+    "explain": "in writing = schriftlich."
+   }
+  ]
+ },
+ {
+  "id": "en-s-presentation",
+  "title": "Präsentation und Fragerunde",
+  "level": "C1",
+  "setting": "Du präsentierst Quartalszahlen vor der Geschäftsleitung. Danach gibt es Fragen.",
+  "goal": "Struktur ankündigen, mit kritischen Fragen souverän umgehen.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Good morning, everyone. I'll start with a brief overview, then move on to the key figures, and finish with our recommendations.",
+    "de": "Guten Morgen zusammen. Ich beginne mit einem kurzen Überblick, gehe dann auf die wichtigsten Zahlen ein und schließe mit unseren Empfehlungen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "As you can see from this chart, sales rose by twelve percent, which is largely due to the new online shop.",
+    "de": "Wie Sie in dieser Grafik sehen, stieg der Umsatz um zwölf Prozent, was größtenteils am neuen Online-Shop liegt."
+   },
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "Thanks. But why did costs go up so sharply in the same period?",
+    "de": "Danke. Aber warum sind die Kosten im selben Zeitraum so stark gestiegen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a fair question. Most of it was a one-off investment in software, so we don't expect it to continue.",
+    "de": "Berechtigte Frage. Das meiste war eine einmalige Investition in Software, daher erwarten wir nicht, dass es so weitergeht."
+   },
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "And what about the drop in customer satisfaction?",
+    "de": "Und was ist mit dem Rückgang der Kundenzufriedenheit?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'm glad you brought that up. I don't have the exact figures to hand, but I'll look into it and get back to you by Friday.",
+    "de": "Gut, dass Sie das ansprechen. Ich habe die genauen Zahlen nicht zur Hand, aber ich prüfe das und melde mich bis Freitag."
+   },
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "Fine. What would you recommend?",
+    "de": "In Ordnung. Was würden Sie empfehlen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "To sum up, I'd recommend investing further in online sales while keeping a close eye on service quality.",
+    "de": "Zusammenfassend würde ich empfehlen, weiter in den Online-Vertrieb zu investieren und die Servicequalität genau im Blick zu behalten."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'll start with …, then move on to …",
+    "de": "Ich beginne mit …, dann komme ich zu …"
+   },
+   {
+    "target": "As you can see from this chart, …",
+    "de": "Wie Sie in dieser Grafik sehen, …"
+   },
+   {
+    "target": "That's a fair question.",
+    "de": "Berechtigte Frage."
+   },
+   {
+    "target": "I don't have the figures to hand, but I'll get back to you.",
+    "de": "Ich habe die Zahlen nicht zur Hand, melde mich aber."
+   },
+   {
+    "target": "To sum up, …",
+    "de": "Zusammenfassend …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Eine Frage, deren Antwort du nicht weißt.",
+    "options": [
+     "I'll look into it and get back to you.",
+     "I don't know.",
+     "That's not my job."
+    ],
+    "answer": 0,
+    "explain": "Professionell: nachprüfen und Rückmeldung zusagen."
+   },
+   {
+    "id": "2",
+    "prompt": "Du kündigst den Aufbau an.",
+    "options": [
+     "I'll start with an overview, then move on to the figures.",
+     "First overview, after numbers.",
+     "I make now the presentation."
+    ],
+    "answer": 0,
+    "explain": "Klare Struktur hilft dem Publikum."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fasst zusammen.",
+    "options": [
+     "To sum up, …",
+     "For summary, …",
+     "In sum up, …"
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung: To sum up / In summary."
+   }
+  ]
+ },
+ {
+  "id": "en-s-feedback",
+  "title": "Schwieriges Feedback geben",
+  "level": "C1",
+  "setting": "Ein Teammitglied, Chris, hat mehrere Deadlines verpasst. Du sprichst unter vier Augen mit ihm.",
+  "goal": "Klar ansprechen, was nicht passt, ohne zu verletzen, und gemeinsam eine Lösung finden.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thanks for taking the time, Chris. I wanted to have a quick chat about the last few deadlines.",
+    "de": "Danke, dass du dir Zeit nimmst, Chris. Ich wollte kurz über die letzten Deadlines sprechen."
+   },
+   {
+    "speaker": "Chris",
+    "you": false,
+    "text": "Yeah, I know. I've been a bit behind.",
+    "de": "Ja, ich weiß. Ich bin etwas hinterher."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I really value your work, and the quality is always excellent. But three deadlines slipped last month, and that's had an impact on the whole team.",
+    "de": "Ich schätze deine Arbeit sehr, und die Qualität ist immer exzellent. Aber letzten Monat sind drei Deadlines gerissen, und das hat das ganze Team beeinflusst."
+   },
+   {
+    "speaker": "Chris",
+    "you": false,
+    "text": "To be honest, I've been struggling with the workload since Anna left.",
+    "de": "Ehrlich gesagt kämpfe ich mit der Arbeitslast, seit Anna weg ist."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I appreciate you telling me. Why didn't you mention it earlier?",
+    "de": "Danke, dass du es mir sagst. Warum hast du es nicht früher erwähnt?"
+   },
+   {
+    "speaker": "Chris",
+    "you": false,
+    "text": "I didn't want to seem like I couldn't cope.",
+    "de": "Ich wollte nicht so wirken, als käme ich nicht klar."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's completely understandable. How about we go through your tasks together and see what we can hand over to someone else?",
+    "de": "Das ist völlig verständlich. Wie wäre es, wenn wir deine Aufgaben gemeinsam durchgehen und schauen, was wir abgeben können?"
+   },
+   {
+    "speaker": "Chris",
+    "you": false,
+    "text": "That would help a lot. Thanks.",
+    "de": "Das würde sehr helfen. Danke."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "And in future, just let me know as soon as something's getting too much.",
+    "de": "Und in Zukunft sag mir einfach Bescheid, sobald es zu viel wird."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I wanted to have a quick chat about …",
+    "de": "Ich wollte kurz über … sprechen."
+   },
+   {
+    "target": "I really value your work, but …",
+    "de": "Ich schätze deine Arbeit sehr, aber …"
+   },
+   {
+    "target": "That's had an impact on …",
+    "de": "Das hat sich auf … ausgewirkt."
+   },
+   {
+    "target": "I appreciate you telling me.",
+    "de": "Danke, dass du es mir sagst."
+   },
+   {
+    "target": "How about we …?",
+    "de": "Wie wäre es, wenn wir …?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst Kritik einleiten.",
+    "options": [
+     "I wanted to have a quick chat about …",
+     "We have a big problem with you.",
+     "Why are you so slow?"
+    ],
+    "answer": 0,
+    "explain": "Weicher Einstieg, dann sachlich."
+   },
+   {
+    "id": "2",
+    "prompt": "Du würdigst zuerst das Positive.",
+    "options": [
+     "I really value your work, but …",
+     "Your work is OK, but …",
+     "You are nice, but …"
+    ],
+    "answer": 0,
+    "explain": "Echte Wertschätzung macht Kritik annehmbar."
+   },
+   {
+    "id": "3",
+    "prompt": "Du schlägst eine Lösung vor.",
+    "options": [
+     "How about we go through your tasks together?",
+     "You must work more.",
+     "Do it better."
+    ],
+    "answer": 0,
+    "explain": "Gemeinsame Lösung statt Vorwurf."
+   }
+  ]
+ },
+ {
+  "id": "en-s-networking",
+  "title": "Networking auf einer Konferenz",
+  "level": "C1",
+  "setting": "Kaffeepause auf einer Fachkonferenz in Edinburgh. Du sprichst jemanden an.",
+  "goal": "Ein Gespräch beginnen, interessant über deine Arbeit sprechen und Kontakte austauschen.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi, mind if I join you? I really enjoyed your question in the last session.",
+    "de": "Hallo, darf ich mich dazugesellen? Ihre Frage in der letzten Session hat mir sehr gefallen."
+   },
+   {
+    "speaker": "Morgan",
+    "you": false,
+    "text": "Oh, thanks! Yes, I thought the speaker glossed over the costs a bit.",
+    "de": "Oh, danke! Ja, ich fand, der Redner ist etwas über die Kosten hinweggegangen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Exactly my thoughts. I'm Alex, by the way. I work in supply chain for a logistics firm in Germany.",
+    "de": "Genau meine Gedanken. Ich bin übrigens Alex. Ich arbeite in der Lieferkette eines Logistikunternehmens in Deutschland."
+   },
+   {
+    "speaker": "Morgan",
+    "you": false,
+    "text": "Morgan. I'm a consultant, mostly in retail. What brings you to Edinburgh?",
+    "de": "Morgan. Ich bin Beraterin, meist im Einzelhandel. Was führt Sie nach Edinburgh?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "We're looking into automating our warehouses, so I'm here to get some ideas – and, frankly, to avoid some mistakes others have made.",
+    "de": "Wir prüfen gerade die Automatisierung unserer Lager, also bin ich hier, um Ideen zu sammeln – und ehrlich gesagt, um Fehler anderer zu vermeiden."
+   },
+   {
+    "speaker": "Morgan",
+    "you": false,
+    "text": "Smart. I actually worked on a similar project last year. Happy to share what we learned.",
+    "de": "Clever. Ich habe letztes Jahr an einem ähnlichen Projekt gearbeitet. Ich erzähle gern, was wir gelernt haben."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That would be incredibly helpful. Shall we connect on LinkedIn and maybe set up a call?",
+    "de": "Das wäre unglaublich hilfreich. Sollen wir uns auf LinkedIn vernetzen und vielleicht einen Call ausmachen?"
+   },
+   {
+    "speaker": "Morgan",
+    "you": false,
+    "text": "Absolutely. Here's my card.",
+    "de": "Auf jeden Fall. Hier ist meine Karte."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great, I'll drop you a message next week. Enjoy the rest of the conference!",
+    "de": "Super, ich schreibe Ihnen nächste Woche. Viel Spaß noch auf der Konferenz!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Mind if I join you?",
+    "de": "Darf ich mich dazugesellen?"
+   },
+   {
+    "target": "What brings you to …?",
+    "de": "Was führt Sie nach …?"
+   },
+   {
+    "target": "I'm here to …",
+    "de": "Ich bin hier, um …"
+   },
+   {
+    "target": "Shall we connect on LinkedIn?",
+    "de": "Sollen wir uns auf LinkedIn vernetzen?"
+   },
+   {
+    "target": "I'll drop you a message.",
+    "de": "Ich schreibe Ihnen kurz."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst dich zu jemandem stellen.",
+    "options": [
+     "Mind if I join you?",
+     "Can I come to you?",
+     "I join you now."
+    ],
+    "answer": 0,
+    "explain": "Lockere, höfliche Frage."
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst wissen, warum die Person hier ist.",
+    "options": [
+     "What brings you to Edinburgh?",
+     "Why are you here?",
+     "What do you make here?"
+    ],
+    "answer": 0,
+    "explain": "„What brings you …“ klingt freundlich und interessiert."
+   },
+   {
+    "id": "3",
+    "prompt": "Du versprichst, dich zu melden.",
+    "options": [
+     "I'll drop you a message next week.",
+     "I will drop you next week.",
+     "I message to you."
+    ],
+    "answer": 0,
+    "explain": "drop sb a message/line = kurz schreiben."
+   }
+  ]
+ },
+ {
+  "id": "en-s-disagree",
+  "title": "Diplomatisch widersprechen",
+  "level": "C1",
+  "setting": "In einer Projektbesprechung schlägt ein Kollege vor, den Launch um zwei Monate vorzuziehen. Du hältst das für riskant.",
+  "goal": "Bedenken klar machen, ohne den Kollegen bloßzustellen, und eine Alternative anbieten.",
+  "lines": [
+   {
+    "speaker": "Jordan",
+    "you": false,
+    "text": "I think we should launch in March instead of May. The market's ready.",
+    "de": "Ich finde, wir sollten im März statt im Mai starten. Der Markt ist bereit."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I can see the appeal, and you're right that the timing is attractive.",
+    "de": "Ich verstehe den Reiz, und du hast recht, dass der Zeitpunkt attraktiv ist."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That said, I have a few reservations. Testing isn't finished, and a buggy launch could undermine customer trust.",
+    "de": "Allerdings habe ich ein paar Vorbehalte. Die Tests sind nicht fertig, und ein fehlerhafter Start könnte das Kundenvertrauen untergraben."
+   },
+   {
+    "speaker": "Jordan",
+    "you": false,
+    "text": "But if we wait, a competitor might get there first.",
+    "de": "Aber wenn wir warten, ist vielleicht ein Konkurrent schneller."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a valid concern. What if we did a soft launch in March with a small group of customers?",
+    "de": "Berechtigte Sorge. Was wäre, wenn wir im März einen Soft Launch mit einer kleinen Kundengruppe machen?"
+   },
+   {
+    "speaker": "Jordan",
+    "you": false,
+    "text": "Hmm, so we'd get feedback early without the full risk.",
+    "de": "Hm, dann hätten wir früh Feedback, ohne das volle Risiko."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Exactly. And then we'd go fully live in May, with the main issues ironed out.",
+    "de": "Genau. Und im Mai gehen wir dann voll live, mit ausgebügelten Hauptproblemen."
+   },
+   {
+    "speaker": "Jordan",
+    "you": false,
+    "text": "I could live with that.",
+    "de": "Damit könnte ich leben."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I can see the appeal, but …",
+    "de": "Ich verstehe den Reiz, aber …"
+   },
+   {
+    "target": "That said, …",
+    "de": "Allerdings …"
+   },
+   {
+    "target": "I have a few reservations.",
+    "de": "Ich habe ein paar Vorbehalte."
+   },
+   {
+    "target": "That's a valid concern.",
+    "de": "Das ist eine berechtigte Sorge."
+   },
+   {
+    "target": "What if we …?",
+    "de": "Was wäre, wenn wir …?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du hast Bedenken und sagst es diplomatisch.",
+    "options": [
+     "I have a few reservations.",
+     "That's a stupid idea.",
+     "I have reservations at a restaurant."
+    ],
+    "answer": 0,
+    "explain": "reservations = Vorbehalte (auch Reservierungen – Kontext!)."
+   },
+   {
+    "id": "2",
+    "prompt": "Du schlägst eine Alternative vor.",
+    "options": [
+     "What if we did a soft launch first?",
+     "We do it my way.",
+     "No March."
+    ],
+    "answer": 0,
+    "explain": "What if we + Past Simple = sanfter Vorschlag."
+   },
+   {
+    "id": "3",
+    "prompt": "Der Kollege stimmt halb zu: „Damit könnte ich leben.“",
+    "options": [
+     "I could live with that.",
+     "I could live in that.",
+     "I can life with it."
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung."
+   }
+  ]
  }
 ]
