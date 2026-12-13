@@ -118,6 +118,141 @@
      "lo"
     ],
     "explain": "Vor z → lo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ amica (die Freundin)",
+    "options": [
+     "l'",
+     "la",
+     "lo"
+    ],
+    "answer": "l'",
+    "explain": "Weiblich vor Vokal → l'."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ zaino (der Rucksack)",
+    "options": [
+     "lo",
+     "il",
+     "la"
+    ],
+    "answer": "lo",
+    "explain": "Männlich vor z → lo."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "___ libri (die Bücher)",
+    "options": [
+     "i",
+     "gli",
+     "le"
+    ],
+    "answer": "i",
+    "explain": "il libro → i libri."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "___ studenti (die Studenten)",
+    "options": [
+     "gli",
+     "i",
+     "le"
+    ],
+    "answer": "gli",
+    "explain": "lo studente → gli studenti."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ chiave (der Schlüssel)",
+    "options": [
+     "la",
+     "il",
+     "lo"
+    ],
+    "answer": "la",
+    "explain": "chiave ist weiblich (la chiave) – Wörter auf -e lernst du mit Artikel."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ pane (das Brot)",
+    "options": [
+     "il",
+     "la",
+     "lo"
+    ],
+    "answer": "il",
+    "explain": "pane ist männlich → il pane."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "___ ragazze (die Mädchen)",
+    "answer": [
+     "le"
+    ],
+    "explain": "la ragazza → le ragazze."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "___ albergo (das Hotel)",
+    "answer": [
+     "l'"
+    ],
+    "explain": "Männlich vor Vokal → l'."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "___ specchio (der Spiegel)",
+    "options": [
+     "lo",
+     "il",
+     "l'"
+    ],
+    "answer": "lo",
+    "explain": "s + Konsonant → lo."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "___ amiche (die Freundinnen)",
+    "options": [
+     "le",
+     "gli",
+     "l'"
+    ],
+    "answer": "le",
+    "explain": "Weiblich Plural → immer le."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "___ gnocchi",
+    "answer": [
+     "gli"
+    ],
+    "explain": "Vor gn → lo / gli."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ uomo (der Mann)",
+    "options": [
+     "l'",
+     "lo",
+     "il"
+    ],
+    "answer": "l'",
+    "explain": "Männlich vor Vokal → l' (Plural: gli uomini)."
    }
   ]
  },
@@ -235,6 +370,135 @@
      "avete"
     ],
     "explain": "voi avete."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Io ___ freddo. (Mir ist kalt.)",
+    "options": [
+     "ho",
+     "sono",
+     "ha"
+    ],
+    "answer": "ho",
+    "explain": "Italienisch: avere freddo = frieren. Ich habe Kälte."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Lei ___ italiana?",
+    "options": [
+     "è",
+     "ha",
+     "sei"
+    ],
+    "answer": "è",
+    "explain": "Sie (höflich) / sie → è."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Io ___ (haben) 35 anni.",
+    "answer": [
+     "ho"
+    ],
+    "explain": "Alter mit avere: Ho 35 anni."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Noi ___ sete.",
+    "options": [
+     "abbiamo",
+     "siamo",
+     "avete"
+    ],
+    "answer": "abbiamo",
+    "explain": "avere sete = Durst haben."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Tu ___ (sein) stanco?",
+    "answer": [
+     "sei"
+    ],
+    "explain": "essere, tu → sei."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Voi ___ di Roma?",
+    "options": [
+     "siete",
+     "avete",
+     "sono"
+    ],
+    "answer": "siete",
+    "explain": "Woher seid ihr? → Siete di …?"
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Loro ___ (haben) un cane.",
+    "answer": [
+     "hanno"
+    ],
+    "explain": "avere, loro → hanno (h wird nicht gesprochen)."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Il museo ___ chiuso oggi.",
+    "options": [
+     "è",
+     "ha",
+     "e"
+    ],
+    "answer": "è",
+    "explain": "è mit Akzent = ist. e ohne Akzent = und."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Io ___ paura dei cani.",
+    "options": [
+     "ho",
+     "sono",
+     "è"
+    ],
+    "answer": "ho",
+    "explain": "avere paura = Angst haben."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Noi ___ (sein) amici.",
+    "answer": [
+     "siamo"
+    ],
+    "explain": "essere, noi → siamo."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Tu ___ ragione!",
+    "options": [
+     "hai",
+     "sei",
+     "ha"
+    ],
+    "answer": "hai",
+    "explain": "avere ragione = recht haben."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Lui ___ (sein) a casa.",
+    "answer": [
+     "è"
+    ],
+    "explain": "essere, lui → è (mit Akzent)."
    }
   ]
  },
@@ -335,6 +599,141 @@
     ],
     "answer": "paghi",
     "explain": "-gare: h bleibt den harten Laut → paghi."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Io ___ (cercare) un albergo.",
+    "answer": [
+     "cerco"
+    ],
+    "explain": "cercare, io → cerco."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Noi ___ alle otto. (cenare)",
+    "options": [
+     "ceniamo",
+     "cenamo",
+     "cenate"
+    ],
+    "answer": "ceniamo",
+    "explain": "noi → -iamo."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Tu ___ (cercare) le chiavi?",
+    "answer": [
+     "cerchi"
+    ],
+    "explain": "c bleibt hart: cerchi (mit h)."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Marco ___ la chitarra. (suonare)",
+    "options": [
+     "suona",
+     "suono",
+     "suonano"
+    ],
+    "answer": "suona",
+    "explain": "lui/lei → -a."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Voi ___ (aspettare) il bus?",
+    "answer": [
+     "aspettate"
+    ],
+    "explain": "voi → -ate."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Loro ___ a calcio. (giocare)",
+    "options": [
+     "giocano",
+     "giocono",
+     "giochano"
+    ],
+    "answer": "giocano",
+    "explain": "loro → -ano."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Io ___ (studiare) l'italiano.",
+    "answer": [
+     "studio"
+    ],
+    "explain": "studiare, io → studio."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Tu ___ molto bene! (cucinare)",
+    "options": [
+     "cucini",
+     "cucina",
+     "cucino"
+    ],
+    "answer": "cucini",
+    "explain": "tu → -i."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Noi ___ (pagare) il conto.",
+    "answer": [
+     "paghiamo"
+    ],
+    "explain": "g bleibt hart: paghiamo."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Lei ___ in un ufficio. (lavorare)",
+    "options": [
+     "lavora",
+     "lavori",
+     "lavorano"
+    ],
+    "answer": "lavora",
+    "explain": "lei → -a."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Loro ___ (arrivare) domani.",
+    "answer": [
+     "arrivano"
+    ],
+    "explain": "loro → -ano."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Tu ___ la TV la sera? (guardare)",
+    "options": [
+     "guardi",
+     "guarda",
+     "guardo"
+    ],
+    "answer": "guardi",
+    "explain": "tu → -i."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Voi ___ (mangiare) la carne?",
+    "answer": [
+     "mangiate"
+    ],
+    "explain": "voi → -ate."
    }
   ]
  },
@@ -435,6 +834,144 @@
      "finisce"
     ],
     "explain": "finire mit -isc-: finisce."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Noi ___ (leggere) il giornale.",
+    "answer": [
+     "leggiamo"
+    ],
+    "explain": "-ere, noi → -iamo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Tu ___ la porta? (aprire)",
+    "options": [
+     "apri",
+     "apre",
+     "apro"
+    ],
+    "answer": "apri",
+    "explain": "-ire, tu → -i."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Lei ___ (vivere) a Torino.",
+    "answer": [
+     "vive"
+    ],
+    "explain": "-ere, lei → -e."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Loro ___ la musica. (sentire)",
+    "options": [
+     "sentono",
+     "sentano",
+     "sente"
+    ],
+    "answer": "sentono",
+    "explain": "-ire, loro → -ono."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Io ___ alle sei. (partire)",
+    "options": [
+     "parto",
+     "parte",
+     "parti"
+    ],
+    "answer": "parto",
+    "explain": "io → -o."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Voi ___ (chiudere) il negozio alle otto?",
+    "answer": [
+     "chiudete"
+    ],
+    "explain": "-ere, voi → -ete."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Lui ___ in fretta. (pulire)",
+    "options": [
+     "pulisce",
+     "pule",
+     "pulisca"
+    ],
+    "answer": "pulisce",
+    "explain": "pulire geht wie capire: pulisco, pulisci, pulisce."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Tu ___ (capire) l'italiano?",
+    "answer": [
+     "capisci"
+    ],
+    "explain": "capire, tu → capisci."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Noi ___ un taxi. (prendere)",
+    "options": [
+     "prendiamo",
+     "prendamo",
+     "prendete"
+    ],
+    "answer": "prendiamo",
+    "explain": "noi → -iamo."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Loro ___ (preferire) il mare.",
+    "answer": [
+     "preferiscono"
+    ],
+    "explain": "preferire wie capire: preferiscono."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Tu ___ la TV? (accendere)",
+    "options": [
+     "accendi",
+     "accende",
+     "accendo"
+    ],
+    "answer": "accendi",
+    "explain": "tu → -i."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Io ___ (dormire) male.",
+    "answer": [
+     "dormo"
+    ],
+    "explain": "io → -o."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Voi ___ a casa? (rimanere)",
+    "options": [
+     "rimanete",
+     "rimanite",
+     "rimangono"
+    ],
+    "answer": "rimanete",
+    "explain": "rimanere, voi → rimanete."
    }
   ]
  },
@@ -542,6 +1079,141 @@
     ],
     "answer": "Vorrei",
     "explain": "Höflich bestellen: vorrei."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Io ___ (fare) colazione alle otto.",
+    "answer": [
+     "faccio"
+    ],
+    "explain": "fare, io → faccio."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Tu ___ venire con noi? (volere)",
+    "options": [
+     "vuoi",
+     "vuole",
+     "voi"
+    ],
+    "answer": "vuoi",
+    "explain": "volere, tu → vuoi."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Noi ___ (venire) domani.",
+    "answer": [
+     "veniamo"
+    ],
+    "explain": "venire, noi → veniamo."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Lei ___ a casa. (stare)",
+    "options": [
+     "sta",
+     "sto",
+     "stai"
+    ],
+    "answer": "sta",
+    "explain": "stare, lei → sta."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Io non ___ (potere) oggi.",
+    "answer": [
+     "posso"
+    ],
+    "explain": "potere, io → posso."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Loro ___ al cinema. (andare)",
+    "options": [
+     "vanno",
+     "andano",
+     "vado"
+    ],
+    "answer": "vanno",
+    "explain": "andare, loro → vanno."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Tu ___ (dovere) lavorare domani?",
+    "answer": [
+     "devi"
+    ],
+    "explain": "dovere, tu → devi."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Io ___ che hai ragione. (sapere)",
+    "options": [
+     "so",
+     "sa",
+     "sapo"
+    ],
+    "answer": "so",
+    "explain": "sapere, io → so."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Lui ___ (dire) la verità.",
+    "answer": [
+     "dice"
+    ],
+    "explain": "dire, lui → dice."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Come ___? – Bene, grazie! (stare, tu)",
+    "options": [
+     "stai",
+     "sta",
+     "sei"
+    ],
+    "answer": "stai",
+    "explain": "Wie geht's dir? → Come stai?"
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Voi ___ (fare) sport?",
+    "answer": [
+     "fate"
+    ],
+    "explain": "fare, voi → fate."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Io ___ da Berlino. (venire)",
+    "options": [
+     "vengo",
+     "veno",
+     "viene"
+    ],
+    "answer": "vengo",
+    "explain": "venire, io → vengo."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Noi ___ (uscire) stasera.",
+    "answer": [
+     "usciamo"
+    ],
+    "explain": "uscire, noi → usciamo."
    }
   ]
  },
@@ -637,6 +1309,160 @@
     ],
     "answer": "Perché",
     "explain": "Warum → perché."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "___ ore sono? – Sono le tre.",
+    "options": [
+     "Che",
+     "Quale",
+     "Quanto"
+    ],
+    "answer": "Che",
+    "explain": "Wie spät ist es? → Che ore sono?"
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Di ___ sei? – Di Monaco.",
+    "options": [
+     "dove",
+     "quando",
+     "come"
+    ],
+    "answer": "dove",
+    "explain": "Woher kommst du? → Di dove sei?"
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "___ anni hai? (Wie viele)",
+    "answer": [
+     "quanti"
+    ],
+    "explain": "Quanti anni hai? = Wie alt bist du?"
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ fai stasera? (Was)",
+    "options": [
+     "Cosa",
+     "Chi",
+     "Quale"
+    ],
+    "answer": "Cosa",
+    "explain": "Was? → Cosa / Che cosa."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "___ è il tuo numero? (Welche)",
+    "options": [
+     "Qual",
+     "Che",
+     "Quanto"
+    ],
+    "answer": "Qual",
+    "explain": "Vor è wird quale zu qual (ohne Apostroph)."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "A ___ ora parte il treno? (welche)",
+    "answer": [
+     "che"
+    ],
+    "explain": "A che ora …? = Um wie viel Uhr …?"
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ persone ci sono? (Wie viele)",
+    "options": [
+     "Quante",
+     "Quanti",
+     "Quanto"
+    ],
+    "answer": "Quante",
+    "explain": "persone ist weiblich Plural → quante."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Con ___ vai al mare? – Con Luca.",
+    "options": [
+     "chi",
+     "che",
+     "cosa"
+    ],
+    "answer": "chi",
+    "explain": "Mit wem? → Con chi?"
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "___ stai? – Benissimo! (Wie)",
+    "answer": [
+     "come"
+    ],
+    "explain": "Come stai? = Wie geht's?"
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ vuol dire „Schlüssel“?",
+    "options": [
+     "Cosa",
+     "Come",
+     "Quale"
+    ],
+    "answer": "Cosa",
+    "explain": "Cosa vuol dire …? = Was heißt …?"
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "___ libro preferisci, questo o quello?",
+    "options": [
+     "Quale",
+     "Che cosa",
+     "Chi"
+    ],
+    "answer": "Quale",
+    "explain": "Auswahl zwischen Dingen → quale."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "___ costano le mele? (Wie viel)",
+    "answer": [
+     "quanto"
+    ],
+    "explain": "Quanto costa/costano? = Wie viel kostet …?"
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Da ___ studi l'italiano? – Da un anno.",
+    "options": [
+     "quanto tempo",
+     "quando",
+     "che ora"
+    ],
+    "answer": "quanto tempo",
+    "explain": "Seit wann / wie lange? → Da quanto tempo …?"
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "___ non vieni? – Perché sono stanco. (Warum)",
+    "answer": [
+     "perché",
+     "perche"
+    ],
+    "explain": "Warum? und Weil … – beides perché."
    }
   ]
  },
@@ -759,6 +1585,138 @@
     ],
     "answer": "di",
     "explain": "Feste Wendung ohne Artikel: l'ora di cena."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Il libro è ___ tavolo.",
+    "options": [
+     "sul",
+     "nel",
+     "al"
+    ],
+    "answer": "sul",
+    "explain": "su + il → sul (auf dem)."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Vengo ___ stazione. (da + la)",
+    "answer": [
+     "dalla"
+    ],
+    "explain": "da + la → dalla."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Le chiavi sono ___ borsa.",
+    "options": [
+     "nella",
+     "sulla",
+     "alla"
+    ],
+    "answer": "nella",
+    "explain": "in + la → nella (in der Tasche)."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Vado ___ mare quest'estate.",
+    "options": [
+     "al",
+     "nel",
+     "sul"
+    ],
+    "answer": "al",
+    "explain": "andare al mare = ans Meer fahren."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Il prezzo ___ biglietti è alto. (di + i)",
+    "answer": [
+     "dei"
+    ],
+    "explain": "di + i → dei."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Abito ___ Milano.",
+    "options": [
+     "a",
+     "in",
+     "al"
+    ],
+    "answer": "a",
+    "explain": "Städte → a (ohne Artikel)."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Vivo ___ Germania.",
+    "options": [
+     "in",
+     "a",
+     "nella"
+    ],
+    "answer": "in",
+    "explain": "Länder → in (ohne Artikel)."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Parlo ___ studenti. (a + gli)",
+    "answer": [
+     "agli"
+    ],
+    "explain": "a + gli → agli."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Torno ___ lavoro alle sei.",
+    "options": [
+     "dal",
+     "al",
+     "nel"
+    ],
+    "answer": "dal",
+    "explain": "Ich komme von der Arbeit → dal lavoro."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Ci sono molti turisti ___ centro.",
+    "options": [
+     "in",
+     "al",
+     "nel"
+    ],
+    "answer": "in",
+    "explain": "in centro = in der Innenstadt (feste Wendung ohne Artikel)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "La festa è ___ otto. (a + le)",
+    "answer": [
+     "alle"
+    ],
+    "explain": "Uhrzeit: alle otto = um acht."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "È il compleanno ___ zio.",
+    "options": [
+     "dello",
+     "del",
+     "della"
+    ],
+    "answer": "dello",
+    "explain": "di + lo → dello."
    }
   ]
  },
@@ -879,6 +1837,133 @@
     ],
     "answer": "ho",
     "explain": "finire bildet mit avere: non ho ancora finito."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Ieri ___ (comprare, io) un vestito.",
+    "answer": [
+     "ho comprato"
+    ],
+    "explain": "comprare → comprato."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Hai ___ la partita?",
+    "options": [
+     "visto",
+     "veduto il",
+     "vista"
+    ],
+    "answer": "visto",
+    "explain": "vedere → visto."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Noi ___ (bere) un buon vino.",
+    "answer": [
+     "abbiamo bevuto"
+    ],
+    "explain": "bere → bevuto."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Chi ___ aperto la finestra?",
+    "options": [
+     "ha",
+     "è",
+     "hai"
+    ],
+    "answer": "ha",
+    "explain": "aprire → aperto, mit avere."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Tu ___ (prendere) le chiavi?",
+    "answer": [
+     "hai preso"
+    ],
+    "explain": "prendere → preso."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Loro ___ il conto.",
+    "options": [
+     "hanno pagato",
+     "sono pagati",
+     "hanno pagata"
+    ],
+    "answer": "hanno pagato",
+    "explain": "pagare mit avere, Partizip bleibt auf -o."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Ieri io ___ (dire) una bugia.",
+    "answer": [
+     "ho detto"
+    ],
+    "explain": "dire → detto."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Avete ___ bene?",
+    "options": [
+     "dormito",
+     "dormuto",
+     "dormato"
+    ],
+    "answer": "dormito",
+    "explain": "dormire → dormito."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Marta ___ (chiudere) la porta.",
+    "answer": [
+     "ha chiuso"
+    ],
+    "explain": "chiudere → chiuso."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Non ho ___ niente.",
+    "options": [
+     "capito",
+     "capisco",
+     "capuito"
+    ],
+    "answer": "capito",
+    "explain": "capire → capito."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Noi ___ (perdere) il treno.",
+    "answer": [
+     "abbiamo perso",
+     "abbiamo perduto"
+    ],
+    "explain": "perdere → perso."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Chi ha ___ questo libro?",
+    "options": [
+     "scritto",
+     "scrivuto",
+     "scrito"
+    ],
+    "answer": "scritto",
+    "explain": "scrivere → scritto."
    }
   ]
  },
@@ -1001,6 +2086,135 @@
     ],
     "answer": "è nato",
     "explain": "nascere → essere; Großvater → nato."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Noi (Frauen) ___ a casa.",
+    "options": [
+     "siamo rimaste",
+     "abbiamo rimasto",
+     "siamo rimasti"
+    ],
+    "answer": "siamo rimaste",
+    "explain": "Nur Frauen → -e."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Il treno ___ (partire) in ritardo.",
+    "answer": [
+     "è partito"
+    ],
+    "explain": "partire mit essere, treno männlich → partito."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "La lettera ___ ieri.",
+    "options": [
+     "è arrivata",
+     "ha arrivato",
+     "è arrivato"
+    ],
+    "answer": "è arrivata",
+    "explain": "lettera weiblich → arrivata."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Tu (Frau) ___ (venire) in macchina?",
+    "answer": [
+     "sei venuta"
+    ],
+    "explain": "venire → venuto/a, mit essere."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Loro ___ a Parigi l'anno scorso.",
+    "options": [
+     "sono stati",
+     "hanno stati",
+     "sono stato"
+    ],
+    "answer": "sono stati",
+    "explain": "essere/stare → stato, Plural → stati."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Anna ___ (salire) sul treno.",
+    "answer": [
+     "è salita"
+    ],
+    "explain": "salire mit essere → salita."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Che cosa ___ successo?",
+    "options": [
+     "è",
+     "ha",
+     "sei"
+    ],
+    "answer": "è",
+    "explain": "succedere mit essere: è successo."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Ieri ___ in piscina.",
+    "options": [
+     "sono andato",
+     "ho andato",
+     "sono andare"
+    ],
+    "answer": "sono andato",
+    "explain": "andare immer mit essere."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Io (Frau) ___ (nascere) a Bari.",
+    "answer": [
+     "sono nata"
+    ],
+    "explain": "nascere → nato/a."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Il film ___ alle undici.",
+    "options": [
+     "è finito",
+     "è finita",
+     "ha finito"
+    ],
+    "answer": "è finito",
+    "explain": "Wenn etwas endet → finire mit essere."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "I ragazzi ___ (entrare) in classe.",
+    "answer": [
+     "sono entrati"
+    ],
+    "explain": "entrare mit essere, Plural männlich → -i."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Voi (Frauen) ___ tardi.",
+    "options": [
+     "siete tornate",
+     "avete tornato",
+     "siete tornati"
+    ],
+    "answer": "siete tornate",
+    "explain": "Nur Frauen → -e."
    }
   ]
  },
@@ -1123,6 +2337,135 @@
     ],
     "answer": "ti lavi",
     "explain": "tu → ti, Pronomen vor dem Verb."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Io ___ (chiamarsi) Alex.",
+    "answer": [
+     "mi chiamo"
+    ],
+    "explain": "chiamarsi → mi chiamo."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Tu ___ sempre tardi! (svegliarsi)",
+    "options": [
+     "ti svegli",
+     "si sveglia",
+     "mi sveglio"
+    ],
+    "answer": "ti svegli",
+    "explain": "tu → ti + Verb."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Noi ___ (sedersi) qui.",
+    "answer": [
+     "ci sediamo"
+    ],
+    "explain": "noi → ci."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Loro ___ a giugno. (sposarsi)",
+    "options": [
+     "si sposano",
+     "ci sposano",
+     "si sposa"
+    ],
+    "answer": "si sposano",
+    "explain": "loro → si + -ano."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Ieri io (Mann) ___ male.",
+    "options": [
+     "mi sono sentito",
+     "ho sentito",
+     "mi ho sentito"
+    ],
+    "answer": "mi sono sentito",
+    "explain": "Reflexiv in der Vergangenheit immer mit essere."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Voi ___ (lavarsi) le mani?",
+    "answer": [
+     "vi lavate"
+    ],
+    "explain": "voi → vi."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Come ti ___?",
+    "options": [
+     "chiami",
+     "chiama",
+     "chiamo"
+    ],
+    "answer": "chiami",
+    "explain": "Come ti chiami? = Wie heißt du?"
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Marco ___ (riposarsi) sul divano.",
+    "answer": [
+     "si riposa"
+    ],
+    "explain": "lui → si."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Non ___ preoccupare! (du)",
+    "options": [
+     "ti",
+     "si",
+     "mi"
+    ],
+    "answer": "ti",
+    "explain": "Non ti preoccupare = Mach dir keine Sorgen."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Noi ___ (incontrarsi) ieri al bar. (Vergangenheit, Männer und Frauen)",
+    "answer": [
+     "ci siamo incontrati"
+    ],
+    "explain": "Vergangenheit reflexiv: ci siamo + -i."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Lei ___ i denti. (lavarsi)",
+    "options": [
+     "si lava",
+     "lava",
+     "si lavano"
+    ],
+    "answer": "si lava",
+    "explain": "Sie putzt sich die Zähne → si lava i denti."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Ieri sera tu (Mann) ___ presto? (addormentarsi)",
+    "options": [
+     "ti sei addormentato",
+     "hai addormentato",
+     "ti hai addormentato"
+    ],
+    "answer": "ti sei addormentato",
+    "explain": "Reflexiv → essere: ti sei addormentato."
    }
   ]
  },
@@ -1245,6 +2588,138 @@
     ],
     "answer": "il nostro",
     "explain": "ufficio ist männlich → il nostro."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ padre lavora in banca.",
+    "options": [
+     "Mio",
+     "Il mio",
+     "Mia"
+    ],
+    "answer": "Mio",
+    "explain": "Familie Einzahl → ohne Artikel: mio padre."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ genitori abitano a Bari.",
+    "options": [
+     "I miei",
+     "Miei",
+     "Le mie"
+    ],
+    "answer": "I miei",
+    "explain": "Familie Plural → mit Artikel: i miei genitori."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Dov'è ___ (deine) borsa?",
+    "answer": [
+     "la tua"
+    ],
+    "explain": "borsa weiblich → la tua."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Signora, è ___ cappotto?",
+    "options": [
+     "il suo",
+     "il tuo",
+     "suo il"
+    ],
+    "answer": "il suo",
+    "explain": "Höflich (Lei) → suo."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ casa è grande. (unser)",
+    "options": [
+     "La nostra",
+     "Nostra",
+     "Il nostro"
+    ],
+    "answer": "La nostra",
+    "explain": "casa weiblich → la nostra."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Ecco ___ (mein) amico Luca.",
+    "answer": [
+     "il mio"
+    ],
+    "explain": "amico männlich → il mio."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Laura vive con ___ fratello.",
+    "options": [
+     "suo",
+     "sua",
+     "il suo"
+    ],
+    "answer": "suo",
+    "explain": "fratello männlich, Familie Einzahl → suo (auch bei „ihr Bruder“)."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Ragazzi, dove sono ___ zaini?",
+    "options": [
+     "i vostri",
+     "vostri",
+     "le vostre"
+    ],
+    "answer": "i vostri",
+    "explain": "zaini männlich Plural → i vostri."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "___ (meine) nonna ha 90 anni.",
+    "answer": [
+     "mia"
+    ],
+    "explain": "Familie Einzahl → mia nonna, ohne Artikel."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Non trovo ___ occhiali.",
+    "options": [
+     "i miei",
+     "le mie",
+     "miei"
+    ],
+    "answer": "i miei",
+    "explain": "occhiali männlich Plural → i miei."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "___ figli sono gentili. (ihre, von ihnen)",
+    "options": [
+     "I loro",
+     "Loro",
+     "I suoi"
+    ],
+    "answer": "I loro",
+    "explain": "loro hat immer einen Artikel."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "È ___ (dein) telefono?",
+    "answer": [
+     "il tuo"
+    ],
+    "explain": "telefono männlich → il tuo."
    }
   ]
  },
@@ -1367,6 +2842,138 @@
     ],
     "answer": "Li",
     "explain": "Personen männlich Plural → li."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Il caffè? ___ prendo amaro.",
+    "options": [
+     "Lo",
+     "La",
+     "Li"
+    ],
+    "answer": "Lo",
+    "explain": "caffè männlich → lo."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "La pizza? ___ ordiniamo adesso.",
+    "options": [
+     "La",
+     "Lo",
+     "Le"
+    ],
+    "answer": "La",
+    "explain": "pizza weiblich → la."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "I biglietti? ___ ho io. (männlich Plural)",
+    "answer": [
+     "li"
+    ],
+    "explain": "Männlich Plural → li."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Mi ___? (Hörst du mich?)",
+    "options": [
+     "senti",
+     "sento",
+     "sente"
+    ],
+    "answer": "senti",
+    "explain": "Mi senti? = Hörst du mich?"
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Vi ___ domani. (Ich rufe euch morgen an.)",
+    "options": [
+     "chiamo",
+     "chiami",
+     "chiama"
+    ],
+    "answer": "chiamo",
+    "explain": "vi = euch, ich rufe → chiamo."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Le chiavi? Non ___ trovo! (weiblich Plural)",
+    "answer": [
+     "le"
+    ],
+    "explain": "Weiblich Plural → le."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Il libro? ___ ho letto.",
+    "options": [
+     "L'",
+     "La",
+     "Li"
+    ],
+    "answer": "L'",
+    "explain": "lo vor ho → l'."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Le scarpe? Le ho ___ ieri.",
+    "options": [
+     "comprate",
+     "comprato",
+     "comprati"
+    ],
+    "answer": "comprate",
+    "explain": "Mit le davor passt sich das Partizip an: comprate."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Mario ___ aspetta. (dich)",
+    "answer": [
+     "ti"
+    ],
+    "explain": "dich → ti."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Ci ___ a cena? (einladen, du uns)",
+    "options": [
+     "inviti",
+     "invito",
+     "invita"
+    ],
+    "answer": "inviti",
+    "explain": "Lädst du uns ein? → Ci inviti?"
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Posso aiutar___ ? (Sie, höflich, angehängt)",
+    "answer": [
+     "la"
+    ],
+    "explain": "Höfliches Sie → La, angehängt: aiutarla."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Gli amici? Li ho ___ al bar.",
+    "options": [
+     "incontrati",
+     "incontrato",
+     "incontrate"
+    ],
+    "answer": "incontrati",
+    "explain": "Mit li davor → Partizip -i."
    }
   ]
  },
@@ -1489,6 +3096,138 @@
     ],
     "answer": "ero",
     "explain": "Zustand, Grund → imperfetto."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Quando ero piccolo, ___ in campagna.",
+    "options": [
+     "abitavo",
+     "ho abitato",
+     "abito"
+    ],
+    "answer": "abitavo",
+    "explain": "Zustand/Gewohnheit früher → imperfetto."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Ieri ___ Paolo in centro.",
+    "options": [
+     "ho incontrato",
+     "incontravo",
+     "incontro"
+    ],
+    "answer": "ho incontrato",
+    "explain": "Einmaliges, abgeschlossenes Ereignis → passato prossimo."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Da giovane mio padre ___ (fumare) molto.",
+    "answer": [
+     "fumava"
+    ],
+    "explain": "Gewohnheit früher → imperfetto: fumava."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Mentre io cucinavo, mio marito ___ il giornale.",
+    "options": [
+     "leggeva",
+     "ha letto",
+     "legge"
+    ],
+    "answer": "leggeva",
+    "explain": "Zwei Handlungen gleichzeitig im Hintergrund → beide imperfetto."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Ieri ___ freddo, così sono rimasto a casa.",
+    "options": [
+     "faceva",
+     "ha fatto",
+     "fa"
+    ],
+    "answer": "faceva",
+    "explain": "Wetter als Hintergrund → imperfetto."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Che cosa ___ (fare, tu) quando ti ho chiamato?",
+    "answer": [
+     "facevi"
+    ],
+    "explain": "Laufende Handlung, unterbrochen → imperfetto."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "L'anno scorso ___ tre volte in Italia.",
+    "options": [
+     "sono stato",
+     "ero",
+     "stavo"
+    ],
+    "answer": "sono stato",
+    "explain": "Abgezählte Male (tre volte) → passato prossimo."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Mia nonna ___ capelli lunghi e grigi.",
+    "options": [
+     "aveva",
+     "ha avuto",
+     "ebbe"
+    ],
+    "answer": "aveva",
+    "explain": "Beschreibung von Personen früher → imperfetto."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Ogni estate noi ___ (andare) al mare.",
+    "answer": [
+     "andavamo"
+    ],
+    "explain": "ogni estate = jedes Jahr wieder → imperfetto."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Ero a casa quando all'improvviso ___ la luce.",
+    "options": [
+     "è andata via",
+     "andava via",
+     "va via"
+    ],
+    "answer": "è andata via",
+    "explain": "Plötzliches Ereignis → passato prossimo."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "C'___ (essere) tanta gente alla festa.",
+    "answer": [
+     "era"
+    ],
+    "explain": "Beschreibung der Situation → c'era."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Sono andato a letto presto perché ___ mal di testa.",
+    "options": [
+     "avevo",
+     "ho avuto",
+     "ho"
+    ],
+    "answer": "avevo",
+    "explain": "Grund/Zustand → imperfetto."
    }
   ]
  },
@@ -1608,6 +3347,135 @@
      "potrò"
     ],
     "explain": "potere → potrò."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Domani ___ (piovere).",
+    "answer": [
+     "pioverà"
+    ],
+    "explain": "piovere → pioverà."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Fra un anno ___ in Italia. (noi, vivere)",
+    "options": [
+     "vivremo",
+     "viveremo",
+     "viviamo"
+    ],
+    "answer": "vivremo",
+    "explain": "vivere → vivr- (e fällt weg)."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Quando ___ a Roma, ti chiamo. (io, arrivare)",
+    "options": [
+     "arriverò",
+     "arrivo",
+     "arriverei"
+    ],
+    "answer": "arriverò",
+    "explain": "Zukunft in beiden Satzteilen möglich: Quando arriverò …"
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Ragazzi, ___ (essere) stanchi dopo il viaggio.",
+    "answer": [
+     "sarete"
+    ],
+    "explain": "essere, voi → sarete."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Che ore sono? – Non so, ___ le dieci.",
+    "options": [
+     "saranno",
+     "sono",
+     "sarebbero"
+    ],
+    "answer": "saranno",
+    "explain": "Vermutung → futuro: saranno le dieci."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "L'anno prossimo ___ (cominciare, io) un corso d'italiano.",
+    "answer": [
+     "comincerò"
+    ],
+    "explain": "-ciare → comincerò (i fällt weg)."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Lo ___ quando lo vedo. (io, dire)",
+    "options": [
+     "dirò",
+     "direi",
+     "dico"
+    ],
+    "answer": "dirò",
+    "explain": "dire → dirò."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Domani ___ caldo.",
+    "options": [
+     "farà",
+     "fará",
+     "facerà"
+    ],
+    "answer": "farà",
+    "explain": "fare → farà."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Loro ___ (venire) alla festa.",
+    "answer": [
+     "verranno"
+    ],
+    "explain": "venire → verranno."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "___ (tu, pagare) tu il conto?",
+    "options": [
+     "Pagherai",
+     "Pagerai",
+     "Pagheresti"
+    ],
+    "answer": "Pagherai",
+    "explain": "-gare → pagherai (mit h)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Noi ___ (rimanere) a casa sabato.",
+    "answer": [
+     "rimarremo"
+    ],
+    "explain": "rimanere → rimarremo."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Ha l'aria stanca. ___ lavorato tutta la notte.",
+    "options": [
+     "Avrà",
+     "Ha",
+     "Avrebbe"
+    ],
+    "answer": "Avrà",
+    "explain": "Vermutung über Vergangenes → futuro anteriore: avrà lavorato."
    }
   ]
  },
@@ -1730,6 +3598,135 @@
     ],
     "answer": "vorrebbero",
     "explain": "loro → -ebbero."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Io ___ (volere) un caffè, per favore.",
+    "answer": [
+     "vorrei"
+    ],
+    "explain": "Höflicher Wunsch → vorrei."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ chiudere la finestra? (Könntest du)",
+    "options": [
+     "Potresti",
+     "Puoi essere",
+     "Potessi"
+    ],
+    "answer": "Potresti",
+    "explain": "Höfliche Bitte → Potresti …?"
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Mi ___ passare il sale? (Würden Sie)",
+    "options": [
+     "potrebbe",
+     "potrebbero",
+     "può essere"
+    ],
+    "answer": "potrebbe",
+    "explain": "Höflich (Lei) → potrebbe."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Noi ___ (preferire) un tavolo fuori.",
+    "answer": [
+     "preferiremmo"
+    ],
+    "explain": "noi → -emmo (mit zwei m)."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Al tuo posto non ___ niente.",
+    "options": [
+     "direi",
+     "dirò",
+     "dicessi"
+    ],
+    "answer": "direi",
+    "explain": "An deiner Stelle → condizionale."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Secondo il giornale, il ministro ___ le dimissioni.",
+    "options": [
+     "avrebbe dato",
+     "ha dato",
+     "dava"
+    ],
+    "answer": "avrebbe dato",
+    "explain": "Nicht bestätigte Nachricht → condizionale passato."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Tu ___ (dovere) dormire di più.",
+    "answer": [
+     "dovresti"
+    ],
+    "explain": "Ratschlag → dovresti."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Sarebbe bello se ___ con noi.",
+    "options": [
+     "venissi",
+     "vieni",
+     "verresti"
+    ],
+    "answer": "venissi",
+    "explain": "se-Teil → congiuntivo imperfetto, nicht condizionale."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Ti ___ (piacere) venire al cinema?",
+    "answer": [
+     "piacerebbe"
+    ],
+    "explain": "Würdest du gern …? → Ti piacerebbe …?"
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Loro ___ volentieri, ma non hanno tempo.",
+    "options": [
+     "verrebbero",
+     "verranno",
+     "venissero"
+    ],
+    "answer": "verrebbero",
+    "explain": "venire → verrebbero."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ieri ___ venire, ma ero malato.",
+    "options": [
+     "sarei voluto",
+     "vorrei",
+     "volerei"
+    ],
+    "answer": "sarei voluto",
+    "explain": "Hätte gewollt (Vergangenheit) → sarei voluto / avrei voluto."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Voi ___ (essere) d'accordo?",
+    "answer": [
+     "sareste"
+    ],
+    "explain": "essere, voi → sareste."
    }
   ]
  },
@@ -1852,6 +3849,141 @@
     ],
     "answer": "Ne",
     "explain": "Menge (troppi) → ne."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Sei stato a Venezia? – Sì, ___ sono stato l'anno scorso.",
+    "options": [
+     "ci",
+     "ne",
+     "lo"
+    ],
+    "answer": "ci",
+    "explain": "ci = dort (Ort)."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Hai del pane? – Sì, ___ ho un po'.",
+    "options": [
+     "ne",
+     "ci",
+     "lo"
+    ],
+    "answer": "ne",
+    "explain": "ne = davon (Menge)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Pensi spesso al tuo futuro? – Sì, ___ penso spesso.",
+    "answer": [
+     "ci"
+    ],
+    "explain": "pensare a qualcosa → ci penso."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Parliamo del viaggio? – Sì, ___ parliamo dopo.",
+    "options": [
+     "ne",
+     "ci",
+     "lo"
+    ],
+    "answer": "ne",
+    "explain": "parlare di → ne parliamo."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Quante sorelle hai? – ___ ho due.",
+    "options": [
+     "Ne",
+     "Ci",
+     "Le"
+    ],
+    "answer": "Ne",
+    "explain": "Menge → ne."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Credi ai fantasmi? – No, non ___ credo.",
+    "options": [
+     "ci",
+     "ne",
+     "li"
+    ],
+    "answer": "ci",
+    "explain": "credere a → ci credo."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Me ___ vado! (Ich gehe jetzt!)",
+    "answer": [
+     "ne"
+    ],
+    "explain": "andarsene → me ne vado."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Non ce la ___ più! (Ich kann nicht mehr!)",
+    "options": [
+     "faccio",
+     "fa",
+     "fai"
+    ],
+    "answer": "faccio",
+    "explain": "farcela = es schaffen → non ce la faccio."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Quanto latte vuoi? – ___ voglio solo un po'.",
+    "options": [
+     "Ne",
+     "Lo",
+     "Ci"
+    ],
+    "answer": "Ne",
+    "explain": "Teil einer Menge → ne."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Vieni al cinema? – Sì, ___ vengo volentieri.",
+    "answer": [
+     "ci"
+    ],
+    "explain": "Ort/Ziel → ci."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ho comprato delle mele e ___ ho mangiate tre.",
+    "options": [
+     "ne",
+     "le",
+     "ci"
+    ],
+    "answer": "ne",
+    "explain": "Drei davon → ne (Partizip passt sich an: mangiate)."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Quanto tempo ___ vuole per arrivare a Roma?",
+    "options": [
+     "ci",
+     "ne",
+     "si"
+    ],
+    "answer": "ci",
+    "explain": "volerci = brauchen (Zeit) → ci vuole."
    }
   ]
  },
@@ -1974,6 +4106,138 @@
     ],
     "answer": "Andiamo",
     "explain": "noi → andiamo!"
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "___ (guardare, tu) che bello!",
+    "answer": [
+     "guarda"
+    ],
+    "explain": "-are, tu → -a: guarda!"
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Signore, ___ qui, per favore. (firmare)",
+    "options": [
+     "firmi",
+     "firma",
+     "firmate"
+    ],
+    "answer": "firmi",
+    "explain": "Höflich (Lei), -are → -i."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Bambini, ___ i denti!",
+    "options": [
+     "lavatevi",
+     "vi lavate",
+     "lavarvi"
+    ],
+    "answer": "lavatevi",
+    "explain": "Reflexiv bei voi: Pronomen hinten dran → lavatevi."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Non ___ (mangiare, voi) troppo!",
+    "answer": [
+     "mangiate"
+    ],
+    "explain": "Verneinung bei voi: non + normale Form."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ attenzione! (fare, tu)",
+    "options": [
+     "Fa'",
+     "Fate",
+     "Faccia"
+    ],
+    "answer": "Fa'",
+    "explain": "fare, tu → fa' (oder fai)."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ calma! (stare, tu)",
+    "options": [
+     "Sta'",
+     "Stia",
+     "State a"
+    ],
+    "answer": "Sta'",
+    "explain": "stare, tu → sta' (oder stai)."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Signora, ___ (scusare) il ritardo.",
+    "answer": [
+     "scusi"
+    ],
+    "explain": "Höflich: scusi."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ la verità! (dire, tu, es mir)",
+    "options": [
+     "Dimmela",
+     "Dilla mi",
+     "Dicimela"
+    ],
+    "answer": "Dimmela",
+    "explain": "di' + mi + la → dimmela."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Non ___ così! (fare, tu)",
+    "options": [
+     "fare",
+     "fa'",
+     "fai"
+    ],
+    "answer": "fare",
+    "explain": "Verneinung bei tu: non + Infinitiv."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "___ (andare, Lei) dritto e poi a destra.",
+    "answer": [
+     "vada"
+    ],
+    "explain": "andare, Lei → vada."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ragazzi, ___ silenzio!",
+    "options": [
+     "fate",
+     "fatte",
+     "fanno"
+    ],
+    "answer": "fate",
+    "explain": "fare, voi → fate."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Passami il pane. – Ecco, ___!",
+    "options": [
+     "prendilo",
+     "lo prendi",
+     "prendelo"
+    ],
+    "answer": "prendilo",
+    "explain": "Pronomen hängt bei tu hinten dran: prendilo."
    }
   ]
  },
@@ -2096,6 +4360,138 @@
     ],
     "answer": "mi",
     "explain": "An den Infinitiv angehängt: darmi."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Cosa regali a tua madre? – ___ regalo un libro.",
+    "options": [
+     "Le",
+     "Gli",
+     "La"
+    ],
+    "answer": "Le",
+    "explain": "ihr → le."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Ai bambini ___ giocare.",
+    "options": [
+     "piace",
+     "piacciono",
+     "piacere"
+    ],
+    "answer": "piace",
+    "explain": "Etwas tun (Infinitiv) → piace (Singular)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "___ (mir) serve aiuto.",
+    "answer": [
+     "mi"
+    ],
+    "explain": "mir → mi."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Hai risposto al professore? – Sì, ___ ho risposto.",
+    "options": [
+     "gli",
+     "le",
+     "lo"
+    ],
+    "answer": "gli",
+    "explain": "ihm → gli."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Ci ___ il film. (gefallen)",
+    "options": [
+     "è piaciuto",
+     "ha piaciuto",
+     "abbiamo piaciuto"
+    ],
+    "answer": "è piaciuto",
+    "explain": "piacere in der Vergangenheit mit essere."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Vi ___ (piacere) le lasagne?",
+    "answer": [
+     "piacciono"
+    ],
+    "explain": "Mehrzahl → piacciono."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Signor Bianchi, ___ telefono domani.",
+    "options": [
+     "Le",
+     "La",
+     "Gli"
+    ],
+    "answer": "Le",
+    "explain": "Höflich Ihnen → Le."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Non ___ importa. (mir)",
+    "options": [
+     "mi",
+     "me",
+     "io"
+    ],
+    "answer": "mi",
+    "explain": "Es ist mir egal → Non mi importa."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Ho chiesto a Marco e Luca. ___ ho chiesto un favore.",
+    "answer": [
+     "Gli"
+    ],
+    "explain": "ihnen (Plural) → gli (umgangssprachlich üblich)."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Ti ___ un caffè? (anbieten, ich)",
+    "options": [
+     "offro",
+     "offri",
+     "offre"
+    ],
+    "answer": "offro",
+    "explain": "Ich lade dich auf einen Kaffee ein → Ti offro un caffè."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "A Giulia non ___ piacciono i ragni.",
+    "options": [
+     "le",
+     "gli",
+     "la"
+    ],
+    "answer": "le",
+    "explain": "ihr → le."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Mi ___ (mancare) la mia famiglia.",
+    "answer": [
+     "manca"
+    ],
+    "explain": "mancare wie piacere: mi manca = ich vermisse."
    }
   ]
  },
@@ -2218,6 +4614,138 @@
     ],
     "answer": "sia",
     "explain": "Mi sembra che → congiuntivo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Credo che il film ___ alle nove.",
+    "options": [
+     "cominci",
+     "comincia",
+     "cominciasse"
+    ],
+    "answer": "cominci",
+    "explain": "credere che + congiuntivo presente."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Spero che tu ___ (stare) bene.",
+    "answer": [
+     "stia"
+    ],
+    "explain": "stare → stia."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Bisogna che voi ___ subito.",
+    "options": [
+     "partiate",
+     "partite",
+     "partirete"
+    ],
+    "answer": "partiate",
+    "explain": "bisogna che + congiuntivo."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Sono sicuro che lui ___ ragione.",
+    "options": [
+     "ha",
+     "abbia",
+     "avesse"
+    ],
+    "answer": "ha",
+    "explain": "Sicherheit (sono sicuro) → indicativo."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Penso che loro ___ (avere) fame.",
+    "answer": [
+     "abbiano"
+    ],
+    "explain": "avere → abbiano."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "È meglio che tu ___ a casa.",
+    "options": [
+     "rimanga",
+     "rimani",
+     "rimanessi"
+    ],
+    "answer": "rimanga",
+    "explain": "È meglio che + congiuntivo: rimanga."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Dubito che ___ (essere) vero.",
+    "answer": [
+     "sia"
+    ],
+    "explain": "dubitare → Zweifel → congiuntivo."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Ho paura che ___ a piovere.",
+    "options": [
+     "cominci",
+     "comincia",
+     "comincerà"
+    ],
+    "answer": "cominci",
+    "explain": "Gefühl (avere paura) → congiuntivo."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Qualunque cosa tu ___, ti sosterrò.",
+    "options": [
+     "decida",
+     "decidi",
+     "deciderai"
+    ],
+    "answer": "decida",
+    "explain": "qualunque cosa + congiuntivo."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Voglio che tu mi ___ (dire) la verità.",
+    "answer": [
+     "dica"
+    ],
+    "explain": "dire → dica."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Mi pare che Anna ___ un nuovo lavoro.",
+    "options": [
+     "abbia trovato",
+     "ha trovato",
+     "trovasse"
+    ],
+    "answer": "abbia trovato",
+    "explain": "Vergangenes, aus heutiger Sicht → congiuntivo passato."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Cerco una persona che ___ il tedesco.",
+    "options": [
+     "parli",
+     "parla",
+     "parlasse"
+    ],
+    "answer": "parli",
+    "explain": "Gesuchte, unbestimmte Person → congiuntivo."
    }
   ]
  },
@@ -2337,6 +4865,135 @@
      "steste"
     ],
     "explain": "stare → steste."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Volevo che voi ___ con noi.",
+    "options": [
+     "veniste",
+     "venite",
+     "veniate"
+    ],
+    "answer": "veniste",
+    "explain": "Hauptsatz Vergangenheit → congiuntivo imperfetto."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Pensavo che tu ___ (essere) italiano.",
+    "answer": [
+     "fossi"
+    ],
+    "explain": "essere → fossi."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Se solo ___ più tempo!",
+    "options": [
+     "avessi",
+     "ho",
+     "avrei"
+    ],
+    "answer": "avessi",
+    "explain": "Se solo / Magari + congiuntivo imperfetto."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Non credevo che loro ___ (sapere) cucinare.",
+    "answer": [
+     "sapessero"
+    ],
+    "explain": "sapere → sapessero."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Era strano che nessuno ___.",
+    "options": [
+     "rispondesse",
+     "risponda",
+     "rispondeva"
+    ],
+    "answer": "rispondesse",
+    "explain": "Era strano che → congiuntivo imperfetto."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Preferirei che tu non ___ niente.",
+    "options": [
+     "dicessi",
+     "dica",
+     "diresti"
+    ],
+    "answer": "dicessi",
+    "explain": "Condizionale im Hauptsatz → congiuntivo imperfetto."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Mi sembrava che lei ___ (fare) fatica.",
+    "answer": [
+     "facesse"
+    ],
+    "explain": "fare → facesse."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Benché ___ tardi, siamo usciti.",
+    "options": [
+     "fosse",
+     "era",
+     "sia"
+    ],
+    "answer": "fosse",
+    "explain": "Vergangenheit + benché → fosse."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Magari ___ (venire, voi) a trovarci!",
+    "answer": [
+     "veniste"
+    ],
+    "explain": "venire → veniste."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Avevo paura che il treno ___ in ritardo.",
+    "options": [
+     "fosse",
+     "sia",
+     "era"
+    ],
+    "answer": "fosse",
+    "explain": "Gefühl in der Vergangenheit → fosse."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ci chiese se ___ bisogno di aiuto.",
+    "options": [
+     "avessimo",
+     "abbiamo",
+     "avremo"
+    ],
+    "answer": "avessimo",
+    "explain": "Indirekte Frage, gehoben → congiuntivo imperfetto."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Speravo che tu ___ (dare) l'esame.",
+    "answer": [
+     "dessi"
+    ],
+    "explain": "dare → dessi."
    }
   ]
  },
@@ -2456,6 +5113,138 @@
      "avessimo"
     ],
     "explain": "avere → avessimo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Se ___ più giovane, farei il giro del mondo.",
+    "options": [
+     "fossi",
+     "sarei",
+     "ero"
+    ],
+    "answer": "fossi",
+    "explain": "se + congiuntivo imperfetto."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Se Luca ___ (venire), saremmo contenti.",
+    "answer": [
+     "venisse"
+    ],
+    "explain": "venire → venisse."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Se fossi in te, ___ il medico.",
+    "options": [
+     "chiamerei",
+     "chiamassi",
+     "chiamo"
+    ],
+    "answer": "chiamerei",
+    "explain": "Hauptsatz → condizionale."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Se ___ il tempo, verrei.",
+    "options": [
+     "avessi",
+     "avrei",
+     "ho avuto"
+    ],
+    "answer": "avessi",
+    "explain": "Nie condizionale nach se!"
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Cosa ___ (fare, tu) se perdessi il lavoro?",
+    "answer": [
+     "faresti"
+    ],
+    "explain": "Hauptsatz → condizionale: faresti."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Se fa bel tempo, ___ al mare.",
+    "options": [
+     "andiamo",
+     "andremmo",
+     "andassimo"
+    ],
+    "answer": "andiamo",
+    "explain": "Reale Bedingung → Präsens/Futur."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Se ___ parlare con il direttore, sarei grato.",
+    "options": [
+     "potessi",
+     "potrei",
+     "posso essere"
+    ],
+    "answer": "potessi",
+    "explain": "se + congiuntivo imperfetto."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Se tu ___ (essere) più paziente, impareresti di più.",
+    "answer": [
+     "fossi"
+    ],
+    "explain": "essere, tu → fossi."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Saremmo più felici se ___ al mare.",
+    "options": [
+     "vivessimo",
+     "vivremmo",
+     "viviamo"
+    ],
+    "answer": "vivessimo",
+    "explain": "se-Teil am Ende, trotzdem congiuntivo."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Se avessi fame, ___ (mangiare, io) qualcosa.",
+    "answer": [
+     "mangerei"
+    ],
+    "explain": "Hauptsatz → condizionale."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Se ti ___ , ti aiuterei. (servire)",
+    "options": [
+     "servisse",
+     "serve",
+     "servirebbe"
+    ],
+    "answer": "servisse",
+    "explain": "se + congiuntivo imperfetto."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Se lo vedi, ___ di chiamarmi.",
+    "options": [
+     "digli",
+     "gli diresti",
+     "dicessi"
+    ],
+    "answer": "digli",
+    "explain": "Reale Bedingung + Aufforderung → Imperativ."
    }
   ]
  },
@@ -2576,6 +5365,138 @@
      "avevamo perso"
     ],
     "explain": "avere → avevamo perso."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Quando sono arrivato alla stazione, il treno ___ già partito.",
+    "options": [
+     "era",
+     "è",
+     "aveva"
+    ],
+    "answer": "era",
+    "explain": "partire mit essere → era partito."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Ero stanco perché non ___ (dormire).",
+    "answer": [
+     "avevo dormito"
+    ],
+    "explain": "dormire mit avere → avevo dormito."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Mi ha restituito il libro che gli ___.",
+    "options": [
+     "avevo prestato",
+     "ho prestato",
+     "prestavo"
+    ],
+    "answer": "avevo prestato",
+    "explain": "Davor passiert → trapassato."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Non sapevo che ___ già sposata.",
+    "options": [
+     "si era",
+     "si è",
+     "aveva"
+    ],
+    "answer": "si era",
+    "explain": "Reflexiv → essere: si era sposata."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Lui ___ (uscire) quando sono arrivata.",
+    "answer": [
+     "era uscito",
+     "era già uscito"
+    ],
+    "explain": "uscire → era uscito."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Avevamo fame perché non ___ niente.",
+    "options": [
+     "avevamo mangiato",
+     "eravamo mangiati",
+     "mangiavamo"
+    ],
+    "answer": "avevamo mangiato",
+    "explain": "mangiare mit avere."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Le avevo detto che ___ (vedere, io) quel film.",
+    "answer": [
+     "avevo visto",
+     "avevo già visto"
+    ],
+    "explain": "vedere → avevo visto."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Era la prima volta che ___ in aereo.",
+    "options": [
+     "viaggiavo",
+     "avevo viaggiato",
+     "ho viaggiato"
+    ],
+    "answer": "viaggiavo",
+    "explain": "Achtung: la prima volta che + imperfetto (Zustand in dem Moment)."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Ha superato l'esame perché ___ molto.",
+    "options": [
+     "aveva studiato",
+     "era studiato",
+     "studierebbe"
+    ],
+    "answer": "aveva studiato",
+    "explain": "Ursache davor → trapassato."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Quando siamo arrivati, la festa ___ (finire).",
+    "answer": [
+     "era finita",
+     "era già finita"
+    ],
+    "explain": "finire (enden) mit essere → era finita."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Gli ospiti ___ già andati via.",
+    "options": [
+     "erano",
+     "avevano",
+     "sono stati"
+    ],
+    "answer": "erano",
+    "explain": "andare mit essere → erano andati."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Non ___ (capire, io) che scherzavi.",
+    "answer": [
+     "avevo capito"
+    ],
+    "explain": "capire mit avere → avevo capito."
    }
   ]
  },
@@ -2698,6 +5619,138 @@
     ],
     "answer": "glielo",
     "explain": "Le (Ihnen) + lo → glielo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Mi presti la penna? – Sì, ___ presto.",
+    "options": [
+     "te la",
+     "ti la",
+     "te lo"
+    ],
+    "answer": "te la",
+    "explain": "ti + la → te la."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Ci porti il conto? – Sì, ___ porto subito.",
+    "options": [
+     "ve lo",
+     "vi lo",
+     "ce lo"
+    ],
+    "answer": "ve lo",
+    "explain": "Ich bringe ihn euch → ve lo."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Hai dato i soldi a Marco? – Sì, ___ ho dati. (ihm sie)",
+    "answer": [
+     "glieli"
+    ],
+    "explain": "gli + li → glieli."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Ti ha raccontato la storia? – Sì, ___ ha raccontata.",
+    "options": [
+     "me l'",
+     "mi l'",
+     "me la"
+    ],
+    "answer": "me l'",
+    "explain": "mi + la → me la → vor ha: me l'."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Quanti panini vi servono? – ___ servono tre.",
+    "options": [
+     "Ce ne",
+     "Ci ne",
+     "Ne ci"
+    ],
+    "answer": "Ce ne",
+    "explain": "ci + ne → ce ne."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Il libro? Te ___ do domani.",
+    "answer": [
+     "lo"
+    ],
+    "explain": "te lo = dir ihn."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Puoi dirmelo? – Sì, ___ dico subito.",
+    "options": [
+     "te lo",
+     "ti lo",
+     "me lo"
+    ],
+    "answer": "te lo",
+    "explain": "Ich sage es dir → te lo."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Signora, ___ incarto? (Ihnen es)",
+    "options": [
+     "glielo",
+     "le lo",
+     "lo le"
+    ],
+    "answer": "glielo",
+    "explain": "Le + lo → glielo."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Mandami le foto. – Va bene, ___ mando stasera. (dir sie)",
+    "answer": [
+     "te le"
+    ],
+    "explain": "ti + le → te le."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Non ___ parlo. (mit ihm darüber)",
+    "options": [
+     "gliene",
+     "gli ne",
+     "ne gli"
+    ],
+    "answer": "gliene",
+    "explain": "gli + ne → gliene."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ci hai pensato? – Sì, ___ ho pensato. (Pronomen für „daran“)",
+    "options": [
+     "ci",
+     "ne",
+     "lo"
+    ],
+    "answer": "ci",
+    "explain": "pensare a → ci."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Me ne vado. Anche tu ___ vai? (dich davon)",
+    "answer": [
+     "te ne"
+    ],
+    "explain": "andarsene, tu → te ne vai."
    }
   ]
  },
@@ -2820,6 +5873,138 @@
     ],
     "answer": "si",
     "explain": "Wie kommt man …? → Come si arriva …?"
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "In questo negozio ___ l'inglese.",
+    "options": [
+     "si parla",
+     "si parlano",
+     "parla si"
+    ],
+    "answer": "si parla",
+    "explain": "si + Verb im Singular (l'inglese)."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Qui ___ i biglietti per il museo.",
+    "options": [
+     "si vendono",
+     "si vende",
+     "vendono si"
+    ],
+    "answer": "si vendono",
+    "explain": "Plural (i biglietti) → si vendono."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Come ___ (dire) „Danke“ in italiano?",
+    "answer": [
+     "si dice"
+    ],
+    "explain": "Wie sagt man …? → si dice."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "In Italia ___ tardi.",
+    "options": [
+     "si cena",
+     "ci cena",
+     "si cenano"
+    ],
+    "answer": "si cena",
+    "explain": "Man isst spät zu Abend → si cena."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Quando ___ stanchi, si lavora male.",
+    "options": [
+     "si è",
+     "si sono",
+     "si siamo"
+    ],
+    "answer": "si è",
+    "explain": "si + essere + Adjektiv im Plural: si è stanchi."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "In estate ___ (dormire) poco.",
+    "answer": [
+     "si dorme"
+    ],
+    "explain": "man schläft → si dorme."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Ieri ___ molti errori.",
+    "options": [
+     "si sono fatti",
+     "si è fatto",
+     "si hanno fatto"
+    ],
+    "answer": "si sono fatti",
+    "explain": "Plural (errori) → si sono fatti."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Non ___ può entrare senza biglietto.",
+    "options": [
+     "si",
+     "ci",
+     "ne"
+    ],
+    "answer": "si",
+    "explain": "Man kann nicht … → Non si può."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Da qui ___ (vedere) il mare.",
+    "answer": [
+     "si vede"
+    ],
+    "explain": "il mare Singular → si vede."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Domani ___ alle sei.",
+    "options": [
+     "si parte",
+     "si partono",
+     "ci parte"
+    ],
+    "answer": "si parte",
+    "explain": "Wir/man fahren los → si parte."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ci ___ abitua a tutto.",
+    "options": [
+     "si",
+     "ne",
+     "lo"
+    ],
+    "answer": "si",
+    "explain": "abituarsi + si impersonale → ci si abitua."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Qui ___ (mangiare) bene e si spende poco.",
+    "answer": [
+     "si mangia"
+    ],
+    "explain": "si mangia = man isst."
    }
   ]
  },
@@ -2939,6 +6124,139 @@
      "avessimo preso"
     ],
     "explain": "prendere → avessimo preso."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Se ___ prima, avrei prenotato un tavolo.",
+    "options": [
+     "me l'avessi detto",
+     "me l'avresti detto",
+     "me lo dicessi"
+    ],
+    "answer": "me l'avessi detto",
+    "explain": "se + congiuntivo trapassato."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Se avessimo avuto tempo, ___ (visitare) il museo.",
+    "answer": [
+     "avremmo visitato"
+    ],
+    "explain": "Hauptsatz → condizionale passato."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Se non ___ così tardi, non avresti perso il treno.",
+    "options": [
+     "fossi uscito",
+     "saresti uscito",
+     "uscissi"
+    ],
+    "answer": "fossi uscito",
+    "explain": "uscire mit essere → fossi uscito."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Se avessi accettato quel lavoro, ora ___ a Milano.",
+    "options": [
+     "vivrei",
+     "avrei vissuto",
+     "vivessi"
+    ],
+    "answer": "vivrei",
+    "explain": "Folge jetzt (ora) → condizionale presente."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Se Marco ___ (venire), ci saremmo divertiti.",
+    "answer": [
+     "fosse venuto"
+    ],
+    "explain": "venire → fosse venuto."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Non ti ___ se fossi stato più gentile.",
+    "options": [
+     "avrei lasciato",
+     "lasciassi",
+     "avessi lasciato"
+    ],
+    "answer": "avrei lasciato",
+    "explain": "Hauptsatz → condizionale passato."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Se fossi più organizzato, non ___ l'appuntamento ieri.",
+    "options": [
+     "avrei dimenticato",
+     "dimenticherei",
+     "avessi dimenticato"
+    ],
+    "answer": "avrei dimenticato",
+    "explain": "Eigenschaft jetzt → Folge gestern: condizionale passato."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Se non ___ (piovere), saremmo andati in spiaggia.",
+    "answer": [
+     "fosse piovuto",
+     "avesse piovuto"
+    ],
+    "explain": "piovere → fosse/avesse piovuto (beides richtig)."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Umgangssprachlich: „Se me lo dicevi, ti ___.“",
+    "options": [
+     "aiutavo",
+     "aiuterò",
+     "aiutassi"
+    ],
+    "answer": "aiutavo",
+    "explain": "Gesprochen oft imperfetto in beiden Teilen."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Cosa ___ (fare, tu) se avessi perso il passaporto?",
+    "answer": [
+     "avresti fatto"
+    ],
+    "explain": "Hauptsatz → condizionale passato."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Se ___ attenzione, non sarebbe successo.",
+    "options": [
+     "avessimo fatto",
+     "avremmo fatto",
+     "facessimo"
+    ],
+    "answer": "avessimo fatto",
+    "explain": "fare → avessimo fatto."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Se l'avessero saputo, ___ venuti.",
+    "options": [
+     "sarebbero",
+     "avrebbero",
+     "fossero"
+    ],
+    "answer": "sarebbero",
+    "explain": "venire mit essere → sarebbero venuti."
    }
   ]
  },
@@ -3062,6 +6380,140 @@
     ],
     "answer": "abbia chiamato",
     "explain": "Präsens, vorzeitig → congiuntivo passato."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Penso che domani ___ il sole.",
+    "options": [
+     "ci sia",
+     "ci fosse",
+     "c'era"
+    ],
+    "answer": "ci sia",
+    "explain": "Präsens im Hauptsatz, gleichzeitig/später → congiuntivo presente."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Pensavo che il giorno dopo ___ il sole.",
+    "options": [
+     "ci sarebbe stato",
+     "ci sia",
+     "c'è"
+    ],
+    "answer": "ci sarebbe stato",
+    "explain": "Vergangenheit + Zukunft aus damaliger Sicht → condizionale passato."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Credo che tu ___ (sbagliare) ieri.",
+    "answer": [
+     "abbia sbagliato"
+    ],
+    "explain": "Präsens im Hauptsatz, vorher → congiuntivo passato."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Credevo che tu ___ già prima di me. (arrivare)",
+    "options": [
+     "fossi arrivato",
+     "sia arrivato",
+     "arriveresti"
+    ],
+    "answer": "fossi arrivato",
+    "explain": "Vergangenheit, davor → congiuntivo trapassato."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Vorrei che domani ___ bel tempo.",
+    "options": [
+     "facesse",
+     "faccia",
+     "farebbe"
+    ],
+    "answer": "facesse",
+    "explain": "vorrei che → congiuntivo imperfetto."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Speravo che voi ___ (arrivare) prima di noi. (vorher)",
+    "answer": [
+     "foste arrivati",
+     "foste arrivate"
+    ],
+    "explain": "Vergangenheit, davor → foste arrivati."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Non penso che lui ___ capito.",
+    "options": [
+     "abbia",
+     "avesse",
+     "ha"
+    ],
+    "answer": "abbia",
+    "explain": "Präsens + vorher → congiuntivo passato: abbia capito."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Era possibile che loro ___ in ritardo.",
+    "options": [
+     "arrivassero",
+     "arrivino",
+     "arriveranno"
+    ],
+    "answer": "arrivassero",
+    "explain": "Vergangenheit, gleichzeitig → congiuntivo imperfetto."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Mi sembra che Paolo ___ (dimagrire).",
+    "answer": [
+     "sia dimagrito"
+    ],
+    "explain": "Präsens + vorher → congiuntivo passato, mit essere."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Sapevo che prima o poi ___.",
+    "options": [
+     "avresti capito",
+     "capiresti",
+     "abbia capito"
+    ],
+    "answer": "avresti capito",
+    "explain": "Zukunft aus Sicht der Vergangenheit → condizionale passato."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Bisognava che tutti ___ il modulo.",
+    "options": [
+     "compilassero",
+     "compilino",
+     "compilerebbero"
+    ],
+    "answer": "compilassero",
+    "explain": "Vergangenheit → congiuntivo imperfetto."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Temo che sia troppo tardi e che il treno ___ (partire). (schon)",
+    "answer": [
+     "sia partito",
+     "sia già partito"
+    ],
+    "explain": "Präsens + vorher → congiuntivo passato."
    }
   ]
  },
@@ -3184,6 +6636,138 @@
     ],
     "answer": "morì",
     "explain": "morire → morì."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Garibaldi ___ a Nizza nel 1807.",
+    "options": [
+     "nacque",
+     "nascé",
+     "è nascito"
+    ],
+    "answer": "nacque",
+    "explain": "nascere → nacque."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "I Romani ___ (costruire) molte strade.",
+    "answer": [
+     "costruirono"
+    ],
+    "explain": "-ire, loro → -irono."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Quella sera io ___ una lettera a mia madre.",
+    "options": [
+     "scrissi",
+     "scrivei",
+     "scrivetti"
+    ],
+    "answer": "scrissi",
+    "explain": "scrivere → scrissi."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Galileo ___ le lune di Giove.",
+    "options": [
+     "scoprì",
+     "scoprisse",
+     "scopriò"
+    ],
+    "answer": "scoprì",
+    "explain": "scoprire → scoprì."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "La regina ___ (dire): „Basta!“",
+    "answer": [
+     "disse"
+    ],
+    "explain": "dire → disse."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Noi ___ subito che era un errore.",
+    "options": [
+     "capimmo",
+     "capimo",
+     "capissimo"
+    ],
+    "answer": "capimmo",
+    "explain": "capire, noi → capimmo."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Leonardo ___ la Gioconda.",
+    "options": [
+     "dipinse",
+     "dipingé",
+     "dipinto"
+    ],
+    "answer": "dipinse",
+    "explain": "dipingere → dipinse."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Loro ___ (avere) tre figli.",
+    "answer": [
+     "ebbero"
+    ],
+    "explain": "avere → ebbero."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Tu ___ il primo a parlare.",
+    "options": [
+     "fosti",
+     "fusti",
+     "fossi"
+    ],
+    "answer": "fosti",
+    "explain": "essere, tu → fosti."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Il ragazzo ___ la porta e uscì.",
+    "options": [
+     "aprì",
+     "aprò",
+     "aprisse"
+    ],
+    "answer": "aprì",
+    "explain": "aprire → aprì."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Michelangelo ___ (vivere) quasi 89 anni.",
+    "answer": [
+     "visse"
+    ],
+    "explain": "vivere → visse."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Voi ___ in Sicilia nel 1990?",
+    "options": [
+     "foste",
+     "fosti",
+     "furono"
+    ],
+    "answer": "foste",
+    "explain": "essere, voi → foste."
    }
   ]
  },
@@ -3306,6 +6890,140 @@
     ],
     "answer": "abitavo",
     "explain": "Indirekte Frage, Vergangenheit → imperfetto (gehoben auch abitassi)."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "„Sono stanco.“ → Disse che ___ stanco.",
+    "options": [
+     "era",
+     "è",
+     "fosse stato"
+    ],
+    "answer": "era",
+    "explain": "Präsens → imperfetto."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "„Ho perso le chiavi.“ → Disse che ___ le chiavi.",
+    "options": [
+     "aveva perso",
+     "ha perso",
+     "perdeva"
+    ],
+    "answer": "aveva perso",
+    "explain": "Passato prossimo → trapassato."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "„Partirò domani.“ → Disse che ___ (partire) il giorno dopo.",
+    "answer": [
+     "sarebbe partito",
+     "sarebbe partita"
+    ],
+    "explain": "Futuro → condizionale passato."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "„Vieni qui!“ → Mi disse ___ lì.",
+    "options": [
+     "di andare",
+     "che vengo",
+     "venire"
+    ],
+    "answer": "di andare",
+    "explain": "Imperativ → di + Infinitiv (qui → lì, venire → andare)."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "„Questo libro è mio.“ → Disse che ___ libro era suo.",
+    "options": [
+     "quel",
+     "questo",
+     "il mio"
+    ],
+    "answer": "quel",
+    "explain": "questo → quello."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "„Dove vai?“ → Mi chiese dove ___ (andare).",
+    "answer": [
+     "andavo"
+    ],
+    "explain": "Präsens → imperfetto."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "„Abbiamo vinto!“ → Dissero che ___.",
+    "options": [
+     "avevano vinto",
+     "hanno vinto",
+     "vincevano"
+    ],
+    "answer": "avevano vinto",
+    "explain": "Passato prossimo → trapassato."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "„Domani parto.“ → Disse che partiva ___.",
+    "options": [
+     "il giorno dopo",
+     "domani",
+     "il giorno prima"
+    ],
+    "answer": "il giorno dopo",
+    "explain": "domani → il giorno dopo."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "„Che ore sono?“ → Mi chiese che ore ___ (essere).",
+    "answer": [
+     "fossero",
+     "erano"
+    ],
+    "explain": "Indirekte Frage: congiuntivo (gehoben) oder imperfetto."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "„Mi piacerebbe venire.“ → Disse che gli ___ venire.",
+    "options": [
+     "sarebbe piaciuto",
+     "piacerebbe",
+     "piaceva"
+    ],
+    "answer": "sarebbe piaciuto",
+    "explain": "condizionale presente → condizionale passato."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "„Hai fame?“ → Mi chiese ___ avevo fame.",
+    "options": [
+     "se",
+     "che",
+     "quando"
+    ],
+    "answer": "se",
+    "explain": "Ja/Nein-Frage → se."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "„Non toccare niente!“ → Ci disse ___ non toccare niente.",
+    "answer": [
+     "di"
+    ],
+    "explain": "Verbot → di non + Infinitiv."
    }
   ]
  },
@@ -3428,6 +7146,138 @@
     ],
     "answer": "Vedendolo",
     "explain": "Pronomen wird angehängt."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ la radio, ho saputo la notizia.",
+    "options": [
+     "Ascoltando",
+     "Ascoltato",
+     "Ascoltare"
+    ],
+    "answer": "Ascoltando",
+    "explain": "Wie? Durch Zuhören → gerundio."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ la lettera, la mise nella busta.",
+    "options": [
+     "Scritta",
+     "Scritto",
+     "Scritte"
+    ],
+    "answer": "Scritta",
+    "explain": "Nachdem sie geschrieben war → participio passato (passt sich an)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "___ (essere) tardi, siamo tornati a casa. (gerundio)",
+    "answer": [
+     "Essendo"
+    ],
+    "explain": "Grund → Essendo tardi."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Sto ___ un libro bellissimo.",
+    "options": [
+     "leggendo",
+     "letto",
+     "leggere"
+    ],
+    "answer": "leggendo",
+    "explain": "stare + gerundio = gerade tun."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ partiti presto, siamo arrivati in tempo.",
+    "options": [
+     "Essendo",
+     "Avendo",
+     "Stando"
+    ],
+    "answer": "Essendo",
+    "explain": "partire mit essere → Essendo partiti."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Stavamo ___ (mangiare) quando è arrivato.",
+    "answer": [
+     "mangiando"
+    ],
+    "explain": "stare + gerundio."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Una volta ___ la cena, siamo usciti.",
+    "options": [
+     "finita",
+     "finito",
+     "finite"
+    ],
+    "answer": "finita",
+    "explain": "Una volta + participio = sobald."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ di più, avresti superato l'esame.",
+    "options": [
+     "Studiando",
+     "Studiato",
+     "Avendo studiare"
+    ],
+    "answer": "Studiando",
+    "explain": "Gerundio als Bedingung (wenn du mehr gelernt hättest)."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "___ (vedere) il prezzo, ho cambiato idea. (gerundio passato)",
+    "answer": [
+     "Avendo visto"
+    ],
+    "explain": "gerundio passato: avendo + Partizip."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Pur ___ molto, non ingrassa.",
+    "options": [
+     "mangiando",
+     "mangiato",
+     "mangiare"
+    ],
+    "answer": "mangiando",
+    "explain": "pur + gerundio = obwohl."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "___ il problema, l'ingegnere andò via.",
+    "options": [
+     "Risolto",
+     "Risolta",
+     "Risolti"
+    ],
+    "answer": "Risolto",
+    "explain": "Nachdem das Problem gelöst war → participio."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Che cosa stai ___ (fare)?",
+    "answer": [
+     "facendo"
+    ],
+    "explain": "fare → facendo."
    }
   ]
  },
@@ -3550,6 +7400,143 @@
     ],
     "answer": "Siccome",
     "explain": "Grund (da) → siccome + Indikativ."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Nonostante ___ , siamo usciti.",
+    "options": [
+     "piovesse",
+     "pioveva",
+     "piove"
+    ],
+    "answer": "piovesse",
+    "explain": "nonostante + congiuntivo."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Ti chiamo affinché tu ___ cosa fare.",
+    "options": [
+     "sappia",
+     "sai",
+     "saprai"
+    ],
+    "answer": "sappia",
+    "explain": "affinché (damit) + congiuntivo."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Esco a patto che tu ___ (venire) con me.",
+    "answer": [
+     "venga"
+    ],
+    "explain": "a patto che + congiuntivo."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "___ piovesse, siamo usciti lo stesso.",
+    "options": [
+     "Sebbene",
+     "Anche se",
+     "Perché"
+    ],
+    "answer": "Sebbene",
+    "explain": "sebbene + congiuntivo; anche se + indicativo."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Ho studiato molto, ___ ho superato l'esame.",
+    "options": [
+     "perciò",
+     "benché",
+     "affinché"
+    ],
+    "answer": "perciò",
+    "explain": "perciò = deshalb."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Parlo piano ___ tutti capiscano. (damit)",
+    "answer": [
+     "perché",
+     "affinché",
+     "cosicché"
+    ],
+    "explain": "perché + congiuntivo = damit."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Non è venuto, ___ fosse invitato.",
+    "options": [
+     "sebbene",
+     "siccome",
+     "quindi"
+    ],
+    "answer": "sebbene",
+    "explain": "Gegensatz + congiuntivo → sebbene."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ il traffico, siamo arrivati in tempo.",
+    "options": [
+     "Nonostante",
+     "Benché",
+     "Sebbene"
+    ],
+    "answer": "Nonostante",
+    "explain": "Vor einem Nomen nur nonostante (benché/sebbene brauchen ein Verb)."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Ti aspetto ___ (bis) tu non torni.",
+    "answer": [
+     "finché"
+    ],
+    "explain": "finché (non) = bis."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Lo faccio, ___ mi paghino.",
+    "options": [
+     "purché",
+     "perciò",
+     "dunque"
+    ],
+    "answer": "purché",
+    "explain": "purché = vorausgesetzt dass + congiuntivo."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Era stanco, ___ è andato a letto presto.",
+    "options": [
+     "quindi",
+     "benché",
+     "purché"
+    ],
+    "answer": "quindi",
+    "explain": "quindi = also/deshalb."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "___ (Da) sei qui, aiutami! (dato che)",
+    "answer": [
+     "Dato che",
+     "Visto che",
+     "Siccome",
+     "Poiché"
+    ],
+    "explain": "Dato che / Visto che = da (Grund)."
    }
   ]
  }
