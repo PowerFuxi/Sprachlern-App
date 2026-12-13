@@ -21544,5 +21544,1337 @@
   "target": "worthless",
   "example": "It's worthless.",
   "exampleDe": "Es ist wertlos."
+ },
+ {
+  "id": "en-v2395",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Leben",
+  "target": "life",
+  "example": "That's life!",
+  "exampleDe": "So ist das Leben!"
+ },
+ {
+  "id": "en-v2396",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Welt",
+  "target": "world",
+  "example": "She has travelled all over the world.",
+  "exampleDe": "Sie ist um die ganze Welt gereist."
+ },
+ {
+  "id": "en-v2397",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Land (Staat)",
+  "target": "country",
+  "example": "Which country are you from?",
+  "exampleDe": "Aus welchem Land kommst du?"
+ },
+ {
+  "id": "en-v2398",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Stadt",
+  "target": "city",
+  "example": "London is a huge city.",
+  "exampleDe": "London ist eine riesige Stadt."
+ },
+ {
+  "id": "en-v2399",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Kleinstadt",
+  "target": "town",
+  "example": "I grew up in a small town.",
+  "exampleDe": "Ich bin in einer Kleinstadt aufgewachsen."
+ },
+ {
+  "id": "en-v2400",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Dorf",
+  "target": "village",
+  "example": "They live in a village.",
+  "exampleDe": "Sie wohnen in einem Dorf."
+ },
+ {
+  "id": "en-v2401",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Ort, Stelle",
+  "target": "place",
+  "example": "It's a nice place.",
+  "exampleDe": "Es ist ein schöner Ort."
+ },
+ {
+  "id": "en-v2402",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Weg (Art)",
+  "target": "way",
+  "example": "There's no other way.",
+  "exampleDe": "Es gibt keinen anderen Weg."
+ },
+ {
+  "id": "en-v2403",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Sache, Ding",
+  "target": "thing",
+  "example": "I have a few things to do.",
+  "exampleDe": "Ich habe ein paar Dinge zu erledigen."
+ },
+ {
+  "id": "en-v2404",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Zeit",
+  "target": "time",
+  "example": "I don't have time.",
+  "exampleDe": "Ich habe keine Zeit."
+ },
+ {
+  "id": "en-v2405",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Mal",
+  "target": "time (occasion)",
+  "example": "This is the first time.",
+  "exampleDe": "Das ist das erste Mal."
+ },
+ {
+  "id": "en-v2406",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Moment",
+  "target": "moment",
+  "example": "Just a moment, please.",
+  "exampleDe": "Einen Moment, bitte."
+ },
+ {
+  "id": "en-v2407",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Mensch, Person",
+  "target": "person",
+  "example": "She's a lovely person.",
+  "exampleDe": "Sie ist ein lieber Mensch."
+ },
+ {
+  "id": "en-v2408",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Leute",
+  "target": "people",
+  "example": "There were lots of people.",
+  "exampleDe": "Es waren viele Leute da."
+ },
+ {
+  "id": "en-v2409",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Mann",
+  "target": "man",
+  "example": "Who's that man?",
+  "exampleDe": "Wer ist dieser Mann?"
+ },
+ {
+  "id": "en-v2410",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Frau",
+  "target": "woman",
+  "example": "That woman is my boss.",
+  "exampleDe": "Diese Frau ist meine Chefin."
+ },
+ {
+  "id": "en-v2411",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Kind",
+  "target": "child (Pl. children)",
+  "example": "They have two children.",
+  "exampleDe": "Sie haben zwei Kinder."
+ },
+ {
+  "id": "en-v2412",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Freund(in)",
+  "target": "friend",
+  "example": "She's my best friend.",
+  "exampleDe": "Sie ist meine beste Freundin."
+ },
+ {
+  "id": "en-v2413",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Familie",
+  "target": "family",
+  "example": "I have a big family.",
+  "exampleDe": "Ich habe eine große Familie."
+ },
+ {
+  "id": "en-v2414",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Zuhause",
+  "target": "home",
+  "example": "Make yourself at home.",
+  "exampleDe": "Fühl dich wie zu Hause."
+ },
+ {
+  "id": "en-v2415",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Haus",
+  "target": "house",
+  "example": "It's a big house.",
+  "exampleDe": "Es ist ein großes Haus."
+ },
+ {
+  "id": "en-v2416",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Zimmer",
+  "target": "room",
+  "example": "My room is small.",
+  "exampleDe": "Mein Zimmer ist klein."
+ },
+ {
+  "id": "en-v2417",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Tisch",
+  "target": "table",
+  "example": "Sit at the table.",
+  "exampleDe": "Setz dich an den Tisch."
+ },
+ {
+  "id": "en-v2418",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Stuhl",
+  "target": "chair",
+  "example": "Take a chair.",
+  "exampleDe": "Nimm dir einen Stuhl."
+ },
+ {
+  "id": "en-v2419",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Bett",
+  "target": "bed",
+  "example": "I'm going to bed.",
+  "exampleDe": "Ich gehe ins Bett."
+ },
+ {
+  "id": "en-v2420",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Auto",
+  "target": "car",
+  "example": "Where's your car?",
+  "exampleDe": "Wo ist dein Auto?"
+ },
+ {
+  "id": "en-v2421",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Straße",
+  "target": "street",
+  "example": "What street do you live on?",
+  "exampleDe": "In welcher Straße wohnst du?"
+ },
+ {
+  "id": "en-v2422",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Straße (Land-)",
+  "target": "road",
+  "example": "The road is closed.",
+  "exampleDe": "Die Straße ist gesperrt."
+ },
+ {
+  "id": "en-v2423",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Geld",
+  "target": "money",
+  "example": "I don't have any money.",
+  "exampleDe": "Ich habe kein Geld."
+ },
+ {
+  "id": "en-v2424",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Arbeit",
+  "target": "work",
+  "example": "I'm at work.",
+  "exampleDe": "Ich bin auf der Arbeit."
+ },
+ {
+  "id": "en-v2425",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Schule",
+  "target": "school",
+  "example": "The kids are at school.",
+  "exampleDe": "Die Kinder sind in der Schule."
+ },
+ {
+  "id": "en-v2426",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Buch",
+  "target": "book",
+  "example": "Have you read this book?",
+  "exampleDe": "Hast du dieses Buch gelesen?"
+ },
+ {
+  "id": "en-v2427",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Brief",
+  "target": "letter",
+  "example": "I got a letter from the bank.",
+  "exampleDe": "Ich habe einen Brief von der Bank bekommen."
+ },
+ {
+  "id": "en-v2428",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Wort",
+  "target": "word",
+  "example": "What does this word mean?",
+  "exampleDe": "Was bedeutet dieses Wort?"
+ },
+ {
+  "id": "en-v2429",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Sprache",
+  "target": "language",
+  "example": "How many languages do you speak?",
+  "exampleDe": "Wie viele Sprachen sprichst du?"
+ },
+ {
+  "id": "en-v2430",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Name",
+  "target": "name",
+  "example": "What's your name?",
+  "exampleDe": "Wie heißt du?"
+ },
+ {
+  "id": "en-v2431",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Nummer",
+  "target": "number",
+  "example": "What's your phone number?",
+  "exampleDe": "Wie ist deine Telefonnummer?"
+ },
+ {
+  "id": "en-v2432",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Farbe",
+  "target": "colour",
+  "example": "What's your favourite colour?",
+  "exampleDe": "Was ist deine Lieblingsfarbe?"
+ },
+ {
+  "id": "en-v2433",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Essen",
+  "target": "food",
+  "example": "The food here is great.",
+  "exampleDe": "Das Essen hier ist toll."
+ },
+ {
+  "id": "en-v2434",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Wasser",
+  "target": "water",
+  "example": "A glass of water, please.",
+  "exampleDe": "Ein Glas Wasser, bitte."
+ },
+ {
+  "id": "en-v2435",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Musik",
+  "target": "music",
+  "example": "What music do you like?",
+  "exampleDe": "Welche Musik magst du?"
+ },
+ {
+  "id": "en-v2436",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Film",
+  "target": "film (UK) / movie (US)",
+  "example": "Let's watch a film.",
+  "exampleDe": "Lass uns einen Film schauen."
+ },
+ {
+  "id": "en-v2437",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Spiel",
+  "target": "game",
+  "example": "It's just a game.",
+  "exampleDe": "Es ist nur ein Spiel."
+ },
+ {
+  "id": "en-v2438",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Party",
+  "target": "party",
+  "example": "Are you coming to the party?",
+  "exampleDe": "Kommst du zur Party?"
+ },
+ {
+  "id": "en-v2439",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Reise",
+  "target": "trip",
+  "example": "How was your trip?",
+  "exampleDe": "Wie war deine Reise?"
+ },
+ {
+  "id": "en-v2440",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Fahrkarte",
+  "target": "ticket",
+  "example": "I bought a ticket.",
+  "exampleDe": "Ich habe eine Fahrkarte gekauft."
+ },
+ {
+  "id": "en-v2441",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Morgen",
+  "target": "morning",
+  "example": "Good morning!",
+  "exampleDe": "Guten Morgen!"
+ },
+ {
+  "id": "en-v2442",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Nachmittag",
+  "target": "afternoon",
+  "example": "See you this afternoon.",
+  "exampleDe": "Bis heute Nachmittag."
+ },
+ {
+  "id": "en-v2443",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Abend",
+  "target": "evening",
+  "example": "Good evening!",
+  "exampleDe": "Guten Abend!"
+ },
+ {
+  "id": "en-v2444",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Nacht",
+  "target": "night",
+  "example": "Good night!",
+  "exampleDe": "Gute Nacht!"
+ },
+ {
+  "id": "en-v2445",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Woche",
+  "target": "week",
+  "example": "See you next week.",
+  "exampleDe": "Bis nächste Woche."
+ },
+ {
+  "id": "en-v2446",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Monat",
+  "target": "month",
+  "example": "I'm going away for a month.",
+  "exampleDe": "Ich bin einen Monat weg."
+ },
+ {
+  "id": "en-v2447",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Jahr",
+  "target": "year",
+  "example": "Happy New Year!",
+  "exampleDe": "Frohes neues Jahr!"
+ },
+ {
+  "id": "en-v2448",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Sommer",
+  "target": "summer",
+  "example": "I love summer.",
+  "exampleDe": "Ich liebe den Sommer."
+ },
+ {
+  "id": "en-v2449",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Winter",
+  "target": "winter",
+  "example": "Winter is long here.",
+  "exampleDe": "Der Winter ist hier lang."
+ },
+ {
+  "id": "en-v2450",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Frühling",
+  "target": "spring",
+  "example": "Spring is my favourite season.",
+  "exampleDe": "Frühling ist meine Lieblingsjahreszeit."
+ },
+ {
+  "id": "en-v2451",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Herbst",
+  "target": "autumn (UK) / fall (US)",
+  "example": "The leaves fall in autumn.",
+  "exampleDe": "Im Herbst fallen die Blätter."
+ },
+ {
+  "id": "en-v2452",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Jahreszeit",
+  "target": "season",
+  "example": "Which season do you like best?",
+  "exampleDe": "Welche Jahreszeit magst du am liebsten?"
+ },
+ {
+  "id": "en-v2453",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Sonne",
+  "target": "sun",
+  "example": "The sun is shining.",
+  "exampleDe": "Die Sonne scheint."
+ },
+ {
+  "id": "en-v2454",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Regen",
+  "target": "rain",
+  "example": "I love the sound of rain.",
+  "exampleDe": "Ich liebe das Geräusch von Regen."
+ },
+ {
+  "id": "en-v2455",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Schnee",
+  "target": "snow",
+  "example": "Look, snow!",
+  "exampleDe": "Schau, Schnee!"
+ },
+ {
+  "id": "en-v2456",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Wind",
+  "target": "wind",
+  "example": "The wind is very strong.",
+  "exampleDe": "Der Wind ist sehr stark."
+ },
+ {
+  "id": "en-v2457",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Himmel",
+  "target": "sky",
+  "example": "The sky is blue.",
+  "exampleDe": "Der Himmel ist blau."
+ },
+ {
+  "id": "en-v2458",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Meer",
+  "target": "sea",
+  "example": "I want to live by the sea.",
+  "exampleDe": "Ich will am Meer wohnen."
+ },
+ {
+  "id": "en-v2459",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Berg",
+  "target": "mountain",
+  "example": "We climbed a mountain.",
+  "exampleDe": "Wir sind auf einen Berg gestiegen."
+ },
+ {
+  "id": "en-v2460",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Fluss",
+  "target": "river",
+  "example": "The river is very wide.",
+  "exampleDe": "Der Fluss ist sehr breit."
+ },
+ {
+  "id": "en-v2461",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "See",
+  "target": "lake",
+  "example": "We swam in the lake.",
+  "exampleDe": "Wir sind im See geschwommen."
+ },
+ {
+  "id": "en-v2462",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Wald",
+  "target": "forest",
+  "example": "We walked through the forest.",
+  "exampleDe": "Wir gingen durch den Wald."
+ },
+ {
+  "id": "en-v2463",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Baum",
+  "target": "tree",
+  "example": "There's a big tree in the garden.",
+  "exampleDe": "Im Garten steht ein großer Baum."
+ },
+ {
+  "id": "en-v2464",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Blume",
+  "target": "flower",
+  "example": "What beautiful flowers!",
+  "exampleDe": "Was für schöne Blumen!"
+ },
+ {
+  "id": "en-v2465",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Hund",
+  "target": "dog",
+  "example": "Do you have a dog?",
+  "exampleDe": "Hast du einen Hund?"
+ },
+ {
+  "id": "en-v2466",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Katze",
+  "target": "cat",
+  "example": "My cat is called Max.",
+  "exampleDe": "Meine Katze heißt Max."
+ },
+ {
+  "id": "en-v2467",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Pferd",
+  "target": "horse",
+  "example": "She rides horses.",
+  "exampleDe": "Sie reitet."
+ },
+ {
+  "id": "en-v2468",
+  "topic": "Häufige Nomen (3)",
+  "level": "B1",
+  "de": "Fisch",
+  "target": "fish",
+  "example": "I don't eat fish.",
+  "exampleDe": "Ich esse keinen Fisch."
+ },
+ {
+  "id": "en-v2469",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Kunstwerk",
+  "target": "work of art",
+  "example": "It's a real work of art.",
+  "exampleDe": "Es ist ein echtes Kunstwerk."
+ },
+ {
+  "id": "en-v2470",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Gemälde",
+  "target": "painting",
+  "example": "It's a famous painting.",
+  "exampleDe": "Es ist ein berühmtes Gemälde."
+ },
+ {
+  "id": "en-v2471",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Skulptur",
+  "target": "sculpture",
+  "example": "There's a sculpture in the park.",
+  "exampleDe": "Im Park steht eine Skulptur."
+ },
+ {
+  "id": "en-v2472",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Galerie",
+  "target": "gallery",
+  "example": "We went to the National Gallery.",
+  "exampleDe": "Wir waren in der National Gallery."
+ },
+ {
+  "id": "en-v2473",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Künstler(in)",
+  "target": "artist",
+  "example": "She's a talented artist.",
+  "exampleDe": "Sie ist eine talentierte Künstlerin."
+ },
+ {
+  "id": "en-v2474",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Meisterwerk",
+  "target": "masterpiece",
+  "example": "It's a masterpiece.",
+  "exampleDe": "Es ist ein Meisterwerk."
+ },
+ {
+  "id": "en-v2475",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Porträt",
+  "target": "portrait",
+  "example": "a portrait of the Queen",
+  "exampleDe": "ein Porträt der Königin"
+ },
+ {
+  "id": "en-v2476",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Landschaftsbild",
+  "target": "landscape painting",
+  "example": "I love his landscape paintings.",
+  "exampleDe": "Ich liebe seine Landschaftsbilder."
+ },
+ {
+  "id": "en-v2477",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Fotografie",
+  "target": "photography",
+  "example": "She studied photography.",
+  "exampleDe": "Sie hat Fotografie studiert."
+ },
+ {
+  "id": "en-v2478",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Architektur",
+  "target": "architecture",
+  "example": "I love Gothic architecture.",
+  "exampleDe": "Ich liebe gotische Architektur."
+ },
+ {
+  "id": "en-v2479",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Denkmal",
+  "target": "monument",
+  "example": "It's a national monument.",
+  "exampleDe": "Es ist ein Nationaldenkmal."
+ },
+ {
+  "id": "en-v2480",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Erbe",
+  "target": "heritage",
+  "example": "It's part of our cultural heritage.",
+  "exampleDe": "Es ist Teil unseres kulturellen Erbes."
+ },
+ {
+  "id": "en-v2481",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Theater",
+  "target": "theatre",
+  "example": "We're going to the theatre tonight.",
+  "exampleDe": "Wir gehen heute Abend ins Theater."
+ },
+ {
+  "id": "en-v2482",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Bühne",
+  "target": "stage",
+  "example": "She's on stage now.",
+  "exampleDe": "Sie ist jetzt auf der Bühne."
+ },
+ {
+  "id": "en-v2483",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Publikum",
+  "target": "crowd",
+  "example": "The crowd cheered.",
+  "exampleDe": "Die Menge jubelte."
+ },
+ {
+  "id": "en-v2484",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "klatschen",
+  "target": "to clap",
+  "example": "Everyone clapped.",
+  "exampleDe": "Alle klatschten."
+ },
+ {
+  "id": "en-v2485",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Pause (Theater)",
+  "target": "interval",
+  "example": "We had a drink in the interval.",
+  "exampleDe": "Wir tranken in der Pause etwas."
+ },
+ {
+  "id": "en-v2486",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Orchester",
+  "target": "orchestra",
+  "example": "She plays in an orchestra.",
+  "exampleDe": "Sie spielt in einem Orchester."
+ },
+ {
+  "id": "en-v2487",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Dirigent(in)",
+  "target": "conductor",
+  "example": "The conductor was brilliant.",
+  "exampleDe": "Der Dirigent war brillant."
+ },
+ {
+  "id": "en-v2488",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Band",
+  "target": "band",
+  "example": "He plays in a band.",
+  "exampleDe": "Er spielt in einer Band."
+ },
+ {
+  "id": "en-v2489",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Album",
+  "target": "album",
+  "example": "Their new album is great.",
+  "exampleDe": "Ihr neues Album ist super."
+ },
+ {
+  "id": "en-v2490",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Liedtext",
+  "target": "lyrics",
+  "example": "I love the lyrics.",
+  "exampleDe": "Ich liebe den Text."
+ },
+ {
+  "id": "en-v2491",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Melodie",
+  "target": "tune",
+  "example": "It's a catchy tune.",
+  "exampleDe": "Es ist eine eingängige Melodie."
+ },
+ {
+  "id": "en-v2492",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Festival",
+  "target": "festival",
+  "example": "We went to a music festival.",
+  "exampleDe": "Wir waren auf einem Musikfestival."
+ },
+ {
+  "id": "en-v2493",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Eintrittskarte",
+  "target": "admission",
+  "example": "Admission is free.",
+  "exampleDe": "Der Eintritt ist frei."
+ },
+ {
+  "id": "en-v2494",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Gedicht",
+  "target": "poem",
+  "example": "She wrote a poem.",
+  "exampleDe": "Sie schrieb ein Gedicht."
+ },
+ {
+  "id": "en-v2495",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Dichter(in)",
+  "target": "poet",
+  "example": "Shakespeare was a great poet.",
+  "exampleDe": "Shakespeare war ein großer Dichter."
+ },
+ {
+  "id": "en-v2496",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Literatur",
+  "target": "literature",
+  "example": "I studied English literature.",
+  "exampleDe": "Ich habe englische Literatur studiert."
+ },
+ {
+  "id": "en-v2497",
+  "topic": "Kunst & Kultur",
+  "level": "B2",
+  "de": "Schriftsteller(in)",
+  "target": "writer",
+  "example": "She's a well-known writer.",
+  "exampleDe": "Sie ist eine bekannte Schriftstellerin."
+ },
+ {
+  "id": "en-v2498",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "aufschlussreich",
+  "target": "revealing",
+  "example": "It was a revealing interview.",
+  "exampleDe": "Es war ein aufschlussreiches Interview."
+ },
+ {
+  "id": "en-v2499",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "zum Nachdenken anregend",
+  "target": "thought-provoking",
+  "example": "a thought-provoking film",
+  "exampleDe": "ein Film, der zum Nachdenken anregt"
+ },
+ {
+  "id": "en-v2500",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "fesselnd",
+  "target": "gripping",
+  "example": "a gripping novel",
+  "exampleDe": "ein fesselnder Roman"
+ },
+ {
+  "id": "en-v2501",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "ergreifend",
+  "target": "moving",
+  "example": "It was a moving speech.",
+  "exampleDe": "Es war eine ergreifende Rede."
+ },
+ {
+  "id": "en-v2502",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "herzzerreißend",
+  "target": "heartbreaking",
+  "example": "a heartbreaking story",
+  "exampleDe": "eine herzzerreißende Geschichte"
+ },
+ {
+  "id": "en-v2503",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "urkomisch",
+  "target": "hilarious",
+  "example": "The film was hilarious.",
+  "exampleDe": "Der Film war urkomisch."
+ },
+ {
+  "id": "en-v2504",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "vorhersehbar",
+  "target": "predictable",
+  "example": "The ending was predictable.",
+  "exampleDe": "Das Ende war vorhersehbar."
+ },
+ {
+  "id": "en-v2505",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "überbewertet",
+  "target": "overrated",
+  "example": "The restaurant is overrated.",
+  "exampleDe": "Das Restaurant ist überbewertet."
+ },
+ {
+  "id": "en-v2506",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "unterschätzt",
+  "target": "underrated",
+  "example": "It's an underrated film.",
+  "exampleDe": "Es ist ein unterschätzter Film."
+ },
+ {
+  "id": "en-v2507",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "anspruchsvoll (Kunst)",
+  "target": "sophisticated",
+  "example": "a sophisticated audience",
+  "exampleDe": "ein anspruchsvolles Publikum"
+ },
+ {
+  "id": "en-v2508",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "kitschig",
+  "target": "cheesy",
+  "example": "The song is a bit cheesy.",
+  "exampleDe": "Das Lied ist etwas kitschig."
+ },
+ {
+  "id": "en-v2509",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "geschmacklos",
+  "target": "tasteless",
+  "example": "a tasteless joke",
+  "exampleDe": "ein geschmackloser Witz"
+ },
+ {
+  "id": "en-v2510",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "zeitlos",
+  "target": "timeless",
+  "example": "a timeless classic",
+  "exampleDe": "ein zeitloser Klassiker"
+ },
+ {
+  "id": "en-v2511",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "kultig",
+  "target": "iconic",
+  "example": "an iconic building",
+  "exampleDe": "ein ikonisches Gebäude"
+ },
+ {
+  "id": "en-v2512",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "unvergesslich",
+  "target": "unforgettable",
+  "example": "an unforgettable evening",
+  "exampleDe": "ein unvergesslicher Abend"
+ },
+ {
+  "id": "en-v2513",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "beeindruckend (stark)",
+  "target": "striking",
+  "example": "a striking resemblance",
+  "exampleDe": "eine auffallende Ähnlichkeit"
+ },
+ {
+  "id": "en-v2514",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "unauffällig",
+  "target": "inconspicuous",
+  "example": "He tried to look inconspicuous.",
+  "exampleDe": "Er versuchte, unauffällig zu wirken."
+ },
+ {
+  "id": "en-v2515",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "lebendig (lebhaft)",
+  "target": "vibrant",
+  "example": "a vibrant city",
+  "exampleDe": "eine pulsierende Stadt"
+ },
+ {
+  "id": "en-v2516",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "trostlos",
+  "target": "bleak",
+  "example": "The future looks bleak.",
+  "exampleDe": "Die Zukunft sieht düster aus."
+ },
+ {
+  "id": "en-v2517",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "heruntergekommen",
+  "target": "run-down",
+  "example": "a run-down area",
+  "exampleDe": "eine heruntergekommene Gegend"
+ },
+ {
+  "id": "en-v2518",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "gemütlich",
+  "target": "cosy",
+  "example": "a cosy pub",
+  "exampleDe": "ein gemütlicher Pub"
+ },
+ {
+  "id": "en-v2519",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "geräumig",
+  "target": "spacious",
+  "example": "The flat is very spacious.",
+  "exampleDe": "Die Wohnung ist sehr geräumig."
+ },
+ {
+  "id": "en-v2520",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "beengt",
+  "target": "cramped",
+  "example": "The room is a bit cramped.",
+  "exampleDe": "Das Zimmer ist etwas beengt."
+ },
+ {
+  "id": "en-v2521",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "abgelegen",
+  "target": "secluded",
+  "example": "a secluded beach",
+  "exampleDe": "ein abgelegener Strand"
+ },
+ {
+  "id": "en-v2522",
+  "topic": "Adjektive C1 (3)",
+  "level": "C1",
+  "de": "lärmend, belebt",
+  "target": "bustling",
+  "example": "a bustling market",
+  "exampleDe": "ein belebter Markt"
+ },
+ {
+  "id": "en-v2523",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "ins Schwarze treffen",
+  "target": "to hit the mark",
+  "example": "Your comment hit the mark.",
+  "exampleDe": "Dein Kommentar traf ins Schwarze."
+ },
+ {
+  "id": "en-v2524",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "die Nase vorn haben",
+  "target": "to have the edge",
+  "example": "They have the edge over us.",
+  "exampleDe": "Sie haben die Nase vorn."
+ },
+ {
+  "id": "en-v2525",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "sich auf dünnem Eis bewegen",
+  "target": "to be on thin ice",
+  "example": "You're on thin ice.",
+  "exampleDe": "Du bewegst dich auf dünnem Eis."
+ },
+ {
+  "id": "en-v2526",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "alles auf eine Karte setzen",
+  "target": "to go for broke",
+  "example": "We decided to go for broke.",
+  "exampleDe": "Wir beschlossen, alles auf eine Karte zu setzen."
+ },
+ {
+  "id": "en-v2527",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "den Kürzeren ziehen",
+  "target": "to draw the short straw",
+  "example": "I drew the short straw.",
+  "exampleDe": "Ich habe den Kürzeren gezogen."
+ },
+ {
+  "id": "en-v2528",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "ins Gras beißen",
+  "target": "to bite the dust",
+  "example": "Another shop has bitten the dust.",
+  "exampleDe": "Schon wieder hat ein Laden dichtgemacht."
+ },
+ {
+  "id": "en-v2529",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "reinen Tisch machen",
+  "target": "to wipe the slate clean",
+  "example": "Let's wipe the slate clean.",
+  "exampleDe": "Machen wir reinen Tisch."
+ },
+ {
+  "id": "en-v2530",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "den Bogen überspannen",
+  "target": "to overstep the mark",
+  "example": "He overstepped the mark.",
+  "exampleDe": "Er hat den Bogen überspannt."
+ },
+ {
+  "id": "en-v2531",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "etwas auf die lange Bank schieben",
+  "target": "to put on the back burner",
+  "example": "The project is on the back burner.",
+  "exampleDe": "Das Projekt liegt auf Eis."
+ },
+ {
+  "id": "en-v2532",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "wie ein Fisch auf dem Trockenen",
+  "target": "like a fish out of water",
+  "example": "I felt like a fish out of water.",
+  "exampleDe": "Ich fühlte mich fehl am Platz."
+ },
+ {
+  "id": "en-v2533",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "zwischen den Stühlen sitzen",
+  "target": "to be caught in the middle",
+  "example": "I'm caught in the middle.",
+  "exampleDe": "Ich sitze zwischen den Stühlen."
+ },
+ {
+  "id": "en-v2534",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "gute Miene zum bösen Spiel",
+  "target": "to put on a brave face",
+  "example": "She put on a brave face.",
+  "exampleDe": "Sie machte gute Miene zum bösen Spiel."
+ },
+ {
+  "id": "en-v2535",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "im Dunkeln tappen",
+  "target": "to be in the dark",
+  "example": "We're still in the dark.",
+  "exampleDe": "Wir tappen noch im Dunkeln."
+ },
+ {
+  "id": "en-v2536",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "wie die Faust aufs Auge",
+  "target": "to stick out like a sore thumb",
+  "example": "He sticks out like a sore thumb.",
+  "exampleDe": "Er fällt total auf."
+ },
+ {
+  "id": "en-v2537",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "jemandem reinen Wein einschenken",
+  "target": "to come clean",
+  "example": "He finally came clean.",
+  "exampleDe": "Er hat endlich reinen Tisch gemacht."
+ },
+ {
+  "id": "en-v2538",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "seine Karten offen legen",
+  "target": "to show your hand",
+  "example": "Don't show your hand too early.",
+  "exampleDe": "Leg deine Karten nicht zu früh offen."
+ },
+ {
+  "id": "en-v2539",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "Öl ins Feuer gießen",
+  "target": "to add fuel to the fire",
+  "example": "Don't add fuel to the fire.",
+  "exampleDe": "Gieß kein Öl ins Feuer."
+ },
+ {
+  "id": "en-v2540",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "den Faden verlieren",
+  "target": "to lose the thread",
+  "example": "Sorry, I've lost the thread.",
+  "exampleDe": "Sorry, ich habe den Faden verloren."
+ },
+ {
+  "id": "en-v2541",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "auf dem Holzweg sein",
+  "target": "to bark up the wrong tree",
+  "example": "You're barking up the wrong tree.",
+  "exampleDe": "Du bist auf dem Holzweg."
+ },
+ {
+  "id": "en-v2542",
+  "topic": "Redewendungen C2",
+  "level": "C2",
+  "de": "die Daumen drehen",
+  "target": "to twiddle your thumbs",
+  "example": "I sat there twiddling my thumbs.",
+  "exampleDe": "Ich saß da und drehte Däumchen."
  }
 ]
