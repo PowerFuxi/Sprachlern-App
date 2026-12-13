@@ -6136,5 +6136,1076 @@
   "target": "to drop by",
   "example": "I'll drop by later.",
   "exampleDe": "Ich schau später vorbei."
+ },
+ {
+  "id": "en-v683",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "erreichen",
+  "target": "to reach",
+  "example": "We reached the hotel at midnight.",
+  "exampleDe": "Wir erreichten das Hotel um Mitternacht."
+ },
+ {
+  "id": "en-v684",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "reparieren",
+  "target": "to repair",
+  "example": "Can you repair my bike?",
+  "exampleDe": "Kannst du mein Fahrrad reparieren?"
+ },
+ {
+  "id": "en-v685",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "vergeben",
+  "target": "to forgive",
+  "example": "Please forgive me.",
+  "exampleDe": "Bitte vergib mir."
+ },
+ {
+  "id": "en-v686",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "verlangen, fordern",
+  "target": "to demand",
+  "example": "They demanded an apology.",
+  "exampleDe": "Sie forderten eine Entschuldigung."
+ },
+ {
+  "id": "en-v687",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "verstecken",
+  "target": "to hide",
+  "example": "Where did you hide the keys?",
+  "exampleDe": "Wo hast du die Schlüssel versteckt?"
+ },
+ {
+  "id": "en-v688",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "werfen",
+  "target": "to throw",
+  "example": "Don't throw it away!",
+  "exampleDe": "Wirf es nicht weg!"
+ },
+ {
+  "id": "en-v689",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "fangen",
+  "target": "to catch",
+  "example": "I caught the last bus.",
+  "exampleDe": "Ich habe den letzten Bus erwischt."
+ },
+ {
+  "id": "en-v690",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "ziehen",
+  "target": "to pull",
+  "example": "Pull the door, don't push it.",
+  "exampleDe": "Zieh die Tür, nicht drücken."
+ },
+ {
+  "id": "en-v691",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "drücken, schieben",
+  "target": "to push",
+  "example": "Push the button.",
+  "exampleDe": "Drück den Knopf."
+ },
+ {
+  "id": "en-v692",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "füllen",
+  "target": "to fill",
+  "example": "Fill the glass with water.",
+  "exampleDe": "Füll das Glas mit Wasser."
+ },
+ {
+  "id": "en-v693",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "zählen",
+  "target": "to count",
+  "example": "Count to ten.",
+  "exampleDe": "Zähl bis zehn."
+ },
+ {
+  "id": "en-v694",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "messen",
+  "target": "to measure",
+  "example": "Measure the room first.",
+  "exampleDe": "Miss zuerst das Zimmer aus."
+ },
+ {
+  "id": "en-v695",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "wiegen",
+  "target": "to weigh",
+  "example": "How much does it weigh?",
+  "exampleDe": "Wie viel wiegt es?"
+ },
+ {
+  "id": "en-v696",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "schulden",
+  "target": "to owe",
+  "example": "I owe you a drink.",
+  "exampleDe": "Ich schulde dir einen Drink."
+ },
+ {
+  "id": "en-v697",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "bestellen",
+  "target": "to order",
+  "example": "Have you ordered yet?",
+  "exampleDe": "Habt ihr schon bestellt?"
+ },
+ {
+  "id": "en-v698",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "buchen, reservieren",
+  "target": "to book",
+  "example": "I've booked a table for two.",
+  "exampleDe": "Ich habe einen Tisch für zwei reserviert."
+ },
+ {
+  "id": "en-v699",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "absagen",
+  "target": "to cancel",
+  "example": "The flight was cancelled.",
+  "exampleDe": "Der Flug wurde gestrichen."
+ },
+ {
+  "id": "en-v700",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "verschieben",
+  "target": "to postpone",
+  "example": "The meeting has been postponed.",
+  "exampleDe": "Das Meeting wurde verschoben."
+ },
+ {
+  "id": "en-v701",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "sich kümmern um",
+  "target": "to take care of",
+  "example": "Who takes care of the dog?",
+  "exampleDe": "Wer kümmert sich um den Hund?"
+ },
+ {
+  "id": "en-v702",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "sich bewerben",
+  "target": "to apply",
+  "example": "She applied for the job.",
+  "exampleDe": "Sie hat sich auf die Stelle beworben."
+ },
+ {
+  "id": "en-v703",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "sich verletzen",
+  "target": "to get hurt",
+  "example": "Nobody got hurt.",
+  "exampleDe": "Niemand wurde verletzt."
+ },
+ {
+  "id": "en-v704",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "aufwachen",
+  "target": "to wake up",
+  "example": "I woke up at six.",
+  "exampleDe": "Ich bin um sechs aufgewacht."
+ },
+ {
+  "id": "en-v705",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "einschlafen",
+  "target": "to fall asleep",
+  "example": "I fell asleep on the sofa.",
+  "exampleDe": "Ich bin auf dem Sofa eingeschlafen."
+ },
+ {
+  "id": "en-v706",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "sich anziehen",
+  "target": "to get dressed",
+  "example": "Get dressed, we're late!",
+  "exampleDe": "Zieh dich an, wir sind spät dran!"
+ },
+ {
+  "id": "en-v707",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "sich beeilen",
+  "target": "to hurry up",
+  "example": "Hurry up, the train is leaving!",
+  "exampleDe": "Beeil dich, der Zug fährt ab!"
+ },
+ {
+  "id": "en-v708",
+  "topic": "Häufige Verben (2)",
+  "level": "B1",
+  "de": "sich verlaufen",
+  "target": "to get lost",
+  "example": "We got lost in the old town.",
+  "exampleDe": "Wir haben uns in der Altstadt verlaufen."
+ },
+ {
+  "id": "en-v709",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Ratschlag",
+  "target": "advice",
+  "example": "Can I give you some advice?",
+  "exampleDe": "Darf ich dir einen Rat geben?"
+ },
+ {
+  "id": "en-v710",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Ergebnis",
+  "target": "result",
+  "example": "The results are good.",
+  "exampleDe": "Die Ergebnisse sind gut."
+ },
+ {
+  "id": "en-v711",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Unterschied",
+  "target": "difference",
+  "example": "What's the difference?",
+  "exampleDe": "Was ist der Unterschied?"
+ },
+ {
+  "id": "en-v712",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Fehler",
+  "target": "mistake",
+  "example": "Everybody makes mistakes.",
+  "exampleDe": "Jeder macht Fehler."
+ },
+ {
+  "id": "en-v713",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Erfolg",
+  "target": "success",
+  "example": "The party was a big success.",
+  "exampleDe": "Die Party war ein großer Erfolg."
+ },
+ {
+  "id": "en-v714",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Ziel",
+  "target": "goal",
+  "example": "What's your goal for this year?",
+  "exampleDe": "Was ist dein Ziel für dieses Jahr?"
+ },
+ {
+  "id": "en-v715",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Gewohnheit",
+  "target": "habit",
+  "example": "It's a bad habit.",
+  "exampleDe": "Das ist eine schlechte Angewohnheit."
+ },
+ {
+  "id": "en-v716",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Ruhe, Frieden",
+  "target": "peace",
+  "example": "I need some peace and quiet.",
+  "exampleDe": "Ich brauche etwas Ruhe."
+ },
+ {
+  "id": "en-v717",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Lärm",
+  "target": "noise",
+  "example": "What's that noise?",
+  "exampleDe": "Was ist das für ein Geräusch?"
+ },
+ {
+  "id": "en-v718",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Geruch",
+  "target": "smell",
+  "example": "I love the smell of coffee.",
+  "exampleDe": "Ich liebe den Duft von Kaffee."
+ },
+ {
+  "id": "en-v719",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Geschmack",
+  "target": "taste",
+  "example": "It has a strange taste.",
+  "exampleDe": "Es hat einen seltsamen Geschmack."
+ },
+ {
+  "id": "en-v720",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Gewicht",
+  "target": "weight",
+  "example": "I've lost some weight.",
+  "exampleDe": "Ich habe etwas abgenommen."
+ },
+ {
+  "id": "en-v721",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Teil",
+  "target": "part",
+  "example": "This is the best part.",
+  "exampleDe": "Das ist der beste Teil."
+ },
+ {
+  "id": "en-v722",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Ende",
+  "target": "end",
+  "example": "See you at the end of the week.",
+  "exampleDe": "Bis Ende der Woche."
+ },
+ {
+  "id": "en-v723",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Anfang",
+  "target": "beginning",
+  "example": "I didn't like it at the beginning.",
+  "exampleDe": "Am Anfang mochte ich es nicht."
+ },
+ {
+  "id": "en-v724",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Hälfte",
+  "target": "half",
+  "example": "Half of the cake is gone.",
+  "exampleDe": "Die Hälfte des Kuchens ist weg."
+ },
+ {
+  "id": "en-v725",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Gesellschaft (Begleitung)",
+  "target": "company",
+  "example": "Thanks for the company.",
+  "exampleDe": "Danke für die Gesellschaft."
+ },
+ {
+  "id": "en-v726",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Gerät",
+  "target": "device",
+  "example": "Turn off all devices, please.",
+  "exampleDe": "Bitte schalten Sie alle Geräte aus."
+ },
+ {
+  "id": "en-v727",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Werkzeug",
+  "target": "tool",
+  "example": "I need the right tools.",
+  "exampleDe": "Ich brauche das richtige Werkzeug."
+ },
+ {
+  "id": "en-v728",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Schachtel, Karton",
+  "target": "box",
+  "example": "Put it in the box.",
+  "exampleDe": "Leg es in den Karton."
+ },
+ {
+  "id": "en-v729",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Tasche, Beutel",
+  "target": "bag",
+  "example": "Can I have a bag, please?",
+  "exampleDe": "Kann ich eine Tüte haben, bitte?"
+ },
+ {
+  "id": "en-v730",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Preis (Gewinn)",
+  "target": "prize",
+  "example": "She won first prize.",
+  "exampleDe": "Sie hat den ersten Preis gewonnen."
+ },
+ {
+  "id": "en-v731",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Ausweis",
+  "target": "ID",
+  "example": "Can I see your ID, please?",
+  "exampleDe": "Darf ich Ihren Ausweis sehen?"
+ },
+ {
+  "id": "en-v732",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Verabredung, Datum",
+  "target": "date",
+  "example": "What's the date today?",
+  "exampleDe": "Welches Datum ist heute?"
+ },
+ {
+  "id": "en-v733",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Gebühr",
+  "target": "fee",
+  "example": "There's a small fee.",
+  "exampleDe": "Es gibt eine kleine Gebühr."
+ },
+ {
+  "id": "en-v734",
+  "topic": "Häufige Nomen (2)",
+  "level": "B1",
+  "de": "Miete",
+  "target": "rent",
+  "example": "The rent is too high.",
+  "exampleDe": "Die Miete ist zu hoch."
+ },
+ {
+  "id": "en-v735",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "gefährlich",
+  "target": "dangerous",
+  "example": "It's dangerous to swim here.",
+  "exampleDe": "Es ist gefährlich, hier zu schwimmen."
+ },
+ {
+  "id": "en-v736",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "sicher (geschützt)",
+  "target": "safe",
+  "example": "Is it safe to walk at night?",
+  "exampleDe": "Ist es sicher, nachts zu laufen?"
+ },
+ {
+  "id": "en-v737",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "sicher (überzeugt)",
+  "target": "sure",
+  "example": "Are you sure?",
+  "exampleDe": "Bist du sicher?"
+ },
+ {
+  "id": "en-v738",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "möglich",
+  "target": "possible",
+  "example": "Is it possible to change the date?",
+  "exampleDe": "Ist es möglich, das Datum zu ändern?"
+ },
+ {
+  "id": "en-v739",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "wahrscheinlich",
+  "target": "likely",
+  "example": "It's likely to rain.",
+  "exampleDe": "Es wird wahrscheinlich regnen."
+ },
+ {
+  "id": "en-v740",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "nützlich",
+  "target": "useful",
+  "example": "That's a useful tip.",
+  "exampleDe": "Das ist ein nützlicher Tipp."
+ },
+ {
+  "id": "en-v741",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "nutzlos",
+  "target": "useless",
+  "example": "This map is useless.",
+  "exampleDe": "Diese Karte ist nutzlos."
+ },
+ {
+  "id": "en-v742",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "voll (Menschen)",
+  "target": "crowded",
+  "example": "The beach was crowded.",
+  "exampleDe": "Der Strand war überfüllt."
+ },
+ {
+  "id": "en-v743",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "leer",
+  "target": "empty",
+  "example": "The fridge is empty.",
+  "exampleDe": "Der Kühlschrank ist leer."
+ },
+ {
+  "id": "en-v744",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "nass",
+  "target": "wet",
+  "example": "My shoes are wet.",
+  "exampleDe": "Meine Schuhe sind nass."
+ },
+ {
+  "id": "en-v745",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "trocken",
+  "target": "dry",
+  "example": "Is the washing dry yet?",
+  "exampleDe": "Ist die Wäsche schon trocken?"
+ },
+ {
+  "id": "en-v746",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "laut",
+  "target": "loud",
+  "example": "The music is too loud.",
+  "exampleDe": "Die Musik ist zu laut."
+ },
+ {
+  "id": "en-v747",
+  "topic": "Häufige Adjektive (2)",
+  "level": "B1",
+  "de": "leise, ruhig",
+  "target": "quiet",
+  "example": "It's quiet here.",
+  "exampleDe": "Hier ist es ruhig."
+ },
+ {
+  "id": "en-v748",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Arbeitslosigkeit",
+  "target": "unemployment",
+  "example": "Unemployment has fallen.",
+  "exampleDe": "Die Arbeitslosigkeit ist gesunken."
+ },
+ {
+  "id": "en-v749",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Steuer",
+  "target": "tax",
+  "example": "Taxes are going up.",
+  "exampleDe": "Die Steuern steigen."
+ },
+ {
+  "id": "en-v750",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Rente",
+  "target": "pension",
+  "example": "He lives on a small pension.",
+  "exampleDe": "Er lebt von einer kleinen Rente."
+ },
+ {
+  "id": "en-v751",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Beförderung",
+  "target": "promotion",
+  "example": "She got a promotion.",
+  "exampleDe": "Sie wurde befördert."
+ },
+ {
+  "id": "en-v752",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Vorgesetzte(r)",
+  "target": "line manager",
+  "example": "Talk to your line manager.",
+  "exampleDe": "Sprich mit deiner Vorgesetzten."
+ },
+ {
+  "id": "en-v753",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Lebenslauf",
+  "target": "CV",
+  "example": "Send us your CV.",
+  "exampleDe": "Schicken Sie uns Ihren Lebenslauf."
+ },
+ {
+  "id": "en-v754",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Fähigkeit",
+  "target": "skill",
+  "example": "Communication skills are important.",
+  "exampleDe": "Kommunikationsfähigkeit ist wichtig."
+ },
+ {
+  "id": "en-v755",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Verantwortung",
+  "target": "responsibility",
+  "example": "It's your responsibility.",
+  "exampleDe": "Das ist deine Verantwortung."
+ },
+ {
+  "id": "en-v756",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Gewerkschaft",
+  "target": "union",
+  "example": "He joined the union.",
+  "exampleDe": "Er ist der Gewerkschaft beigetreten."
+ },
+ {
+  "id": "en-v757",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Streik",
+  "target": "strike",
+  "example": "The train drivers are on strike.",
+  "exampleDe": "Die Lokführer streiken."
+ },
+ {
+  "id": "en-v758",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Ehrenamtliche(r)",
+  "target": "volunteer",
+  "example": "We need more volunteers.",
+  "exampleDe": "Wir brauchen mehr Freiwillige."
+ },
+ {
+  "id": "en-v759",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Verbrechen",
+  "target": "crime",
+  "example": "Crime is rising in the area.",
+  "exampleDe": "Die Kriminalität in der Gegend steigt."
+ },
+ {
+  "id": "en-v760",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Zeuge, Zeugin",
+  "target": "witness",
+  "example": "Were there any witnesses?",
+  "exampleDe": "Gab es Zeugen?"
+ },
+ {
+  "id": "en-v761",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Gerichtsverfahren",
+  "target": "trial",
+  "example": "The trial starts tomorrow.",
+  "exampleDe": "Der Prozess beginnt morgen."
+ },
+ {
+  "id": "en-v762",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Strafe (Geld)",
+  "target": "fine",
+  "example": "I got a parking fine.",
+  "exampleDe": "Ich habe einen Strafzettel bekommen."
+ },
+ {
+  "id": "en-v763",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Einwanderung",
+  "target": "immigration",
+  "example": "Immigration is a big topic.",
+  "exampleDe": "Einwanderung ist ein großes Thema."
+ },
+ {
+  "id": "en-v764",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Gleichberechtigung",
+  "target": "equality",
+  "example": "They fight for equality.",
+  "exampleDe": "Sie kämpfen für Gleichberechtigung."
+ },
+ {
+  "id": "en-v765",
+  "topic": "Arbeit & Gesellschaft",
+  "level": "B2",
+  "de": "Vorurteil",
+  "target": "prejudice",
+  "example": "We must fight prejudice.",
+  "exampleDe": "Wir müssen Vorurteile bekämpfen."
+ },
+ {
+  "id": "en-v766",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Umweltverschmutzung",
+  "target": "pollution",
+  "example": "Air pollution is a problem here.",
+  "exampleDe": "Luftverschmutzung ist hier ein Problem."
+ },
+ {
+  "id": "en-v767",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "erneuerbar",
+  "target": "renewable",
+  "example": "We use renewable energy.",
+  "exampleDe": "Wir nutzen erneuerbare Energie."
+ },
+ {
+  "id": "en-v768",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "recyceln",
+  "target": "to recycle",
+  "example": "We recycle glass and paper.",
+  "exampleDe": "Wir recyceln Glas und Papier."
+ },
+ {
+  "id": "en-v769",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Dürre",
+  "target": "drought",
+  "example": "The drought lasted months.",
+  "exampleDe": "Die Dürre dauerte Monate."
+ },
+ {
+  "id": "en-v770",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Überschwemmung",
+  "target": "flood",
+  "example": "The flood destroyed many homes.",
+  "exampleDe": "Die Überschwemmung zerstörte viele Häuser."
+ },
+ {
+  "id": "en-v771",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Tierart",
+  "target": "species",
+  "example": "This species is endangered.",
+  "exampleDe": "Diese Art ist bedroht."
+ },
+ {
+  "id": "en-v772",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "vom Aussterben bedroht",
+  "target": "endangered",
+  "example": "Tigers are endangered.",
+  "exampleDe": "Tiger sind vom Aussterben bedroht."
+ },
+ {
+  "id": "en-v773",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Lebensraum",
+  "target": "habitat",
+  "example": "They are losing their habitat.",
+  "exampleDe": "Sie verlieren ihren Lebensraum."
+ },
+ {
+  "id": "en-v774",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Treibhausgas",
+  "target": "greenhouse gas",
+  "example": "Cars produce greenhouse gases.",
+  "exampleDe": "Autos erzeugen Treibhausgase."
+ },
+ {
+  "id": "en-v775",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Fußabdruck (CO₂)",
+  "target": "carbon footprint",
+  "example": "Reduce your carbon footprint.",
+  "exampleDe": "Verkleinere deinen CO₂-Fußabdruck."
+ },
+ {
+  "id": "en-v776",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Studie",
+  "target": "study",
+  "example": "A new study was published.",
+  "exampleDe": "Eine neue Studie wurde veröffentlicht."
+ },
+ {
+  "id": "en-v777",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Experiment, Versuch",
+  "target": "experiment",
+  "example": "The experiment failed.",
+  "exampleDe": "Das Experiment ist gescheitert."
+ },
+ {
+  "id": "en-v778",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Entdeckung",
+  "target": "discovery",
+  "example": "It was an important discovery.",
+  "exampleDe": "Es war eine wichtige Entdeckung."
+ },
+ {
+  "id": "en-v779",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Erfindung",
+  "target": "invention",
+  "example": "The wheel is an old invention.",
+  "exampleDe": "Das Rad ist eine alte Erfindung."
+ },
+ {
+  "id": "en-v780",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Theorie",
+  "target": "theory",
+  "example": "It's just a theory.",
+  "exampleDe": "Das ist nur eine Theorie."
+ },
+ {
+  "id": "en-v781",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Weltraum",
+  "target": "space",
+  "example": "He wants to travel to space.",
+  "exampleDe": "Er will ins Weltall reisen."
+ },
+ {
+  "id": "en-v782",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Planet",
+  "target": "planet",
+  "example": "We only have one planet.",
+  "exampleDe": "Wir haben nur einen Planeten."
+ },
+ {
+  "id": "en-v783",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Oberfläche",
+  "target": "surface",
+  "example": "The surface is smooth.",
+  "exampleDe": "Die Oberfläche ist glatt."
+ },
+ {
+  "id": "en-v784",
+  "topic": "Umwelt & Wissenschaft",
+  "level": "B2",
+  "de": "Temperatur",
+  "target": "temperature",
+  "example": "The temperature dropped quickly.",
+  "exampleDe": "Die Temperatur fiel schnell."
+ },
+ {
+  "id": "en-v785",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Artikel",
+  "target": "article",
+  "example": "I read an interesting article.",
+  "exampleDe": "Ich habe einen interessanten Artikel gelesen."
+ },
+ {
+  "id": "en-v786",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Journalist(in)",
+  "target": "journalist",
+  "example": "She's a journalist for the BBC.",
+  "exampleDe": "Sie ist Journalistin bei der BBC."
+ },
+ {
+  "id": "en-v787",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Werbung (Anzeige)",
+  "target": "advert",
+  "example": "I hate adverts on YouTube.",
+  "exampleDe": "Ich hasse Werbung auf YouTube."
+ },
+ {
+  "id": "en-v788",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Abonnement",
+  "target": "subscription",
+  "example": "I cancelled my subscription.",
+  "exampleDe": "Ich habe mein Abo gekündigt."
+ },
+ {
+  "id": "en-v789",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "hochladen",
+  "target": "to upload",
+  "example": "I uploaded the photos.",
+  "exampleDe": "Ich habe die Fotos hochgeladen."
+ },
+ {
+  "id": "en-v790",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Passwort",
+  "target": "password",
+  "example": "I forgot my password.",
+  "exampleDe": "Ich habe mein Passwort vergessen."
+ },
+ {
+  "id": "en-v791",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Beitrag (Online)",
+  "target": "post",
+  "example": "Your post got a lot of likes.",
+  "exampleDe": "Dein Beitrag hat viele Likes bekommen."
+ },
+ {
+  "id": "en-v792",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Follower, Anhänger",
+  "target": "follower",
+  "example": "She has a million followers.",
+  "exampleDe": "Sie hat eine Million Follower."
+ },
+ {
+  "id": "en-v793",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Falschnachrichten",
+  "target": "fake news",
+  "example": "Be careful of fake news.",
+  "exampleDe": "Pass auf Falschnachrichten auf."
+ },
+ {
+  "id": "en-v794",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Quelle",
+  "target": "source",
+  "example": "Always check the source.",
+  "exampleDe": "Prüf immer die Quelle."
+ },
+ {
+  "id": "en-v795",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Bildschirm",
+  "target": "screen",
+  "example": "I spend too much time looking at screens.",
+  "exampleDe": "Ich verbringe zu viel Zeit vor Bildschirmen."
+ },
+ {
+  "id": "en-v796",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Einstellungen",
+  "target": "settings",
+  "example": "Check your settings.",
+  "exampleDe": "Prüf deine Einstellungen."
+ },
+ {
+  "id": "en-v797",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Aktualisierung, Update",
+  "target": "update",
+  "example": "Install the latest update.",
+  "exampleDe": "Installier das neueste Update."
+ },
+ {
+  "id": "en-v798",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Nutzer(in)",
+  "target": "user",
+  "example": "The app has 10,000 users.",
+  "exampleDe": "Die App hat 10.000 Nutzer."
+ },
+ {
+  "id": "en-v799",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Sendung (TV)",
+  "target": "programme",
+  "example": "What's your favourite TV programme?",
+  "exampleDe": "Was ist deine Lieblingssendung?"
+ },
+ {
+  "id": "en-v800",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Zuschauer",
+  "target": "audience",
+  "example": "The audience loved it.",
+  "exampleDe": "Das Publikum war begeistert."
+ },
+ {
+  "id": "en-v801",
+  "topic": "Medien & Internet",
+  "level": "B2",
+  "de": "Rezension, Kritik",
+  "target": "review",
+  "example": "The film got great reviews.",
+  "exampleDe": "Der Film bekam tolle Kritiken."
  }
 ]
