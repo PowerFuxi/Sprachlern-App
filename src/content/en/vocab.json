@@ -15235,5 +15235,1265 @@
   "target": "unease",
   "example": "There's growing unease.",
   "exampleDe": "Es gibt wachsendes Unbehagen."
+ },
+ {
+  "id": "en-v1694",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Eltern",
+  "target": "parents",
+  "example": "My parents live in Hamburg.",
+  "exampleDe": "Meine Eltern wohnen in Hamburg."
+ },
+ {
+  "id": "en-v1695",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Großeltern",
+  "target": "grandparents",
+  "example": "I visit my grandparents every Sunday.",
+  "exampleDe": "Ich besuche meine Großeltern jeden Sonntag."
+ },
+ {
+  "id": "en-v1696",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Enkel(in)",
+  "target": "grandchild",
+  "example": "They have five grandchildren.",
+  "exampleDe": "Sie haben fünf Enkelkinder."
+ },
+ {
+  "id": "en-v1697",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Neffe",
+  "target": "nephew",
+  "example": "My nephew is three.",
+  "exampleDe": "Mein Neffe ist drei."
+ },
+ {
+  "id": "en-v1698",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Nichte",
+  "target": "niece",
+  "example": "My niece lives in Leeds.",
+  "exampleDe": "Meine Nichte wohnt in Leeds."
+ },
+ {
+  "id": "en-v1699",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Cousin(e)",
+  "target": "cousin",
+  "example": "My cousin is getting married.",
+  "exampleDe": "Mein Cousin heiratet."
+ },
+ {
+  "id": "en-v1700",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Onkel",
+  "target": "uncle",
+  "example": "My uncle is a farmer.",
+  "exampleDe": "Mein Onkel ist Landwirt."
+ },
+ {
+  "id": "en-v1701",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Tante",
+  "target": "aunt",
+  "example": "My aunt makes great cakes.",
+  "exampleDe": "Meine Tante backt tolle Kuchen."
+ },
+ {
+  "id": "en-v1702",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Ehemann",
+  "target": "husband",
+  "example": "Her husband is Scottish.",
+  "exampleDe": "Ihr Mann ist Schotte."
+ },
+ {
+  "id": "en-v1703",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Ehefrau",
+  "target": "wife",
+  "example": "This is my wife.",
+  "exampleDe": "Das ist meine Frau."
+ },
+ {
+  "id": "en-v1704",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Freund (Partner)",
+  "target": "boyfriend",
+  "example": "She has a new boyfriend.",
+  "exampleDe": "Sie hat einen neuen Freund."
+ },
+ {
+  "id": "en-v1705",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Freundin (Partnerin)",
+  "target": "girlfriend",
+  "example": "His girlfriend is a teacher.",
+  "exampleDe": "Seine Freundin ist Lehrerin."
+ },
+ {
+  "id": "en-v1706",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Zwillinge",
+  "target": "twins",
+  "example": "They're twins.",
+  "exampleDe": "Sie sind Zwillinge."
+ },
+ {
+  "id": "en-v1707",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Einzelkind",
+  "target": "only child",
+  "example": "I'm an only child.",
+  "exampleDe": "Ich bin Einzelkind."
+ },
+ {
+  "id": "en-v1708",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Baby",
+  "target": "baby",
+  "example": "They've just had a baby.",
+  "exampleDe": "Sie haben gerade ein Baby bekommen."
+ },
+ {
+  "id": "en-v1709",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Teenager",
+  "target": "teenager",
+  "example": "They have two teenagers.",
+  "exampleDe": "Sie haben zwei Teenager."
+ },
+ {
+  "id": "en-v1710",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Erwachsene(r)",
+  "target": "adult",
+  "example": "Tickets for adults cost £10.",
+  "exampleDe": "Karten für Erwachsene kosten 10 Pfund."
+ },
+ {
+  "id": "en-v1711",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "ältere Menschen",
+  "target": "elderly people",
+  "example": "Elderly people need more help.",
+  "exampleDe": "Ältere Menschen brauchen mehr Hilfe."
+ },
+ {
+  "id": "en-v1712",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Gast",
+  "target": "guest",
+  "example": "We have guests tonight.",
+  "exampleDe": "Wir haben heute Abend Gäste."
+ },
+ {
+  "id": "en-v1713",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Fremde(r)",
+  "target": "stranger",
+  "example": "Don't talk to strangers.",
+  "exampleDe": "Sprich nicht mit Fremden."
+ },
+ {
+  "id": "en-v1714",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Ausländer(in)",
+  "target": "foreigner",
+  "example": "As a foreigner, I needed a visa.",
+  "exampleDe": "Als Ausländer brauchte ich ein Visum."
+ },
+ {
+  "id": "en-v1715",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "ähneln",
+  "target": "to look like",
+  "example": "You look like your mum.",
+  "exampleDe": "Du siehst aus wie deine Mutter."
+ },
+ {
+  "id": "en-v1716",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Bart",
+  "target": "beard",
+  "example": "He's growing a beard.",
+  "exampleDe": "Er lässt sich einen Bart wachsen."
+ },
+ {
+  "id": "en-v1717",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "lockig",
+  "target": "curly",
+  "example": "She has curly hair.",
+  "exampleDe": "Sie hat lockige Haare."
+ },
+ {
+  "id": "en-v1718",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "glatt (Haare)",
+  "target": "straight",
+  "example": "I have straight hair.",
+  "exampleDe": "Ich habe glatte Haare."
+ },
+ {
+  "id": "en-v1719",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "blond",
+  "target": "blonde",
+  "example": "She has blonde hair.",
+  "exampleDe": "Sie hat blonde Haare."
+ },
+ {
+  "id": "en-v1720",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "glatzköpfig",
+  "target": "bald",
+  "example": "My dad is bald.",
+  "exampleDe": "Mein Vater hat eine Glatze."
+ },
+ {
+  "id": "en-v1721",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "schlank",
+  "target": "slim",
+  "example": "She's tall and slim.",
+  "exampleDe": "Sie ist groß und schlank."
+ },
+ {
+  "id": "en-v1722",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "hübsch",
+  "target": "pretty",
+  "example": "What a pretty dress!",
+  "exampleDe": "Was für ein hübsches Kleid!"
+ },
+ {
+  "id": "en-v1723",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "gut aussehend",
+  "target": "good-looking",
+  "example": "He's very good-looking.",
+  "exampleDe": "Er sieht sehr gut aus."
+ },
+ {
+  "id": "en-v1724",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "mittelgroß",
+  "target": "medium height",
+  "example": "He's of medium height.",
+  "exampleDe": "Er ist mittelgroß."
+ },
+ {
+  "id": "en-v1725",
+  "topic": "Familie & Menschen (B1)",
+  "level": "B1",
+  "de": "Mitte dreißig",
+  "target": "in her mid-thirties",
+  "example": "She's in her mid-thirties.",
+  "exampleDe": "Sie ist Mitte dreißig."
+ },
+ {
+  "id": "en-v1726",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "manchmal",
+  "target": "sometimes",
+  "example": "Sometimes I walk to work.",
+  "exampleDe": "Manchmal gehe ich zu Fuß zur Arbeit."
+ },
+ {
+  "id": "en-v1727",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "oft",
+  "target": "often",
+  "example": "How often do you go?",
+  "exampleDe": "Wie oft gehst du hin?"
+ },
+ {
+  "id": "en-v1728",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "selten",
+  "target": "rarely",
+  "example": "I rarely eat meat.",
+  "exampleDe": "Ich esse selten Fleisch."
+ },
+ {
+  "id": "en-v1729",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "nie",
+  "target": "never",
+  "example": "I've never been to Scotland.",
+  "exampleDe": "Ich war noch nie in Schottland."
+ },
+ {
+  "id": "en-v1730",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "immer",
+  "target": "always",
+  "example": "She's always late.",
+  "exampleDe": "Sie ist immer zu spät."
+ },
+ {
+  "id": "en-v1731",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "normalerweise",
+  "target": "usually",
+  "example": "I usually get up at seven.",
+  "exampleDe": "Normalerweise stehe ich um sieben auf."
+ },
+ {
+  "id": "en-v1732",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "ab und zu",
+  "target": "now and then",
+  "example": "I see him now and then.",
+  "exampleDe": "Ich sehe ihn ab und zu."
+ },
+ {
+  "id": "en-v1733",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "kaum je",
+  "target": "hardly ever",
+  "example": "I hardly ever watch TV.",
+  "exampleDe": "Ich sehe kaum fern."
+ },
+ {
+  "id": "en-v1734",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "gerade (eben)",
+  "target": "just",
+  "example": "I've just arrived.",
+  "exampleDe": "Ich bin gerade angekommen."
+ },
+ {
+  "id": "en-v1735",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "schon",
+  "target": "already",
+  "example": "I've already eaten.",
+  "exampleDe": "Ich habe schon gegessen."
+ },
+ {
+  "id": "en-v1736",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "noch nicht; schon (in Fragen)",
+  "target": "yet",
+  "example": "Have you finished yet?",
+  "exampleDe": "Bist du schon fertig?"
+ },
+ {
+  "id": "en-v1737",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "immer noch",
+  "target": "still",
+  "example": "I'm still waiting.",
+  "exampleDe": "Ich warte immer noch."
+ },
+ {
+  "id": "en-v1738",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "bald",
+  "target": "soon",
+  "example": "See you soon!",
+  "exampleDe": "Bis bald!"
+ },
+ {
+  "id": "en-v1739",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "später",
+  "target": "later",
+  "example": "I'll call you later.",
+  "exampleDe": "Ich rufe dich später an."
+ },
+ {
+  "id": "en-v1740",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "neulich",
+  "target": "recently",
+  "example": "I've been busy recently.",
+  "exampleDe": "Ich war in letzter Zeit beschäftigt."
+ },
+ {
+  "id": "en-v1741",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "heutzutage",
+  "target": "nowadays",
+  "example": "Nowadays everyone has a smartphone.",
+  "exampleDe": "Heutzutage hat jeder ein Smartphone."
+ },
+ {
+  "id": "en-v1742",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "früher (gewohnt)",
+  "target": "used to",
+  "example": "I used to smoke.",
+  "exampleDe": "Früher habe ich geraucht."
+ },
+ {
+  "id": "en-v1743",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "vorher",
+  "target": "beforehand",
+  "example": "Call me beforehand.",
+  "exampleDe": "Ruf mich vorher an."
+ },
+ {
+  "id": "en-v1744",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "danach",
+  "target": "afterwards",
+  "example": "We went for a drink afterwards.",
+  "exampleDe": "Danach gingen wir etwas trinken."
+ },
+ {
+  "id": "en-v1745",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "inzwischen",
+  "target": "meanwhile",
+  "example": "Meanwhile, I'll make coffee.",
+  "exampleDe": "In der Zwischenzeit mache ich Kaffee."
+ },
+ {
+  "id": "en-v1746",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "sofort",
+  "target": "immediately",
+  "example": "Call an ambulance immediately!",
+  "exampleDe": "Ruf sofort einen Krankenwagen!"
+ },
+ {
+  "id": "en-v1747",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "plötzlich",
+  "target": "suddenly",
+  "example": "Suddenly the lights went out.",
+  "exampleDe": "Plötzlich ging das Licht aus."
+ },
+ {
+  "id": "en-v1748",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "endlich",
+  "target": "finally",
+  "example": "Finally, the weekend!",
+  "exampleDe": "Endlich Wochenende!"
+ },
+ {
+  "id": "en-v1749",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "zuerst",
+  "target": "first of all",
+  "example": "First of all, thank you.",
+  "exampleDe": "Zuallererst: danke."
+ },
+ {
+  "id": "en-v1750",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "übermorgen",
+  "target": "the day after tomorrow",
+  "example": "I'm leaving the day after tomorrow.",
+  "exampleDe": "Ich fahre übermorgen."
+ },
+ {
+  "id": "en-v1751",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "vorgestern",
+  "target": "the day before yesterday",
+  "example": "I saw her the day before yesterday.",
+  "exampleDe": "Ich habe sie vorgestern gesehen."
+ },
+ {
+  "id": "en-v1752",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "heute Abend",
+  "target": "tonight",
+  "example": "What are you doing tonight?",
+  "exampleDe": "Was machst du heute Abend?"
+ },
+ {
+  "id": "en-v1753",
+  "topic": "Zeit & Häufigkeit",
+  "level": "B1",
+  "de": "rechtzeitig",
+  "target": "in time",
+  "example": "We got there just in time.",
+  "exampleDe": "Wir kamen gerade noch rechtzeitig an."
+ },
+ {
+  "id": "en-v1754",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Reiseroute",
+  "target": "itinerary",
+  "example": "Here's our itinerary.",
+  "exampleDe": "Hier ist unsere Reiseroute."
+ },
+ {
+  "id": "en-v1755",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Reiseziel",
+  "target": "destination",
+  "example": "Rome is a popular destination.",
+  "exampleDe": "Rom ist ein beliebtes Reiseziel."
+ },
+ {
+  "id": "en-v1756",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Pauschalreise",
+  "target": "package holiday",
+  "example": "We booked a package holiday.",
+  "exampleDe": "Wir haben eine Pauschalreise gebucht."
+ },
+ {
+  "id": "en-v1757",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Rucksackreise",
+  "target": "backpacking",
+  "example": "He went backpacking in Asia.",
+  "exampleDe": "Er machte eine Rucksackreise durch Asien."
+ },
+ {
+  "id": "en-v1758",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Städtereise",
+  "target": "city break",
+  "example": "We're going on a city break to Lisbon.",
+  "exampleDe": "Wir machen einen Städtetrip nach Lissabon."
+ },
+ {
+  "id": "en-v1759",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Kreuzfahrt",
+  "target": "cruise",
+  "example": "They went on a cruise.",
+  "exampleDe": "Sie machten eine Kreuzfahrt."
+ },
+ {
+  "id": "en-v1760",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Jugendherberge",
+  "target": "youth hostel",
+  "example": "We stayed in a youth hostel.",
+  "exampleDe": "Wir übernachteten in einer Jugendherberge."
+ },
+ {
+  "id": "en-v1761",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Ferienwohnung",
+  "target": "holiday let",
+  "example": "We rented a holiday let.",
+  "exampleDe": "Wir mieteten eine Ferienwohnung."
+ },
+ {
+  "id": "en-v1762",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Halbpension",
+  "target": "half board",
+  "example": "Is it half board?",
+  "exampleDe": "Ist es Halbpension?"
+ },
+ {
+  "id": "en-v1763",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "all-inclusive",
+  "target": "all-inclusive",
+  "example": "We went all-inclusive.",
+  "exampleDe": "Wir hatten All-inclusive."
+ },
+ {
+  "id": "en-v1764",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Hochsaison",
+  "target": "peak season",
+  "example": "Prices double in peak season.",
+  "exampleDe": "In der Hochsaison verdoppeln sich die Preise."
+ },
+ {
+  "id": "en-v1765",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Nebensaison",
+  "target": "off-season",
+  "example": "It's cheaper off-season.",
+  "exampleDe": "In der Nebensaison ist es günstiger."
+ },
+ {
+  "id": "en-v1766",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Sehenswürdigkeit",
+  "target": "tourist attraction",
+  "example": "It's the top tourist attraction.",
+  "exampleDe": "Es ist die wichtigste Sehenswürdigkeit."
+ },
+ {
+  "id": "en-v1767",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Touristenfalle",
+  "target": "tourist trap",
+  "example": "That restaurant is a tourist trap.",
+  "exampleDe": "Das Restaurant ist eine Touristenfalle."
+ },
+ {
+  "id": "en-v1768",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "abgelegen",
+  "target": "remote",
+  "example": "It's a remote village.",
+  "exampleDe": "Es ist ein abgelegenes Dorf."
+ },
+ {
+  "id": "en-v1769",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "malerisch",
+  "target": "picturesque",
+  "example": "What a picturesque town!",
+  "exampleDe": "Was für eine malerische Stadt!"
+ },
+ {
+  "id": "en-v1770",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "überlaufen",
+  "target": "overcrowded",
+  "example": "Venice is overcrowded in summer.",
+  "exampleDe": "Venedig ist im Sommer überlaufen."
+ },
+ {
+  "id": "en-v1771",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "atemberaubend",
+  "target": "breathtaking",
+  "example": "The view was breathtaking.",
+  "exampleDe": "Die Aussicht war atemberaubend."
+ },
+ {
+  "id": "en-v1772",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Reisekrankheit",
+  "target": "travel sickness",
+  "example": "I suffer from travel sickness.",
+  "exampleDe": "Ich werde reisekrank."
+ },
+ {
+  "id": "en-v1773",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Reiseversicherung",
+  "target": "travel insurance",
+  "example": "Did you get travel insurance?",
+  "exampleDe": "Hast du eine Reiseversicherung abgeschlossen?"
+ },
+ {
+  "id": "en-v1774",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Verspätung",
+  "target": "delay",
+  "example": "There's a two-hour delay.",
+  "exampleDe": "Es gibt zwei Stunden Verspätung."
+ },
+ {
+  "id": "en-v1775",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Anschluss verpassen",
+  "target": "to miss a connection",
+  "example": "We missed our connection.",
+  "exampleDe": "Wir haben unseren Anschluss verpasst."
+ },
+ {
+  "id": "en-v1776",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "überbucht",
+  "target": "overbooked",
+  "example": "The flight was overbooked.",
+  "exampleDe": "Der Flug war überbucht."
+ },
+ {
+  "id": "en-v1777",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Upgrade bekommen",
+  "target": "to get upgraded",
+  "example": "We got upgraded to business class.",
+  "exampleDe": "Wir wurden in die Business Class hochgestuft."
+ },
+ {
+  "id": "en-v1778",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "Zwischenstopp",
+  "target": "stopover",
+  "example": "We had a stopover in Dubai.",
+  "exampleDe": "Wir hatten einen Zwischenstopp in Dubai."
+ },
+ {
+  "id": "en-v1779",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "sich akklimatisieren",
+  "target": "to acclimatise",
+  "example": "It takes time to acclimatise.",
+  "exampleDe": "Es dauert, bis man sich eingewöhnt."
+ },
+ {
+  "id": "en-v1780",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "sich verirren",
+  "target": "to lose your way",
+  "example": "We lost our way in the forest.",
+  "exampleDe": "Wir haben uns im Wald verirrt."
+ },
+ {
+  "id": "en-v1781",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "nach dem Weg fragen",
+  "target": "to ask for directions",
+  "example": "Let's ask for directions.",
+  "exampleDe": "Lass uns nach dem Weg fragen."
+ },
+ {
+  "id": "en-v1782",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "herumreisen",
+  "target": "to travel around",
+  "example": "We travelled around Scotland.",
+  "exampleDe": "Wir sind durch Schottland gereist."
+ },
+ {
+  "id": "en-v1783",
+  "topic": "Reisen & Urlaub (B2)",
+  "level": "B2",
+  "de": "aufbrechen",
+  "target": "to set off",
+  "example": "We set off at dawn.",
+  "exampleDe": "Wir brachen im Morgengrauen auf."
+ },
+ {
+  "id": "en-v1784",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Haltung (Einstellung)",
+  "target": "mindset",
+  "example": "You need the right mindset.",
+  "exampleDe": "Du brauchst die richtige Einstellung."
+ },
+ {
+  "id": "en-v1785",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Herausforderung",
+  "target": "challenge",
+  "example": "It's a big challenge.",
+  "exampleDe": "Es ist eine große Herausforderung."
+ },
+ {
+  "id": "en-v1786",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Gelegenheit, Anlass",
+  "target": "occasion",
+  "example": "It's a special occasion.",
+  "exampleDe": "Es ist ein besonderer Anlass."
+ },
+ {
+  "id": "en-v1787",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Ereignis",
+  "target": "event",
+  "example": "It was a big event.",
+  "exampleDe": "Es war ein großes Ereignis."
+ },
+ {
+  "id": "en-v1788",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Situation",
+  "target": "situation",
+  "example": "It's a difficult situation.",
+  "exampleDe": "Es ist eine schwierige Situation."
+ },
+ {
+  "id": "en-v1789",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Zustand",
+  "target": "condition",
+  "example": "The car is in good condition.",
+  "exampleDe": "Das Auto ist in gutem Zustand."
+ },
+ {
+  "id": "en-v1790",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Bedingung",
+  "target": "requirement",
+  "example": "What are the requirements?",
+  "exampleDe": "Was sind die Voraussetzungen?"
+ },
+ {
+  "id": "en-v1791",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Zweifel",
+  "target": "doubt",
+  "example": "I have my doubts.",
+  "exampleDe": "Ich habe meine Zweifel."
+ },
+ {
+  "id": "en-v1792",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Absicht",
+  "target": "intention",
+  "example": "I had no intention of hurting you.",
+  "exampleDe": "Ich hatte nicht vor, dich zu verletzen."
+ },
+ {
+  "id": "en-v1793",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Leistung (Errungenschaft)",
+  "target": "achievement",
+  "example": "It's a great achievement.",
+  "exampleDe": "Das ist eine große Leistung."
+ },
+ {
+  "id": "en-v1794",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Fähigkeit",
+  "target": "ability",
+  "example": "She has the ability to lead.",
+  "exampleDe": "Sie hat die Fähigkeit zu führen."
+ },
+ {
+  "id": "en-v1795",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Wissen",
+  "target": "knowledge",
+  "example": "Knowledge is power.",
+  "exampleDe": "Wissen ist Macht."
+ },
+ {
+  "id": "en-v1796",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Gedächtnis, Erinnerung",
+  "target": "memory",
+  "example": "I have a terrible memory.",
+  "exampleDe": "Ich habe ein schlechtes Gedächtnis."
+ },
+ {
+  "id": "en-v1797",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Aufmerksamkeit",
+  "target": "attention",
+  "example": "Can I have your attention?",
+  "exampleDe": "Darf ich um Aufmerksamkeit bitten?"
+ },
+ {
+  "id": "en-v1798",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Mut",
+  "target": "courage",
+  "example": "It takes courage.",
+  "exampleDe": "Das erfordert Mut."
+ },
+ {
+  "id": "en-v1799",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Angst (Furcht)",
+  "target": "fear",
+  "example": "She has a fear of flying.",
+  "exampleDe": "Sie hat Flugangst."
+ },
+ {
+  "id": "en-v1800",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Wut",
+  "target": "anger",
+  "example": "He couldn't hide his anger.",
+  "exampleDe": "Er konnte seine Wut nicht verbergen."
+ },
+ {
+  "id": "en-v1801",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Freude",
+  "target": "joy",
+  "example": "She cried with joy.",
+  "exampleDe": "Sie weinte vor Freude."
+ },
+ {
+  "id": "en-v1802",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Stolz",
+  "target": "pride",
+  "example": "He spoke with pride.",
+  "exampleDe": "Er sprach mit Stolz."
+ },
+ {
+  "id": "en-v1803",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "die Scham; „What a shame“ = wie schade",
+  "target": "shame",
+  "example": "What a shame!",
+  "exampleDe": "Wie schade!"
+ },
+ {
+  "id": "en-v1804",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Neugier",
+  "target": "curiosity",
+  "example": "Out of curiosity, how old are you?",
+  "exampleDe": "Aus Neugier: Wie alt bist du?"
+ },
+ {
+  "id": "en-v1805",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Langeweile",
+  "target": "boredom",
+  "example": "I nearly died of boredom.",
+  "exampleDe": "Ich bin fast vor Langeweile gestorben."
+ },
+ {
+  "id": "en-v1806",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Einsamkeit",
+  "target": "loneliness",
+  "example": "Loneliness is a growing problem.",
+  "exampleDe": "Einsamkeit ist ein wachsendes Problem."
+ },
+ {
+  "id": "en-v1807",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Freiheit",
+  "target": "freedom",
+  "example": "I love the freedom.",
+  "exampleDe": "Ich liebe die Freiheit."
+ },
+ {
+  "id": "en-v1808",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Sicherheit",
+  "target": "safety",
+  "example": "Safety comes first.",
+  "exampleDe": "Sicherheit geht vor."
+ },
+ {
+  "id": "en-v1809",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Gefahr",
+  "target": "danger",
+  "example": "Danger! Keep out.",
+  "exampleDe": "Gefahr! Betreten verboten."
+ },
+ {
+  "id": "en-v1810",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Schaden",
+  "target": "damage",
+  "example": "The storm caused a lot of damage.",
+  "exampleDe": "Der Sturm richtete viel Schaden an."
+ },
+ {
+  "id": "en-v1811",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Vorteil (Nutzen)",
+  "target": "benefit",
+  "example": "What are the benefits?",
+  "exampleDe": "Was sind die Vorteile?"
+ },
+ {
+  "id": "en-v1812",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Nachteil (Kehrseite)",
+  "target": "drawback",
+  "example": "The only drawback is the price.",
+  "exampleDe": "Der einzige Nachteil ist der Preis."
+ },
+ {
+  "id": "en-v1813",
+  "topic": "Häufige Nomen B2",
+  "level": "B2",
+  "de": "Ausnahme",
+  "target": "exception",
+  "example": "There's an exception to every rule.",
+  "exampleDe": "Keine Regel ohne Ausnahme."
+ },
+ {
+  "id": "en-v1814",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "ausarbeiten (Plan)",
+  "target": "to hammer out",
+  "example": "They hammered out a deal.",
+  "exampleDe": "Sie handelten einen Deal aus."
+ },
+ {
+  "id": "en-v1815",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "sich abzeichnen",
+  "target": "to loom",
+  "example": "A crisis is looming.",
+  "exampleDe": "Eine Krise zeichnet sich ab."
+ },
+ {
+  "id": "en-v1816",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "scheitern",
+  "target": "to fall through",
+  "example": "The deal fell through.",
+  "exampleDe": "Der Deal platzte."
+ },
+ {
+  "id": "en-v1817",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "durchziehen",
+  "target": "to push through",
+  "example": "They pushed through the reforms.",
+  "exampleDe": "Sie setzten die Reformen durch."
+ },
+ {
+  "id": "en-v1818",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "klarkommen mit",
+  "target": "to come to terms with",
+  "example": "She came to terms with the loss.",
+  "exampleDe": "Sie fand sich mit dem Verlust ab."
+ },
+ {
+  "id": "en-v1819",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "sich zurückhalten",
+  "target": "to hold back",
+  "example": "Don't hold back – tell me.",
+  "exampleDe": "Halt dich nicht zurück – sag's mir."
+ },
+ {
+  "id": "en-v1820",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "ausplaudern",
+  "target": "to blurt out",
+  "example": "He blurted out the secret.",
+  "exampleDe": "Er platzte mit dem Geheimnis heraus."
+ },
+ {
+  "id": "en-v1821",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "klein beigeben",
+  "target": "to back down",
+  "example": "Neither side would back down.",
+  "exampleDe": "Keine Seite wollte nachgeben."
+ },
+ {
+  "id": "en-v1822",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "sich herausreden",
+  "target": "to wriggle out of",
+  "example": "He tried to wriggle out of it.",
+  "exampleDe": "Er versuchte, sich herauszuwinden."
+ },
+ {
+  "id": "en-v1823",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "ausschöpfen",
+  "target": "to draw on",
+  "example": "She drew on years of experience.",
+  "exampleDe": "Sie schöpfte aus jahrelanger Erfahrung."
+ },
+ {
+  "id": "en-v1824",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "einspringen",
+  "target": "to step in",
+  "example": "Can you step in for me tomorrow?",
+  "exampleDe": "Kannst du morgen für mich einspringen?"
+ },
+ {
+  "id": "en-v1825",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "abflauen",
+  "target": "to die down",
+  "example": "The wind died down.",
+  "exampleDe": "Der Wind flaute ab."
+ },
+ {
+  "id": "en-v1826",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "sich durchschlagen",
+  "target": "to get by",
+  "example": "I get by on very little.",
+  "exampleDe": "Ich komme mit sehr wenig aus."
+ },
+ {
+  "id": "en-v1827",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "aufladen, aufstocken",
+  "target": "to top up",
+  "example": "I need to top up my phone.",
+  "exampleDe": "Ich muss mein Handy aufladen."
+ },
+ {
+  "id": "en-v1828",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "auslaufen (Vertrag)",
+  "target": "to run out (contract)",
+  "example": "My contract runs out in June.",
+  "exampleDe": "Mein Vertrag läuft im Juni aus."
+ },
+ {
+  "id": "en-v1829",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "zurückgreifen auf",
+  "target": "to fall back on",
+  "example": "We can fall back on our savings.",
+  "exampleDe": "Wir können auf unsere Ersparnisse zurückgreifen."
+ },
+ {
+  "id": "en-v1830",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "sich einarbeiten",
+  "target": "to settle in",
+  "example": "Have you settled in?",
+  "exampleDe": "Hast du dich eingelebt?"
+ },
+ {
+  "id": "en-v1831",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "ausstechen",
+  "target": "to outdo",
+  "example": "She tried to outdo her sister.",
+  "exampleDe": "Sie versuchte, ihre Schwester zu übertreffen."
+ },
+ {
+  "id": "en-v1832",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "aufpeppen",
+  "target": "to spice up",
+  "example": "Let's spice up the menu.",
+  "exampleDe": "Lass uns die Karte aufpeppen."
+ },
+ {
+  "id": "en-v1833",
+  "topic": "Phrasal Verbs C1 (2)",
+  "level": "C1",
+  "de": "herunterspielen, kleinreden",
+  "target": "to talk down",
+  "example": "Don't talk down your achievements.",
+  "exampleDe": "Red deine Leistungen nicht klein."
  }
 ]
