@@ -5325,6 +5325,1536 @@
   ]
  },
  {
+  "id": "en-s-deposit",
+  "title": "Streit um die Mietkaution",
+  "level": "C1",
+  "setting": "Du bist aus einer Wohnung in London ausgezogen. Der Vermieter will 400 Pfund von deiner Kaution einbehalten.",
+  "goal": "Sachlich widersprechen, Belege nennen und eine faire Einigung erreichen.",
+  "lines": [
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "As I said in my email, I'm deducting four hundred pounds for the carpet and repainting.",
+    "de": "Wie in meiner E-Mail gesagt, ziehe ich vierhundert Pfund für den Teppich und das Streichen ab."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've read it, and with respect, I don't think that's justified. The carpet was already worn when I moved in.",
+    "de": "Ich habe sie gelesen, und bei allem Respekt, ich halte das nicht für gerechtfertigt. Der Teppich war schon abgenutzt, als ich eingezogen bin."
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "That's not how I remember it.",
+    "de": "So erinnere ich mich nicht daran."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I appreciate that, but the check-in inventory clearly states 'carpet: significant wear'. I've attached a copy.",
+    "de": "Das verstehe ich, aber im Einzugsprotokoll steht klar „Teppich: deutlich abgenutzt“. Ich habe eine Kopie angehängt."
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "Fine, but the walls still need repainting.",
+    "de": "Gut, aber die Wände müssen trotzdem gestrichen werden."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "After four years, some marks are fair wear and tear. I'd be willing to contribute towards it, though.",
+    "de": "Nach vier Jahren sind ein paar Spuren normale Abnutzung. Ich wäre aber bereit, mich daran zu beteiligen."
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "What did you have in mind?",
+    "de": "Woran hattest du gedacht?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Say, a hundred pounds. Otherwise, I'm happy to let the deposit scheme decide.",
+    "de": "Sagen wir hundert Pfund. Andernfalls lasse ich gern die Kautionsstelle entscheiden."
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "Let's not go down that road. A hundred and fifty, and we call it a day?",
+    "de": "Lass uns das nicht so weit kommen lassen. Hundertfünfzig, und wir sind quitt?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "with respect, …",
+    "de": "bei allem Respekt, …"
+   },
+   {
+    "target": "fair wear and tear",
+    "de": "normale Abnutzung"
+   },
+   {
+    "target": "I'd be willing to contribute towards it.",
+    "de": "Ich wäre bereit, mich daran zu beteiligen."
+   },
+   {
+    "target": "Let's not go down that road.",
+    "de": "Lass uns das nicht so weit kommen lassen."
+   },
+   {
+    "target": "call it a day",
+    "de": "es dabei belassen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„normale Abnutzung“",
+    "options": [
+     "fair wear and tear",
+     "normal using damage",
+     "usual tear and wear down"
+    ],
+    "answer": 0,
+    "explain": "Fester Begriff im Mietrecht."
+   },
+   {
+    "id": "2",
+    "prompt": "Du widersprichst sachlich mit Beleg.",
+    "options": [
+     "The inventory clearly states otherwise – I've attached a copy.",
+     "You lie, I know it.",
+     "That's wrong, believe me."
+    ],
+    "answer": 0,
+    "explain": "Fakten statt Vorwürfe."
+   },
+   {
+    "id": "3",
+    "prompt": "Du signalisierst Kompromissbereitschaft.",
+    "options": [
+     "I'd be willing to meet you halfway.",
+     "I'd be willing to go half the way of you.",
+     "I can give a bit, maybe."
+    ],
+    "answer": 0,
+    "explain": "meet halfway = auf halbem Weg entgegenkommen."
+   },
+   {
+    "id": "4",
+    "prompt": "„Lass uns das nicht so weit kommen lassen.“",
+    "options": [
+     "Let's not go down that road.",
+     "Let's not walk this street.",
+     "Let's not take this way far."
+    ],
+    "answer": 0,
+    "explain": "Redewendung."
+   },
+   {
+    "id": "5",
+    "prompt": "Der Vermieter sagt „We call it a day“. Er meint:",
+    "options": [
+     "Damit ist die Sache erledigt.",
+     "Wir treffen uns morgen.",
+     "Wir arbeiten bis abends."
+    ],
+    "answer": 0,
+    "explain": "call it a day = Schluss machen / abhaken."
+   },
+   {
+    "id": "6",
+    "prompt": "„abziehen“ (vom Betrag)",
+    "options": [
+     "deduct",
+     "pull off",
+     "take minus"
+    ],
+    "answer": 0,
+    "explain": "deduct from."
+   }
+  ]
+ },
+ {
+  "id": "en-s-specialist",
+  "title": "Behandlung mit einem Facharzt besprechen",
+  "level": "C1",
+  "setting": "Du bist bei einer Orthopädin in Dublin wegen deines Knies. Sie schlägt eine Operation vor.",
+  "goal": "Optionen verstehen, kritische Fragen stellen und eine informierte Entscheidung treffen.",
+  "lines": [
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "The scan shows a torn meniscus. Given your symptoms, I'd recommend keyhole surgery.",
+    "de": "Die Aufnahme zeigt einen Meniskusriss. Angesichts Ihrer Symptome würde ich eine Arthroskopie empfehlen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Before I decide, could you talk me through the alternatives?",
+    "de": "Bevor ich mich entscheide, könnten Sie mir die Alternativen erklären?"
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Physiotherapy is an option. Some patients improve significantly within three months.",
+    "de": "Physiotherapie ist eine Option. Manche Patienten verbessern sich innerhalb von drei Monaten deutlich."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "And what are the risks if I postpone the operation?",
+    "de": "Und welche Risiken gibt es, wenn ich die Operation verschiebe?"
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Not many, as long as the knee doesn't lock. If it does, we'd need to operate fairly soon.",
+    "de": "Nicht viele, solange das Knie nicht blockiert. Wenn doch, müssten wir recht bald operieren."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "What's the recovery time after surgery, realistically?",
+    "de": "Wie lange dauert die Genesung nach der OP, realistisch gesehen?"
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "Most people are back at work in two weeks, but full recovery takes about six.",
+    "de": "Die meisten sind nach zwei Wochen wieder bei der Arbeit, aber die vollständige Genesung dauert etwa sechs."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd like to give physio a go first, if that's medically reasonable.",
+    "de": "Ich würde gern zuerst Physio versuchen, wenn das medizinisch vertretbar ist."
+   },
+   {
+    "speaker": "Doctor",
+    "you": false,
+    "text": "That's perfectly reasonable. Let's review it in three months.",
+    "de": "Das ist völlig vertretbar. Wir schauen es uns in drei Monaten wieder an."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Could you talk me through …?",
+    "de": "Könnten Sie mir … erklären?"
+   },
+   {
+    "target": "What are the risks if …?",
+    "de": "Welche Risiken gibt es, wenn …?"
+   },
+   {
+    "target": "realistically",
+    "de": "realistisch gesehen"
+   },
+   {
+    "target": "give something a go",
+    "de": "etwas ausprobieren"
+   },
+   {
+    "target": "Let's review it in …",
+    "de": "Wir schauen es uns in … wieder an."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst die Optionen erklärt bekommen.",
+    "options": [
+     "Could you talk me through the options?",
+     "Could you talk me the options?",
+     "Explain me the options."
+    ],
+    "answer": 0,
+    "explain": "talk someone through something."
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst eine zweite Meinung.",
+    "options": [
+     "I'd like to get a second opinion before deciding.",
+     "I want a two opinion.",
+     "Another doctor must say also."
+    ],
+    "answer": 0,
+    "explain": "second opinion."
+   },
+   {
+    "id": "3",
+    "prompt": "„etwas ausprobieren“ (locker)",
+    "options": [
+     "give it a go",
+     "make it a try out",
+     "give it a test go up"
+    ],
+    "answer": 0,
+    "explain": "give something a go."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst nach Nebenwirkungen.",
+    "options": [
+     "Are there any side effects I should be aware of?",
+     "Has it side effects for me?",
+     "What effects are on the side?"
+    ],
+    "answer": 0,
+    "explain": "side effects."
+   },
+   {
+    "id": "5",
+    "prompt": "„Genesung“",
+    "options": [
+     "recovery",
+     "recovering time out",
+     "getting good"
+    ],
+    "answer": 0,
+    "explain": "recovery."
+   },
+   {
+    "id": "6",
+    "prompt": "Die Ärztin sagt „That's perfectly reasonable“. Sie meint:",
+    "options": [
+     "Das ist völlig vertretbar.",
+     "Das ist perfekt erklärt.",
+     "Das ist nicht sinnvoll."
+    ],
+    "answer": 0,
+    "explain": "reasonable = vernünftig, vertretbar."
+   }
+  ]
+ },
+ {
+  "id": "en-s-mediate",
+  "title": "Konflikt im Team schlichten",
+  "level": "C1",
+  "setting": "Zwei Teammitglieder, Ben und Laura, streiten seit Wochen über Zuständigkeiten. Du moderierst ein Gespräch.",
+  "goal": "Beide zu Wort kommen lassen, die Lage entschärfen und klare Absprachen treffen.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thanks for making the time. The aim today isn't to assign blame, but to find a way forward.",
+    "de": "Danke, dass ihr euch Zeit nehmt. Es geht heute nicht darum, Schuld zuzuweisen, sondern einen Weg nach vorn zu finden."
+   },
+   {
+    "speaker": "Ben",
+    "you": false,
+    "text": "Fine, but Laura keeps changing my reports without telling me.",
+    "de": "Gut, aber Laura ändert ständig meine Berichte, ohne es mir zu sagen."
+   },
+   {
+    "speaker": "Laura",
+    "you": false,
+    "text": "Because they go to the client, and they've had errors in them!",
+    "de": "Weil sie an den Kunden gehen und Fehler enthalten haben!"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Let's take a step back. Laura, could you let Ben finish first?",
+    "de": "Lasst uns einen Schritt zurücktreten. Laura, könntest du Ben erst ausreden lassen?"
+   },
+   {
+    "speaker": "Ben",
+    "you": false,
+    "text": "I'm not saying they're perfect. I'd just like to be kept in the loop.",
+    "de": "Ich sage nicht, dass sie perfekt sind. Ich möchte nur auf dem Laufenden gehalten werden."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "So if I'm hearing you correctly, the issue is less the changes and more the communication?",
+    "de": "Wenn ich euch richtig verstehe, geht es weniger um die Änderungen als um die Kommunikation?"
+   },
+   {
+    "speaker": "Laura",
+    "you": false,
+    "text": "I suppose so. I could send him my comments before anything goes out.",
+    "de": "Vermutlich. Ich könnte ihm meine Anmerkungen schicken, bevor etwas rausgeht."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That sounds like a good compromise. Ben, would that work for you?",
+    "de": "Das klingt nach einem guten Kompromiss. Ben, würde das für dich passen?"
+   },
+   {
+    "speaker": "Ben",
+    "you": false,
+    "text": "Yes, as long as I get them a day in advance.",
+    "de": "Ja, solange ich sie einen Tag vorher bekomme."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "The aim isn't to assign blame.",
+    "de": "Es geht nicht darum, Schuld zuzuweisen."
+   },
+   {
+    "target": "Let's take a step back.",
+    "de": "Lasst uns einen Schritt zurücktreten."
+   },
+   {
+    "target": "keep someone in the loop",
+    "de": "jemanden auf dem Laufenden halten"
+   },
+   {
+    "target": "If I'm hearing you correctly, …",
+    "de": "Wenn ich dich richtig verstehe, …"
+   },
+   {
+    "target": "Would that work for you?",
+    "de": "Würde das für dich passen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst die Lage beruhigen.",
+    "options": [
+     "Let's take a step back for a moment.",
+     "Calm down, both of you!",
+     "Stop fighting, it's stupid."
+    ],
+    "answer": 0,
+    "explain": "Neutral und deeskalierend."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fasst zusammen, um zu prüfen, ob du richtig verstanden hast.",
+    "options": [
+     "If I'm hearing you correctly, …",
+     "If I hear you correct, …",
+     "So you mean, yes, …"
+    ],
+    "answer": 0,
+    "explain": "Aktives Zuhören."
+   },
+   {
+    "id": "3",
+    "prompt": "„auf dem Laufenden halten“",
+    "options": [
+     "keep someone in the loop",
+     "keep someone in the circle",
+     "hold someone on the run"
+    ],
+    "answer": 0,
+    "explain": "in the loop."
+   },
+   {
+    "id": "4",
+    "prompt": "Du bittest jemanden, den anderen ausreden zu lassen.",
+    "options": [
+     "Could you let Ben finish, please?",
+     "Be quiet now, Laura.",
+     "Wait your turn, okay?"
+    ],
+    "answer": 0,
+    "explain": "let someone finish."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst Zustimmung zur Lösung einholen.",
+    "options": [
+     "Would that work for both of you?",
+     "Is that working for you two?",
+     "You both say yes now?"
+    ],
+    "answer": 0,
+    "explain": "Would that work for …?"
+   },
+   {
+    "id": "6",
+    "prompt": "„Schuld zuweisen“",
+    "options": [
+     "assign blame",
+     "give guilt",
+     "put the fault on"
+    ],
+    "answer": 0,
+    "explain": "assign / apportion blame."
+   }
+  ]
+ },
+ {
+  "id": "en-s-conference-call",
+  "title": "Telefonkonferenz mit Technikproblemen",
+  "level": "C1",
+  "setting": "Videocall mit Partnern in Singapur, London und Toronto. Die Verbindung ist schlecht.",
+  "goal": "Das Meeting trotz Störungen steuern und Entscheidungen festhalten.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Good morning, afternoon and evening, everyone. Can you all hear me okay?",
+    "de": "Guten Morgen, Tag und Abend zusammen. Könnt ihr mich alle gut hören?"
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "You're breaking up a bit, Alex.",
+    "de": "Du brichst ein bisschen ab, Alex."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sorry about that. Is this any better? I've switched my camera off to save bandwidth.",
+    "de": "Entschuldigung. Ist es so besser? Ich habe meine Kamera ausgeschaltet, um Bandbreite zu sparen."
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "Much better, thanks.",
+    "de": "Viel besser, danke."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Great. Daniel, I think you're on mute.",
+    "de": "Super. Daniel, ich glaube, du bist stummgeschaltet."
+   },
+   {
+    "speaker": "Daniel",
+    "you": false,
+    "text": "Oops – sorry! I was saying the Toronto launch might slip by a week.",
+    "de": "Ups – sorry! Ich sagte, der Launch in Toronto könnte sich um eine Woche verschieben."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Okay, let's flag that. Since we're short on time, can we agree to move the review to the 15th?",
+    "de": "Okay, halten wir das fest. Da wir wenig Zeit haben, können wir uns darauf einigen, das Review auf den 15. zu verschieben?"
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "Works for me.",
+    "de": "Passt für mich."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfect. I'll circulate the minutes by end of day so we're all on the same page.",
+    "de": "Perfekt. Ich schicke das Protokoll bis heute Abend rum, damit alle auf dem gleichen Stand sind."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "You're breaking up.",
+    "de": "Du brichst ab (Verbindung)."
+   },
+   {
+    "target": "You're on mute.",
+    "de": "Du bist stummgeschaltet."
+   },
+   {
+    "target": "slip by a week",
+    "de": "sich um eine Woche verzögern"
+   },
+   {
+    "target": "circulate the minutes",
+    "de": "das Protokoll verteilen"
+   },
+   {
+    "target": "on the same page",
+    "de": "auf dem gleichen Stand"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Jemand spricht, aber man hört nichts. Du sagst:",
+    "options": [
+     "I think you're on mute.",
+     "You are silent mode.",
+     "Your voice is off, I think."
+    ],
+    "answer": 0,
+    "explain": "on mute = stummgeschaltet."
+   },
+   {
+    "id": "2",
+    "prompt": "Die Verbindung ist schlecht.",
+    "options": [
+     "Sorry, you're breaking up.",
+     "Sorry, you are breaking down.",
+     "Sorry, your voice is broken."
+    ],
+    "answer": 0,
+    "explain": "break up (Telefon/Video)."
+   },
+   {
+    "id": "3",
+    "prompt": "„Protokoll“ (Meeting)",
+    "options": [
+     "minutes",
+     "protocol",
+     "the notes of meeting time"
+    ],
+    "answer": 0,
+    "explain": "minutes = Sitzungsprotokoll."
+   },
+   {
+    "id": "4",
+    "prompt": "„damit alle auf dem gleichen Stand sind“",
+    "options": [
+     "so we're all on the same page",
+     "so we're all in the same paper",
+     "so all are same level"
+    ],
+    "answer": 0,
+    "explain": "be on the same page."
+   },
+   {
+    "id": "5",
+    "prompt": "Du fragst, ob alle einverstanden sind.",
+    "options": [
+     "Does everyone agree with that?",
+     "Do all agree on it, yes?",
+     "Everyone okay or no?"
+    ],
+    "answer": 0,
+    "explain": "agree with."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst eine Wiederholung, weil du etwas nicht gehört hast.",
+    "options": [
+     "Sorry, could you repeat the last part?",
+     "What? Again.",
+     "Say it once more time."
+    ],
+    "answer": 0,
+    "explain": "Höflich nachfragen."
+   }
+  ]
+ },
+ {
+  "id": "en-s-resign",
+  "title": "Kündigen – professionell und freundlich",
+  "level": "C1",
+  "setting": "Du hast ein Angebot von einer anderen Firma angenommen und sagst es deiner Chefin Claire.",
+  "goal": "Die Kündigung klar mitteilen, dich bedanken und die Übergabe besprechen.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Claire, have you got ten minutes? There's something I need to tell you.",
+    "de": "Claire, hast du zehn Minuten? Ich muss dir etwas sagen."
+   },
+   {
+    "speaker": "Claire",
+    "you": false,
+    "text": "Of course. That sounds serious.",
+    "de": "Natürlich. Das klingt ernst."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've decided to accept a position at another company. I'm handing in my notice today.",
+    "de": "Ich habe mich entschieden, eine Stelle bei einer anderen Firma anzunehmen. Ich reiche heute meine Kündigung ein."
+   },
+   {
+    "speaker": "Claire",
+    "you": false,
+    "text": "Wow, I didn't see that coming. May I ask what made you decide?",
+    "de": "Wow, damit habe ich nicht gerechnet. Darf ich fragen, was dich dazu bewogen hat?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's a role with more international responsibility. It wasn't an easy decision – I've learnt a huge amount here.",
+    "de": "Es ist eine Rolle mit mehr internationaler Verantwortung. Es war keine leichte Entscheidung – ich habe hier enorm viel gelernt."
+   },
+   {
+    "speaker": "Claire",
+    "you": false,
+    "text": "I'm sorry to lose you, but I understand. Is there anything that would make you stay?",
+    "de": "Ich verliere dich ungern, aber ich verstehe es. Gibt es etwas, das dich halten würde?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I appreciate that, but my mind's made up. I'd like to make the handover as smooth as possible.",
+    "de": "Das schätze ich, aber meine Entscheidung steht. Ich möchte die Übergabe so reibungslos wie möglich machen."
+   },
+   {
+    "speaker": "Claire",
+    "you": false,
+    "text": "Thank you. Your notice period is two months, right?",
+    "de": "Danke. Deine Kündigungsfrist beträgt zwei Monate, richtig?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's right. I'll draw up a handover plan by the end of the week.",
+    "de": "Genau. Ich erstelle bis Ende der Woche einen Übergabeplan."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "hand in my notice",
+    "de": "kündigen"
+   },
+   {
+    "target": "I didn't see that coming.",
+    "de": "Damit habe ich nicht gerechnet."
+   },
+   {
+    "target": "My mind's made up.",
+    "de": "Meine Entscheidung steht."
+   },
+   {
+    "target": "as smooth as possible",
+    "de": "so reibungslos wie möglich"
+   },
+   {
+    "target": "draw up a plan",
+    "de": "einen Plan erstellen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich kündige.“ (Job, formell-neutral)",
+    "options": [
+     "I'm handing in my notice.",
+     "I'm giving my cancel.",
+     "I'm quitting the contract out."
+    ],
+    "answer": 0,
+    "explain": "hand in one's notice."
+   },
+   {
+    "id": "2",
+    "prompt": "Man versucht dich zu halten. Du bleibst freundlich, aber klar.",
+    "options": [
+     "I appreciate that, but my mind's made up.",
+     "No, I hate it here anyway.",
+     "Maybe if you pay me double."
+    ],
+    "answer": 0,
+    "explain": "Respektvoll, aber bestimmt."
+   },
+   {
+    "id": "3",
+    "prompt": "„Übergabe“",
+    "options": [
+     "handover",
+     "give-over",
+     "change over hand"
+    ],
+    "answer": 0,
+    "explain": "handover."
+   },
+   {
+    "id": "4",
+    "prompt": "Du bedankst dich für die Zeit.",
+    "options": [
+     "I'm really grateful for everything I've learnt here.",
+     "Thanks for the job, bye.",
+     "It was okay here."
+    ],
+    "answer": 0,
+    "explain": "Positiv abschließen."
+   },
+   {
+    "id": "5",
+    "prompt": "„Damit habe ich nicht gerechnet.“",
+    "options": [
+     "I didn't see that coming.",
+     "I didn't count with that.",
+     "I didn't calculate that."
+    ],
+    "answer": 0,
+    "explain": "Nicht „count with“."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst ein Arbeitszeugnis / eine Referenz.",
+    "options": [
+     "Would you be willing to give me a reference?",
+     "Give me a paper about me.",
+     "Can you write my certificate of work?"
+    ],
+    "answer": 0,
+    "explain": "reference = Referenz/Zeugnis."
+   }
+  ]
+ },
+ {
+  "id": "en-s-airline",
+  "title": "Verlorenes Gepäck reklamieren",
+  "level": "C1",
+  "setting": "Dein Koffer ist nach einem Flug nach Manchester nicht angekommen. Seit drei Tagen keine Nachricht.",
+  "goal": "Druck machen, deine Rechte kennen und eine Erstattung für Ausgaben bekommen.",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Thank you for calling. How can I help?",
+    "de": "Danke für Ihren Anruf. Wie kann ich helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'm calling about a delayed bag. The reference is MAN-58213. It's been three days and I've heard nothing.",
+    "de": "Ich rufe wegen eines verspäteten Koffers an. Die Referenz ist MAN-58213. Es sind drei Tage vergangen, und ich habe nichts gehört."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "I'm sorry. I can see the bag has been traced to Amsterdam.",
+    "de": "Das tut mir leid. Ich sehe, dass der Koffer in Amsterdam aufgespürt wurde."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a relief. When can I expect it to be delivered?",
+    "de": "Das ist eine Erleichterung. Wann kann ich mit der Lieferung rechnen?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "It should be on tomorrow's first flight and delivered to your hotel by the evening.",
+    "de": "Er sollte mit dem ersten Flug morgen kommen und bis zum Abend ins Hotel geliefert werden."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "In the meantime, I've had to buy clothes and toiletries. Will those costs be reimbursed?",
+    "de": "In der Zwischenzeit musste ich Kleidung und Hygieneartikel kaufen. Werden diese Kosten erstattet?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Reasonable essential expenses are covered, provided you keep the receipts.",
+    "de": "Angemessene notwendige Ausgaben werden übernommen, vorausgesetzt, Sie bewahren die Belege auf."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I have them all. Could you email me the claim form and confirm the delivery details in writing?",
+    "de": "Ich habe alle. Könnten Sie mir das Antragsformular mailen und die Lieferdetails schriftlich bestätigen?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Of course. You'll have both within the hour.",
+    "de": "Natürlich. Sie bekommen beides innerhalb der nächsten Stunde."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'm calling about …",
+    "de": "Ich rufe wegen … an."
+   },
+   {
+    "target": "When can I expect …?",
+    "de": "Wann kann ich mit … rechnen?"
+   },
+   {
+    "target": "be reimbursed",
+    "de": "erstattet werden"
+   },
+   {
+    "target": "provided you keep the receipts",
+    "de": "vorausgesetzt, Sie bewahren die Belege auf"
+   },
+   {
+    "target": "claim form",
+    "de": "Antragsformular"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„erstattet werden“",
+    "options": [
+     "be reimbursed",
+     "be paid back from",
+     "be returned money"
+    ],
+    "answer": 0,
+    "explain": "reimburse = erstatten."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst, wann der Koffer kommt.",
+    "options": [
+     "When can I expect it to be delivered?",
+     "When comes my suitcase to me?",
+     "When is it delivering?"
+    ],
+    "answer": 0,
+    "explain": "expect something to be done."
+   },
+   {
+    "id": "3",
+    "prompt": "„Hygieneartikel“",
+    "options": [
+     "toiletries",
+     "washing things",
+     "hygienics"
+    ],
+    "answer": 0,
+    "explain": "toiletries."
+   },
+   {
+    "id": "4",
+    "prompt": "„vorausgesetzt, dass …“",
+    "options": [
+     "provided that …",
+     "supposed that …",
+     "pre-set that …"
+    ],
+    "answer": 0,
+    "explain": "provided (that)."
+   },
+   {
+    "id": "5",
+    "prompt": "Du machst freundlich Druck.",
+    "options": [
+     "I'd appreciate an update by tomorrow at the latest.",
+     "Hurry up, I'm angry.",
+     "Do something now!"
+    ],
+    "answer": 0,
+    "explain": "at the latest = spätestens."
+   },
+   {
+    "id": "6",
+    "prompt": "„Antragsformular“ (Erstattung)",
+    "options": [
+     "claim form",
+     "ask paper",
+     "request sheet out"
+    ],
+    "answer": 0,
+    "explain": "claim = Anspruch/Antrag."
+   }
+  ]
+ },
+ {
+  "id": "en-s-news-pub",
+  "title": "Über Nachrichten diskutieren",
+  "level": "C1",
+  "setting": "Im Pub mit Freunden. Das Gespräch kommt auf ein neues Gesetz zu Mieten.",
+  "goal": "Eine Meinung differenziert vertreten, zuhören und das Gespräch freundlich halten.",
+  "lines": [
+   {
+    "speaker": "Jack",
+    "you": false,
+    "text": "Did you see they're capping rents? About time, if you ask me.",
+    "de": "Hast du gesehen, dass sie die Mieten deckeln? Wurde auch Zeit, wenn du mich fragst."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I can see why people welcome it. Rents have gone through the roof.",
+    "de": "Ich verstehe, warum die Leute es begrüßen. Die Mieten sind explodiert."
+   },
+   {
+    "speaker": "Jack",
+    "you": false,
+    "text": "Exactly. So you're in favour?",
+    "de": "Genau. Also bist du dafür?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Broadly, yes, but I'm not convinced it'll solve the underlying problem.",
+    "de": "Im Großen und Ganzen ja, aber ich bin nicht überzeugt, dass es das eigentliche Problem löst."
+   },
+   {
+    "speaker": "Jack",
+    "you": false,
+    "text": "Which is?",
+    "de": "Und das wäre?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "There simply aren't enough homes. In Berlin, a cap led to fewer flats on the market.",
+    "de": "Es gibt einfach nicht genug Wohnungen. In Berlin führte ein Deckel dazu, dass weniger Wohnungen auf dem Markt waren."
+   },
+   {
+    "speaker": "Jack",
+    "you": false,
+    "text": "Fair point, though I'd argue people need help now, not in ten years.",
+    "de": "Gutes Argument, aber ich würde sagen, die Leute brauchen jetzt Hilfe, nicht in zehn Jahren."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I take your point. Maybe it should be a short-term fix alongside more building.",
+    "de": "Da hast du recht. Vielleicht sollte es eine kurzfristige Lösung sein, parallel zu mehr Bau."
+   },
+   {
+    "speaker": "Jack",
+    "you": false,
+    "text": "Now that I can agree with. Another round?",
+    "de": "Da kann ich zustimmen. Noch eine Runde?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "About time, if you ask me.",
+    "de": "Wurde auch Zeit, wenn du mich fragst."
+   },
+   {
+    "target": "go through the roof",
+    "de": "explodieren (Preise)"
+   },
+   {
+    "target": "Broadly, yes, but …",
+    "de": "Im Großen und Ganzen ja, aber …"
+   },
+   {
+    "target": "the underlying problem",
+    "de": "das eigentliche Problem"
+   },
+   {
+    "target": "I take your point.",
+    "de": "Da hast du recht."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Die Preise sind explodiert.“",
+    "options": [
+     "Prices have gone through the roof.",
+     "Prices have exploded the roof.",
+     "Prices went over the house."
+    ],
+    "answer": 0,
+    "explain": "Redewendung."
+   },
+   {
+    "id": "2",
+    "prompt": "Du stimmst grundsätzlich zu, mit Einschränkung.",
+    "options": [
+     "Broadly, yes, but I have some doubts.",
+     "Yes and no and yes.",
+     "A bit yes, a bit no."
+    ],
+    "answer": 0,
+    "explain": "Broadly = im Großen und Ganzen."
+   },
+   {
+    "id": "3",
+    "prompt": "„Da hast du recht“ (Argument anerkennen)",
+    "options": [
+     "I take your point.",
+     "I take your right.",
+     "You have the point of right."
+    ],
+    "answer": 0,
+    "explain": "take someone's point."
+   },
+   {
+    "id": "4",
+    "prompt": "„das eigentliche Problem“",
+    "options": [
+     "the underlying problem",
+     "the own problem",
+     "the actually problem"
+    ],
+    "answer": 0,
+    "explain": "underlying = zugrunde liegend."
+   },
+   {
+    "id": "5",
+    "prompt": "Du willst einen Vergleich anführen.",
+    "options": [
+     "If you look at what happened in Berlin, …",
+     "In Berlin, they had it, so no.",
+     "Berlin! That's all."
+    ],
+    "answer": 0,
+    "explain": "Beispiel einleiten."
+   },
+   {
+    "id": "6",
+    "prompt": "Jack sagt „Another round?“ Er meint:",
+    "options": [
+     "Noch eine Runde Getränke?",
+     "Noch eine Diskussionsrunde?",
+     "Noch ein Spiel?"
+    ],
+    "answer": 0,
+    "explain": "round = Runde (im Pub)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-mentor",
+  "title": "Einen jungen Kollegen beraten",
+  "level": "C1",
+  "setting": "Dein Kollege Sam, seit drei Monaten im Job, fühlt sich überfordert und bittet dich um Rat.",
+  "goal": "Zuhören, ermutigen und praktische Tipps geben, ohne zu bevormunden.",
+  "lines": [
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Can I pick your brain about something? I'm finding it hard to keep up.",
+    "de": "Kann ich dich mal um Rat fragen? Ich komme kaum hinterher."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Of course. What's on your mind?",
+    "de": "Natürlich. Was beschäftigt dich?"
+   },
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Everyone seems to expect me to know everything already, and I'm terrified of making mistakes.",
+    "de": "Alle scheinen zu erwarten, dass ich schon alles weiß, und ich habe furchtbare Angst, Fehler zu machen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's completely normal three months in. I felt exactly the same when I started.",
+    "de": "Das ist nach drei Monaten völlig normal. Mir ging es am Anfang genauso."
+   },
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Really? You always seem so on top of things.",
+    "de": "Wirklich? Du wirkst immer so souverän."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ha, it's all an illusion. One thing that helped me was writing down questions and asking them in one go.",
+    "de": "Ha, alles nur Schein. Was mir geholfen hat: Fragen aufschreiben und gesammelt stellen."
+   },
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "That's a good idea. I don't want to bother people all the time.",
+    "de": "Gute Idee. Ich will die Leute nicht dauernd stören."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Exactly. And don't be too hard on yourself. Mistakes are how you learn – just flag them early.",
+    "de": "Genau. Und sei nicht zu streng mit dir. Aus Fehlern lernt man – sprich sie nur früh an."
+   },
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Thanks, that really takes the pressure off.",
+    "de": "Danke, das nimmt echt Druck raus."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Can I pick your brain?",
+    "de": "Kann ich dich um Rat fragen?"
+   },
+   {
+    "target": "keep up",
+    "de": "hinterherkommen"
+   },
+   {
+    "target": "on top of things",
+    "de": "alles im Griff"
+   },
+   {
+    "target": "Don't be too hard on yourself.",
+    "de": "Sei nicht zu streng mit dir."
+   },
+   {
+    "target": "That takes the pressure off.",
+    "de": "Das nimmt Druck raus."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Kann ich dich mal um Rat fragen?“ (locker)",
+    "options": [
+     "Can I pick your brain?",
+     "Can I take your head?",
+     "Can I ask your brain out?"
+    ],
+    "answer": 0,
+    "explain": "pick someone's brain."
+   },
+   {
+    "id": "2",
+    "prompt": "Du ermutigst jemanden.",
+    "options": [
+     "Don't be too hard on yourself.",
+     "Don't be so hard with you.",
+     "You are too hard, stop."
+    ],
+    "answer": 0,
+    "explain": "be hard on yourself."
+   },
+   {
+    "id": "3",
+    "prompt": "„alles im Griff haben“",
+    "options": [
+     "be on top of things",
+     "be on the top of all",
+     "have things in the hand"
+    ],
+    "answer": 0,
+    "explain": "on top of things."
+   },
+   {
+    "id": "4",
+    "prompt": "Du teilst eine eigene Erfahrung, um zu beruhigen.",
+    "options": [
+     "I felt exactly the same when I started.",
+     "I was never like you.",
+     "That's your problem, sorry."
+    ],
+    "answer": 0,
+    "explain": "Empathie zeigen."
+   },
+   {
+    "id": "5",
+    "prompt": "Du gibst einen Rat, ohne zu bevormunden.",
+    "options": [
+     "Something that worked for me was …",
+     "You must do this: …",
+     "Do it my way."
+    ],
+    "answer": 0,
+    "explain": "Ich-Botschaft statt Befehl."
+   },
+   {
+    "id": "6",
+    "prompt": "„hinterherkommen“ (mit der Arbeit)",
+    "options": [
+     "keep up",
+     "keep on after",
+     "come behind"
+    ],
+    "answer": 0,
+    "explain": "keep up (with)."
+   }
+  ]
+ },
+ {
+  "id": "en-s-insurance",
+  "title": "Wasserschaden der Versicherung melden",
+  "level": "C1",
+  "setting": "In deiner Wohnung in Oxford ist ein Rohr geplatzt. Du rufst deine Hausratversicherung an.",
+  "goal": "Den Schaden genau schildern, die nächsten Schritte klären und Ausgaben absichern.",
+  "lines": [
+   {
+    "speaker": "Handler",
+    "you": false,
+    "text": "You're through to the claims team. Could I take your policy number?",
+    "de": "Sie sind beim Schadensteam. Darf ich Ihre Versicherungsnummer haben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, it's HC-442190. I'd like to report water damage – a pipe burst under the kitchen sink last night.",
+    "de": "Ja, HC-442190. Ich möchte einen Wasserschaden melden – letzte Nacht ist ein Rohr unter der Spüle geplatzt."
+   },
+   {
+    "speaker": "Handler",
+    "you": false,
+    "text": "I'm sorry to hear that. Is the leak under control now?",
+    "de": "Das tut mir leid. Ist das Leck jetzt unter Kontrolle?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, I turned off the water at the mains and an emergency plumber fixed it.",
+    "de": "Ja, ich habe das Wasser am Haupthahn abgedreht und ein Notdienst-Klempner hat es repariert."
+   },
+   {
+    "speaker": "Handler",
+    "you": false,
+    "text": "Good. What's been damaged?",
+    "de": "Gut. Was wurde beschädigt?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "The flooring, the bottom kitchen cupboards and a rug. I've taken photos of everything.",
+    "de": "Der Boden, die unteren Küchenschränke und ein Teppich. Ich habe alles fotografiert."
+   },
+   {
+    "speaker": "Handler",
+    "you": false,
+    "text": "That's very helpful. Please don't throw anything away until our assessor has seen it.",
+    "de": "Das ist sehr hilfreich. Bitte werfen Sie nichts weg, bevor unser Gutachter es gesehen hat."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Understood. Will the plumber's call-out fee be covered?",
+    "de": "Verstanden. Wird die Anfahrtsgebühr des Klempners übernommen?"
+   },
+   {
+    "speaker": "Handler",
+    "you": false,
+    "text": "Emergency repairs are covered under your policy, minus the excess. Just send us the invoice.",
+    "de": "Notreparaturen sind durch Ihre Police gedeckt, abzüglich der Selbstbeteiligung. Schicken Sie uns einfach die Rechnung."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "policy number",
+    "de": "Versicherungsnummer"
+   },
+   {
+    "target": "a pipe burst",
+    "de": "ein Rohr ist geplatzt"
+   },
+   {
+    "target": "turn off the water at the mains",
+    "de": "das Wasser am Haupthahn abdrehen"
+   },
+   {
+    "target": "assessor",
+    "de": "Gutachter"
+   },
+   {
+    "target": "covered under your policy",
+    "de": "durch Ihre Police gedeckt"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich möchte einen Schaden melden.“",
+    "options": [
+     "I'd like to make a claim.",
+     "I'd like to say a damage.",
+     "I want to announce a harm."
+    ],
+    "answer": 0,
+    "explain": "make a claim."
+   },
+   {
+    "id": "2",
+    "prompt": "„Ein Rohr ist geplatzt.“",
+    "options": [
+     "A pipe has burst.",
+     "A pipe has exploded out.",
+     "A tube is broken up."
+    ],
+    "answer": 0,
+    "explain": "burst – burst – burst."
+   },
+   {
+    "id": "3",
+    "prompt": "„Gutachter“ (Versicherung)",
+    "options": [
+     "assessor",
+     "valuer person",
+     "checker man"
+    ],
+    "answer": 0,
+    "explain": "loss assessor / adjuster."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, ob etwas gedeckt ist.",
+    "options": [
+     "Is that covered by my policy?",
+     "Is it inside my insurance?",
+     "Pays the insurance that?"
+    ],
+    "answer": 0,
+    "explain": "be covered."
+   },
+   {
+    "id": "5",
+    "prompt": "Der Mitarbeiter sagt „minus the excess“. Das heißt:",
+    "options": [
+     "abzüglich der Selbstbeteiligung",
+     "zuzüglich Extrakosten",
+     "ohne Mehrwertsteuer"
+    ],
+    "answer": 0,
+    "explain": "excess = Selbstbeteiligung."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst wissen, wie lange die Bearbeitung dauert.",
+    "options": [
+     "How long does the claims process usually take?",
+     "How long takes the claim?",
+     "When is the claim ready done?"
+    ],
+    "answer": 0,
+    "explain": "claims process."
+   }
+  ]
+ },
+ {
+  "id": "en-s-supplier",
+  "title": "Vertragsbedingungen mit einem Lieferanten verhandeln",
+  "level": "C1",
+  "setting": "Du verhandelst mit Tom von einer britischen Druckerei über einen Rahmenvertrag.",
+  "goal": "Bessere Zahlungsziele und Lieferzeiten erreichen, ohne die Beziehung zu belasten.",
+  "lines": [
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "So, you've had a look at our proposal. What are your thoughts?",
+    "de": "Sie haben sich unser Angebot angesehen. Was meinen Sie?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Overall, it's a solid offer. There are just a couple of points I'd like to revisit.",
+    "de": "Insgesamt ein solides Angebot. Es gibt nur ein paar Punkte, die ich noch einmal besprechen möchte."
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Go ahead.",
+    "de": "Nur zu."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Firstly, payment terms. Thirty days is tight for us – we'd need sixty.",
+    "de": "Erstens die Zahlungsbedingungen. Dreißig Tage sind knapp für uns – wir bräuchten sechzig."
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Sixty is a stretch. Could you live with forty-five?",
+    "de": "Sechzig ist viel. Könnten Sie mit fünfundvierzig leben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "We could, if you were able to guarantee delivery within five working days.",
+    "de": "Könnten wir, wenn Sie eine Lieferung innerhalb von fünf Werktagen garantieren könnten."
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "Five days is doable for standard orders, but not for anything bespoke.",
+    "de": "Fünf Tage sind bei Standardaufträgen machbar, aber nicht bei Sonderanfertigungen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's fair. Let's say five for standard and ten for bespoke, with a penalty clause if deadlines are missed.",
+    "de": "Das ist fair. Sagen wir fünf für Standard und zehn für Sonderanfertigungen, mit einer Vertragsstrafe bei Verzug."
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "I'll need to run that by my manager, but I think we're close to a deal.",
+    "de": "Das muss ich mit meinem Chef abklären, aber ich glaube, wir sind nah an einer Einigung."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "There are a couple of points I'd like to revisit.",
+    "de": "Es gibt ein paar Punkte, die ich noch einmal besprechen möchte."
+   },
+   {
+    "target": "payment terms",
+    "de": "Zahlungsbedingungen"
+   },
+   {
+    "target": "That's a stretch.",
+    "de": "Das ist viel verlangt."
+   },
+   {
+    "target": "bespoke",
+    "de": "maßgefertigt, individuell"
+   },
+   {
+    "target": "run something by someone",
+    "de": "etwas mit jemandem abklären"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du leitest Nachverhandlung diplomatisch ein.",
+    "options": [
+     "There are just a couple of points I'd like to revisit.",
+     "Your offer is bad, change it.",
+     "No, everything is wrong."
+    ],
+    "answer": 0,
+    "explain": "revisit = nochmals besprechen."
+   },
+   {
+    "id": "2",
+    "prompt": "„Zahlungsbedingungen“",
+    "options": [
+     "payment terms",
+     "pay conditions rules",
+     "money terms of paying"
+    ],
+    "answer": 0,
+    "explain": "payment terms."
+   },
+   {
+    "id": "3",
+    "prompt": "Du machst ein Zugeständnis an eine Bedingung geknüpft.",
+    "options": [
+     "We could agree to that, if you were able to …",
+     "Yes, but only you do …",
+     "Okay, but you must give …"
+    ],
+    "answer": 0,
+    "explain": "Bedingtes Zugeständnis."
+   },
+   {
+    "id": "4",
+    "prompt": "„Vertragsstrafe“",
+    "options": [
+     "penalty clause",
+     "punishment contract",
+     "fine sentence"
+    ],
+    "answer": 0,
+    "explain": "penalty clause."
+   },
+   {
+    "id": "5",
+    "prompt": "Tom sagt „That's a stretch.“ Er meint:",
+    "options": [
+     "Das ist viel verlangt.",
+     "Das ist eine gute Idee.",
+     "Das ist zu kurz."
+    ],
+    "answer": 0,
+    "explain": "a stretch = schwer machbar."
+   },
+   {
+    "id": "6",
+    "prompt": "„Das muss ich mit meinem Chef abklären.“",
+    "options": [
+     "I'll need to run that by my manager.",
+     "I need to run to my manager.",
+     "My boss must say it."
+    ],
+    "answer": 0,
+    "explain": "run something by someone."
+   }
+  ]
+ },
+ {
   "id": "en-s-debate-c2",
   "title": "Streitgespräch über ein heißes Thema",
   "level": "C2",
@@ -6062,6 +7592,1500 @@
     ],
     "answer": 0,
     "explain": "take questions = Fragen beantworten."
+   }
+  ]
+ },
+ {
+  "id": "en-s-condolence",
+  "title": "Beileid aussprechen",
+  "level": "C2",
+  "setting": "Der Vater deiner britischen Kollegin Helen ist gestorben. Sie ist nach der Beerdigung zurück im Büro.",
+  "goal": "Einfühlsam kondolieren, Hilfe anbieten und nicht aufdringlich sein.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Helen, I was so sorry to hear about your father.",
+    "de": "Helen, es tat mir so leid, das von deinem Vater zu hören."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "Thank you. That's kind of you.",
+    "de": "Danke. Das ist lieb von dir."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Please don't feel you have to talk about it, but if you ever want to, I'm here.",
+    "de": "Du musst nicht darüber reden, aber falls du es je möchtest, bin ich da."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "I appreciate that. It's all been a bit of a blur, to be honest.",
+    "de": "Das weiß ich zu schätzen. Ehrlich gesagt ist alles irgendwie verschwommen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I can only imagine. Is there anything I can take off your plate this week?",
+    "de": "Das kann ich mir nur vorstellen. Kann ich dir diese Woche irgendetwas abnehmen?"
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "Actually, if you could cover the client call on Thursday, that would be a huge help.",
+    "de": "Tatsächlich, wenn du den Kundencall am Donnerstag übernehmen könntest, wäre das eine riesige Hilfe."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Consider it done. And take whatever time you need – nobody expects you to be firing on all cylinders.",
+    "de": "Betrachte es als erledigt. Und nimm dir alle Zeit, die du brauchst – niemand erwartet, dass du voll auf der Höhe bist."
+   },
+   {
+    "speaker": "Helen",
+    "you": false,
+    "text": "Thank you, Alex. Really.",
+    "de": "Danke, Alex. Wirklich."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I was so sorry to hear about …",
+    "de": "Es tat mir so leid, von … zu hören."
+   },
+   {
+    "target": "I can only imagine.",
+    "de": "Das kann ich mir nur vorstellen."
+   },
+   {
+    "target": "take something off someone's plate",
+    "de": "jemandem etwas abnehmen"
+   },
+   {
+    "target": "Consider it done.",
+    "de": "Betrachte es als erledigt."
+   },
+   {
+    "target": "firing on all cylinders",
+    "de": "voll auf der Höhe"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du sprichst dein Beileid aus.",
+    "options": [
+     "I was so sorry to hear about your loss.",
+     "I'm sorry for your dead father.",
+     "Sad news, too bad."
+    ],
+    "answer": 0,
+    "explain": "your loss = dein Verlust."
+   },
+   {
+    "id": "2",
+    "prompt": "Schriftlich, formell: „Mein aufrichtiges Beileid.“",
+    "options": [
+     "My sincere condolences.",
+     "My honest condolence feelings.",
+     "My true sorry."
+    ],
+    "answer": 0,
+    "explain": "condolences (Plural)."
+   },
+   {
+    "id": "3",
+    "prompt": "Du bietest konkrete Hilfe an, statt nur „Let me know“.",
+    "options": [
+     "Could I take the Thursday meeting off your plate?",
+     "Tell me if you need something maybe.",
+     "Call me if you want."
+    ],
+    "answer": 0,
+    "explain": "Konkret ist hilfreicher."
+   },
+   {
+    "id": "4",
+    "prompt": "„Betrachte es als erledigt.“",
+    "options": [
+     "Consider it done.",
+     "Think it finished.",
+     "Look at it as done out."
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung."
+   },
+   {
+    "id": "5",
+    "prompt": "Was solltest du eher NICHT sagen?",
+    "options": [
+     "I know exactly how you feel.",
+     "I can only imagine.",
+     "I'm here if you need anything."
+    ],
+    "answer": 0,
+    "explain": "Niemand weiß genau, wie sich jemand fühlt."
+   },
+   {
+    "id": "6",
+    "prompt": "„nicht voll auf der Höhe sein“",
+    "options": [
+     "not be firing on all cylinders",
+     "not be on full height",
+     "not be running all engines up"
+    ],
+    "answer": 0,
+    "explain": "Redewendung."
+   }
+  ]
+ },
+ {
+  "id": "en-s-board",
+  "title": "Budget vor dem Vorstand verteidigen",
+  "level": "C2",
+  "setting": "Board Meeting in London. Ein Vorstandsmitglied stellt dein Projektbudget infrage.",
+  "goal": "Kritik souverän begegnen, mit Zahlen argumentieren und Zugeständnisse kontrollieren.",
+  "lines": [
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "Frankly, I struggle to see how a 20 % increase is justifiable in the current climate.",
+    "de": "Offen gesagt fällt es mir schwer zu sehen, wie 20 % mehr im aktuellen Klima zu rechtfertigen sind."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's a legitimate concern, and I'd rather address it head-on.",
+    "de": "Das ist ein berechtigter Einwand, und ich gehe ihn lieber direkt an."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "The increase is almost entirely front-loaded. By year two, it pays for itself through lower maintenance costs.",
+    "de": "Die Erhöhung fällt fast vollständig am Anfang an. Ab dem zweiten Jahr finanziert sie sich durch geringere Wartungskosten selbst."
+   },
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "Those projections are optimistic, to put it mildly.",
+    "de": "Diese Prognosen sind, gelinde gesagt, optimistisch."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd push back on that slightly. They're based on the conservative scenario – the realistic one is considerably better.",
+    "de": "Da würde ich leicht widersprechen. Sie beruhen auf dem vorsichtigen Szenario – das realistische ist deutlich besser."
+   },
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "And if we approved only half?",
+    "de": "Und wenn wir nur die Hälfte genehmigen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Then we'd be committing to the costs without reaping the benefits. I'd rather phase it than halve it.",
+    "de": "Dann würden wir die Kosten eingehen, ohne den Nutzen zu ernten. Ich würde es lieber staffeln als halbieren."
+   },
+   {
+    "speaker": "Chair",
+    "you": false,
+    "text": "A phased approach with quarterly reviews – can we live with that?",
+    "de": "Ein gestaffelter Ansatz mit vierteljährlichen Überprüfungen – können wir damit leben?"
+   },
+   {
+    "speaker": "Director",
+    "you": false,
+    "text": "On that basis, I'm prepared to support it.",
+    "de": "Auf dieser Grundlage bin ich bereit, es zu unterstützen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "address it head-on",
+    "de": "es direkt angehen"
+   },
+   {
+    "target": "front-loaded",
+    "de": "am Anfang anfallend"
+   },
+   {
+    "target": "to put it mildly",
+    "de": "gelinde gesagt"
+   },
+   {
+    "target": "I'd push back on that slightly.",
+    "de": "Da würde ich leicht widersprechen."
+   },
+   {
+    "target": "reap the benefits",
+    "de": "die Früchte ernten"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du würdigst den Einwand, bevor du antwortest.",
+    "options": [
+     "That's a legitimate concern.",
+     "That's a wrong concern.",
+     "Nobody asked that."
+    ],
+    "answer": 0,
+    "explain": "Souverän und respektvoll."
+   },
+   {
+    "id": "2",
+    "prompt": "„Da würde ich leicht widersprechen.“",
+    "options": [
+     "I'd push back on that slightly.",
+     "I'd push that back a little bit off.",
+     "I'd say small no."
+    ],
+    "answer": 0,
+    "explain": "push back = widersprechen."
+   },
+   {
+    "id": "3",
+    "prompt": "„gelinde gesagt“",
+    "options": [
+     "to put it mildly",
+     "to say it softly down",
+     "mildly said out"
+    ],
+    "answer": 0,
+    "explain": "to put it mildly."
+   },
+   {
+    "id": "4",
+    "prompt": "Du schlägst einen Kompromiss vor, der das Projekt rettet.",
+    "options": [
+     "I'd rather phase it than halve it.",
+     "I'd rather stop it than change it.",
+     "Okay, half is fine."
+    ],
+    "answer": 0,
+    "explain": "phase = staffeln."
+   },
+   {
+    "id": "5",
+    "prompt": "„sich selbst finanzieren“",
+    "options": [
+     "pay for itself",
+     "pay itself back up",
+     "finance itself out"
+    ],
+    "answer": 0,
+    "explain": "pay for itself."
+   },
+   {
+    "id": "6",
+    "prompt": "Der Vorsitzende fragt „Can we live with that?“ Er meint:",
+    "options": [
+     "Können wir das akzeptieren?",
+     "Können wir davon leben?",
+     "Wollen wir zusammenleben?"
+    ],
+    "answer": 0,
+    "explain": "live with = akzeptieren."
+   }
+  ]
+ },
+ {
+  "id": "en-s-journalist",
+  "title": "Interview mit einer Journalistin",
+  "level": "C2",
+  "setting": "Eine Reporterin der Lokalzeitung interviewt dich zu einem umstrittenen Bauprojekt deiner Firma.",
+  "goal": "Präzise antworten, Fallen erkennen und nichts sagen, was aus dem Kontext gerissen werden kann.",
+  "lines": [
+   {
+    "speaker": "Journalist",
+    "you": false,
+    "text": "Residents say your company is putting profit before people. How do you respond?",
+    "de": "Anwohner sagen, Ihre Firma stelle Profit über Menschen. Was sagen Sie dazu?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I understand why some feel that way, but I'd question the premise. We've held six public consultations.",
+    "de": "Ich verstehe, warum manche das so sehen, aber ich würde die Prämisse infrage stellen. Wir haben sechs Bürgerversammlungen abgehalten."
+   },
+   {
+    "speaker": "Journalist",
+    "you": false,
+    "text": "Consultations that many describe as box-ticking exercises.",
+    "de": "Versammlungen, die viele als reine Pflichtübungen bezeichnen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd dispute that characterisation. Three major changes to the plans came directly from residents' feedback.",
+    "de": "Diese Darstellung würde ich bestreiten. Drei wesentliche Planänderungen kamen direkt aus dem Feedback der Anwohner."
+   },
+   {
+    "speaker": "Journalist",
+    "you": false,
+    "text": "So you're admitting the original plans were flawed?",
+    "de": "Sie geben also zu, dass die ursprünglichen Pläne fehlerhaft waren?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's not what I said. I said they've been improved – which is the whole point of consulting.",
+    "de": "Das habe ich nicht gesagt. Ich sagte, sie wurden verbessert – und genau darum geht es bei einer Beteiligung."
+   },
+   {
+    "speaker": "Journalist",
+    "you": false,
+    "text": "Will you rule out further delays?",
+    "de": "Schließen Sie weitere Verzögerungen aus?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'm not in a position to rule anything out, but we're on track as things stand.",
+    "de": "Ich kann nichts ausschließen, aber nach aktuellem Stand sind wir im Zeitplan."
+   },
+   {
+    "speaker": "Journalist",
+    "you": false,
+    "text": "Thank you for your time.",
+    "de": "Danke für Ihre Zeit."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'd question the premise.",
+    "de": "Ich würde die Prämisse infrage stellen."
+   },
+   {
+    "target": "box-ticking exercise",
+    "de": "reine Pflichtübung"
+   },
+   {
+    "target": "I'd dispute that characterisation.",
+    "de": "Diese Darstellung bestreite ich."
+   },
+   {
+    "target": "That's not what I said.",
+    "de": "Das habe ich nicht gesagt."
+   },
+   {
+    "target": "as things stand",
+    "de": "nach aktuellem Stand"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Die Journalistin legt dir Worte in den Mund. Du reagierst ruhig.",
+    "options": [
+     "That's not what I said.",
+     "You're lying!",
+     "No comment, bye."
+    ],
+    "answer": 0,
+    "explain": "Ruhig richtigstellen."
+   },
+   {
+    "id": "2",
+    "prompt": "Du stellst die Grundannahme einer Frage infrage.",
+    "options": [
+     "I'd question the premise of that question.",
+     "Your question is stupid.",
+     "I don't like the question."
+    ],
+    "answer": 0,
+    "explain": "premise = Prämisse."
+   },
+   {
+    "id": "3",
+    "prompt": "„nach aktuellem Stand“",
+    "options": [
+     "as things stand",
+     "as the things are standing up",
+     "in actual state"
+    ],
+    "answer": 0,
+    "explain": "as things stand."
+   },
+   {
+    "id": "4",
+    "prompt": "Du willst dich nicht festlegen.",
+    "options": [
+     "I'm not in a position to rule anything out.",
+     "I can't say nothing about anything.",
+     "Maybe yes, maybe no."
+    ],
+    "answer": 0,
+    "explain": "rule out = ausschließen."
+   },
+   {
+    "id": "5",
+    "prompt": "„reine Pflichtübung“",
+    "options": [
+     "a box-ticking exercise",
+     "a duty sport",
+     "a must training"
+    ],
+    "answer": 0,
+    "explain": "box-ticking."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst eine Aussage nicht zitiert haben.",
+    "options": [
+     "This is off the record.",
+     "This is out of the paper.",
+     "Don't write this one, okay?"
+    ],
+    "answer": 0,
+    "explain": "off the record."
+   }
+  ]
+ },
+ {
+  "id": "en-s-qa-talk",
+  "title": "Fragerunde nach einem Fachvortrag",
+  "level": "C2",
+  "setting": "Nach einem Vortrag an der Universität Edinburgh stellst du der Rednerin eine kritische Frage.",
+  "goal": "Eine präzise, respektvolle und gut formulierte kritische Frage stellen.",
+  "lines": [
+   {
+    "speaker": "Speaker",
+    "you": false,
+    "text": "Yes, the person in the third row.",
+    "de": "Ja, die Person in der dritten Reihe."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Thank you for a fascinating talk. I'd like to pick up on your point about remote work and productivity.",
+    "de": "Danke für einen faszinierenden Vortrag. Ich möchte Ihren Punkt zu Remote-Arbeit und Produktivität aufgreifen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Your data comes largely from tech firms. To what extent do you think the findings are transferable to, say, manufacturing?",
+    "de": "Ihre Daten stammen überwiegend von Tech-Firmen. Inwieweit sind die Ergebnisse Ihrer Meinung nach übertragbar, sagen wir, auf die Produktion?"
+   },
+   {
+    "speaker": "Speaker",
+    "you": false,
+    "text": "That's a very astute question. Admittedly, the sample is skewed.",
+    "de": "Eine sehr scharfsinnige Frage. Zugegeben, die Stichprobe ist verzerrt."
+   },
+   {
+    "speaker": "Speaker",
+    "you": false,
+    "text": "I'd be wary of generalising too far, but the underlying mechanisms may well apply.",
+    "de": "Ich wäre vorsichtig, zu sehr zu verallgemeinern, aber die zugrunde liegenden Mechanismen könnten durchaus gelten."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Could you elaborate on which mechanisms you have in mind?",
+    "de": "Könnten Sie ausführen, an welche Mechanismen Sie denken?"
+   },
+   {
+    "speaker": "Speaker",
+    "you": false,
+    "text": "Primarily autonomy and fewer interruptions – both of which can be designed into shop-floor work.",
+    "de": "Vor allem Autonomie und weniger Unterbrechungen – beides lässt sich auch in die Arbeit in der Werkhalle einbauen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That's helpful, thank you.",
+    "de": "Das ist hilfreich, danke."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'd like to pick up on …",
+    "de": "Ich möchte … aufgreifen."
+   },
+   {
+    "target": "To what extent …?",
+    "de": "Inwieweit …?"
+   },
+   {
+    "target": "transferable",
+    "de": "übertragbar"
+   },
+   {
+    "target": "the sample is skewed",
+    "de": "die Stichprobe ist verzerrt"
+   },
+   {
+    "target": "Could you elaborate on …?",
+    "de": "Könnten Sie … ausführen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du leitest eine Frage an einen Punkt des Vortrags an.",
+    "options": [
+     "I'd like to pick up on your point about …",
+     "I'd like to pick your point up of …",
+     "About the thing you said …"
+    ],
+    "answer": 0,
+    "explain": "pick up on = aufgreifen."
+   },
+   {
+    "id": "2",
+    "prompt": "„Inwieweit …?“",
+    "options": [
+     "To what extent …?",
+     "In how far …?",
+     "Until where …?"
+    ],
+    "answer": 0,
+    "explain": "Nicht „in how far“."
+   },
+   {
+    "id": "3",
+    "prompt": "Du bittest um mehr Details.",
+    "options": [
+     "Could you elaborate on that?",
+     "Could you more say?",
+     "Explain more long, please."
+    ],
+    "answer": 0,
+    "explain": "elaborate on."
+   },
+   {
+    "id": "4",
+    "prompt": "„Die Stichprobe ist verzerrt.“",
+    "options": [
+     "The sample is skewed.",
+     "The sample is twisted up.",
+     "The test is crooked."
+    ],
+    "answer": 0,
+    "explain": "skewed."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Rednerin sagt „That's a very astute question“. Das heißt:",
+    "options": [
+     "Eine sehr scharfsinnige Frage.",
+     "Eine sehr freche Frage.",
+     "Eine sehr lange Frage."
+    ],
+    "answer": 0,
+    "explain": "astute = scharfsinnig."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst höflich kritisieren, ohne anzugreifen.",
+    "options": [
+     "I wonder whether the findings would hold in other sectors.",
+     "Your study is useless outside tech.",
+     "Your data is bad."
+    ],
+    "answer": 0,
+    "explain": "I wonder whether … = vorsichtige Kritik."
+   }
+  ]
+ },
+ {
+  "id": "en-s-banter",
+  "title": "Frotzeleien unter Freunden",
+  "level": "C2",
+  "setting": "Fußball im Fernsehen mit britischen Freunden. Dein Team hat gerade 0:4 verloren.",
+  "goal": "Neckereien verstehen, schlagfertig kontern und es nicht persönlich nehmen.",
+  "lines": [
+   {
+    "speaker": "Olly",
+    "you": false,
+    "text": "Well, that was a masterclass… in how not to play football.",
+    "de": "Na, das war eine Meisterklasse … darin, wie man nicht Fußball spielt."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Go on, rub it in. I suppose your lot have never had a bad day?",
+    "de": "Na los, reib's mir nur unter die Nase. Deine Truppe hatte wohl nie einen schlechten Tag?"
+   },
+   {
+    "speaker": "Olly",
+    "you": false,
+    "text": "Not one quite this spectacular, mate.",
+    "de": "Keinen ganz so spektakulären, Kumpel."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Says the man whose team got relegated twice in five years.",
+    "de": "Sagt der Mann, dessen Team in fünf Jahren zweimal abgestiegen ist."
+   },
+   {
+    "speaker": "Grace",
+    "you": false,
+    "text": "Ooh, he's got you there, Olly!",
+    "de": "Uuh, da hat er dich erwischt, Olly!"
+   },
+   {
+    "speaker": "Olly",
+    "you": false,
+    "text": "Low blow, Alex. Low blow.",
+    "de": "Tiefschlag, Alex. Tiefschlag."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "You started it. Anyway, I'm drowning my sorrows – whose round is it?",
+    "de": "Du hast angefangen. Egal, ich ertränke meinen Kummer – wer ist mit der Runde dran?"
+   },
+   {
+    "speaker": "Grace",
+    "you": false,
+    "text": "Nice try. It's definitely yours.",
+    "de": "Netter Versuch. Du bist definitiv dran."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "rub it in",
+    "de": "es jemandem unter die Nase reiben"
+   },
+   {
+    "target": "Says the man who …",
+    "de": "Sagt der, der …"
+   },
+   {
+    "target": "He's got you there.",
+    "de": "Da hat er dich erwischt."
+   },
+   {
+    "target": "Low blow.",
+    "de": "Tiefschlag."
+   },
+   {
+    "target": "drown my sorrows",
+    "de": "meinen Kummer ertränken"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Reib's mir nur unter die Nase.“",
+    "options": [
+     "Go on, rub it in.",
+     "Go on, rub my nose.",
+     "Come on, push it in me."
+    ],
+    "answer": 0,
+    "explain": "rub it in."
+   },
+   {
+    "id": "2",
+    "prompt": "Du konterst eine Stichelei mit Gegenschlag.",
+    "options": [
+     "Says the man whose team got relegated!",
+     "That's not nice of you.",
+     "I'm sad now."
+    ],
+    "answer": 0,
+    "explain": "Says the one who … = typischer Konter."
+   },
+   {
+    "id": "3",
+    "prompt": "„Tiefschlag!“",
+    "options": [
+     "Low blow!",
+     "Deep hit!",
+     "Under punch!"
+    ],
+    "answer": 0,
+    "explain": "low blow."
+   },
+   {
+    "id": "4",
+    "prompt": "Olly nennt eine Niederlage „a masterclass“. Was ist das?",
+    "options": [
+     "Ironie – es war furchtbar.",
+     "Ein echtes Lob.",
+     "Eine Trainingseinheit."
+    ],
+    "answer": 0,
+    "explain": "Britische Ironie."
+   },
+   {
+    "id": "5",
+    "prompt": "„Da hat sie dich erwischt.“",
+    "options": [
+     "She's got you there.",
+     "She has caught you out there.",
+     "She took you here."
+    ],
+    "answer": 0,
+    "explain": "Got you there."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst zeigen, dass du es nicht persönlich nimmst.",
+    "options": [
+     "Fair play – I walked into that one.",
+     "Why are you so mean?",
+     "I'm going home."
+    ],
+    "answer": 0,
+    "explain": "walk into that = selbst schuld sein."
+   }
+  ]
+ },
+ {
+  "id": "en-s-decline",
+  "title": "Taktvoll absagen",
+  "level": "C2",
+  "setting": "Ein ehemaliger Kollege, Richard, bietet dir an, in seinem Start-up mitzumachen. Du willst nicht.",
+  "goal": "Klar absagen, ohne die Beziehung zu beschädigen, und Türen offenlassen.",
+  "lines": [
+   {
+    "speaker": "Richard",
+    "you": false,
+    "text": "So, have you had a chance to mull it over?",
+    "de": "Und, hattest du Gelegenheit, darüber nachzudenken?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I have, and I have to say I'm genuinely flattered that you thought of me.",
+    "de": "Ja, und ich muss sagen, es schmeichelt mir wirklich, dass du an mich gedacht hast."
+   },
+   {
+    "speaker": "Richard",
+    "you": false,
+    "text": "I sense a 'but' coming.",
+    "de": "Ich spüre ein „aber“ kommen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "You know me too well. After a lot of soul-searching, I've decided it's not the right move for me at this point.",
+    "de": "Du kennst mich zu gut. Nach langem Nachdenken habe ich entschieden, dass es für mich im Moment nicht der richtige Schritt ist."
+   },
+   {
+    "speaker": "Richard",
+    "you": false,
+    "text": "Is it the money? Because there's some flexibility there.",
+    "de": "Ist es das Geld? Da gibt es etwas Spielraum."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's not about the money at all. I've only just settled into my current role, and I'd hate to leave them in the lurch.",
+    "de": "Es geht überhaupt nicht ums Geld. Ich habe mich gerade erst in meine aktuelle Rolle eingefunden und will sie nicht hängen lassen."
+   },
+   {
+    "speaker": "Richard",
+    "you": false,
+    "text": "That's fair. I respect that.",
+    "de": "Das ist fair. Das respektiere ich."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd love to stay in touch, though, and if there's anything I can help with informally, just shout.",
+    "de": "Ich würde aber gern in Kontakt bleiben, und wenn ich informell irgendwie helfen kann, melde dich einfach."
+   },
+   {
+    "speaker": "Richard",
+    "you": false,
+    "text": "I may well take you up on that.",
+    "de": "Darauf komme ich vielleicht gern zurück."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "mull it over",
+    "de": "darüber nachdenken"
+   },
+   {
+    "target": "I'm genuinely flattered.",
+    "de": "Es schmeichelt mir wirklich."
+   },
+   {
+    "target": "after a lot of soul-searching",
+    "de": "nach langem Nachdenken"
+   },
+   {
+    "target": "leave someone in the lurch",
+    "de": "jemanden hängen lassen"
+   },
+   {
+    "target": "take someone up on something",
+    "de": "auf ein Angebot zurückkommen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du leitest eine Absage wertschätzend ein.",
+    "options": [
+     "I'm genuinely flattered that you thought of me.",
+     "Thanks, but no.",
+     "Why did you ask me?"
+    ],
+    "answer": 0,
+    "explain": "Erst würdigen, dann absagen."
+   },
+   {
+    "id": "2",
+    "prompt": "„Ich will sie nicht hängen lassen.“",
+    "options": [
+     "I'd hate to leave them in the lurch.",
+     "I don't want to hang them up.",
+     "I don't want to let them hanging."
+    ],
+    "answer": 0,
+    "explain": "leave in the lurch."
+   },
+   {
+    "id": "3",
+    "prompt": "„nach langem Nachdenken“",
+    "options": [
+     "after a lot of soul-searching",
+     "after long head-thinking",
+     "after much brain time"
+    ],
+    "answer": 0,
+    "explain": "soul-searching."
+   },
+   {
+    "id": "4",
+    "prompt": "Du lässt die Tür offen.",
+    "options": [
+     "Let's definitely stay in touch.",
+     "Never ask me again.",
+     "Maybe, I don't know, bye."
+    ],
+    "answer": 0,
+    "explain": "Beziehung pflegen."
+   },
+   {
+    "id": "5",
+    "prompt": "Richard sagt „I may well take you up on that.“ Er meint:",
+    "options": [
+     "Er kommt vielleicht auf dein Angebot zurück.",
+     "Er nimmt es dir übel.",
+     "Er bringt dich nach oben."
+    ],
+    "answer": 0,
+    "explain": "take up on = annehmen."
+   },
+   {
+    "id": "6",
+    "prompt": "„darüber nachdenken“ (locker)",
+    "options": [
+     "mull it over",
+     "mill it over",
+     "muddle it over"
+    ],
+    "answer": 0,
+    "explain": "mull over."
+   }
+  ]
+ },
+ {
+  "id": "en-s-bad-news",
+  "title": "Schlechte Nachrichten überbringen",
+  "level": "C2",
+  "setting": "Als Teamleitung musst du deiner Mitarbeiterin Zoe sagen, dass ihre Beförderung nicht genehmigt wurde.",
+  "goal": "Klar und ehrlich sein, Wertschätzung zeigen und einen Weg nach vorn aufzeigen.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Zoe, thanks for coming in. I'm afraid I don't have the news we were hoping for.",
+    "de": "Zoe, danke, dass du gekommen bist. Leider habe ich nicht die Nachricht, auf die wir gehofft hatten."
+   },
+   {
+    "speaker": "Zoe",
+    "you": false,
+    "text": "Oh. The promotion?",
+    "de": "Oh. Die Beförderung?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes. The panel decided not to approve it this round. I wanted you to hear it from me first.",
+    "de": "Ja. Das Gremium hat entschieden, sie in dieser Runde nicht zu genehmigen. Ich wollte, dass du es zuerst von mir hörst."
+   },
+   {
+    "speaker": "Zoe",
+    "you": false,
+    "text": "I'm gutted, honestly. Did they say why?",
+    "de": "Ich bin ehrlich gesagt am Boden zerstört. Haben sie gesagt, warum?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "They were impressed by your results, but felt you need more exposure to senior stakeholders.",
+    "de": "Sie waren von deinen Ergebnissen beeindruckt, fanden aber, dass du mehr Kontakt zu Führungskräften brauchst."
+   },
+   {
+    "speaker": "Zoe",
+    "you": false,
+    "text": "That feels a bit like moving the goalposts.",
+    "de": "Das fühlt sich ein bisschen an, als würden die Regeln mittendrin geändert."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I can see why it would. For what it's worth, I argued your case strongly.",
+    "de": "Ich verstehe, warum. Falls es dir etwas bedeutet: Ich habe mich stark für dich eingesetzt."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Here's what I propose: you lead the quarterly client review, and we revisit this in six months.",
+    "de": "Mein Vorschlag: Du leitest das vierteljährliche Kunden-Review, und wir nehmen das Thema in sechs Monaten wieder auf."
+   },
+   {
+    "speaker": "Zoe",
+    "you": false,
+    "text": "Okay. I'm disappointed, but I appreciate you being straight with me.",
+    "de": "Okay. Ich bin enttäuscht, aber ich schätze es, dass du ehrlich zu mir bist."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'm afraid I don't have the news we were hoping for.",
+    "de": "Leider habe ich nicht die erhoffte Nachricht."
+   },
+   {
+    "target": "I'm gutted.",
+    "de": "Ich bin am Boden zerstört."
+   },
+   {
+    "target": "moving the goalposts",
+    "de": "die Regeln mittendrin ändern"
+   },
+   {
+    "target": "For what it's worth, …",
+    "de": "Falls es etwas bedeutet, …"
+   },
+   {
+    "target": "be straight with someone",
+    "de": "ehrlich zu jemandem sein"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du kündigst eine schlechte Nachricht behutsam an.",
+    "options": [
+     "I'm afraid I don't have the news we were hoping for.",
+     "Bad news: no.",
+     "Sorry, you failed."
+    ],
+    "answer": 0,
+    "explain": "Behutsam, aber klar."
+   },
+   {
+    "id": "2",
+    "prompt": "„am Boden zerstört“ (britisch, umgangssprachlich)",
+    "options": [
+     "gutted",
+     "floored down",
+     "broken on the ground"
+    ],
+    "answer": 0,
+    "explain": "gutted."
+   },
+   {
+    "id": "3",
+    "prompt": "„die Regeln mittendrin ändern“",
+    "options": [
+     "move the goalposts",
+     "change the game halfway",
+     "shift the football"
+    ],
+    "answer": 0,
+    "explain": "Redewendung."
+   },
+   {
+    "id": "4",
+    "prompt": "„Falls es dir etwas bedeutet, …“",
+    "options": [
+     "For what it's worth, …",
+     "If it means anything worth, …",
+     "What it's worth for you, …"
+    ],
+    "answer": 0,
+    "explain": "For what it's worth."
+   },
+   {
+    "id": "5",
+    "prompt": "Du zeigst einen konkreten Weg nach vorn.",
+    "options": [
+     "Here's what I propose: …",
+     "Just try again next year.",
+     "Nothing to do now."
+    ],
+    "answer": 0,
+    "explain": "Lösung anbieten."
+   },
+   {
+    "id": "6",
+    "prompt": "Zoe sagt „I appreciate you being straight with me.“ Sie meint:",
+    "options": [
+     "Sie schätzt deine Ehrlichkeit.",
+     "Sie findet dich zu streng.",
+     "Sie mag gerade Linien."
+    ],
+    "answer": 0,
+    "explain": "straight = ehrlich, direkt."
+   }
+  ]
+ },
+ {
+  "id": "en-s-bookclub",
+  "title": "Im Lesekreis über ein Buch sprechen",
+  "level": "C2",
+  "setting": "Lesekreis in Cambridge. Diskutiert wird ein Roman, der die Gruppe spaltet.",
+  "goal": "Literarisch differenziert argumentieren und auf andere eingehen.",
+  "lines": [
+   {
+    "speaker": "Eleanor",
+    "you": false,
+    "text": "I found it rather self-indulgent, to be honest. The plot barely moves.",
+    "de": "Ehrlich gesagt fand ich es ziemlich selbstverliebt. Die Handlung kommt kaum voran."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I can see that, but I'd argue the plot was never really the point.",
+    "de": "Das verstehe ich, aber ich würde sagen, die Handlung war nie wirklich der Punkt."
+   },
+   {
+    "speaker": "Eleanor",
+    "you": false,
+    "text": "Go on.",
+    "de": "Erzähl."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "For me, it's more a study of memory – the way the narrator keeps circling back to the same scenes.",
+    "de": "Für mich ist es eher eine Studie über Erinnerung – wie der Erzähler immer wieder zu denselben Szenen zurückkehrt."
+   },
+   {
+    "speaker": "Tom",
+    "you": false,
+    "text": "That's what got under my skin. The repetition felt almost hypnotic.",
+    "de": "Genau das ging mir unter die Haut. Die Wiederholung wirkte fast hypnotisch."
+   },
+   {
+    "speaker": "Eleanor",
+    "you": false,
+    "text": "Hypnotic or soporific? I nodded off twice.",
+    "de": "Hypnotisch oder einschläfernd? Ich bin zweimal eingenickt."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ha! Fair enough. I'll concede the middle section drags, but the ending more than makes up for it.",
+    "de": "Ha! Na gut. Ich gebe zu, der Mittelteil zieht sich, aber das Ende macht das mehr als wett."
+   },
+   {
+    "speaker": "Eleanor",
+    "you": false,
+    "text": "I'll grant you the ending was devastating.",
+    "de": "Das Ende war verheerend, das gebe ich dir."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "self-indulgent",
+    "de": "selbstverliebt"
+   },
+   {
+    "target": "the point was never …",
+    "de": "der Punkt war nie …"
+   },
+   {
+    "target": "got under my skin",
+    "de": "ging mir unter die Haut"
+   },
+   {
+    "target": "I'll concede that …",
+    "de": "Ich gebe zu, dass …"
+   },
+   {
+    "target": "more than makes up for it",
+    "de": "macht das mehr als wett"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du gibst einen Punkt zu, ohne deine Meinung aufzugeben.",
+    "options": [
+     "I'll concede the middle drags, but …",
+     "Okay, you win, it's bad.",
+     "No, everything is perfect."
+    ],
+    "answer": 0,
+    "explain": "concede = einräumen."
+   },
+   {
+    "id": "2",
+    "prompt": "„einschläfernd“",
+    "options": [
+     "soporific",
+     "sleepful",
+     "sleeping-making"
+    ],
+    "answer": 0,
+    "explain": "soporific."
+   },
+   {
+    "id": "3",
+    "prompt": "„Das macht es mehr als wett.“",
+    "options": [
+     "It more than makes up for it.",
+     "It makes more than up it.",
+     "It's more than enough up."
+    ],
+    "answer": 0,
+    "explain": "make up for = ausgleichen."
+   },
+   {
+    "id": "4",
+    "prompt": "„Das ging mir unter die Haut.“",
+    "options": [
+     "It got under my skin.",
+     "It went under my skin in.",
+     "It crept in my skin."
+    ],
+    "answer": 0,
+    "explain": "Redewendung."
+   },
+   {
+    "id": "5",
+    "prompt": "Du lenkst den Blick auf eine andere Lesart.",
+    "options": [
+     "I'd argue the plot was never really the point.",
+     "You didn't understand the book.",
+     "The plot is boring, yes."
+    ],
+    "answer": 0,
+    "explain": "I'd argue = Ich würde sagen."
+   },
+   {
+    "id": "6",
+    "prompt": "Eleanor sagt „I'll grant you that.“ Sie meint:",
+    "options": [
+     "Das gestehe ich dir zu.",
+     "Das schenke ich dir.",
+     "Das erlaube ich dir."
+    ],
+    "answer": 0,
+    "explain": "grant = zugestehen."
+   }
+  ]
+ },
+ {
+  "id": "en-s-steer",
+  "title": "Ein heikles Thema elegant umschiffen",
+  "level": "C2",
+  "setting": "Sonntagsessen bei der britischen Familie deines Partners. Onkel Geoffrey fängt an, über Politik zu streiten.",
+  "goal": "Höflich bleiben, Streit vermeiden und das Gespräch charmant umlenken.",
+  "lines": [
+   {
+    "speaker": "Geoffrey",
+    "you": false,
+    "text": "And of course, you Europeans all think you know best.",
+    "de": "Und natürlich glaubt ihr Europäer alle, ihr wüsstet es besser."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ha, I'm not sure I'm qualified to speak for an entire continent.",
+    "de": "Ha, ich bin nicht sicher, ob ich für einen ganzen Kontinent sprechen kann."
+   },
+   {
+    "speaker": "Geoffrey",
+    "you": false,
+    "text": "But surely you have an opinion?",
+    "de": "Aber du hast doch sicher eine Meinung?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I do, but I suspect we'd be here till midnight, and this roast deserves our full attention.",
+    "de": "Habe ich, aber ich vermute, wir säßen bis Mitternacht hier, und dieser Braten verdient unsere volle Aufmerksamkeit."
+   },
+   {
+    "speaker": "Margaret",
+    "you": false,
+    "text": "Hear, hear! Geoffrey, leave the poor thing alone.",
+    "de": "Ganz recht! Geoffrey, lass die Arme/den Armen in Ruhe."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Speaking of which, Margaret, you must tell me your secret for these roast potatoes.",
+    "de": "Apropos, Margaret, du musst mir dein Geheimnis für diese Ofenkartoffeln verraten."
+   },
+   {
+    "speaker": "Margaret",
+    "you": false,
+    "text": "Goose fat, and never, ever skimp on it.",
+    "de": "Gänseschmalz, und niemals, wirklich niemals daran sparen."
+   },
+   {
+    "speaker": "Geoffrey",
+    "you": false,
+    "text": "Well, on that, at least, we can all agree.",
+    "de": "Na, darin sind wir uns wenigstens alle einig."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'm not sure I'm qualified to …",
+    "de": "Ich bin nicht sicher, ob ich befugt bin, …"
+   },
+   {
+    "target": "I suspect we'd be here till midnight.",
+    "de": "Ich vermute, wir säßen bis Mitternacht hier."
+   },
+   {
+    "target": "Hear, hear!",
+    "de": "Ganz recht!"
+   },
+   {
+    "target": "Speaking of which, …",
+    "de": "Apropos, …"
+   },
+   {
+    "target": "skimp on something",
+    "de": "an etwas sparen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du weichst einer Provokation mit Humor aus.",
+    "options": [
+     "I'm not sure I'm qualified to speak for an entire continent.",
+     "That's racist, stop it.",
+     "Europeans are better, yes."
+    ],
+    "answer": 0,
+    "explain": "Selbstironie entschärft."
+   },
+   {
+    "id": "2",
+    "prompt": "Du lenkst das Gespräch charmant um.",
+    "options": [
+     "Speaking of which, you must tell me about …",
+     "Let's stop this boring topic.",
+     "Change topic now, please."
+    ],
+    "answer": 0,
+    "explain": "Speaking of which = Apropos."
+   },
+   {
+    "id": "3",
+    "prompt": "„Ganz recht!“ (Zustimmung, britisch)",
+    "options": [
+     "Hear, hear!",
+     "Here, here!",
+     "Listen, listen!"
+    ],
+    "answer": 0,
+    "explain": "Hear, hear!"
+   },
+   {
+    "id": "4",
+    "prompt": "„an etwas sparen“",
+    "options": [
+     "skimp on something",
+     "save at something",
+     "spare on something"
+    ],
+    "answer": 0,
+    "explain": "skimp on."
+   },
+   {
+    "id": "5",
+    "prompt": "Geoffrey besteht auf deiner Meinung. Du bleibst freundlich ausweichend.",
+    "options": [
+     "Let's save that one for the pub, shall we?",
+     "No, I won't tell you.",
+     "My opinion is private, sorry."
+    ],
+    "answer": 0,
+    "explain": "Humorvoll vertagen."
+   },
+   {
+    "id": "6",
+    "prompt": "„Darin sind wir uns einig.“",
+    "options": [
+     "On that, we can agree.",
+     "In that we are one.",
+     "There we have same."
+    ],
+    "answer": 0,
+    "explain": "agree on."
+   }
+  ]
+ },
+ {
+  "id": "en-s-toast",
+  "title": "Eine kurze Rede auf einer Feier halten",
+  "level": "C2",
+  "setting": "Der 40. Geburtstag deines Freundes Daniel in London. Du hältst spontan eine kurze Rede.",
+  "goal": "Witzig, herzlich und kurz sprechen und mit einem Toast enden.",
+  "lines": [
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Could I have everyone's attention for just a moment? I promise I'll be brief – unlike Daniel's stories.",
+    "de": "Darf ich kurz um eure Aufmerksamkeit bitten? Ich verspreche, mich kurz zu fassen – anders als Daniels Geschichten."
+   },
+   {
+    "speaker": "Guests",
+    "you": false,
+    "text": "(laughter)",
+    "de": "(Gelächter)"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I've known Daniel for fifteen years, ever since he turned up to my flat-warming with a cactus and no sense of direction.",
+    "de": "Ich kenne Daniel seit fünfzehn Jahren, seit er zu meiner Einweihungsfeier mit einem Kaktus und ohne jeden Orientierungssinn auftauchte."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "He got lost three times, but he's never once got lost when a friend needed him.",
+    "de": "Er hat sich dreimal verlaufen, aber er war nie ein einziges Mal unauffindbar, wenn ein Freund ihn brauchte."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "He's the first to offer a lift at 3 a.m. and the last to leave when there's washing-up to be done.",
+    "de": "Er bietet als Erster eine Mitfahrt um 3 Uhr morgens an und geht als Letzter, wenn noch abgewaschen werden muss."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "So they say life begins at forty. If that's true, I can't wait to see what you do with it.",
+    "de": "Man sagt, mit vierzig fängt das Leben an. Wenn das stimmt, bin ich gespannt, was du daraus machst."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Please raise your glasses – to Daniel!",
+    "de": "Bitte erhebt eure Gläser – auf Daniel!"
+   },
+   {
+    "speaker": "Guests",
+    "you": false,
+    "text": "To Daniel!",
+    "de": "Auf Daniel!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Could I have everyone's attention?",
+    "de": "Darf ich um eure Aufmerksamkeit bitten?"
+   },
+   {
+    "target": "I'll be brief.",
+    "de": "Ich fasse mich kurz."
+   },
+   {
+    "target": "turn up",
+    "de": "auftauchen"
+   },
+   {
+    "target": "Life begins at forty.",
+    "de": "Mit vierzig fängt das Leben an."
+   },
+   {
+    "target": "Please raise your glasses – to …!",
+    "de": "Bitte erhebt die Gläser – auf …!"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du bittest um Aufmerksamkeit.",
+    "options": [
+     "Could I have everyone's attention for a moment?",
+     "Everybody listen to me now!",
+     "Hello, silence please people!"
+    ],
+    "answer": 0,
+    "explain": "Höflich und charmant."
+   },
+   {
+    "id": "2",
+    "prompt": "Du kündigst eine kurze Rede an – mit Humor.",
+    "options": [
+     "I promise I'll be brief.",
+     "I talk very long now.",
+     "This is short, maybe."
+    ],
+    "answer": 0,
+    "explain": "be brief = sich kurz fassen."
+   },
+   {
+    "id": "3",
+    "prompt": "Du bringst den Toast aus.",
+    "options": [
+     "Please raise your glasses – to Daniel!",
+     "Drink now for Daniel!",
+     "Cheers on Daniel, drink!"
+    ],
+    "answer": 0,
+    "explain": "raise your glasses."
+   },
+   {
+    "id": "4",
+    "prompt": "„Einweihungsfeier“",
+    "options": [
+     "flat-warming / housewarming",
+     "house opening party",
+     "home fire party"
+    ],
+    "answer": 0,
+    "explain": "housewarming."
+   },
+   {
+    "id": "5",
+    "prompt": "Eine gute kurze Rede enthält meist …",
+    "options": [
+     "eine witzige Anekdote, etwas Herzliches und einen Toast",
+     "eine lange Lebensgeschichte",
+     "nur Insider-Witze"
+    ],
+    "answer": 0,
+    "explain": "Struktur: Humor – Herz – Toast."
+   },
+   {
+    "id": "6",
+    "prompt": "„auftauchen“ (bei einer Feier)",
+    "options": [
+     "turn up",
+     "show out",
+     "come appear"
+    ],
+    "answer": 0,
+    "explain": "turn up / show up."
    }
   ]
  }
