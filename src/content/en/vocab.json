@@ -24109,5 +24109,2930 @@
   "target": "procrastination",
   "example": "Procrastination is my biggest problem.",
   "exampleDe": "Aufschieben ist mein größtes Problem."
+ },
+ {
+  "id": "en-v2680",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "und",
+  "target": "and",
+  "example": "bread and butter",
+  "exampleDe": "Brot und Butter"
+ },
+ {
+  "id": "en-v2681",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "aber",
+  "target": "but",
+  "example": "It's nice but expensive.",
+  "exampleDe": "Es ist schön, aber teuer."
+ },
+ {
+  "id": "en-v2682",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "oder",
+  "target": "or",
+  "example": "Tea or coffee?",
+  "exampleDe": "Tee oder Kaffee?"
+ },
+ {
+  "id": "en-v2683",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "weil",
+  "target": "because",
+  "example": "I'm tired because I worked late.",
+  "exampleDe": "Ich bin müde, weil ich lange gearbeitet habe."
+ },
+ {
+  "id": "en-v2684",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "also, deshalb",
+  "target": "so",
+  "example": "It was raining, so we stayed in.",
+  "exampleDe": "Es regnete, also blieben wir drinnen."
+ },
+ {
+  "id": "en-v2685",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "wenn, falls",
+  "target": "if",
+  "example": "If it rains, we'll stay home.",
+  "exampleDe": "Wenn es regnet, bleiben wir zu Hause."
+ },
+ {
+  "id": "en-v2686",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "wenn (zeitlich), als",
+  "target": "when",
+  "example": "Call me when you arrive.",
+  "exampleDe": "Ruf mich an, wenn du ankommst."
+ },
+ {
+  "id": "en-v2687",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "während",
+  "target": "while",
+  "example": "I read while I wait.",
+  "exampleDe": "Ich lese, während ich warte."
+ },
+ {
+  "id": "en-v2688",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "bevor",
+  "target": "before",
+  "example": "Wash your hands before dinner.",
+  "exampleDe": "Wasch dir vor dem Essen die Hände."
+ },
+ {
+  "id": "en-v2689",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "nachdem",
+  "target": "after",
+  "example": "After work, I go to the gym.",
+  "exampleDe": "Nach der Arbeit gehe ich ins Fitnessstudio."
+ },
+ {
+  "id": "en-v2690",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "bis",
+  "target": "until",
+  "example": "Wait until I come back.",
+  "exampleDe": "Warte, bis ich zurückkomme."
+ },
+ {
+  "id": "en-v2691",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "seit",
+  "target": "since",
+  "example": "I've lived here since 2020.",
+  "exampleDe": "Ich wohne hier seit 2020."
+ },
+ {
+  "id": "en-v2692",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "obwohl",
+  "target": "although",
+  "example": "Although it was cold, we went out.",
+  "exampleDe": "Obwohl es kalt war, gingen wir raus."
+ },
+ {
+  "id": "en-v2693",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "damit",
+  "target": "so that",
+  "example": "Speak slowly so that I understand.",
+  "exampleDe": "Sprich langsam, damit ich verstehe."
+ },
+ {
+  "id": "en-v2694",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "als ob",
+  "target": "as if",
+  "example": "You look as if you've seen a ghost.",
+  "exampleDe": "Du siehst aus, als hättest du ein Gespenst gesehen."
+ },
+ {
+  "id": "en-v2695",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "zum Beispiel",
+  "target": "for example",
+  "example": "for example, Italy and Spain",
+  "exampleDe": "zum Beispiel Italien und Spanien"
+ },
+ {
+  "id": "en-v2696",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "außerdem",
+  "target": "besides",
+  "example": "Besides, it's too late.",
+  "exampleDe": "Außerdem ist es zu spät."
+ },
+ {
+  "id": "en-v2697",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "stattdessen",
+  "target": "instead",
+  "example": "Let's walk instead.",
+  "exampleDe": "Lass uns stattdessen laufen."
+ },
+ {
+  "id": "en-v2698",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "trotzdem",
+  "target": "anyway (still)",
+  "example": "It was raining but we went anyway.",
+  "exampleDe": "Es regnete, aber wir gingen trotzdem."
+ },
+ {
+  "id": "en-v2699",
+  "topic": "Verbindungswörter (B1)",
+  "level": "B1",
+  "de": "wenigstens",
+  "target": "at least (anyway)",
+  "example": "At least it's not raining.",
+  "exampleDe": "Wenigstens regnet es nicht."
+ },
+ {
+  "id": "en-v2700",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Hallo, hier ist …",
+  "target": "Hi, it's …",
+  "example": "Hi, it's Alex.",
+  "exampleDe": "Hallo, hier ist Alex."
+ },
+ {
+  "id": "en-v2701",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Kann ich mit … sprechen?",
+  "target": "Can I speak to …?",
+  "example": "Can I speak to Sarah, please?",
+  "exampleDe": "Kann ich bitte mit Sarah sprechen?"
+ },
+ {
+  "id": "en-v2702",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Am Apparat.",
+  "target": "Speaking.",
+  "example": "Is that Tom? – Speaking.",
+  "exampleDe": "Ist da Tom? – Am Apparat."
+ },
+ {
+  "id": "en-v2703",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Einen Moment, bitte.",
+  "target": "Hold on, please.",
+  "example": "Hold on, please, I'll get her.",
+  "exampleDe": "Einen Moment, ich hole sie."
+ },
+ {
+  "id": "en-v2704",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Sie ist gerade nicht da.",
+  "target": "She's not in at the moment.",
+  "example": "Sorry, she's not in at the moment.",
+  "exampleDe": "Sorry, sie ist gerade nicht da."
+ },
+ {
+  "id": "en-v2705",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Kann ich etwas ausrichten?",
+  "target": "Can I take a message?",
+  "example": "Can I take a message?",
+  "exampleDe": "Kann ich etwas ausrichten?"
+ },
+ {
+  "id": "en-v2706",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Die Verbindung ist schlecht.",
+  "target": "The line is bad.",
+  "example": "Sorry, the line is bad.",
+  "exampleDe": "Sorry, die Verbindung ist schlecht."
+ },
+ {
+  "id": "en-v2707",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Du bist abgehackt.",
+  "target": "You're breaking up.",
+  "example": "You're breaking up, I'll call back.",
+  "exampleDe": "Du bist abgehackt, ich rufe zurück."
+ },
+ {
+  "id": "en-v2708",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "falsch verbunden",
+  "target": "wrong number",
+  "example": "Sorry, wrong number.",
+  "exampleDe": "Entschuldigung, falsch verbunden."
+ },
+ {
+  "id": "en-v2709",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Liebe(r) … (Mail)",
+  "target": "Hi …,",
+  "example": "Hi Sarah,",
+  "exampleDe": "Hallo Sarah,"
+ },
+ {
+  "id": "en-v2710",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Sehr geehrte Damen und Herren",
+  "target": "Dear Sir or Madam",
+  "example": "Dear Sir or Madam, …",
+  "exampleDe": "Sehr geehrte Damen und Herren, …"
+ },
+ {
+  "id": "en-v2711",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Ich schreibe wegen …",
+  "target": "I'm writing about …",
+  "example": "I'm writing about your advert.",
+  "exampleDe": "Ich schreibe wegen Ihrer Anzeige."
+ },
+ {
+  "id": "en-v2712",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Danke für deine Mail.",
+  "target": "Thanks for your email.",
+  "example": "Thanks for your email.",
+  "exampleDe": "Danke für deine Mail."
+ },
+ {
+  "id": "en-v2713",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Im Anhang findest du …",
+  "target": "Please find attached …",
+  "example": "Please find attached my CV.",
+  "exampleDe": "Im Anhang finden Sie meinen Lebenslauf."
+ },
+ {
+  "id": "en-v2714",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Ich freue mich auf deine Antwort.",
+  "target": "I look forward to hearing from you.",
+  "example": "I look forward to hearing from you.",
+  "exampleDe": "Ich freue mich auf Ihre Antwort."
+ },
+ {
+  "id": "en-v2715",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Viele Grüße",
+  "target": "Best wishes",
+  "example": "Best wishes, Alex",
+  "exampleDe": "Viele Grüße, Alex"
+ },
+ {
+  "id": "en-v2716",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Mit freundlichen Grüßen",
+  "target": "Kind regards",
+  "example": "Kind regards, Alex",
+  "exampleDe": "Mit freundlichen Grüßen, Alex"
+ },
+ {
+  "id": "en-v2717",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Liebe Grüße (privat)",
+  "target": "Love",
+  "example": "Love, Alex",
+  "exampleDe": "Liebe Grüße, Alex"
+ },
+ {
+  "id": "en-v2718",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "Betreff",
+  "target": "subject line",
+  "example": "What's the subject line?",
+  "exampleDe": "Wie lautet der Betreff?"
+ },
+ {
+  "id": "en-v2719",
+  "topic": "Telefon & E-Mail",
+  "level": "B1",
+  "de": "antworten (Mail)",
+  "target": "to reply",
+  "example": "Please reply by Friday.",
+  "exampleDe": "Bitte antworte bis Freitag."
+ },
+ {
+  "id": "en-v2720",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Zeitplan",
+  "target": "schedule",
+  "example": "What's the schedule for today?",
+  "exampleDe": "Wie ist der Zeitplan für heute?"
+ },
+ {
+  "id": "en-v2721",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "planmäßig",
+  "target": "on schedule",
+  "example": "We're on schedule.",
+  "exampleDe": "Wir liegen im Zeitplan."
+ },
+ {
+  "id": "en-v2722",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "im Rückstand",
+  "target": "behind schedule",
+  "example": "The project is behind schedule.",
+  "exampleDe": "Das Projekt ist im Rückstand."
+ },
+ {
+  "id": "en-v2723",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "im Voraus",
+  "target": "in advance",
+  "example": "Book in advance.",
+  "exampleDe": "Buch im Voraus."
+ },
+ {
+  "id": "en-v2724",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "kurzfristig",
+  "target": "at short notice",
+  "example": "Sorry it's at short notice.",
+  "exampleDe": "Sorry, dass es so kurzfristig ist."
+ },
+ {
+  "id": "en-v2725",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Erinnerung",
+  "target": "reminder",
+  "example": "I'll send a reminder.",
+  "exampleDe": "Ich schicke eine Erinnerung."
+ },
+ {
+  "id": "en-v2726",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Kalender",
+  "target": "diary (UK)",
+  "example": "Let me check my diary.",
+  "exampleDe": "Lass mich in meinen Kalender schauen."
+ },
+ {
+  "id": "en-v2727",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "einen Termin vereinbaren",
+  "target": "to make an appointment",
+  "example": "I made an appointment with the doctor.",
+  "exampleDe": "Ich habe einen Arzttermin vereinbart."
+ },
+ {
+  "id": "en-v2728",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "einen Termin verschieben",
+  "target": "to reschedule",
+  "example": "Can we reschedule?",
+  "exampleDe": "Können wir den Termin verschieben?"
+ },
+ {
+  "id": "en-v2729",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "vorziehen",
+  "target": "to bring forward",
+  "example": "The meeting was brought forward.",
+  "exampleDe": "Das Meeting wurde vorgezogen."
+ },
+ {
+  "id": "en-v2730",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Priorität",
+  "target": "priority",
+  "example": "Health is my priority.",
+  "exampleDe": "Gesundheit hat für mich Priorität."
+ },
+ {
+  "id": "en-v2731",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Checkliste",
+  "target": "checklist",
+  "example": "Make a checklist.",
+  "exampleDe": "Mach eine Checkliste."
+ },
+ {
+  "id": "en-v2732",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "To-do-Liste",
+  "target": "to-do list",
+  "example": "My to-do list is endless.",
+  "exampleDe": "Meine To-do-Liste ist endlos."
+ },
+ {
+  "id": "en-v2733",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Zeitverschwendung",
+  "target": "a waste of time",
+  "example": "The meeting was a waste of time.",
+  "exampleDe": "Das Meeting war Zeitverschwendung."
+ },
+ {
+  "id": "en-v2734",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Zeitmanagement",
+  "target": "time management",
+  "example": "I need better time management.",
+  "exampleDe": "Ich brauche besseres Zeitmanagement."
+ },
+ {
+  "id": "en-v2735",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "Multitasking",
+  "target": "multitasking",
+  "example": "I'm bad at multitasking.",
+  "exampleDe": "Ich bin schlecht im Multitasking."
+ },
+ {
+  "id": "en-v2736",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "sich konzentrieren",
+  "target": "to concentrate",
+  "example": "I can't concentrate.",
+  "exampleDe": "Ich kann mich nicht konzentrieren."
+ },
+ {
+  "id": "en-v2737",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "abgelenkt",
+  "target": "distracted",
+  "example": "I get distracted easily.",
+  "exampleDe": "Ich lasse mich leicht ablenken."
+ },
+ {
+  "id": "en-v2738",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "produktiv",
+  "target": "productive",
+  "example": "It was a productive day.",
+  "exampleDe": "Es war ein produktiver Tag."
+ },
+ {
+  "id": "en-v2739",
+  "topic": "Planung & Organisation",
+  "level": "B2",
+  "de": "in Verzug geraten",
+  "target": "to fall behind",
+  "example": "I've fallen behind with my work.",
+  "exampleDe": "Ich bin mit der Arbeit in Verzug."
+ },
+ {
+  "id": "en-v2740",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Dutzend",
+  "target": "dozen",
+  "example": "A dozen eggs, please.",
+  "exampleDe": "Ein Dutzend Eier, bitte."
+ },
+ {
+  "id": "en-v2741",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "ein paar",
+  "target": "a couple of",
+  "example": "a couple of minutes",
+  "exampleDe": "ein paar Minuten"
+ },
+ {
+  "id": "en-v2742",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "mehrere",
+  "target": "several",
+  "example": "I've been there several times.",
+  "exampleDe": "Ich war schon mehrmals dort."
+ },
+ {
+  "id": "en-v2743",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "zahlreich",
+  "target": "numerous",
+  "example": "on numerous occasions",
+  "exampleDe": "bei zahlreichen Gelegenheiten"
+ },
+ {
+  "id": "en-v2744",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "die meisten",
+  "target": "most",
+  "example": "Most people agree.",
+  "exampleDe": "Die meisten Leute stimmen zu."
+ },
+ {
+  "id": "en-v2745",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "kaum jemand",
+  "target": "hardly anyone",
+  "example": "Hardly anyone came.",
+  "exampleDe": "Kaum jemand kam."
+ },
+ {
+  "id": "en-v2746",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Menge",
+  "target": "a lot of",
+  "example": "a lot of people",
+  "exampleDe": "viele Leute"
+ },
+ {
+  "id": "en-v2747",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Handvoll",
+  "target": "a handful of",
+  "example": "a handful of people",
+  "exampleDe": "eine Handvoll Leute"
+ },
+ {
+  "id": "en-v2748",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "ein bisschen",
+  "target": "a bit",
+  "example": "I'm a bit tired.",
+  "exampleDe": "Ich bin ein bisschen müde."
+ },
+ {
+  "id": "en-v2749",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "ein Stück",
+  "target": "a piece of",
+  "example": "a piece of advice",
+  "exampleDe": "ein Ratschlag"
+ },
+ {
+  "id": "en-v2750",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Scheibe",
+  "target": "a slice of",
+  "example": "a slice of pizza",
+  "exampleDe": "ein Stück Pizza"
+ },
+ {
+  "id": "en-v2751",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Prise",
+  "target": "a pinch of",
+  "example": "a pinch of salt",
+  "exampleDe": "eine Prise Salz"
+ },
+ {
+  "id": "en-v2752",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Packung",
+  "target": "a packet of",
+  "example": "a packet of biscuits",
+  "exampleDe": "eine Packung Kekse"
+ },
+ {
+  "id": "en-v2753",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Dose",
+  "target": "a tin of",
+  "example": "a tin of tomatoes",
+  "exampleDe": "eine Dose Tomaten"
+ },
+ {
+  "id": "en-v2754",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "eine Flasche",
+  "target": "a bottle of",
+  "example": "a bottle of wine",
+  "exampleDe": "eine Flasche Wein"
+ },
+ {
+  "id": "en-v2755",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "ein Glas (Behälter)",
+  "target": "a jar of",
+  "example": "a jar of honey",
+  "exampleDe": "ein Glas Honig"
+ },
+ {
+  "id": "en-v2756",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "ein Paar",
+  "target": "a pair of",
+  "example": "a pair of shoes",
+  "exampleDe": "ein Paar Schuhe"
+ },
+ {
+  "id": "en-v2757",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Hälfte, halb",
+  "target": "half (of)",
+  "example": "half an hour",
+  "exampleDe": "eine halbe Stunde"
+ },
+ {
+  "id": "en-v2758",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Viertel",
+  "target": "quarter",
+  "example": "a quarter past ten",
+  "exampleDe": "Viertel nach zehn"
+ },
+ {
+  "id": "en-v2759",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "doppelt so viel",
+  "target": "twice as much",
+  "example": "It costs twice as much.",
+  "exampleDe": "Es kostet doppelt so viel."
+ },
+ {
+  "id": "en-v2760",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Prozent",
+  "target": "per cent",
+  "example": "ten per cent",
+  "exampleDe": "zehn Prozent"
+ },
+ {
+  "id": "en-v2761",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "insgesamt",
+  "target": "in total",
+  "example": "£50 in total",
+  "exampleDe": "insgesamt 50 Pfund"
+ },
+ {
+  "id": "en-v2762",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "ungefähr",
+  "target": "approximately",
+  "example": "approximately 100 people",
+  "exampleDe": "ungefähr 100 Leute"
+ },
+ {
+  "id": "en-v2763",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "knapp unter",
+  "target": "just under",
+  "example": "just under an hour",
+  "exampleDe": "knapp eine Stunde"
+ },
+ {
+  "id": "en-v2764",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "mindestens",
+  "target": "at least (number)",
+  "example": "at least ten people",
+  "exampleDe": "mindestens zehn Leute"
+ },
+ {
+  "id": "en-v2765",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "höchstens",
+  "target": "at most",
+  "example": "at most two hours",
+  "exampleDe": "höchstens zwei Stunden"
+ },
+ {
+  "id": "en-v2766",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "die Messung, die Maße",
+  "target": "measurement",
+  "example": "What are the measurements?",
+  "exampleDe": "Was sind die Maße?"
+ },
+ {
+  "id": "en-v2767",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Meter",
+  "target": "metre",
+  "example": "It's ten metres long.",
+  "exampleDe": "Es ist zehn Meter lang."
+ },
+ {
+  "id": "en-v2768",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Meile",
+  "target": "mile",
+  "example": "It's two miles away.",
+  "exampleDe": "Es ist zwei Meilen entfernt."
+ },
+ {
+  "id": "en-v2769",
+  "topic": "Mengen & Zahlen",
+  "level": "B2",
+  "de": "Fuß (Längenmaß)",
+  "target": "foot (Pl. feet)",
+  "example": "He's six feet tall.",
+  "exampleDe": "Er ist 1,83 m groß."
+ },
+ {
+  "id": "en-v2770",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "umziehen (Umzug)",
+  "target": "removal",
+  "example": "We hired a removal company.",
+  "exampleDe": "Wir haben eine Umzugsfirma beauftragt."
+ },
+ {
+  "id": "en-v2771",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Umzugskarton",
+  "target": "moving box",
+  "example": "We need more moving boxes.",
+  "exampleDe": "Wir brauchen mehr Umzugskartons."
+ },
+ {
+  "id": "en-v2772",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Mietvertrag",
+  "target": "tenancy agreement",
+  "example": "Read the tenancy agreement.",
+  "exampleDe": "Lies den Mietvertrag."
+ },
+ {
+  "id": "en-v2773",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Mieter(in)",
+  "target": "tenant",
+  "example": "The tenants are moving out.",
+  "exampleDe": "Die Mieter ziehen aus."
+ },
+ {
+  "id": "en-v2774",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "ausziehen",
+  "target": "to move out",
+  "example": "We moved out last week.",
+  "exampleDe": "Wir sind letzte Woche ausgezogen."
+ },
+ {
+  "id": "en-v2775",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Kaution (Miete)",
+  "target": "deposit (rent)",
+  "example": "We got our deposit back.",
+  "exampleDe": "Wir haben unsere Kaution zurückbekommen."
+ },
+ {
+  "id": "en-v2776",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Nebenkosten",
+  "target": "bills (utilities)",
+  "example": "Are bills included?",
+  "exampleDe": "Sind die Nebenkosten inklusive?"
+ },
+ {
+  "id": "en-v2777",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Makler(in)",
+  "target": "estate agent",
+  "example": "The estate agent showed us the flat.",
+  "exampleDe": "Der Makler zeigte uns die Wohnung."
+ },
+ {
+  "id": "en-v2778",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Besichtigung",
+  "target": "viewing",
+  "example": "We have a viewing at five.",
+  "exampleDe": "Wir haben um fünf eine Besichtigung."
+ },
+ {
+  "id": "en-v2779",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "kaufen (Haus)",
+  "target": "to buy a house",
+  "example": "We want to buy a house.",
+  "exampleDe": "Wir wollen ein Haus kaufen."
+ },
+ {
+  "id": "en-v2780",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Eigentum",
+  "target": "property",
+  "example": "Property prices are rising.",
+  "exampleDe": "Immobilienpreise steigen."
+ },
+ {
+  "id": "en-v2781",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Hausbesitzer(in)",
+  "target": "homeowner",
+  "example": "Most people here are homeowners.",
+  "exampleDe": "Die meisten hier sind Hausbesitzer."
+ },
+ {
+  "id": "en-v2782",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "renovieren",
+  "target": "to renovate",
+  "example": "We're renovating the kitchen.",
+  "exampleDe": "Wir renovieren die Küche."
+ },
+ {
+  "id": "en-v2783",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "streichen (Wand)",
+  "target": "to decorate",
+  "example": "We decorated the living room.",
+  "exampleDe": "Wir haben das Wohnzimmer gestrichen."
+ },
+ {
+  "id": "en-v2784",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Heimwerken",
+  "target": "DIY",
+  "example": "He loves DIY.",
+  "exampleDe": "Er liebt Heimwerken."
+ },
+ {
+  "id": "en-v2785",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Möbel aufbauen",
+  "target": "to assemble furniture",
+  "example": "I hate assembling furniture.",
+  "exampleDe": "Ich hasse es, Möbel aufzubauen."
+ },
+ {
+  "id": "en-v2786",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Feuchtigkeit",
+  "target": "damp",
+  "example": "There's damp in the bathroom.",
+  "exampleDe": "Im Bad ist es feucht."
+ },
+ {
+  "id": "en-v2787",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Schimmel",
+  "target": "mould",
+  "example": "There's mould on the wall.",
+  "exampleDe": "An der Wand ist Schimmel."
+ },
+ {
+  "id": "en-v2788",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Ungeziefer",
+  "target": "pests",
+  "example": "We have a problem with pests.",
+  "exampleDe": "Wir haben ein Problem mit Ungeziefer."
+ },
+ {
+  "id": "en-v2789",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Hausmeister(in)",
+  "target": "caretaker",
+  "example": "Ask the caretaker.",
+  "exampleDe": "Frag den Hausmeister."
+ },
+ {
+  "id": "en-v2790",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Nachbarschaftsstreit",
+  "target": "dispute with the neighbours",
+  "example": "They had a dispute with the neighbours.",
+  "exampleDe": "Sie hatten Streit mit den Nachbarn."
+ },
+ {
+  "id": "en-v2791",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "sich einleben",
+  "target": "to settle in (home)",
+  "example": "We've settled in well.",
+  "exampleDe": "Wir haben uns gut eingelebt."
+ },
+ {
+  "id": "en-v2792",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Einweihungsparty",
+  "target": "housewarming party",
+  "example": "We're having a housewarming party.",
+  "exampleDe": "Wir machen eine Einweihungsparty."
+ },
+ {
+  "id": "en-v2793",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Wohngemeinschaft",
+  "target": "flat share",
+  "example": "I live in a flat share.",
+  "exampleDe": "Ich wohne in einer WG."
+ },
+ {
+  "id": "en-v2794",
+  "topic": "Wohnen & Umzug",
+  "level": "B2",
+  "de": "Studio-Wohnung",
+  "target": "studio flat",
+  "example": "It's a small studio flat.",
+  "exampleDe": "Es ist eine kleine Einzimmerwohnung."
+ },
+ {
+  "id": "en-v2795",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "untersuchen",
+  "target": "to investigate",
+  "example": "Police are investigating.",
+  "exampleDe": "Die Polizei ermittelt."
+ },
+ {
+  "id": "en-v2796",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "bewerten",
+  "target": "to evaluate",
+  "example": "We need to evaluate the results.",
+  "exampleDe": "Wir müssen die Ergebnisse auswerten."
+ },
+ {
+  "id": "en-v2797",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "überwachen",
+  "target": "to monitor",
+  "example": "We monitor the situation.",
+  "exampleDe": "Wir beobachten die Lage."
+ },
+ {
+  "id": "en-v2798",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "überarbeiten",
+  "target": "to revise (text)",
+  "example": "I revised the report.",
+  "exampleDe": "Ich habe den Bericht überarbeitet."
+ },
+ {
+  "id": "en-v2799",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "anpassen",
+  "target": "to adjust",
+  "example": "Adjust the settings.",
+  "exampleDe": "Pass die Einstellungen an."
+ },
+ {
+  "id": "en-v2800",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "verlängern",
+  "target": "to extend",
+  "example": "They extended the deadline.",
+  "exampleDe": "Sie haben die Frist verlängert."
+ },
+ {
+  "id": "en-v2801",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "verkürzen",
+  "target": "to shorten",
+  "example": "We shortened the meeting.",
+  "exampleDe": "Wir haben das Meeting verkürzt."
+ },
+ {
+  "id": "en-v2802",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "ausgleichen",
+  "target": "to compensate",
+  "example": "Nothing can compensate for this.",
+  "exampleDe": "Nichts kann das ausgleichen."
+ },
+ {
+  "id": "en-v2803",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "ersetzen (Kosten)",
+  "target": "to reimburse",
+  "example": "We'll reimburse your expenses.",
+  "exampleDe": "Wir erstatten Ihre Auslagen."
+ },
+ {
+  "id": "en-v2804",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "zuweisen",
+  "target": "to assign",
+  "example": "She assigned me a task.",
+  "exampleDe": "Sie wies mir eine Aufgabe zu."
+ },
+ {
+  "id": "en-v2805",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "koordinieren",
+  "target": "to coordinate",
+  "example": "I coordinate the team.",
+  "exampleDe": "Ich koordiniere das Team."
+ },
+ {
+  "id": "en-v2806",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "zusammenarbeiten",
+  "target": "to collaborate",
+  "example": "We collaborated on the project.",
+  "exampleDe": "Wir haben am Projekt zusammengearbeitet."
+ },
+ {
+  "id": "en-v2807",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "beraten",
+  "target": "to advise",
+  "example": "I'd advise against it.",
+  "exampleDe": "Ich würde davon abraten."
+ },
+ {
+  "id": "en-v2808",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "unterstützen (befürworten)",
+  "target": "to endorse",
+  "example": "The party endorsed her.",
+  "exampleDe": "Die Partei unterstützte sie."
+ },
+ {
+  "id": "en-v2809",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "widersprechen (formell)",
+  "target": "to contradict",
+  "example": "Don't contradict me.",
+  "exampleDe": "Widersprich mir nicht."
+ },
+ {
+  "id": "en-v2810",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "bestätigen (formell)",
+  "target": "to verify",
+  "example": "Please verify your email.",
+  "exampleDe": "Bitte bestätige deine E-Mail-Adresse."
+ },
+ {
+  "id": "en-v2811",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "genehmigen",
+  "target": "to authorise",
+  "example": "Who authorised this?",
+  "exampleDe": "Wer hat das genehmigt?"
+ },
+ {
+  "id": "en-v2812",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "verbieten (formell)",
+  "target": "to prohibit",
+  "example": "Smoking is prohibited.",
+  "exampleDe": "Rauchen ist verboten."
+ },
+ {
+  "id": "en-v2813",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "durchsetzen",
+  "target": "to enforce",
+  "example": "The rules must be enforced.",
+  "exampleDe": "Die Regeln müssen durchgesetzt werden."
+ },
+ {
+  "id": "en-v2814",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "aufheben (Gesetz)",
+  "target": "to abolish",
+  "example": "The tax was abolished.",
+  "exampleDe": "Die Steuer wurde abgeschafft."
+ },
+ {
+  "id": "en-v2815",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "einführen (System)",
+  "target": "to introduce",
+  "example": "They introduced a new system.",
+  "exampleDe": "Sie führten ein neues System ein."
+ },
+ {
+  "id": "en-v2816",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "verbessern (Lage)",
+  "target": "to enhance",
+  "example": "This will enhance the experience.",
+  "exampleDe": "Das wird das Erlebnis verbessern."
+ },
+ {
+  "id": "en-v2817",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "verschlechtern",
+  "target": "to deteriorate",
+  "example": "His health deteriorated.",
+  "exampleDe": "Sein Gesundheitszustand verschlechterte sich."
+ },
+ {
+  "id": "en-v2818",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "sich stabilisieren",
+  "target": "to stabilise",
+  "example": "Prices have stabilised.",
+  "exampleDe": "Die Preise haben sich stabilisiert."
+ },
+ {
+  "id": "en-v2819",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "schwinden",
+  "target": "to dwindle",
+  "example": "Our savings are dwindling.",
+  "exampleDe": "Unsere Ersparnisse schwinden."
+ },
+ {
+  "id": "en-v2820",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "anschwellen, zunehmen",
+  "target": "to surge",
+  "example": "Demand surged.",
+  "exampleDe": "Die Nachfrage schoss in die Höhe."
+ },
+ {
+  "id": "en-v2821",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "stürzen (Preise)",
+  "target": "to plummet",
+  "example": "Prices plummeted.",
+  "exampleDe": "Die Preise stürzten ab."
+ },
+ {
+  "id": "en-v2822",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "in die Höhe schießen",
+  "target": "to soar",
+  "example": "Prices soared.",
+  "exampleDe": "Die Preise schossen in die Höhe."
+ },
+ {
+  "id": "en-v2823",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "stagnieren",
+  "target": "to stagnate",
+  "example": "Wages have stagnated.",
+  "exampleDe": "Die Löhne stagnieren."
+ },
+ {
+  "id": "en-v2824",
+  "topic": "Verben C1 (3)",
+  "level": "C1",
+  "de": "sich erholen (Wirtschaft)",
+  "target": "to rebound",
+  "example": "The economy rebounded.",
+  "exampleDe": "Die Wirtschaft erholte sich."
+ },
+ {
+  "id": "en-v2825",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Anstieg",
+  "target": "increase",
+  "example": "a sharp increase",
+  "exampleDe": "ein starker Anstieg"
+ },
+ {
+  "id": "en-v2826",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Rückgang",
+  "target": "decline",
+  "example": "a steady decline",
+  "exampleDe": "ein stetiger Rückgang"
+ },
+ {
+  "id": "en-v2827",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Schwankung",
+  "target": "fluctuation",
+  "example": "seasonal fluctuations",
+  "exampleDe": "saisonale Schwankungen"
+ },
+ {
+  "id": "en-v2828",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Höhepunkt",
+  "target": "peak",
+  "example": "at the peak of the season",
+  "exampleDe": "auf dem Höhepunkt der Saison"
+ },
+ {
+  "id": "en-v2829",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Tiefpunkt",
+  "target": "low point",
+  "example": "It was the low point of my career.",
+  "exampleDe": "Es war der Tiefpunkt meiner Karriere."
+ },
+ {
+  "id": "en-v2830",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Wendepunkt",
+  "target": "turning point",
+  "example": "It was a turning point.",
+  "exampleDe": "Es war ein Wendepunkt."
+ },
+ {
+  "id": "en-v2831",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Ausblick",
+  "target": "outlook",
+  "example": "The outlook is positive.",
+  "exampleDe": "Der Ausblick ist positiv."
+ },
+ {
+  "id": "en-v2832",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Rahmenbedingungen",
+  "target": "circumstances",
+  "example": "Under the circumstances…",
+  "exampleDe": "Unter diesen Umständen …"
+ },
+ {
+  "id": "en-v2833",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Folge, Nachspiel",
+  "target": "aftermath",
+  "example": "in the aftermath of the crisis",
+  "exampleDe": "nach der Krise"
+ },
+ {
+  "id": "en-v2834",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Vorbote",
+  "target": "precursor",
+  "example": "a precursor to change",
+  "exampleDe": "ein Vorbote des Wandels"
+ },
+ {
+  "id": "en-v2835",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Hindernis",
+  "target": "obstacle",
+  "example": "We overcame every obstacle.",
+  "exampleDe": "Wir haben jedes Hindernis überwunden."
+ },
+ {
+  "id": "en-v2836",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Hürde",
+  "target": "hurdle",
+  "example": "The last hurdle is funding.",
+  "exampleDe": "Die letzte Hürde ist die Finanzierung."
+ },
+ {
+  "id": "en-v2837",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Durchbruch, Fortschritt",
+  "target": "advance",
+  "example": "advances in medicine",
+  "exampleDe": "Fortschritte in der Medizin"
+ },
+ {
+  "id": "en-v2838",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Rückschritt",
+  "target": "step backwards",
+  "example": "It's a step backwards.",
+  "exampleDe": "Das ist ein Rückschritt."
+ },
+ {
+  "id": "en-v2839",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Überblick",
+  "target": "overview",
+  "example": "Give me an overview.",
+  "exampleDe": "Gib mir einen Überblick."
+ },
+ {
+  "id": "en-v2840",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Zusammenfassung",
+  "target": "summary",
+  "example": "Here's a short summary.",
+  "exampleDe": "Hier ist eine kurze Zusammenfassung."
+ },
+ {
+  "id": "en-v2841",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Ausnahme (Regel)",
+  "target": "exemption",
+  "example": "Students get an exemption.",
+  "exampleDe": "Studierende sind befreit."
+ },
+ {
+  "id": "en-v2842",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Verpflichtung",
+  "target": "commitment",
+  "example": "It's a big commitment.",
+  "exampleDe": "Es ist eine große Verpflichtung."
+ },
+ {
+  "id": "en-v2843",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Beteiligung",
+  "target": "involvement",
+  "example": "Thanks for your involvement.",
+  "exampleDe": "Danke für dein Engagement."
+ },
+ {
+  "id": "en-v2844",
+  "topic": "Nomen C1 (3)",
+  "level": "C1",
+  "de": "Initiative",
+  "target": "initiative",
+  "example": "She took the initiative.",
+  "exampleDe": "Sie ergriff die Initiative."
+ },
+ {
+  "id": "en-v2845",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Vorwand, Deckmantel",
+  "target": "guise",
+  "example": "under the guise of friendship",
+  "exampleDe": "unter dem Deckmantel der Freundschaft"
+ },
+ {
+  "id": "en-v2846",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Kleinigkeit",
+  "target": "trifle",
+  "example": "It's a mere trifle.",
+  "exampleDe": "Es ist nur eine Kleinigkeit."
+ },
+ {
+  "id": "en-v2847",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Fülle",
+  "target": "plethora",
+  "example": "a plethora of options",
+  "exampleDe": "eine Fülle von Möglichkeiten"
+ },
+ {
+  "id": "en-v2848",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Mangel",
+  "target": "dearth",
+  "example": "a dearth of evidence",
+  "exampleDe": "ein Mangel an Beweisen"
+ },
+ {
+  "id": "en-v2849",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Inbegriff",
+  "target": "epitome",
+  "example": "She's the epitome of elegance.",
+  "exampleDe": "Sie ist der Inbegriff von Eleganz."
+ },
+ {
+  "id": "en-v2850",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Gipfel, Höhepunkt",
+  "target": "pinnacle",
+  "example": "the pinnacle of his career",
+  "exampleDe": "der Höhepunkt seiner Karriere"
+ },
+ {
+  "id": "en-v2851",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Tiefpunkt",
+  "target": "nadir",
+  "example": "the nadir of the crisis",
+  "exampleDe": "der Tiefpunkt der Krise"
+ },
+ {
+  "id": "en-v2852",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Kehrtwende",
+  "target": "volte-face",
+  "example": "a sudden volte-face",
+  "exampleDe": "eine plötzliche Kehrtwende"
+ },
+ {
+  "id": "en-v2853",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Zwickmühle",
+  "target": "predicament",
+  "example": "We're in a predicament.",
+  "exampleDe": "Wir sitzen in der Klemme."
+ },
+ {
+  "id": "en-v2854",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Hintergedanke",
+  "target": "ulterior motive",
+  "example": "He has an ulterior motive.",
+  "exampleDe": "Er hat Hintergedanken."
+ },
+ {
+  "id": "en-v2855",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Gleichmut",
+  "target": "composure",
+  "example": "She kept her composure.",
+  "exampleDe": "Sie bewahrte die Fassung."
+ },
+ {
+  "id": "en-v2856",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Kühnheit",
+  "target": "audacity",
+  "example": "He had the audacity to complain.",
+  "exampleDe": "Er hatte die Frechheit, sich zu beschweren."
+ },
+ {
+  "id": "en-v2857",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Scharfblick",
+  "target": "perspicacity",
+  "example": "a woman of great perspicacity",
+  "exampleDe": "eine Frau mit großem Scharfblick"
+ },
+ {
+  "id": "en-v2858",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Unbeständigkeit",
+  "target": "volatility",
+  "example": "market volatility",
+  "exampleDe": "Marktschwankungen"
+ },
+ {
+  "id": "en-v2859",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Zwietracht",
+  "target": "discord",
+  "example": "signs of discord",
+  "exampleDe": "Anzeichen von Zwietracht"
+ },
+ {
+  "id": "en-v2860",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Eintracht",
+  "target": "harmony",
+  "example": "They live in harmony.",
+  "exampleDe": "Sie leben in Eintracht."
+ },
+ {
+  "id": "en-v2861",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Gegenreaktion",
+  "target": "repercussion",
+  "example": "serious repercussions",
+  "exampleDe": "ernste Folgen"
+ },
+ {
+  "id": "en-v2862",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Vorahnung",
+  "target": "premonition",
+  "example": "I had a premonition.",
+  "exampleDe": "Ich hatte eine Vorahnung."
+ },
+ {
+  "id": "en-v2863",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Verachtung",
+  "target": "contempt",
+  "example": "He treated them with contempt.",
+  "exampleDe": "Er behandelte sie mit Verachtung."
+ },
+ {
+  "id": "en-v2864",
+  "topic": "Nomen C2",
+  "level": "C2",
+  "de": "Nachsicht",
+  "target": "leniency",
+  "example": "The judge showed leniency.",
+  "exampleDe": "Der Richter zeigte Nachsicht."
+ },
+ {
+  "id": "en-v2865",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Kann ich kurz stören?",
+  "target": "Have you got a minute?",
+  "example": "Have you got a minute?",
+  "exampleDe": "Hast du kurz Zeit?"
+ },
+ {
+  "id": "en-v2866",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Ich melde mich.",
+  "target": "I'll be in touch.",
+  "example": "Thanks, I'll be in touch.",
+  "exampleDe": "Danke, ich melde mich."
+ },
+ {
+  "id": "en-v2867",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Ich kümmere mich darum.",
+  "target": "I'll look into it.",
+  "example": "Leave it with me, I'll look into it.",
+  "exampleDe": "Überlass es mir, ich kümmere mich darum."
+ },
+ {
+  "id": "en-v2868",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Lass uns das offline besprechen.",
+  "target": "Let's take this offline.",
+  "example": "Let's take this offline.",
+  "exampleDe": "Lass uns das separat besprechen."
+ },
+ {
+  "id": "en-v2869",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Gute Frage.",
+  "target": "That's a good question.",
+  "example": "That's a good question – I'll check.",
+  "exampleDe": "Gute Frage – ich prüfe das."
+ },
+ {
+  "id": "en-v2870",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Ich bin ganz Ohr.",
+  "target": "I'm all ears.",
+  "example": "Go on, I'm all ears.",
+  "exampleDe": "Erzähl, ich bin ganz Ohr."
+ },
+ {
+  "id": "en-v2871",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Wo waren wir stehen geblieben?",
+  "target": "Where were we?",
+  "example": "Sorry – where were we?",
+  "exampleDe": "Sorry – wo waren wir?"
+ },
+ {
+  "id": "en-v2872",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "auf dem Laufenden",
+  "target": "up to date",
+  "example": "Keep me up to date.",
+  "exampleDe": "Halt mich auf dem Laufenden."
+ },
+ {
+  "id": "en-v2873",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Kurz zusammengefasst …",
+  "target": "To recap, …",
+  "example": "To recap, we agreed three things.",
+  "exampleDe": "Kurz zusammengefasst: Wir haben drei Dinge vereinbart."
+ },
+ {
+  "id": "en-v2874",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Lass uns weitermachen.",
+  "target": "Let's move on.",
+  "example": "Let's move on to the next point.",
+  "exampleDe": "Lass uns zum nächsten Punkt kommen."
+ },
+ {
+  "id": "en-v2875",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Feierabend machen",
+  "target": "to finish for the day",
+  "example": "I'm finishing for the day.",
+  "exampleDe": "Ich mache Feierabend."
+ },
+ {
+  "id": "en-v2876",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Krankmelden",
+  "target": "to call in sick",
+  "example": "He called in sick.",
+  "exampleDe": "Er hat sich krankgemeldet."
+ },
+ {
+  "id": "en-v2877",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "einen Tag freinehmen",
+  "target": "to take a day off",
+  "example": "I'm taking a day off tomorrow.",
+  "exampleDe": "Ich nehme mir morgen frei."
+ },
+ {
+  "id": "en-v2878",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Brainstorming machen",
+  "target": "to brainstorm",
+  "example": "Let's brainstorm some ideas.",
+  "exampleDe": "Lass uns Ideen sammeln."
+ },
+ {
+  "id": "en-v2879",
+  "topic": "Arbeitsalltag-Phrasen",
+  "level": "B2",
+  "de": "Rückmeldung geben",
+  "target": "to get back to someone",
+  "example": "I'll get back to you by Friday.",
+  "exampleDe": "Ich melde mich bis Freitag zurück."
+ },
+ {
+  "id": "en-v2880",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "anziehen (tragen)",
+  "target": "to put on",
+  "example": "Put your coat on.",
+  "exampleDe": "Zieh deinen Mantel an."
+ },
+ {
+  "id": "en-v2881",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "sich umziehen",
+  "target": "to get changed",
+  "example": "I need to get changed.",
+  "exampleDe": "Ich muss mich umziehen."
+ },
+ {
+  "id": "en-v2882",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "T-Shirt",
+  "target": "T-shirt",
+  "example": "a white T-shirt",
+  "exampleDe": "ein weißes T-Shirt"
+ },
+ {
+  "id": "en-v2883",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Jeans",
+  "target": "jeans",
+  "example": "I always wear jeans.",
+  "exampleDe": "Ich trage immer Jeans."
+ },
+ {
+  "id": "en-v2884",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Socken",
+  "target": "socks",
+  "example": "a pair of socks",
+  "exampleDe": "ein Paar Socken"
+ },
+ {
+  "id": "en-v2885",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Schuhe",
+  "target": "shoes",
+  "example": "Nice shoes!",
+  "exampleDe": "Schöne Schuhe!"
+ },
+ {
+  "id": "en-v2886",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Gürtel",
+  "target": "belt",
+  "example": "I need a new belt.",
+  "exampleDe": "Ich brauche einen neuen Gürtel."
+ },
+ {
+  "id": "en-v2887",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Sonnenbrille",
+  "target": "sunglasses",
+  "example": "Where are my sunglasses?",
+  "exampleDe": "Wo ist meine Sonnenbrille?"
+ },
+ {
+  "id": "en-v2888",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Ohrringe",
+  "target": "earrings",
+  "example": "She wears gold earrings.",
+  "exampleDe": "Sie trägt goldene Ohrringe."
+ },
+ {
+  "id": "en-v2889",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Halskette",
+  "target": "necklace",
+  "example": "a silver necklace",
+  "exampleDe": "eine Silberkette"
+ },
+ {
+  "id": "en-v2890",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Ring",
+  "target": "ring",
+  "example": "a wedding ring",
+  "exampleDe": "ein Ehering"
+ },
+ {
+  "id": "en-v2891",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "gestreift",
+  "target": "striped",
+  "example": "a striped shirt",
+  "exampleDe": "ein gestreiftes Hemd"
+ },
+ {
+  "id": "en-v2892",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "kariert",
+  "target": "checked",
+  "example": "a checked jacket",
+  "exampleDe": "eine karierte Jacke"
+ },
+ {
+  "id": "en-v2893",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "gepunktet",
+  "target": "spotted",
+  "example": "a spotted dress",
+  "exampleDe": "ein gepunktetes Kleid"
+ },
+ {
+  "id": "en-v2894",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "einfarbig",
+  "target": "plain",
+  "example": "a plain T-shirt",
+  "exampleDe": "ein einfarbiges T-Shirt"
+ },
+ {
+  "id": "en-v2895",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "aus Baumwolle",
+  "target": "cotton",
+  "example": "a cotton shirt",
+  "exampleDe": "ein Baumwollhemd"
+ },
+ {
+  "id": "en-v2896",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "aus Wolle",
+  "target": "woollen",
+  "example": "a woollen jumper",
+  "exampleDe": "ein Wollpullover"
+ },
+ {
+  "id": "en-v2897",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "aus Leder",
+  "target": "leather",
+  "example": "a leather jacket",
+  "exampleDe": "eine Lederjacke"
+ },
+ {
+  "id": "en-v2898",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "schick",
+  "target": "smart",
+  "example": "You look smart today.",
+  "exampleDe": "Du siehst heute schick aus."
+ },
+ {
+  "id": "en-v2899",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "leger",
+  "target": "casual (clothes)",
+  "example": "casual clothes",
+  "exampleDe": "Freizeitkleidung"
+ },
+ {
+  "id": "en-v2900",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "modisch",
+  "target": "fashionable",
+  "example": "She's very fashionable.",
+  "exampleDe": "Sie ist sehr modisch."
+ },
+ {
+  "id": "en-v2901",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "altmodisch",
+  "target": "old-fashioned",
+  "example": "That's a bit old-fashioned.",
+  "exampleDe": "Das ist ein bisschen altmodisch."
+ },
+ {
+  "id": "en-v2902",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Haarschnitt",
+  "target": "haircut",
+  "example": "I need a haircut.",
+  "exampleDe": "Ich muss zum Friseur."
+ },
+ {
+  "id": "en-v2903",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "Friseur(in)",
+  "target": "hairdresser",
+  "example": "I'm going to the hairdresser.",
+  "exampleDe": "Ich gehe zum Friseur."
+ },
+ {
+  "id": "en-v2904",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "sich schminken",
+  "target": "to put on make-up",
+  "example": "She's putting on make-up.",
+  "exampleDe": "Sie schminkt sich."
+ },
+ {
+  "id": "en-v2905",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "sich rasieren",
+  "target": "to shave",
+  "example": "I shave every morning.",
+  "exampleDe": "Ich rasiere mich jeden Morgen."
+ },
+ {
+  "id": "en-v2906",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "sich die Zähne putzen",
+  "target": "to brush your teeth",
+  "example": "Brush your teeth!",
+  "exampleDe": "Putz dir die Zähne!"
+ },
+ {
+  "id": "en-v2907",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "sich die Haare kämmen",
+  "target": "to comb your hair",
+  "example": "Comb your hair.",
+  "exampleDe": "Kämm dir die Haare."
+ },
+ {
+  "id": "en-v2908",
+  "topic": "Kleidung & Aussehen (2)",
+  "level": "B1",
+  "de": "duschen",
+  "target": "to have a shower",
+  "example": "I'll have a quick shower.",
+  "exampleDe": "Ich dusche schnell."
+ },
+ {
+  "id": "en-v2909",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Notruf",
+  "target": "emergency services",
+  "example": "Call the emergency services!",
+  "exampleDe": "Ruf den Notruf!"
+ },
+ {
+  "id": "en-v2910",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Feuer!",
+  "target": "Fire!",
+  "example": "Fire! Get out!",
+  "exampleDe": "Feuer! Raus hier!"
+ },
+ {
+  "id": "en-v2911",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Rauchmelder",
+  "target": "smoke alarm",
+  "example": "Test your smoke alarm.",
+  "exampleDe": "Teste deinen Rauchmelder."
+ },
+ {
+  "id": "en-v2912",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Feuerlöscher",
+  "target": "fire extinguisher",
+  "example": "Where's the fire extinguisher?",
+  "exampleDe": "Wo ist der Feuerlöscher?"
+ },
+ {
+  "id": "en-v2913",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Notausgang",
+  "target": "emergency exit",
+  "example": "Use the emergency exit.",
+  "exampleDe": "Benutz den Notausgang."
+ },
+ {
+  "id": "en-v2914",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "evakuieren",
+  "target": "to evacuate",
+  "example": "The building was evacuated.",
+  "exampleDe": "Das Gebäude wurde evakuiert."
+ },
+ {
+  "id": "en-v2915",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Verletzte(r)",
+  "target": "casualty",
+  "example": "There were no casualties.",
+  "exampleDe": "Es gab keine Verletzten."
+ },
+ {
+  "id": "en-v2916",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "retten",
+  "target": "to rescue",
+  "example": "They rescued the cat.",
+  "exampleDe": "Sie retteten die Katze."
+ },
+ {
+  "id": "en-v2917",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Rettungsdienst",
+  "target": "paramedic",
+  "example": "The paramedics arrived quickly.",
+  "exampleDe": "Die Sanitäter kamen schnell."
+ },
+ {
+  "id": "en-v2918",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "bewusstlos",
+  "target": "unconscious",
+  "example": "He's unconscious.",
+  "exampleDe": "Er ist bewusstlos."
+ },
+ {
+  "id": "en-v2919",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "atmen",
+  "target": "to breathe",
+  "example": "He's not breathing!",
+  "exampleDe": "Er atmet nicht!"
+ },
+ {
+  "id": "en-v2920",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Diebstahl melden",
+  "target": "to report a theft",
+  "example": "I want to report a theft.",
+  "exampleDe": "Ich möchte einen Diebstahl melden."
+ },
+ {
+  "id": "en-v2921",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "ausgeraubt werden",
+  "target": "to be robbed",
+  "example": "I was robbed on the train.",
+  "exampleDe": "Ich wurde im Zug bestohlen."
+ },
+ {
+  "id": "en-v2922",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Taschendieb(in)",
+  "target": "pickpocket",
+  "example": "Beware of pickpockets.",
+  "exampleDe": "Vorsicht vor Taschendieben."
+ },
+ {
+  "id": "en-v2923",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Einbrecher(in)",
+  "target": "burglar",
+  "example": "The burglar got in through the window.",
+  "exampleDe": "Der Einbrecher kam durchs Fenster."
+ },
+ {
+  "id": "en-v2924",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Alarmanlage",
+  "target": "burglar alarm",
+  "example": "The burglar alarm went off.",
+  "exampleDe": "Die Alarmanlage ging los."
+ },
+ {
+  "id": "en-v2925",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Überwachungskamera",
+  "target": "CCTV camera",
+  "example": "There are CCTV cameras everywhere.",
+  "exampleDe": "Überall gibt es Überwachungskameras."
+ },
+ {
+  "id": "en-v2926",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "sperren (Karte)",
+  "target": "to cancel a card",
+  "example": "I need to cancel my card.",
+  "exampleDe": "Ich muss meine Karte sperren."
+ },
+ {
+  "id": "en-v2927",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Fundbüro",
+  "target": "lost property office",
+  "example": "Try the lost property office.",
+  "exampleDe": "Versuch es beim Fundbüro."
+ },
+ {
+  "id": "en-v2928",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Botschaft",
+  "target": "embassy",
+  "example": "Contact the embassy.",
+  "exampleDe": "Wende dich an die Botschaft."
+ },
+ {
+  "id": "en-v2929",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Konsulat",
+  "target": "consulate",
+  "example": "The German consulate is in Edinburgh.",
+  "exampleDe": "Das deutsche Konsulat ist in Edinburgh."
+ },
+ {
+  "id": "en-v2930",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Ersatzpass",
+  "target": "emergency passport",
+  "example": "I needed an emergency passport.",
+  "exampleDe": "Ich brauchte einen Notfallpass."
+ },
+ {
+  "id": "en-v2931",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Unwetterwarnung",
+  "target": "weather warning",
+  "example": "There's a weather warning.",
+  "exampleDe": "Es gibt eine Unwetterwarnung."
+ },
+ {
+  "id": "en-v2932",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Sturm",
+  "target": "storm",
+  "example": "The storm caused chaos.",
+  "exampleDe": "Der Sturm verursachte Chaos."
+ },
+ {
+  "id": "en-v2933",
+  "topic": "Sicherheit & Notfälle",
+  "level": "B2",
+  "de": "Glatteis",
+  "target": "black ice",
+  "example": "Watch out for black ice.",
+  "exampleDe": "Vorsicht vor Glatteis."
+ },
+ {
+  "id": "en-v2934",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Berichterstattung",
+  "target": "coverage",
+  "example": "The media coverage was huge.",
+  "exampleDe": "Die Berichterstattung war enorm."
+ },
+ {
+  "id": "en-v2935",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Pressemitteilung",
+  "target": "press release",
+  "example": "They issued a press release.",
+  "exampleDe": "Sie gaben eine Pressemitteilung heraus."
+ },
+ {
+  "id": "en-v2936",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Pressekonferenz",
+  "target": "press conference",
+  "example": "at a press conference",
+  "exampleDe": "auf einer Pressekonferenz"
+ },
+ {
+  "id": "en-v2937",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Exklusivbericht",
+  "target": "scoop",
+  "example": "The paper got a scoop.",
+  "exampleDe": "Die Zeitung hatte eine Exklusivstory."
+ },
+ {
+  "id": "en-v2938",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Enthüllung",
+  "target": "revelation",
+  "example": "shocking revelations",
+  "exampleDe": "schockierende Enthüllungen"
+ },
+ {
+  "id": "en-v2939",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Hinweisgeber(in)",
+  "target": "whistleblower",
+  "example": "The whistleblower was protected.",
+  "exampleDe": "Der Hinweisgeber wurde geschützt."
+ },
+ {
+  "id": "en-v2940",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Zensur",
+  "target": "censorship",
+  "example": "Censorship is a threat.",
+  "exampleDe": "Zensur ist eine Bedrohung."
+ },
+ {
+  "id": "en-v2941",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Voreingenommenheit (Medien)",
+  "target": "media bias",
+  "example": "Is there media bias?",
+  "exampleDe": "Gibt es mediale Voreingenommenheit?"
+ },
+ {
+  "id": "en-v2942",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Faktencheck",
+  "target": "fact-check",
+  "example": "Always fact-check.",
+  "exampleDe": "Prüf immer die Fakten."
+ },
+ {
+  "id": "en-v2943",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Falschinformation",
+  "target": "misinformation",
+  "example": "Misinformation spreads fast.",
+  "exampleDe": "Falschinformationen verbreiten sich schnell."
+ },
+ {
+  "id": "en-v2944",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Propaganda",
+  "target": "propaganda",
+  "example": "It's pure propaganda.",
+  "exampleDe": "Das ist reine Propaganda."
+ },
+ {
+  "id": "en-v2945",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "öffentliche Meinung",
+  "target": "public opinion",
+  "example": "Public opinion has shifted.",
+  "exampleDe": "Die öffentliche Meinung hat sich gewandelt."
+ },
+ {
+  "id": "en-v2946",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Image, Ruf",
+  "target": "public image",
+  "example": "He cares about his public image.",
+  "exampleDe": "Ihm ist sein Image wichtig."
+ },
+ {
+  "id": "en-v2947",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Prominente(r)",
+  "target": "celebrity",
+  "example": "She's a celebrity now.",
+  "exampleDe": "Sie ist jetzt prominent."
+ },
+ {
+  "id": "en-v2948",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Paparazzi",
+  "target": "paparazzi",
+  "example": "The paparazzi followed her.",
+  "exampleDe": "Die Paparazzi folgten ihr."
+ },
+ {
+  "id": "en-v2949",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Klatschpresse",
+  "target": "gossip columns",
+  "example": "the gossip columns",
+  "exampleDe": "die Klatschspalten"
+ },
+ {
+  "id": "en-v2950",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Schlagzeilen machen",
+  "target": "to make headlines",
+  "example": "The story made headlines.",
+  "exampleDe": "Die Geschichte machte Schlagzeilen."
+ },
+ {
+  "id": "en-v2951",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Echokammer",
+  "target": "echo chamber",
+  "example": "Social media creates echo chambers.",
+  "exampleDe": "Soziale Medien erzeugen Echokammern."
+ },
+ {
+  "id": "en-v2952",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Klickköder",
+  "target": "clickbait",
+  "example": "That headline is clickbait.",
+  "exampleDe": "Die Schlagzeile ist Klickköder."
+ },
+ {
+  "id": "en-v2953",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Medienkompetenz",
+  "target": "media literacy",
+  "example": "Schools teach media literacy.",
+  "exampleDe": "Schulen vermitteln Medienkompetenz."
+ },
+ {
+  "id": "en-v2954",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Meinungsartikel",
+  "target": "opinion piece",
+  "example": "She wrote an opinion piece.",
+  "exampleDe": "Sie schrieb einen Meinungsbeitrag."
+ },
+ {
+  "id": "en-v2955",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Abonnent(in)",
+  "target": "subscriber",
+  "example": "The channel has a million subscribers.",
+  "exampleDe": "Der Kanal hat eine Million Abonnenten."
+ },
+ {
+  "id": "en-v2956",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Reichweite",
+  "target": "reach",
+  "example": "The post had a huge reach.",
+  "exampleDe": "Der Beitrag hatte eine riesige Reichweite."
+ },
+ {
+  "id": "en-v2957",
+  "topic": "Medien & Öffentlichkeit C1",
+  "level": "C1",
+  "de": "Shitstorm",
+  "target": "online backlash",
+  "example": "He faced an online backlash.",
+  "exampleDe": "Er erlebte einen Shitstorm."
+ },
+ {
+  "id": "en-v2958",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Handy (UK)",
+  "target": "mobile",
+  "example": "What's your mobile number?",
+  "exampleDe": "Wie ist deine Handynummer?"
+ },
+ {
+  "id": "en-v2959",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "kurze Schulferien (UK)",
+  "target": "half term",
+  "example": "The kids are off for half term.",
+  "exampleDe": "Die Kinder haben Herbst-/Frühjahrsferien."
+ },
+ {
+  "id": "en-v2960",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "alle zwei Wochen (UK)",
+  "target": "fortnightly",
+  "example": "The bins are collected fortnightly.",
+  "exampleDe": "Der Müll wird alle zwei Wochen abgeholt."
+ },
+ {
+  "id": "en-v2961",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Postleitzahl (UK)",
+  "target": "postcode",
+  "example": "What's your postcode?",
+  "exampleDe": "Wie ist deine Postleitzahl?"
+ },
+ {
+  "id": "en-v2962",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Benzin (UK)",
+  "target": "petrol",
+  "example": "Petrol is expensive.",
+  "exampleDe": "Benzin ist teuer."
+ },
+ {
+  "id": "en-v2963",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Kofferraum (UK)",
+  "target": "boot",
+  "example": "Put the bags in the boot.",
+  "exampleDe": "Leg die Taschen in den Kofferraum."
+ },
+ {
+  "id": "en-v2964",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Motorhaube (UK)",
+  "target": "bonnet",
+  "example": "Open the bonnet.",
+  "exampleDe": "Mach die Motorhaube auf."
+ },
+ {
+  "id": "en-v2965",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Süßigkeiten (UK)",
+  "target": "sweets",
+  "example": "Don't eat too many sweets.",
+  "exampleDe": "Iss nicht zu viele Süßigkeiten."
+ },
+ {
+  "id": "en-v2966",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Aubergine (UK)",
+  "target": "aubergine",
+  "example": "aubergine curry",
+  "exampleDe": "Auberginen-Curry"
+ },
+ {
+  "id": "en-v2967",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Zucchini (UK)",
+  "target": "courgette",
+  "example": "courgette soup",
+  "exampleDe": "Zucchinisuppe"
+ },
+ {
+  "id": "en-v2968",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Koriander (UK)",
+  "target": "coriander",
+  "example": "I hate coriander.",
+  "exampleDe": "Ich hasse Koriander."
+ },
+ {
+  "id": "en-v2969",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Kinderwagen (UK)",
+  "target": "pram",
+  "example": "She pushed the pram.",
+  "exampleDe": "Sie schob den Kinderwagen."
+ },
+ {
+  "id": "en-v2970",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Windel (UK)",
+  "target": "nappy",
+  "example": "Change the baby's nappy.",
+  "exampleDe": "Wechsle dem Baby die Windel."
+ },
+ {
+  "id": "en-v2971",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Kino (UK)",
+  "target": "the cinema",
+  "example": "Let's go to the cinema.",
+  "exampleDe": "Lass uns ins Kino gehen."
+ },
+ {
+  "id": "en-v2972",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Fußball (UK)",
+  "target": "football",
+  "example": "Do you like football?",
+  "exampleDe": "Magst du Fußball?"
+ },
+ {
+  "id": "en-v2973",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Semester (UK)",
+  "target": "term",
+  "example": "The new term starts in September.",
+  "exampleDe": "Das neue Halbjahr beginnt im September."
+ },
+ {
+  "id": "en-v2974",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Deckel (Kneipe)",
+  "target": "tab",
+  "example": "Put it on my tab.",
+  "exampleDe": "Schreib es auf meinen Deckel."
+ },
+ {
+  "id": "en-v2975",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Bademantel",
+  "target": "dressing gown",
+  "example": "I'm still in my dressing gown.",
+  "exampleDe": "Ich bin noch im Bademantel."
+ },
+ {
+  "id": "en-v2976",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Unterhose (UK)",
+  "target": "pants (UK)",
+  "example": "a pair of pants",
+  "exampleDe": "eine Unterhose"
+ },
+ {
+  "id": "en-v2977",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Strickjacke",
+  "target": "cardigan",
+  "example": "a warm cardigan",
+  "exampleDe": "eine warme Strickjacke"
+ },
+ {
+  "id": "en-v2978",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Weste (UK)",
+  "target": "waistcoat",
+  "example": "He wore a waistcoat.",
+  "exampleDe": "Er trug eine Weste."
+ },
+ {
+  "id": "en-v2979",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Taschenlampe (UK)",
+  "target": "torch",
+  "example": "Have you got a torch?",
+  "exampleDe": "Hast du eine Taschenlampe?"
+ },
+ {
+  "id": "en-v2980",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Kochfeld, Herdplatte (UK)",
+  "target": "hob",
+  "example": "Put the pan on the hob.",
+  "exampleDe": "Stell die Pfanne auf die Herdplatte."
+ },
+ {
+  "id": "en-v2981",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Müllabfuhr (UK)",
+  "target": "bin collection",
+  "example": "Bin collection is on Tuesday.",
+  "exampleDe": "Die Müllabfuhr kommt dienstags."
+ },
+ {
+  "id": "en-v2982",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Mülltonne (UK)",
+  "target": "bin",
+  "example": "Put it in the bin.",
+  "exampleDe": "Wirf es in den Müll."
+ },
+ {
+  "id": "en-v2983",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Schlange stehen (UK)",
+  "target": "to queue",
+  "example": "We queued for an hour.",
+  "exampleDe": "Wir standen eine Stunde an."
+ },
+ {
+  "id": "en-v2984",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Imbiss mit Fisch (UK)",
+  "target": "chippy",
+  "example": "Let's get fish and chips from the chippy.",
+  "exampleDe": "Holen wir Fish and Chips aus der Imbissbude."
+ },
+ {
+  "id": "en-v2985",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Tasse Tee (UK, ugs.)",
+  "target": "cuppa",
+  "example": "Fancy a cuppa?",
+  "exampleDe": "Lust auf eine Tasse Tee?"
+ },
+ {
+  "id": "en-v2986",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "lecker (UK, ugs.)",
+  "target": "scrummy",
+  "example": "This cake is scrummy.",
+  "exampleDe": "Der Kuchen ist lecker."
+ },
+ {
+  "id": "en-v2987",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Danke (UK, ugs.)",
+  "target": "ta",
+  "example": "Ta, mate!",
+  "exampleDe": "Danke, Kumpel!"
+ },
+ {
+  "id": "en-v2988",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Liebling (UK, ugs.)",
+  "target": "love (address)",
+  "example": "Alright, love?",
+  "exampleDe": "Alles gut, Schatz?"
+ },
+ {
+  "id": "en-v2989",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Alles klar? (UK)",
+  "target": "Alright?",
+  "example": "Alright, mate?",
+  "exampleDe": "Alles klar, Kumpel?"
+ },
+ {
+  "id": "en-v2990",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Spitze! (UK, ugs.)",
+  "target": "Cracking!",
+  "example": "That's a cracking idea!",
+  "exampleDe": "Das ist eine spitzen Idee!"
+ },
+ {
+  "id": "en-v2991",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "uncool, kitschig (UK, ugs.)",
+  "target": "naff",
+  "example": "That's a bit naff.",
+  "exampleDe": "Das ist ein bisschen uncool."
+ },
+ {
+  "id": "en-v2992",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "pleite (UK, ugs.)",
+  "target": "broke",
+  "example": "I'm broke until payday.",
+  "exampleDe": "Ich bin pleite bis zum Zahltag."
+ },
+ {
+  "id": "en-v2993",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Quatsch erzählen (UK)",
+  "target": "to waffle",
+  "example": "Stop waffling!",
+  "exampleDe": "Hör auf zu schwafeln!"
+ },
+ {
+  "id": "en-v2994",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "ein Nickerchen (UK)",
+  "target": "a kip",
+  "example": "I'm going to have a kip.",
+  "exampleDe": "Ich mache ein Nickerchen."
+ },
+ {
+  "id": "en-v2995",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "ein Blick (UK, ugs.)",
+  "target": "a butcher's",
+  "example": "Let's have a butcher's.",
+  "exampleDe": "Lass mal sehen."
+ },
+ {
+  "id": "en-v2996",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "die Nase voll (UK)",
+  "target": "cheesed off",
+  "example": "I'm cheesed off with work.",
+  "exampleDe": "Ich habe die Nase voll von der Arbeit."
+ },
+ {
+  "id": "en-v2997",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "klauen (UK, ugs.)",
+  "target": "to nick",
+  "example": "Someone nicked my bike.",
+  "exampleDe": "Jemand hat mein Fahrrad geklaut."
+ },
+ {
+  "id": "en-v2998",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Pfund (ugs.)",
+  "target": "quid",
+  "example": "It's ten quid.",
+  "exampleDe": "Es kostet zehn Pfund."
+ },
+ {
+  "id": "en-v2999",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Fernseher (UK, ugs.)",
+  "target": "telly",
+  "example": "What's on telly?",
+  "exampleDe": "Was läuft im Fernsehen?"
+ },
+ {
+  "id": "en-v3000",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Regenschirm (UK, ugs.)",
+  "target": "brolly",
+  "example": "Take a brolly, it might rain.",
+  "exampleDe": "Nimm einen Schirm mit, es könnte regnen."
+ },
+ {
+  "id": "en-v3001",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Tschüss (UK, ugs.)",
+  "target": "Cheerio!",
+  "example": "Cheerio, see you!",
+  "exampleDe": "Tschüss, bis dann!"
+ },
+ {
+  "id": "en-v3002",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Toll gemacht! (UK)",
+  "target": "Well done!",
+  "example": "Well done, you passed!",
+  "exampleDe": "Gut gemacht, du hast bestanden!"
+ },
+ {
+  "id": "en-v3003",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "Mir ist kalt (UK, ugs.)",
+  "target": "I'm freezing!",
+  "example": "Close the door, I'm freezing!",
+  "exampleDe": "Mach die Tür zu, ich friere!"
+ },
+ {
+  "id": "en-v3004",
+  "topic": "Britisches Englisch",
+  "level": "B2",
+  "de": "… und fertig! (UK, ugs.)",
+  "target": "Bob's your uncle!",
+  "example": "Add milk, stir, and Bob's your uncle!",
+  "exampleDe": "Milch dazu, umrühren, und fertig!"
  }
 ]
