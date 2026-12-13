@@ -1514,6 +1514,1561 @@
   ]
  },
  {
+  "id": "en-g-future",
+  "title": "Zukunft: will, going to oder -ing?",
+  "level": "B1",
+  "summary": "Drei Arten, über die Zukunft zu sprechen – und wann du welche nimmst.",
+  "explanation": [
+   "will: spontane Entscheidung im Moment (I'll take the red one), Versprechen (I'll call you) und Vermutungen (I think it will rain).",
+   "going to: Plan, den du schon vorher gefasst hast (I'm going to visit my aunt next week), oder etwas, das man schon sieht (Look at those clouds – it's going to rain).",
+   "Present Continuous (I'm meeting Tom at 8): fest verabredete Termine mit Zeit oder Ort, wie im Kalender.",
+   "Present Simple für Fahrpläne und Programme: The train leaves at 6.15."
+  ],
+  "examples": [
+   {
+    "target": "I'm tired. I think I'll go to bed.",
+    "de": "Ich bin müde. Ich glaube, ich gehe ins Bett."
+   },
+   {
+    "target": "We're going to buy a new car this year.",
+    "de": "Wir wollen dieses Jahr ein neues Auto kaufen."
+   },
+   {
+    "target": "I'm seeing the dentist on Friday.",
+    "de": "Ich habe am Freitag einen Zahnarzttermin."
+   },
+   {
+    "target": "The film starts at eight.",
+    "de": "Der Film fängt um acht an."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "The phone is ringing. – I ___ it!",
+    "options": [
+     "'ll get",
+     "'m going to get",
+     "get"
+    ],
+    "answer": "'ll get",
+    "explain": "Spontane Entscheidung → will."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "I've decided. I ___ learn to drive this year.",
+    "options": [
+     "'m going to",
+     "'ll",
+     "learn"
+    ],
+    "answer": "'m going to",
+    "explain": "Schon gefasster Plan → going to."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Look at that car! It ___ crash!",
+    "options": [
+     "'s going to",
+     "will",
+     "crashes"
+    ],
+    "answer": "'s going to",
+    "explain": "Man sieht es kommen → going to."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "What ___ this evening? – I'm meeting Sara for dinner.",
+    "options": [
+     "are you doing",
+     "will you do",
+     "do you do"
+    ],
+    "answer": "are you doing",
+    "explain": "Feste Verabredung → Present Continuous."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Our flight ___ at 7.30 tomorrow morning.",
+    "options": [
+     "leaves",
+     "is going to leave",
+     "will leaving"
+    ],
+    "answer": "leaves",
+    "explain": "Fahrplan → Present Simple."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Don't worry, I ___ (verspreche) tell anyone.",
+    "answer": [
+     "won't",
+     "will not"
+    ],
+    "explain": "Versprechen → will / won't."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I think Italy ___ the match.",
+    "options": [
+     "will win",
+     "is winning",
+     "wins"
+    ],
+    "answer": "will win",
+    "explain": "Vermutung mit I think → will."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "We ___ (going to / move) to Munich next year.",
+    "answer": [
+     "are going to move",
+     "'re going to move"
+    ],
+    "explain": "Plan → are going to + Grundform."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "It's cold in here. – I ___ close the window.",
+    "options": [
+     "'ll",
+     "'m going to",
+     "am"
+    ],
+    "answer": "'ll",
+    "explain": "Spontanes Angebot → will."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "She ___ a baby in June.",
+    "options": [
+     "is having",
+     "will have got",
+     "has"
+    ],
+    "answer": "is having",
+    "explain": "Feststehend und geplant → Present Continuous (oder is going to have)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "I ___ (meet) my boss at 10 tomorrow. (fester Termin)",
+    "answer": [
+     "am meeting",
+     "'m meeting",
+     "I'm meeting"
+    ],
+    "explain": "Termin → Present Continuous."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Perhaps we ___ live on Mars one day.",
+    "options": [
+     "will",
+     "are going to",
+     "are"
+    ],
+    "answer": "will",
+    "explain": "Vage Vorhersage → will."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ you help me with these bags, please?",
+    "options": [
+     "Will",
+     "Are",
+     "Do"
+    ],
+    "answer": "Will",
+    "explain": "Bitte → Will you …?"
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "What time ___ (the museum / open) tomorrow? (Fahrplan/Öffnungszeit)",
+    "answer": [
+     "does the museum open"
+    ],
+    "explain": "Öffnungszeiten → Present Simple."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "I'm hungry. – OK, I ___ you a sandwich.",
+    "options": [
+     "'ll make",
+     "make",
+     "'m making"
+    ],
+    "answer": "'ll make",
+    "explain": "Spontanes Angebot → will."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "They ___ get married. They've already booked the church.",
+    "options": [
+     "are going to",
+     "will",
+     "get"
+    ],
+    "answer": "are going to",
+    "explain": "Plan mit Vorbereitung → going to."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "I promise I ___ (be) on time.",
+    "answer": [
+     "will be",
+     "'ll be"
+    ],
+    "explain": "Versprechen → will."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Shall we meet at six? – Sorry, I ___ football then.",
+    "options": [
+     "'m playing",
+     "'ll play",
+     "play"
+    ],
+    "answer": "'m playing",
+    "explain": "Schon verabredet → Present Continuous."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "I'm sure you ___ the exam.",
+    "options": [
+     "will pass",
+     "are passing",
+     "pass"
+    ],
+    "answer": "will pass",
+    "explain": "Überzeugung/Vermutung → will."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Next summer we ___ (going to / visit) Sicily.",
+    "answer": [
+     "are going to visit",
+     "'re going to visit"
+    ],
+    "explain": "Plan → going to."
+   }
+  ]
+ },
+ {
+  "id": "en-g-compare",
+  "title": "Vergleiche: bigger, more expensive, as … as",
+  "level": "B1",
+  "summary": "Dinge vergleichen: größer als, am größten, genauso … wie.",
+  "explanation": [
+   "Kurze Adjektive (1 Silbe) bekommen -er / -est: cheap – cheaper – the cheapest. Endet es auf -y, wird es -ier: easy – easier – the easiest.",
+   "Lange Adjektive bekommen more / the most: expensive – more expensive – the most expensive.",
+   "Unregelmäßig: good – better – the best, bad – worse – the worst, far – further – the furthest.",
+   "„als“ heißt than (bigger than me). „genauso … wie“ heißt as … as (as tall as my father), verneint not as … as."
+  ],
+  "examples": [
+   {
+    "target": "This hotel is cheaper than the other one.",
+    "de": "Dieses Hotel ist billiger als das andere."
+   },
+   {
+    "target": "It's the most beautiful city I know.",
+    "de": "Es ist die schönste Stadt, die ich kenne."
+   },
+   {
+    "target": "My English is better than last year.",
+    "de": "Mein Englisch ist besser als letztes Jahr."
+   },
+   {
+    "target": "The train isn't as fast as the plane.",
+    "de": "Der Zug ist nicht so schnell wie das Flugzeug."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "London is ___ than Rome.",
+    "options": [
+     "bigger",
+     "more big",
+     "biggest"
+    ],
+    "answer": "bigger",
+    "explain": "Kurzes Adjektiv → -er (g wird verdoppelt)."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "This is the ___ day of my life!",
+    "options": [
+     "best",
+     "better",
+     "goodest"
+    ],
+    "answer": "best",
+    "explain": "good – better – the best."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Italian food is ___ than English food.",
+    "options": [
+     "more delicious",
+     "deliciouser",
+     "most delicious"
+    ],
+    "answer": "more delicious",
+    "explain": "Langes Adjektiv → more."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "My brother is ___ (old) than me.",
+    "answer": [
+     "older"
+    ],
+    "explain": "old → older."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Today is ___ than yesterday.",
+    "options": [
+     "hotter",
+     "more hot",
+     "hoter"
+    ],
+    "answer": "hotter",
+    "explain": "hot → hotter (t verdoppelt)."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "She's as tall ___ her mother.",
+    "options": [
+     "as",
+     "than",
+     "like"
+    ],
+    "answer": "as",
+    "explain": "as … as = genauso … wie."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "This is the ___ (expensive) restaurant in town.",
+    "answer": [
+     "most expensive"
+    ],
+    "explain": "Superlativ, langes Adjektiv → the most."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "The weather is ___ today than yesterday.",
+    "options": [
+     "worse",
+     "badder",
+     "worst"
+    ],
+    "answer": "worse",
+    "explain": "bad – worse – the worst."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "English is ___ than Italian for me.",
+    "options": [
+     "easier",
+     "more easy",
+     "easyer"
+    ],
+    "answer": "easier",
+    "explain": "-y → -ier."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Mount Everest is the ___ (high) mountain in the world.",
+    "answer": [
+     "highest"
+    ],
+    "explain": "Superlativ → -est."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "My car isn't as fast ___ yours.",
+    "options": [
+     "as",
+     "than",
+     "that"
+    ],
+    "answer": "as",
+    "explain": "not as … as = nicht so … wie."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "He drives ___ than his wife.",
+    "options": [
+     "more carefully",
+     "carefuller",
+     "more careful"
+    ],
+    "answer": "more carefully",
+    "explain": "Adverb (wie er fährt) → more carefully."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Which is ___ (far): Milan or Naples?",
+    "answer": [
+     "further",
+     "farther"
+    ],
+    "explain": "far → further / farther."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "It's ___ city I've ever visited.",
+    "options": [
+     "the most interesting",
+     "the more interesting",
+     "most interesting than"
+    ],
+    "answer": "the most interesting",
+    "explain": "Superlativ → the most."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "This exercise is ___ the last one.",
+    "options": [
+     "as difficult as",
+     "as difficult than",
+     "so difficult like"
+    ],
+    "answer": "as difficult as",
+    "explain": "genauso schwer wie → as difficult as."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "She's much ___ (happy) now.",
+    "answer": [
+     "happier"
+    ],
+    "explain": "happy → happier."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "That was the ___ film I've ever seen. Terrible!",
+    "options": [
+     "worst",
+     "baddest",
+     "worse"
+    ],
+    "answer": "worst",
+    "explain": "the worst = der schlechteste."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "You're ___ than you think.",
+    "options": [
+     "stronger",
+     "more strong",
+     "strongest"
+    ],
+    "answer": "stronger",
+    "explain": "strong → stronger."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Prices are getting ___ and higher. (high)",
+    "answer": [
+     "higher"
+    ],
+    "explain": "immer höher → higher and higher."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Who is the ___ person in your family?",
+    "options": [
+     "youngest",
+     "younger",
+     "most young"
+    ],
+    "answer": "youngest",
+    "explain": "Superlativ → the youngest."
+   }
+  ]
+ },
+ {
+  "id": "en-g-articles",
+  "title": "a, an, the oder gar nichts?",
+  "level": "B1",
+  "summary": "Wann steht ein Artikel – und wann sagt man im Englischen keinen?",
+  "explanation": [
+   "a / an = ein/eine: etwas Unbestimmtes oder zum ersten Mal Erwähntes. an vor einem Vokal-LAUT: an apple, an hour (h stumm), aber a university (ju-).",
+   "the = der/die/das: etwas Bestimmtes, schon Bekanntes oder Einzigartiges (the sun, the station in our town).",
+   "Kein Artikel bei allgemeinen Aussagen im Plural oder bei unzählbaren Dingen: I love dogs. Life is beautiful. Milk is healthy.",
+   "Auch ohne Artikel: Mahlzeiten (have breakfast), viele feste Wendungen (go to bed, at work, at home, by car), Sprachen und die meisten Länder (Italy – aber the UK, the USA).",
+   "In den Übungen steht – für „kein Artikel“."
+  ],
+  "examples": [
+   {
+    "target": "I saw a cat. The cat was black.",
+    "de": "Ich sah eine Katze. Die Katze war schwarz."
+   },
+   {
+    "target": "She's an engineer.",
+    "de": "Sie ist Ingenieurin."
+   },
+   {
+    "target": "I usually go to work by bus.",
+    "de": "Ich fahre meistens mit dem Bus zur Arbeit."
+   },
+   {
+    "target": "Money doesn't make you happy.",
+    "de": "Geld macht nicht glücklich."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "I need ___ umbrella.",
+    "options": [
+     "an",
+     "a",
+     "the"
+    ],
+    "answer": "an",
+    "explain": "Vokal-Laut → an."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "My sister is ___ teacher.",
+    "options": [
+     "a",
+     "–",
+     "the"
+    ],
+    "answer": "a",
+    "explain": "Berufe immer mit a/an."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Can you close ___ window, please?",
+    "options": [
+     "the",
+     "a",
+     "–"
+    ],
+    "answer": "the",
+    "explain": "Ein bestimmtes Fenster (das hier) → the."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "I love ___ music.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": "–",
+    "explain": "Allgemein, unzählbar → kein Artikel."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "We had ___ lunch at a nice café.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": "–",
+    "explain": "Mahlzeiten ohne Artikel: have lunch."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "It takes ___ hour to get there. (a/an)",
+    "answer": [
+     "an"
+    ],
+    "explain": "hour: h ist stumm → an."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "She studies at ___ university in Leeds.",
+    "options": [
+     "a",
+     "an",
+     "–"
+    ],
+    "answer": "a",
+    "explain": "university spricht man ju- → a."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "___ moon is very bright tonight.",
+    "options": [
+     "The",
+     "A",
+     "–"
+    ],
+    "answer": "The",
+    "explain": "Einzigartig → the."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "I usually go to ___ bed at eleven.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": "–",
+    "explain": "go to bed – feste Wendung ohne Artikel."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "He's ___ honest man. (a/an)",
+    "answer": [
+     "an"
+    ],
+    "explain": "honest: h ist stumm → an."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "We're going to ___ USA in May.",
+    "options": [
+     "the",
+     "–",
+     "a"
+    ],
+    "answer": "the",
+    "explain": "the USA, the UK – mit Artikel."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "We're going to ___ Italy in May.",
+    "options": [
+     "–",
+     "the",
+     "an"
+    ],
+    "answer": "–",
+    "explain": "Die meisten Länder ohne Artikel."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ children need a lot of sleep.",
+    "options": [
+     "–",
+     "The",
+     "A"
+    ],
+    "answer": "–",
+    "explain": "Kinder allgemein → kein Artikel."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ children in my street are very noisy.",
+    "options": [
+     "The",
+     "–",
+     "A"
+    ],
+    "answer": "The",
+    "explain": "Bestimmte Kinder (in meiner Straße) → the."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "I play ___ guitar. (Instrument)",
+    "answer": [
+     "the"
+    ],
+    "explain": "Instrumente spielen → the guitar."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "I play ___ tennis every Sunday.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": "–",
+    "explain": "Sport ohne Artikel."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "What ___ beautiful day!",
+    "options": [
+     "a",
+     "the",
+     "–"
+    ],
+    "answer": "a",
+    "explain": "What a … ! = Was für ein …!"
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "I go to work by ___ car.",
+    "options": [
+     "–",
+     "the",
+     "a"
+    ],
+    "answer": "–",
+    "explain": "by car / by bus – ohne Artikel."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "She speaks ___ Italian very well.",
+    "options": [
+     "–",
+     "the",
+     "an"
+    ],
+    "answer": "–",
+    "explain": "Sprachen ohne Artikel (– = kein Artikel)."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "I bought ___ new phone yesterday.",
+    "options": [
+     "a",
+     "the",
+     "–"
+    ],
+    "answer": "a",
+    "explain": "Zum ersten Mal erwähnt → a."
+   }
+  ]
+ },
+ {
+  "id": "en-g-quantity",
+  "title": "Mengen: some, any, much, many, a few, a little",
+  "level": "B1",
+  "summary": "Wie viel? Mengenwörter für zählbare und unzählbare Dinge.",
+  "explanation": [
+   "some in positiven Sätzen und bei Angeboten/Bitten (Would you like some tea?), any in Fragen und Verneinungen (Have you got any milk? I haven't got any time).",
+   "Zählbar (apples, people): many, a few, few, How many? – Unzählbar (water, money, time): much, a little, little, How much?",
+   "a lot of / lots of passt für beides und klingt in positiven Sätzen natürlicher als much/many.",
+   "a few / a little = ein paar, etwas (positiv). few / little = wenig (eher negativ): I have few friends here."
+  ],
+  "examples": [
+   {
+    "target": "There are some eggs in the fridge.",
+    "de": "Es sind ein paar Eier im Kühlschrank."
+   },
+   {
+    "target": "I don't have much time today.",
+    "de": "Ich habe heute nicht viel Zeit."
+   },
+   {
+    "target": "How many people are coming?",
+    "de": "Wie viele Leute kommen?"
+   },
+   {
+    "target": "Can I have a little sugar, please?",
+    "de": "Kann ich ein bisschen Zucker haben?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Is there ___ bread left?",
+    "options": [
+     "any",
+     "some of",
+     "many"
+    ],
+    "answer": "any",
+    "explain": "Frage → any."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "How ___ money do you need?",
+    "options": [
+     "much",
+     "many",
+     "lot"
+    ],
+    "answer": "much",
+    "explain": "money ist unzählbar → much."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "How ___ brothers have you got?",
+    "options": [
+     "many",
+     "much",
+     "lot of"
+    ],
+    "answer": "many",
+    "explain": "zählbar → many."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Would you like ___ coffee?",
+    "options": [
+     "some",
+     "any",
+     "many"
+    ],
+    "answer": "some",
+    "explain": "Angebot → some."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "I've got ___ (ein paar) questions.",
+    "answer": [
+     "a few",
+     "some"
+    ],
+    "explain": "zählbar, positiv → a few."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "There isn't ___ milk in the fridge.",
+    "options": [
+     "any",
+     "some",
+     "many"
+    ],
+    "answer": "any",
+    "explain": "Verneinung → any."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I only speak ___ Italian.",
+    "options": [
+     "a little",
+     "a few",
+     "many"
+    ],
+    "answer": "a little",
+    "explain": "unzählbar → a little."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "She has ___ friends in London.",
+    "options": [
+     "a lot of",
+     "much",
+     "a little"
+    ],
+    "answer": "a lot of",
+    "explain": "positiver Satz → a lot of."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "We don't have ___ (viel) time.",
+    "answer": [
+     "much"
+    ],
+    "explain": "Zeit unzählbar, verneint → much."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Very ___ people know this place – it's a secret.",
+    "options": [
+     "few",
+     "little",
+     "much"
+    ],
+    "answer": "few",
+    "explain": "few = wenige (negativ)."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Could I have ___ water, please?",
+    "options": [
+     "some",
+     "any",
+     "a few"
+    ],
+    "answer": "some",
+    "explain": "Bitte → some."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "There's ___ traffic today – we'll be on time.",
+    "options": [
+     "little",
+     "few",
+     "many"
+    ],
+    "answer": "little",
+    "explain": "unzählbar, wenig → little."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "How ___ (viele) eggs do we need?",
+    "answer": [
+     "many"
+    ],
+    "explain": "zählbar → many."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "I've got ___ ideas for the weekend.",
+    "options": [
+     "some",
+     "any",
+     "much"
+    ],
+    "answer": "some",
+    "explain": "positiver Satz → some."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Did you buy ___ apples?",
+    "options": [
+     "any",
+     "much",
+     "a little"
+    ],
+    "answer": "any",
+    "explain": "Frage → any."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "He drinks ___ (viel) coffee. (positiver Satz)",
+    "answer": [
+     "a lot of",
+     "lots of"
+    ],
+    "explain": "positiv → a lot of."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "There are too ___ cars in the city centre.",
+    "options": [
+     "many",
+     "much",
+     "lot"
+    ],
+    "answer": "many",
+    "explain": "zählbar → too many."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "There is too ___ noise here.",
+    "options": [
+     "much",
+     "many",
+     "few"
+    ],
+    "answer": "much",
+    "explain": "unzählbar → too much."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "We have ___ minutes before the train leaves. Let's get a coffee.",
+    "options": [
+     "a few",
+     "a little",
+     "few"
+    ],
+    "answer": "a few",
+    "explain": "zählbar, positiv (genug Zeit) → a few."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "I haven't got ___ (irgendwelche) plans for tonight.",
+    "answer": [
+     "any"
+    ],
+    "explain": "Verneinung → any."
+   }
+  ]
+ },
+ {
+  "id": "en-g-ppcont",
+  "title": "Seit wann? Present Perfect Continuous",
+  "level": "B1",
+  "summary": "„I've been waiting for an hour“ – eine Handlung, die bis jetzt andauert.",
+  "explanation": [
+   "Form: have/has been + -ing. Für Handlungen, die in der Vergangenheit angefangen haben und bis jetzt dauern (oder gerade erst aufgehört haben).",
+   "Deutsch sagt oft Präsens: „Ich warte seit einer Stunde.“ Englisch: I've been waiting for an hour. (Nie: I wait since …)",
+   "for + Zeitraum (for two years), since + Zeitpunkt (since Monday).",
+   "Verben für Zustände (know, like, be, have = besitzen) nimmt man nicht in der -ing-Form: I've known her for years."
+  ],
+  "examples": [
+   {
+    "target": "I've been learning English for three years.",
+    "de": "Ich lerne seit drei Jahren Englisch."
+   },
+   {
+    "target": "It's been raining all day.",
+    "de": "Es regnet schon den ganzen Tag."
+   },
+   {
+    "target": "Why are you so tired? – I've been working in the garden.",
+    "de": "Warum bist du so müde? – Ich habe im Garten gearbeitet."
+   },
+   {
+    "target": "How long have you been living here?",
+    "de": "Wie lange wohnst du schon hier?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "I ___ for the bus for 20 minutes.",
+    "options": [
+     "'ve been waiting",
+     "wait",
+     "am waiting"
+    ],
+    "answer": "'ve been waiting",
+    "explain": "Dauer bis jetzt → have been + -ing."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "She has been working here ___ 2020.",
+    "options": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": "since",
+    "explain": "Zeitpunkt → since."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "We've been talking ___ hours.",
+    "options": [
+     "for",
+     "since",
+     "during"
+    ],
+    "answer": "for",
+    "explain": "Zeitraum → for."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "How long ___ (you / learn) Italian?",
+    "answer": [
+     "have you been learning"
+    ],
+    "explain": "Frage: have + Subjekt + been + -ing."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "I ___ him for ten years.",
+    "options": [
+     "'ve known",
+     "'ve been knowing",
+     "know"
+    ],
+    "answer": "'ve known",
+    "explain": "know ist ein Zustandsverb → kein -ing."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Your eyes are red. ___ crying?",
+    "options": [
+     "Have you been",
+     "Did you",
+     "Are you being"
+    ],
+    "answer": "Have you been",
+    "explain": "Sichtbare Folge einer gerade beendeten Handlung."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "It ___ (rain) since this morning.",
+    "answer": [
+     "has been raining",
+     "'s been raining"
+    ],
+    "explain": "Dauer bis jetzt → has been raining."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "They ___ in Berlin since they got married.",
+    "options": [
+     "have been living",
+     "are living",
+     "live"
+    ],
+    "answer": "have been living",
+    "explain": "Seit … bis jetzt → Present Perfect Continuous."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "I ___ (not sleep) well recently.",
+    "answer": [
+     "haven't been sleeping",
+     "have not been sleeping"
+    ],
+    "explain": "Verneint: haven't been + -ing."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "He's tired because he ___ all day.",
+    "options": [
+     "'s been driving",
+     "drives",
+     "is driving"
+    ],
+    "answer": "'s been driving",
+    "explain": "Ursache für den jetzigen Zustand."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "I've been reading this book ___ last week.",
+    "options": [
+     "since",
+     "for",
+     "ago"
+    ],
+    "answer": "since",
+    "explain": "last week = Zeitpunkt → since."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "How long ___ that car?",
+    "options": [
+     "have you had",
+     "have you been having",
+     "do you have"
+    ],
+    "answer": "have you had",
+    "explain": "have = besitzen → kein -ing."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "We ___ (wait) for ages! Where were you?",
+    "answer": [
+     "'ve been waiting",
+     "have been waiting"
+    ],
+    "explain": "Dauer bis jetzt."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "I ___ three emails this morning.",
+    "options": [
+     "'ve written",
+     "'ve been writing",
+     "write"
+    ],
+    "answer": "'ve written",
+    "explain": "Anzahl/Ergebnis → Present Perfect Simple, nicht -ing."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "I ___ emails all morning.",
+    "options": [
+     "'ve been writing",
+     "'ve written",
+     "write"
+    ],
+    "answer": "'ve been writing",
+    "explain": "Dauer (all morning) → -ing-Form."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "She ___ (work) here for six months.",
+    "answer": [
+     "has been working",
+     "'s been working"
+    ],
+    "explain": "Dauer → has been working."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Sorry I'm late. ___ long?",
+    "options": [
+     "Have you been waiting",
+     "Do you wait",
+     "Are you waiting since"
+    ],
+    "answer": "Have you been waiting",
+    "explain": "Dauer bis jetzt → Have you been waiting?"
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "It's been snowing ___ three days.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": "for",
+    "explain": "Zeitraum → for."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "What ___ (you / do)? You're all dirty!",
+    "answer": [
+     "have you been doing"
+    ],
+    "explain": "Folge sichtbar → have you been doing."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Richtig ist: ___ English since 2020.",
+    "options": [
+     "I've been learning",
+     "I learn",
+     "I'm learning"
+    ],
+    "answer": "I've been learning",
+    "explain": "Deutsch „seit“ + Präsens → Englisch have been + -ing."
+   }
+  ]
+ },
+ {
+  "id": "en-g-questions",
+  "title": "Fragen bilden und „…, isn't it?“",
+  "level": "B1",
+  "summary": "Fragen mit do/does/did, Fragen nach dem Subjekt und Rückfragen (question tags).",
+  "explanation": [
+   "Fragen brauchen ein Hilfsverb vor dem Subjekt: Do you like …? Does she work …? Did they come …? Mit be oder Modalverben: Are you …? Can you …?",
+   "Fragt man nach dem Subjekt (wer/was macht etwas?), gibt es KEIN do: Who called you? What happened? (Nicht: Who did call?)",
+   "Präposition steht meist am Ende: Who are you talking to? Where are you from?",
+   "Question tags = „…, oder?“: positiver Satz → negativer Tag (It's cold, isn't it?), negativer Satz → positiver Tag (You aren't tired, are you?)."
+  ],
+  "examples": [
+   {
+    "target": "Where do you live?",
+    "de": "Wo wohnst du?"
+   },
+   {
+    "target": "Who told you that?",
+    "de": "Wer hat dir das gesagt?"
+   },
+   {
+    "target": "What are you looking for?",
+    "de": "Was suchst du?"
+   },
+   {
+    "target": "It's a lovely day, isn't it?",
+    "de": "Schöner Tag heute, oder?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Where ___ you work?",
+    "options": [
+     "do",
+     "are",
+     "does"
+    ],
+    "answer": "do",
+    "explain": "Präsens, you → do."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ she like spicy food?",
+    "options": [
+     "Does",
+     "Do",
+     "Is"
+    ],
+    "answer": "Does",
+    "explain": "she → does."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "What time ___ you get up yesterday?",
+    "options": [
+     "did",
+     "do",
+     "were"
+    ],
+    "answer": "did",
+    "explain": "Vergangenheit → did."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Who ___ the window?",
+    "options": [
+     "broke",
+     "did break",
+     "did broke"
+    ],
+    "answer": "broke",
+    "explain": "Frage nach dem Subjekt → kein did."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "What ___ (happen)? (Vergangenheit, Frage nach dem Subjekt)",
+    "answer": [
+     "happened"
+    ],
+    "explain": "Subjektfrage → kein did: What happened?"
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Who are you waiting ___?",
+    "options": [
+     "for",
+     "–",
+     "on to"
+    ],
+    "answer": "for",
+    "explain": "wait for → Präposition am Ende."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "It's expensive, ___ it?",
+    "options": [
+     "isn't",
+     "is",
+     "doesn't"
+    ],
+    "answer": "isn't",
+    "explain": "positiver Satz → negativer Tag."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "You don't eat meat, ___ you?",
+    "options": [
+     "do",
+     "don't",
+     "are"
+    ],
+    "answer": "do",
+    "explain": "negativer Satz → positiver Tag."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "She can swim, ___ she?",
+    "answer": [
+     "can't",
+     "cannot"
+    ],
+    "explain": "Modalverb wiederholen: can't she?"
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "How long ___ it take to get there?",
+    "options": [
+     "does",
+     "is",
+     "do"
+    ],
+    "answer": "does",
+    "explain": "it → does."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "You went to Paris last year, ___ you?",
+    "options": [
+     "didn't",
+     "weren't",
+     "don't"
+    ],
+    "answer": "didn't",
+    "explain": "Vergangenheit, positiv → didn't you?"
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "___ (you / be) ever to Scotland?",
+    "answer": [
+     "have you been",
+     "Have you been"
+    ],
+    "explain": "Erfahrung → Have you ever been …?"
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Which bus ___ to the airport?",
+    "options": [
+     "goes",
+     "does go",
+     "go"
+    ],
+    "answer": "goes",
+    "explain": "Subjektfrage (welcher Bus fährt?) → goes ohne does."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "What ___ you doing at the moment?",
+    "options": [
+     "are",
+     "do",
+     "did"
+    ],
+    "answer": "are",
+    "explain": "Present Continuous → are."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "They're coming tonight, ___ they?",
+    "options": [
+     "aren't",
+     "don't",
+     "won't"
+    ],
+    "answer": "aren't",
+    "explain": "they're = they are → aren't they?"
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Where ___ (you / be) born?",
+    "answer": [
+     "were you"
+    ],
+    "explain": "geboren → be born, Vergangenheit: Where were you born?"
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Who ___ you invite to the party?",
+    "options": [
+     "did",
+     "–",
+     "was"
+    ],
+    "answer": "did",
+    "explain": "Objektfrage (wen hast du eingeladen?) → did."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Let's go, ___ we?",
+    "options": [
+     "shall",
+     "will",
+     "don't"
+    ],
+    "answer": "shall",
+    "explain": "Let's …, shall we?"
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "How much ___ (this jacket / cost)?",
+    "answer": [
+     "does this jacket cost"
+    ],
+    "explain": "Frage mit does + Grundform."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "I'm late, ___ I?",
+    "options": [
+     "aren't",
+     "am not",
+     "isn't"
+    ],
+    "answer": "aren't",
+    "explain": "Besonderheit: I am → aren't I?"
+   }
+  ]
+ },
+ {
   "id": "en-g-cond3",
   "title": "Was wäre gewesen, wenn …? (3rd & mixed conditional)",
   "level": "B2",
@@ -3065,6 +4620,1557 @@
      "knew"
     ],
     "explain": "Gegenwart → wish + Past Simple."
+   }
+  ]
+ },
+ {
+  "id": "en-g-phrasal",
+  "title": "Phrasal Verbs: give up, look after, put off …",
+  "level": "B2",
+  "summary": "Verb + kleines Wort = neue Bedeutung. Die wichtigsten für den Alltag.",
+  "explanation": [
+   "Phrasal Verbs bestehen aus einem Verb und einem kleinen Wort (up, off, out, on …). Die Bedeutung ist oft nicht aus den Teilen ableitbar: give up = aufgeben, put off = verschieben.",
+   "Bei vielen trennbaren Phrasal Verbs kann das Objekt in die Mitte: turn off the light / turn the light off. Ein Pronomen MUSS in die Mitte: turn it off (nicht: turn off it).",
+   "Manche sind untrennbar: look after the kids → look after them, get on the bus.",
+   "Tipp: Lerne sie im ganzen Satz, nicht einzeln."
+  ],
+  "examples": [
+   {
+    "target": "I've given up sugar.",
+    "de": "Ich habe Zucker aufgegeben."
+   },
+   {
+    "target": "Can you pick me up at the station?",
+    "de": "Kannst du mich am Bahnhof abholen?"
+   },
+   {
+    "target": "The meeting has been put off until Monday.",
+    "de": "Das Meeting wurde auf Montag verschoben."
+   },
+   {
+    "target": "I ran into an old friend yesterday.",
+    "de": "Ich bin gestern zufällig einem alten Freund begegnet."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Could you ___ my cat while I'm away?",
+    "options": [
+     "look after",
+     "look for",
+     "look up"
+    ],
+    "answer": "look after",
+    "explain": "look after = sich kümmern um."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "I'm ___ my keys. Have you seen them?",
+    "options": [
+     "looking for",
+     "looking after",
+     "looking up"
+    ],
+    "answer": "looking for",
+    "explain": "look for = suchen."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "If you don't know the word, ___ in a dictionary.",
+    "options": [
+     "look it up",
+     "look up it",
+     "look it for"
+    ],
+    "answer": "look it up",
+    "explain": "look up = nachschlagen; Pronomen in die Mitte."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Please turn ___ your phones during the film. (aus)",
+    "answer": [
+     "off"
+    ],
+    "explain": "turn off = ausschalten."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "The plane ___ at 6 a.m.",
+    "options": [
+     "took off",
+     "took up",
+     "took out"
+    ],
+    "answer": "took off",
+    "explain": "take off = abheben (Flugzeug)."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "We've ___ milk. Can you buy some?",
+    "options": [
+     "run out of",
+     "run into",
+     "run over"
+    ],
+    "answer": "run out of",
+    "explain": "run out of = ausgehen (Vorrat)."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "I need to find ___ what time the shop opens. (herausfinden)",
+    "answer": [
+     "out"
+    ],
+    "explain": "find out = herausfinden."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "My car ___ on the motorway.",
+    "options": [
+     "broke down",
+     "broke up",
+     "broke out"
+    ],
+    "answer": "broke down",
+    "explain": "break down = eine Panne haben."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "She ___ with her boyfriend last week.",
+    "options": [
+     "broke up",
+     "broke down",
+     "broke off with"
+    ],
+    "answer": "broke up",
+    "explain": "break up (with) = Schluss machen."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "I get ___ very well with my colleagues. (auskommen)",
+    "answer": [
+     "on",
+     "along"
+    ],
+    "explain": "get on/along with = gut auskommen mit."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Can you ___ the music? I can't hear it.",
+    "options": [
+     "turn up",
+     "turn down",
+     "turn off"
+    ],
+    "answer": "turn up",
+    "explain": "turn up = lauter machen."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Don't ___! You're nearly there.",
+    "options": [
+     "give up",
+     "give in to",
+     "give out"
+    ],
+    "answer": "give up",
+    "explain": "give up = aufgeben."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "We had to call ___ the party because of the rain. (absagen)",
+    "answer": [
+     "off"
+    ],
+    "explain": "call off = absagen."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "I'll ___ you up at eight.",
+    "options": [
+     "pick",
+     "take",
+     "get"
+    ],
+    "answer": "pick",
+    "explain": "pick up = abholen."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Please ___ this form.",
+    "options": [
+     "fill in",
+     "fill up",
+     "fill on"
+    ],
+    "answer": "fill in",
+    "explain": "fill in = ausfüllen."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "He ___ his father – they have the same eyes.",
+    "options": [
+     "takes after",
+     "takes up",
+     "looks after"
+    ],
+    "answer": "takes after",
+    "explain": "take after = ähneln (Familie)."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "I've just taken ___ yoga. (mit etwas anfangen)",
+    "answer": [
+     "up"
+    ],
+    "explain": "take up = mit einem Hobby anfangen."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Your jacket is on the floor. Please ___.",
+    "options": [
+     "pick it up",
+     "pick up it",
+     "pick it on"
+    ],
+    "answer": "pick it up",
+    "explain": "Pronomen in die Mitte: pick it up."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "I'm really ___ to the holidays.",
+    "options": [
+     "looking forward",
+     "looking after",
+     "looking out"
+    ],
+    "answer": "looking forward",
+    "explain": "look forward to = sich freuen auf."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Let's not ___ the decision any longer.",
+    "options": [
+     "put off",
+     "put on",
+     "put up"
+    ],
+    "answer": "put off",
+    "explain": "put off = aufschieben."
+   }
+  ]
+ },
+ {
+  "id": "en-g-futureperf",
+  "title": "Zukunft genauer: will be doing, will have done",
+  "level": "B2",
+  "summary": "Was du zu einem Zeitpunkt gerade tust – oder bis dahin geschafft hast.",
+  "explanation": [
+   "Future Continuous (will be + -ing): Etwas ist zu einem Zeitpunkt in der Zukunft gerade im Gange. This time tomorrow I'll be lying on the beach.",
+   "Auch höflich, um nach Plänen zu fragen: Will you be using the car tonight?",
+   "Future Perfect (will have + 3. Form): Etwas ist BIS zu einem Zeitpunkt in der Zukunft erledigt. By Friday I'll have finished the report.",
+   "Signalwörter: by (bis), by the time, in two years' time."
+  ],
+  "examples": [
+   {
+    "target": "At 8 p.m. I'll be watching the match.",
+    "de": "Um 20 Uhr schaue ich gerade das Spiel."
+   },
+   {
+    "target": "By next year we'll have paid off the loan.",
+    "de": "Bis nächstes Jahr haben wir den Kredit abbezahlt."
+   },
+   {
+    "target": "Will you be going to the shops later?",
+    "de": "Gehst du später noch einkaufen?"
+   },
+   {
+    "target": "By the time you arrive, I'll have cooked dinner.",
+    "de": "Bis du ankommst, habe ich das Abendessen gekocht."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Don't call at nine – I ___ dinner then.",
+    "options": [
+     "'ll be having",
+     "'ll have had",
+     "have"
+    ],
+    "answer": "'ll be having",
+    "explain": "Zu dem Zeitpunkt im Gange → will be + -ing."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "By 2030, I ___ here for 20 years.",
+    "options": [
+     "'ll have worked",
+     "'ll be working",
+     "work"
+    ],
+    "answer": "'ll have worked",
+    "explain": "Bis zu einem Zeitpunkt erledigt/erreicht → will have + 3. Form."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "This time next week we ___ (lie) on a beach.",
+    "answer": [
+     "will be lying",
+     "'ll be lying"
+    ],
+    "explain": "im Gange → will be lying."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "By the time we get there, the film ___.",
+    "options": [
+     "will have started",
+     "will be starting",
+     "starts already"
+    ],
+    "answer": "will have started",
+    "explain": "Vorher abgeschlossen → will have started."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "___ you be using your laptop tonight? Can I borrow it?",
+    "options": [
+     "Will",
+     "Are",
+     "Do"
+    ],
+    "answer": "Will",
+    "explain": "Höfliche Frage nach Plänen → Will you be …?"
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "I ___ (finish) the book by Sunday.",
+    "answer": [
+     "will have finished",
+     "'ll have finished"
+    ],
+    "explain": "by Sunday → Future Perfect."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "At midnight we ___ through France.",
+    "options": [
+     "'ll be driving",
+     "'ll have driven",
+     "drive"
+    ],
+    "answer": "'ll be driving",
+    "explain": "Zu dem Zeitpunkt unterwegs → will be driving."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "In ten years, scientists ___ a cure.",
+    "options": [
+     "will have found",
+     "will be finding",
+     "find"
+    ],
+    "answer": "will have found",
+    "explain": "Bis dann erreicht → will have found."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "Don't worry, I ___ (not forget) by tomorrow.",
+    "answer": [
+     "won't have forgotten",
+     "will not have forgotten"
+    ],
+    "explain": "Verneint: won't have + 3. Form."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Tomorrow at 10 I ___ my driving test.",
+    "options": [
+     "'ll be taking",
+     "'ll have taken",
+     "take"
+    ],
+    "answer": "'ll be taking",
+    "explain": "Zu dem Zeitpunkt im Gange."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "By the end of the month, she ___ all her savings.",
+    "options": [
+     "will have spent",
+     "will be spending",
+     "spends"
+    ],
+    "answer": "will have spent",
+    "explain": "by the end of → Future Perfect."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "When you get home, I ___ (sleep). (im Gange)",
+    "answer": [
+     "will be sleeping",
+     "'ll be sleeping"
+    ],
+    "explain": "im Gange → will be sleeping."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "How long ___ here by next summer?",
+    "options": [
+     "will you have lived",
+     "will you be living",
+     "do you live"
+    ],
+    "answer": "will you have lived",
+    "explain": "Dauer bis zu einem Punkt → will have lived."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "I can't meet on Friday – I ___ to Rome.",
+    "options": [
+     "'ll be flying",
+     "'ll have flown",
+     "fly"
+    ],
+    "answer": "'ll be flying",
+    "explain": "Zu dem Zeitpunkt unterwegs."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "By the time he retires, he ___ (write) 30 books.",
+    "answer": [
+     "will have written",
+     "'ll have written"
+    ],
+    "explain": "Bis dann → will have written."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Call me after six. I ___ work by then.",
+    "options": [
+     "'ll have finished",
+     "'ll be finishing",
+     "finish"
+    ],
+    "answer": "'ll have finished",
+    "explain": "by then → erledigt."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "This time tomorrow they ___ married!",
+    "options": [
+     "'ll be getting",
+     "'ll have got",
+     "get"
+    ],
+    "answer": "'ll be getting",
+    "explain": "Genau dann im Gange → will be getting."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "Next month I ___ (be) in this job for a year.",
+    "answer": [
+     "will have been",
+     "'ll have been"
+    ],
+    "explain": "Dauer bis dann → will have been."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Will you ___ past the post office? Could you post this?",
+    "options": [
+     "be going",
+     "have gone",
+     "go to"
+    ],
+    "answer": "be going",
+    "explain": "Höfliche Frage → Will you be going …?"
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "By 2050 the population ___ by 20 %.",
+    "options": [
+     "will have grown",
+     "will be growing",
+     "grows"
+    ],
+    "answer": "will have grown",
+    "explain": "Ergebnis bis dann → will have grown."
+   }
+  ]
+ },
+ {
+  "id": "en-g-contrast",
+  "title": "Gegensätze: although, despite, however",
+  "level": "B2",
+  "summary": "Trotzdem, obwohl, jedoch – und welche Satzform jedes Wort braucht.",
+  "explanation": [
+   "although / even though + ganzer Satz: Although it was raining, we went out. (even though = noch stärker)",
+   "despite / in spite of + Nomen oder -ing: Despite the rain … / In spite of feeling ill … Mit Satz: despite the fact that …",
+   "however / nevertheless verbinden zwei Sätze, mit Punkt oder Semikolon davor und Komma danach: It was expensive. However, it was worth it.",
+   "while / whereas stellen zwei Dinge gegenüber: I like tea, whereas my wife prefers coffee."
+  ],
+  "examples": [
+   {
+    "target": "Although he's rich, he isn't happy.",
+    "de": "Obwohl er reich ist, ist er nicht glücklich."
+   },
+   {
+    "target": "Despite the traffic, we arrived on time.",
+    "de": "Trotz des Verkehrs kamen wir pünktlich an."
+   },
+   {
+    "target": "The hotel was nice. However, the food was awful.",
+    "de": "Das Hotel war schön. Das Essen war jedoch furchtbar."
+   },
+   {
+    "target": "She loves cities, whereas I prefer the countryside.",
+    "de": "Sie liebt Städte, während ich das Land vorziehe."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ it was cold, we swam in the sea.",
+    "options": [
+     "Although",
+     "Despite",
+     "However"
+    ],
+    "answer": "Although",
+    "explain": "Ganzer Satz folgt → although."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ the cold, we swam in the sea.",
+    "options": [
+     "Despite",
+     "Although",
+     "However"
+    ],
+    "answer": "Despite",
+    "explain": "Nomen folgt → despite."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "In spite ___ the rain, the concert went ahead.",
+    "options": [
+     "of",
+     "–",
+     "that"
+    ],
+    "answer": "of",
+    "explain": "in spite of + Nomen."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Despite ___ (feel) tired, she went to the gym.",
+    "answer": [
+     "feeling"
+    ],
+    "explain": "despite + -ing."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "The job is well paid. ___, it's very stressful.",
+    "options": [
+     "However",
+     "Although",
+     "Despite"
+    ],
+    "answer": "However",
+    "explain": "Neuer Satz → However, …"
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "I like jazz, ___ my husband hates it.",
+    "options": [
+     "whereas",
+     "despite",
+     "however"
+    ],
+    "answer": "whereas",
+    "explain": "Gegenüberstellung im selben Satz → whereas."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "___ he had a map, he got lost.",
+    "options": [
+     "Even though",
+     "In spite of",
+     "Nevertheless"
+    ],
+    "answer": "Even though",
+    "explain": "even though + Satz."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Despite ___ fact that she was ill, she came to work.",
+    "answer": [
+     "the"
+    ],
+    "explain": "despite the fact that + Satz."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "He's very clever. ___, he failed the exam.",
+    "options": [
+     "Nevertheless",
+     "Although",
+     "Despite"
+    ],
+    "answer": "Nevertheless",
+    "explain": "Nevertheless = trotzdem (neuer Satz)."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ his age, he runs marathons.",
+    "options": [
+     "Despite",
+     "Although",
+     "Even though"
+    ],
+    "answer": "Despite",
+    "explain": "Nomen (his age) → despite."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "She went to work ___ she had a fever.",
+    "options": [
+     "although",
+     "despite",
+     "however"
+    ],
+    "answer": "although",
+    "explain": "Satz folgt → although."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "In ___ of the bad weather, we enjoyed the trip.",
+    "answer": [
+     "spite"
+    ],
+    "explain": "in spite of = trotz."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "___ some people love it, others find it boring.",
+    "options": [
+     "While",
+     "Despite",
+     "However"
+    ],
+    "answer": "While",
+    "explain": "While = während (Gegensatz)."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "The test was hard. I passed it, ___.",
+    "options": [
+     "though",
+     "although",
+     "despite"
+    ],
+    "answer": "though",
+    "explain": "though am Satzende = allerdings/trotzdem (umgangssprachlich)."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Despite ___ , we had a great time.",
+    "options": [
+     "the problems",
+     "there were problems",
+     "of the problems"
+    ],
+    "answer": "the problems",
+    "explain": "despite + Nomen, ohne of."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "___ (Obwohl) I studied hard, I didn't pass.",
+    "answer": [
+     "Although",
+     "Even though",
+     "Though"
+    ],
+    "explain": "Obwohl + Satz → Although."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "It's a small flat. ___, it's in a great location.",
+    "options": [
+     "On the other hand",
+     "Despite",
+     "Although"
+    ],
+    "answer": "On the other hand",
+    "explain": "On the other hand = andererseits."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "We didn't win ___ playing really well.",
+    "options": [
+     "despite",
+     "although",
+     "however"
+    ],
+    "answer": "despite",
+    "explain": "-ing folgt → despite."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "The food was cheap. ___ (Jedoch), it was delicious.",
+    "answer": [
+     "However"
+    ],
+    "explain": "However = jedoch."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ being the youngest, she was the team leader.",
+    "options": [
+     "In spite of",
+     "Although",
+     "Even though"
+    ],
+    "answer": "In spite of",
+    "explain": "-ing folgt → in spite of."
+   }
+  ]
+ },
+ {
+  "id": "en-g-adjadv",
+  "title": "bored oder boring? Adjektiv oder Adverb?",
+  "level": "B2",
+  "summary": "-ed vs. -ing und wann du quick oder quickly brauchst.",
+  "explanation": [
+   "-ed beschreibt, wie sich jemand fühlt: I'm bored. I'm interested. -ing beschreibt, was dieses Gefühl auslöst: The film is boring. The book is interesting.",
+   "Adjektive beschreiben Nomen (a careful driver) und stehen nach be, look, seem, feel, taste, sound (She looks happy. It tastes good.).",
+   "Adverbien beschreiben, WIE man etwas tut: He drives carefully. Meist Adjektiv + -ly.",
+   "Ausnahmen: good → well, fast → fast, hard → hard (hardly = kaum!), late → late (lately = in letzter Zeit)."
+  ],
+  "examples": [
+   {
+    "target": "I was so bored – the meeting was really boring.",
+    "de": "Ich habe mich so gelangweilt – das Meeting war richtig langweilig."
+   },
+   {
+    "target": "She speaks English very well.",
+    "de": "Sie spricht sehr gut Englisch."
+   },
+   {
+    "target": "This soup smells delicious.",
+    "de": "Diese Suppe riecht köstlich."
+   },
+   {
+    "target": "He works hard, but he hardly earns anything.",
+    "de": "Er arbeitet hart, verdient aber kaum etwas."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "The match was really ___.",
+    "options": [
+     "exciting",
+     "excited",
+     "excitedly"
+    ],
+    "answer": "exciting",
+    "explain": "Was die Spannung auslöst → -ing."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "I'm ___ in history.",
+    "options": [
+     "interested",
+     "interesting",
+     "interestingly"
+    ],
+    "answer": "interested",
+    "explain": "Gefühl der Person → -ed."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "She sings ___.",
+    "options": [
+     "beautifully",
+     "beautiful",
+     "beauty"
+    ],
+    "answer": "beautifully",
+    "explain": "Wie sie singt → Adverb."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "He speaks Italian very ___. (gut)",
+    "answer": [
+     "well"
+    ],
+    "explain": "good → well (Adverb)."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "This cake tastes ___.",
+    "options": [
+     "delicious",
+     "deliciously",
+     "deliciousness"
+    ],
+    "answer": "delicious",
+    "explain": "Nach taste → Adjektiv."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "I was ___ by the news.",
+    "options": [
+     "shocked",
+     "shocking",
+     "shockingly"
+    ],
+    "answer": "shocked",
+    "explain": "Gefühl → -ed."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Drive ___ – the roads are icy.",
+    "options": [
+     "carefully",
+     "careful",
+     "carefulness"
+    ],
+    "answer": "carefully",
+    "explain": "Wie fahren → Adverb."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "I'm so ___ (tire). I need a holiday.",
+    "answer": [
+     "tired"
+    ],
+    "explain": "Wie ich mich fühle → tired."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "He works very ___.",
+    "options": [
+     "hard",
+     "hardly",
+     "hardy"
+    ],
+    "answer": "hard",
+    "explain": "hard ist auch das Adverb. hardly = kaum."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "I can ___ hear you. Speak up!",
+    "options": [
+     "hardly",
+     "hard",
+     "hardy"
+    ],
+    "answer": "hardly",
+    "explain": "hardly = kaum."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "The instructions were very ___.",
+    "options": [
+     "confusing",
+     "confused",
+     "confusedly"
+    ],
+    "answer": "confusing",
+    "explain": "Was verwirrt → -ing."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "You look ___ (happy) today!",
+    "answer": [
+     "happy"
+    ],
+    "explain": "Nach look → Adjektiv."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Have you seen Tom ___?",
+    "options": [
+     "lately",
+     "late",
+     "lateness"
+    ],
+    "answer": "lately",
+    "explain": "lately = in letzter Zeit."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "That was an ___ experience. I'll never forget it.",
+    "options": [
+     "amazing",
+     "amazed",
+     "amazingly"
+    ],
+    "answer": "amazing",
+    "explain": "Was erstaunt → -ing."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "He ran ___ to catch the bus.",
+    "options": [
+     "fast",
+     "fastly",
+     "faster than"
+    ],
+    "answer": "fast",
+    "explain": "fast bleibt fast."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "The children were very ___ (excite) about the trip.",
+    "answer": [
+     "excited"
+    ],
+    "explain": "Gefühl → excited."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "It's ___ cold today.",
+    "options": [
+     "extremely",
+     "extreme",
+     "extremity"
+    ],
+    "answer": "extremely",
+    "explain": "Adverb verstärkt ein Adjektiv."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "I felt ___ when I fell over in the street.",
+    "options": [
+     "embarrassed",
+     "embarrassing",
+     "embarrassingly"
+    ],
+    "answer": "embarrassed",
+    "explain": "Gefühl → -ed."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "She answered the question ___ (correct).",
+    "answer": [
+     "correctly"
+    ],
+    "explain": "Wie → correctly."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "The film was ___ long.",
+    "options": [
+     "surprisingly",
+     "surprising",
+     "surprised"
+    ],
+    "answer": "surprisingly",
+    "explain": "Adverb vor Adjektiv: überraschend lang."
+   }
+  ]
+ },
+ {
+  "id": "en-g-make-let",
+  "title": "Jemanden etwas tun lassen: make, let, want sb to",
+  "level": "B2",
+  "summary": "make me do, let me go, want you to come – Verben mit Person + Verb.",
+  "explanation": [
+   "make + Person + Grundform = jemanden zu etwas bringen/zwingen: My boss made me work late.",
+   "let + Person + Grundform = erlauben: My parents let me stay out late. (allow braucht to: allowed me to stay)",
+   "want / would like / ask / tell / expect + Person + to-Infinitiv: I want you to come. (Nie: I want that you come.)",
+   "help + Person + (to) Grundform: She helped me (to) move."
+  ],
+  "examples": [
+   {
+    "target": "This song always makes me cry.",
+    "de": "Bei diesem Lied muss ich immer weinen."
+   },
+   {
+    "target": "Let me help you.",
+    "de": "Lass mich dir helfen."
+   },
+   {
+    "target": "I'd like you to meet my sister.",
+    "de": "Ich möchte dir meine Schwester vorstellen."
+   },
+   {
+    "target": "They don't allow you to smoke here.",
+    "de": "Hier darf man nicht rauchen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "My mum made me ___ my room.",
+    "options": [
+     "tidy",
+     "to tidy",
+     "tidying"
+    ],
+    "answer": "tidy",
+    "explain": "make + Person + Grundform."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Let me ___ for dinner.",
+    "options": [
+     "pay",
+     "to pay",
+     "paying"
+    ],
+    "answer": "pay",
+    "explain": "let + Person + Grundform."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "I want ___ me the truth.",
+    "options": [
+     "you to tell",
+     "that you tell",
+     "you tell"
+    ],
+    "answer": "you to tell",
+    "explain": "want + Person + to."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "They allowed us ___ (take) photos.",
+    "answer": [
+     "to take"
+    ],
+    "explain": "allow + Person + to."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Don't make me ___!",
+    "options": [
+     "laugh",
+     "to laugh",
+     "laughing"
+    ],
+    "answer": "laugh",
+    "explain": "make + Grundform."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "The teacher told us ___ quiet.",
+    "options": [
+     "to be",
+     "be",
+     "being"
+    ],
+    "answer": "to be",
+    "explain": "tell + Person + to."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Would you like me ___ (help) you?",
+    "answer": [
+     "to help"
+    ],
+    "explain": "would like + Person + to."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "My parents didn't let me ___ to the party.",
+    "options": [
+     "go",
+     "to go",
+     "going"
+    ],
+    "answer": "go",
+    "explain": "let + Grundform."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "She asked me ___ the window.",
+    "options": [
+     "to open",
+     "open",
+     "opening"
+    ],
+    "answer": "to open",
+    "explain": "ask + Person + to."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "The film made her ___ sad.",
+    "options": [
+     "feel",
+     "to feel",
+     "feeling"
+    ],
+    "answer": "feel",
+    "explain": "make + Grundform."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "I expect you ___ (be) on time.",
+    "answer": [
+     "to be"
+    ],
+    "explain": "expect + Person + to."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Can you help me ___ the table?",
+    "options": [
+     "carry",
+     "carrying",
+     "for carry"
+    ],
+    "answer": "carry",
+    "explain": "help + Person + (to) Grundform."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "We weren't allowed ___ our phones.",
+    "options": [
+     "to use",
+     "use",
+     "using"
+    ],
+    "answer": "to use",
+    "explain": "be allowed to."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "He made us ___ (wait) for an hour.",
+    "answer": [
+     "wait"
+    ],
+    "explain": "make + Grundform."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "I'd prefer you ___ smoke in the car.",
+    "options": [
+     "not to",
+     "don't",
+     "not"
+    ],
+    "answer": "not to",
+    "explain": "prefer + Person + not to."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Who taught you ___ like that?",
+    "options": [
+     "to cook",
+     "cook",
+     "cooking"
+    ],
+    "answer": "to cook",
+    "explain": "teach + Person + to."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Let ___ (mich) know when you arrive.",
+    "answer": [
+     "me"
+    ],
+    "explain": "Let me know = Sag mir Bescheid."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "The police made him ___ his car.",
+    "options": [
+     "stop",
+     "to stop",
+     "stopping"
+    ],
+    "answer": "stop",
+    "explain": "make + Grundform."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "I was made ___ the form again.",
+    "options": [
+     "to fill in",
+     "fill in",
+     "filling in"
+    ],
+    "answer": "to fill in",
+    "explain": "Im Passiv: be made TO do."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "She reminded me ___ the tickets.",
+    "options": [
+     "to bring",
+     "bring",
+     "bringing"
+    ],
+    "answer": "to bring",
+    "explain": "remind + Person + to."
+   }
+  ]
+ },
+ {
+  "id": "en-g-so-such",
+  "title": "so, such, too, enough",
+  "level": "B2",
+  "summary": "So schön, so ein Tag, zu teuer, nicht genug – Verstärken und Begrenzen.",
+  "explanation": [
+   "so + Adjektiv/Adverb: It's so hot! such (a/an) + (Adjektiv) + Nomen: It's such a hot day! Such nice people!",
+   "Mit Folge: so … that / such … that: It was so cold that we stayed inside.",
+   "too = zu (zu viel, negativ): It's too expensive. too + Adjektiv + to: too tired to drive.",
+   "enough steht NACH dem Adjektiv (old enough), aber VOR dem Nomen (enough money)."
+  ],
+  "examples": [
+   {
+    "target": "The view was so beautiful!",
+    "de": "Die Aussicht war so schön!"
+   },
+   {
+    "target": "It was such a good film.",
+    "de": "Es war so ein guter Film."
+   },
+   {
+    "target": "This coffee is too hot to drink.",
+    "de": "Dieser Kaffee ist zu heiß zum Trinken."
+   },
+   {
+    "target": "We don't have enough chairs.",
+    "de": "Wir haben nicht genug Stühle."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "It was ___ a lovely evening.",
+    "options": [
+     "such",
+     "so",
+     "too"
+    ],
+    "answer": "such",
+    "explain": "such a + Adjektiv + Nomen."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "The food was ___ good!",
+    "options": [
+     "so",
+     "such",
+     "enough"
+    ],
+    "answer": "so",
+    "explain": "so + Adjektiv."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "This bag is ___ heavy to carry.",
+    "options": [
+     "too",
+     "so",
+     "enough"
+    ],
+    "answer": "too",
+    "explain": "too … to = zu … um zu."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Is he ___ to drive?",
+    "options": [
+     "old enough",
+     "enough old",
+     "too old enough"
+    ],
+    "answer": "old enough",
+    "explain": "enough NACH dem Adjektiv."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "We haven't got ___ (genug) time.",
+    "answer": [
+     "enough"
+    ],
+    "explain": "enough VOR dem Nomen."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "They're ___ nice people.",
+    "options": [
+     "such",
+     "so",
+     "such a"
+    ],
+    "answer": "such",
+    "explain": "Plural → such (ohne a)."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I was ___ tired that I fell asleep on the bus.",
+    "options": [
+     "so",
+     "such",
+     "too"
+    ],
+    "answer": "so",
+    "explain": "so … that."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "It was such ___ that we stayed at home.",
+    "options": [
+     "bad weather",
+     "a bad weather",
+     "so bad weather"
+    ],
+    "answer": "bad weather",
+    "explain": "weather ist unzählbar → such bad weather (ohne a)."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "The water isn't warm ___ for swimming.",
+    "answer": [
+     "enough"
+    ],
+    "explain": "Adjektiv + enough."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "You're driving ___ fast! Slow down!",
+    "options": [
+     "too",
+     "enough",
+     "such"
+    ],
+    "answer": "too",
+    "explain": "too fast = zu schnell."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "She speaks ___ quickly that I can't understand her.",
+    "options": [
+     "so",
+     "such",
+     "too"
+    ],
+    "answer": "so",
+    "explain": "so + Adverb + that."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "There are ___ many people here.",
+    "options": [
+     "too",
+     "such",
+     "enough"
+    ],
+    "answer": "too",
+    "explain": "too many = zu viele."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "It was ___ (so ein) boring film.",
+    "answer": [
+     "such a"
+    ],
+    "explain": "such a + Adjektiv + Nomen."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "He didn't study ___ to pass.",
+    "options": [
+     "enough",
+     "too",
+     "so"
+    ],
+    "answer": "enough",
+    "explain": "Verb + enough."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "I've never seen ___ a mess!",
+    "options": [
+     "such",
+     "so",
+     "too"
+    ],
+    "answer": "such",
+    "explain": "such a mess."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "The box is too small ___ everything.",
+    "options": [
+     "for",
+     "to",
+     "enough"
+    ],
+    "answer": "for",
+    "explain": "too small for + Nomen."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Thank you – you're ___ (so) kind!",
+    "answer": [
+     "so"
+    ],
+    "explain": "so + Adjektiv."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "There isn't ___ for everyone.",
+    "options": [
+     "enough food",
+     "food enough",
+     "too food"
+    ],
+    "answer": "enough food",
+    "explain": "enough VOR dem Nomen."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "It's ___ late to call him now.",
+    "options": [
+     "too",
+     "so",
+     "such"
+    ],
+    "answer": "too",
+    "explain": "too late = zu spät."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "It's been ___ a long time!",
+    "options": [
+     "such",
+     "so",
+     "too"
+    ],
+    "answer": "such",
+    "explain": "such a long time = so lange."
    }
   ]
  },
