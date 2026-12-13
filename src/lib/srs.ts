@@ -22,16 +22,19 @@ export function preview(card: Card | undefined, now = new Date()): Record<Grade,
   } as Record<Grade, Date>;
 }
 
-export function formatInterval(due: Date, now = new Date()): string {
+/** Laienverständlich: wann kommt die Karte wieder? z. B. „gleich nochmal“, „morgen“, „in 4 Tagen“. */
+export function whenAgain(due: Date, now = new Date()): string {
   const min = Math.max(1, Math.round((due.getTime() - now.getTime()) / 60_000));
-  if (min < 60) return `${min} Min`;
+  if (min < 15) return 'gleich nochmal';
+  if (min < 60) return `in ${min} Minuten`;
   const h = Math.round(min / 60);
-  if (h < 24) return `${h} Std`;
-  const d = Math.round(h / 24);
-  if (d < 31) return `${d} T`;
+  if (h < 20) return h === 1 ? 'in 1 Stunde' : `in ${h} Stunden`;
+  const d = Math.max(1, Math.round(h / 24));
+  if (d === 1) return 'morgen';
+  if (d < 31) return `in ${d} Tagen`;
   const mo = Math.round(d / 30);
-  if (mo < 12) return `${mo} Mon`;
-  return `${(d / 365).toFixed(1)} J`;
+  if (mo < 12) return mo === 1 ? 'in 1 Monat' : `in ${mo} Monaten`;
+  return 'in über einem Jahr';
 }
 
 export function dueItems(vocab: VocabItem[], lp: LangProgress, now = new Date()): VocabItem[] {

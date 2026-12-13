@@ -166,9 +166,19 @@ main { padding: 0 16px; }
 .flash-target { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
 .flash-example { display: flex; flex-direction: column; gap: 4px; margin-top: 14px; font-size: 0.95rem; }
 .tap { margin-top: 24px; }
-.rate { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
-.rate-btn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 4px; min-height: 58px; border-radius: 12px; border: 0; font: inherit; font-weight: 700; color: #fff; cursor: pointer; }
-.rate-btn small { font-weight: 400; opacity: 0.9; font-size: 0.75rem; }
+.rate-question { text-align: center; font-weight: 700; margin: 14px 0 0; }
+.rate { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+.rate-btn { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 6px; min-height: 72px; font-size: 1.05rem; border-radius: 12px; border: 0; font: inherit; font-weight: 700; color: #fff; cursor: pointer; }
+.rate-btn small { font-weight: 400; opacity: 0.95; font-size: 0.8rem; }
+.session-right { display: flex; align-items: center; gap: 10px; }
+.help-btn { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; }
+.intro { margin-top: 8px; }
+.intro ol { margin: 8px 0; padding-left: 20px; }
+.intro li { margin: 4px 0; }
+.intro p { margin: 6px 0 12px; }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: -4px; }
+.legend > span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.legend .dot { display: inline-block; }
 .rate-btn.again { background: var(--bad); }
 .rate-btn.hard { background: var(--warn); }
 .rate-btn.good { background: var(--good); }
