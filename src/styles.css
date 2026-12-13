@@ -158,9 +158,8 @@ main { padding: 0 16px; }
 /* Karteikarte */
 .session-top { display: flex; justify-content: space-between; align-items: center; }
 .flash { min-height: 300px; display: flex; flex-direction: column; justify-content: center; text-align: center; cursor: pointer; padding: 24px 18px; margin-top: 8px; }
-.flash-meta { position: absolute; }
 .flash { position: relative; }
-.flash-meta { top: 12px; left: 14px; display: flex; align-items: center; }
+.flash-meta { align-self: flex-start; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -10px 0 16px; text-align: left; }
 .flash-front { font-size: 1.35rem; font-weight: 600; }
 .flash-back { margin-top: 18px; padding-top: 18px; border-top: 1px dashed var(--line); }
 .flash-target { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
@@ -218,6 +217,7 @@ main { padding: 0 16px; }
 .heard.ok { color: var(--good); }
 .heard.mid { color: var(--warn); }
 .heard.bad { color: var(--bad); }
+.heard-help { display: block; margin-top: 4px; color: var(--text, inherit); font-weight: 400; line-height: 1.4; text-align: left; }
 
 /* Fortschritt */
 .chart { display: flex; align-items: flex-end; gap: 4px; height: 120px; }
