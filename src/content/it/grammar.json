@@ -639,5 +639,735 @@
     "explain": "Warum → perché."
    }
   ]
+ },
+ {
+  "id": "it-g-preposizioni",
+  "title": "Präposition + Artikel: al, del, nel …",
+  "level": "A2",
+  "summary": "a, di, da, in, su verschmelzen mit dem Artikel.",
+  "explanation": [
+   "Die Präpositionen a (zu, an), di (von), da (von, bei), in (in) und su (auf) verschmelzen mit dem bestimmten Artikel zu einem Wort.",
+   "a + il = al, a + la = alla, a + l' = all', a + i = ai, a + le = alle. Genauso: del, della, dei … / dal, dalla … / nel, nella, nei … / sul, sulla …",
+   "Beispiele: Vado al bar. Il libro è sul tavolo. Achtung: Bei Räumen und festen Orten sagt man oft ohne Artikel: in cucina, in bagno, in centro, a casa.",
+   "con (mit) und per (für) verschmelzen heute normalerweise nicht: con il treno, per la mamma."
+  ],
+  "examples": [
+   {
+    "target": "Vado al supermercato.",
+    "de": "Ich gehe zum Supermarkt."
+   },
+   {
+    "target": "Le chiavi sono sul tavolo.",
+    "de": "Die Schlüssel sind auf dem Tisch."
+   },
+   {
+    "target": "Torno dal lavoro alle sei.",
+    "de": "Ich komme um sechs von der Arbeit zurück."
+   },
+   {
+    "target": "Il latte è nel frigo.",
+    "de": "Die Milch ist im Kühlschrank."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Andiamo ___ cinema stasera?",
+    "options": [
+     "al",
+     "alla",
+     "nel"
+    ],
+    "answer": "al",
+    "explain": "a + il = al."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Il gatto dorme ___ divano.",
+    "options": [
+     "sul",
+     "sulla",
+     "del"
+    ],
+    "answer": "sul",
+    "explain": "su + il = sul (auf dem Sofa)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Questa è la macchina ___ mia amica.",
+    "options": [
+     "del",
+     "della",
+     "dalla"
+    ],
+    "answer": "della",
+    "explain": "di + la = della."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Metto il vino ___ frigorifero. (in + il)",
+    "answer": [
+     "nel"
+    ],
+    "explain": "in + il = nel."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Vado ___ dottore domani.",
+    "options": [
+     "dal",
+     "al",
+     "nel"
+    ],
+    "answer": "dal",
+    "explain": "Zu einer Person gehen → da: dal dottore."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Telefono ___ amiche. (a + le)",
+    "answer": [
+     "alle"
+    ],
+    "explain": "a + le = alle."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I bambini giocano ___ giardino.",
+    "options": [
+     "nel",
+     "al",
+     "sul"
+    ],
+    "answer": "nel",
+    "explain": "in + il = nel (im Garten)."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "È l'ora ___ cena!",
+    "options": [
+     "della",
+     "di",
+     "alla"
+    ],
+    "answer": "di",
+    "explain": "Feste Wendung ohne Artikel: l'ora di cena."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pp-avere",
+  "title": "Vergangenheit: passato prossimo mit avere",
+  "level": "A2",
+  "summary": "„Ho mangiato“ – so erzählst du, was du gemacht hast.",
+  "explanation": [
+   "Das passato prossimo ist die wichtigste Vergangenheit im Gespräch. Es entspricht dem deutschen Perfekt: ich habe gegessen = ho mangiato.",
+   "Form: avere (ho, hai, ha, abbiamo, avete, hanno) + Partizip.",
+   "Partizip regelmäßig: -are → -ato (parlato), -ere → -uto (venduto), -ire → -ito (dormito).",
+   "Wichtige unregelmäßige Partizipien: fare → fatto, prendere → preso, vedere → visto, leggere → letto, scrivere → scritto, bere → bevuto, aprire → aperto, dire → detto."
+  ],
+  "examples": [
+   {
+    "target": "Ieri ho lavorato fino alle sette.",
+    "de": "Gestern habe ich bis sieben gearbeitet."
+   },
+   {
+    "target": "Abbiamo visto un film bellissimo.",
+    "de": "Wir haben einen wunderschönen Film gesehen."
+   },
+   {
+    "target": "Hai fatto la spesa?",
+    "de": "Hast du eingekauft?"
+   },
+   {
+    "target": "Hanno preso il treno delle otto.",
+    "de": "Sie haben den Zug um acht genommen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Ieri sera ___ una pizza.",
+    "options": [
+     "ho mangiato",
+     "ho mangiata",
+     "sono mangiato"
+    ],
+    "answer": "ho mangiato",
+    "explain": "mangiare → avere + mangiato."
+   },
+   {
+    "id": "2",
+    "type": "input",
+    "prompt": "Che cosa ___ (fare, tu) ieri?",
+    "answer": [
+     "hai fatto"
+    ],
+    "explain": "tu → hai; fare → fatto (unregelmäßig)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Noi ___ due ore.",
+    "options": [
+     "abbiamo dormito",
+     "abbiamo dormuto",
+     "siamo dormiti"
+    ],
+    "answer": "abbiamo dormito",
+    "explain": "-ire → -ito."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Marco ___ (leggere) tutto il libro.",
+    "answer": [
+     "ha letto"
+    ],
+    "explain": "leggere → letto."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Avete ___ la mail?",
+    "options": [
+     "scrivuto",
+     "scritto",
+     "scriveto"
+    ],
+    "answer": "scritto",
+    "explain": "scrivere → scritto (unregelmäßig)."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Ieri ___ (vedere, io) Giulia al bar.",
+    "answer": [
+     "ho visto",
+     "ho veduto"
+    ],
+    "explain": "vedere → visto."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Loro ___ il treno delle nove.",
+    "options": [
+     "hanno preso",
+     "hanno prenduto",
+     "ha preso"
+    ],
+    "answer": "hanno preso",
+    "explain": "loro → hanno; prendere → preso."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Non ___ ancora finito.",
+    "options": [
+     "ho",
+     "sono",
+     "abbia"
+    ],
+    "answer": "ho",
+    "explain": "finire bildet mit avere: non ho ancora finito."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pp-essere",
+  "title": "Vergangenheit mit essere: sono andato/a",
+  "level": "A2",
+  "summary": "Bewegung und Veränderung → essere, und das Partizip passt sich an.",
+  "explanation": [
+   "Manche Verben bilden das passato prossimo mit essere: vor allem Bewegung (andare, venire, partire, arrivare, uscire, tornare), Bleiben (stare, restare) und Veränderung (nascere, diventare).",
+   "Auch alle reflexiven Verben nehmen essere: mi sono alzato.",
+   "Mit essere passt sich das Partizip an wie ein Adjektiv: andato (er), andata (sie), andati (sie, Plural/gemischt), andate (nur Frauen).",
+   "Faustregel: Wo das Deutsche „sein“ nimmt (ich bin gegangen), nimmt auch das Italienische meist essere. Aber: Ich bin gewesen = sono stato."
+  ],
+  "examples": [
+   {
+    "target": "Sono andato a Roma in treno.",
+    "de": "Ich bin mit dem Zug nach Rom gefahren. (Mann)"
+   },
+   {
+    "target": "Giulia è arrivata ieri sera.",
+    "de": "Giulia ist gestern Abend angekommen."
+   },
+   {
+    "target": "Siamo usciti alle dieci.",
+    "de": "Wir sind um zehn ausgegangen."
+   },
+   {
+    "target": "Le ragazze sono tornate tardi.",
+    "de": "Die Mädchen sind spät zurückgekommen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Ieri Maria ___ al mare.",
+    "options": [
+     "è andata",
+     "ha andato",
+     "è andato"
+    ],
+    "answer": "è andata",
+    "explain": "andare → essere; Maria → andata."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Marco e Luca ___ alle otto.",
+    "options": [
+     "sono partiti",
+     "hanno partito",
+     "sono partite"
+    ],
+    "answer": "sono partiti",
+    "explain": "Zwei Männer → -i."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Io (Mann) ___ (tornare) a casa tardi.",
+    "answer": [
+     "sono tornato"
+    ],
+    "explain": "tornare → essere; männlich → tornato."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "A che ora ___ (voi)?",
+    "options": [
+     "siete arrivati",
+     "avete arrivato",
+     "siete arrivato"
+    ],
+    "answer": "siete arrivati",
+    "explain": "voi → siete; Plural → arrivati."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Mia sorella ___ due settimane a Napoli.",
+    "options": [
+     "è stata",
+     "ha stato",
+     "è stato"
+    ],
+    "answer": "è stata",
+    "explain": "stare/essere → è stata (weiblich)."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Anna e Sara ___ (uscire) insieme.",
+    "answer": [
+     "sono uscite"
+    ],
+    "explain": "Nur Frauen → uscite."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Ieri ___ un caffè e sono uscito.",
+    "options": [
+     "ho preso",
+     "sono preso",
+     "sono presa"
+    ],
+    "answer": "ho preso",
+    "explain": "prendere hat ein Objekt (un caffè) → avere."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Mio nonno ___ nel 1940.",
+    "options": [
+     "è nato",
+     "ha nato",
+     "è nata"
+    ],
+    "answer": "è nato",
+    "explain": "nascere → essere; Großvater → nato."
+   }
+  ]
+ },
+ {
+  "id": "it-g-riflessivi",
+  "title": "Reflexive Verben: mi alzo, ti chiami",
+  "level": "A2",
+  "summary": "Tagesablauf erzählen mit alzarsi, vestirsi, divertirsi …",
+  "explanation": [
+   "Reflexive Verben haben ein Pronomen davor: mi, ti, si, ci, vi, si. Im Wörterbuch enden sie auf -si: alzarsi (aufstehen), chiamarsi (heißen).",
+   "Präsens: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano.",
+   "Viele sind im Deutschen nicht reflexiv: alzarsi = aufstehen, svegliarsi = aufwachen, addormentarsi = einschlafen.",
+   "Vergangenheit immer mit essere: mi sono alzato/a, ci siamo divertiti."
+  ],
+  "examples": [
+   {
+    "target": "Mi sveglio alle sette e mi alzo subito.",
+    "de": "Ich wache um sieben auf und stehe sofort auf."
+   },
+   {
+    "target": "Come ti chiami?",
+    "de": "Wie heißt du?"
+   },
+   {
+    "target": "Ci siamo divertiti molto alla festa.",
+    "de": "Wir haben uns auf der Party sehr amüsiert."
+   },
+   {
+    "target": "I bambini si lavano i denti.",
+    "de": "Die Kinder putzen sich die Zähne."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "La mattina io ___ alle sette.",
+    "options": [
+     "mi alzo",
+     "si alzo",
+     "alzo"
+    ],
+    "answer": "mi alzo",
+    "explain": "io → mi alzo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Come ___ tuo fratello?",
+    "options": [
+     "si chiama",
+     "ti chiama",
+     "chiama"
+    ],
+    "answer": "si chiama",
+    "explain": "er/sie → si."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "Noi ___ (divertirsi) sempre con Paolo.",
+    "answer": [
+     "ci divertiamo"
+    ],
+    "explain": "noi → ci + -iamo."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Voi a che ora ___ ?",
+    "options": [
+     "vi svegliate",
+     "si svegliate",
+     "ci svegliamo"
+    ],
+    "answer": "vi svegliate",
+    "explain": "voi → vi."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Ieri sera Laura ___ presto.",
+    "options": [
+     "si è addormentata",
+     "ha addormentato",
+     "si ha addormentata"
+    ],
+    "answer": "si è addormentata",
+    "explain": "Reflexiv → essere; weiblich → -a."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Io (Frau) ___ (vestirsi) in fretta stamattina.",
+    "answer": [
+     "mi sono vestita"
+    ],
+    "explain": "Vergangenheit: mi sono + vestita."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I ragazzi ___ molto alla festa.",
+    "options": [
+     "si sono divertiti",
+     "hanno divertito",
+     "si sono divertito"
+    ],
+    "answer": "si sono divertiti",
+    "explain": "Plural → divertiti."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Tu ___ sempre la sera?",
+    "options": [
+     "ti lavi",
+     "si lavi",
+     "lavi ti"
+    ],
+    "answer": "ti lavi",
+    "explain": "tu → ti, Pronomen vor dem Verb."
+   }
+  ]
+ },
+ {
+  "id": "it-g-possessivi",
+  "title": "Mein, dein, sein: il mio, la tua …",
+  "level": "A2",
+  "summary": "Besitz ausdrücken – mit Artikel, außer bei Familie im Singular.",
+  "explanation": [
+   "Possessiva richten sich nach der Sache, nicht nach dem Besitzer: il mio libro, la mia casa, i miei amici, le mie scarpe.",
+   "Formen: mio, tuo, suo (sein/ihr/Ihr), nostro, vostro, loro. loro bleibt immer gleich: il loro cane, la loro casa.",
+   "Normalerweise steht der Artikel davor: la mia macchina.",
+   "Ausnahme Familie im Singular: KEIN Artikel: mia madre, tuo padre, sua sorella. Aber im Plural mit Artikel: le mie sorelle. Und loro immer mit Artikel: la loro madre."
+  ],
+  "examples": [
+   {
+    "target": "La mia casa è vicino al mare.",
+    "de": "Mein Haus ist in der Nähe des Meeres."
+   },
+   {
+    "target": "Mio fratello vive a Torino.",
+    "de": "Mein Bruder wohnt in Turin."
+   },
+   {
+    "target": "I nostri amici arrivano domani.",
+    "de": "Unsere Freunde kommen morgen."
+   },
+   {
+    "target": "Signora, questa è la sua borsa?",
+    "de": "Ist das Ihre Tasche, gnädige Frau?"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ macchina è rossa.",
+    "options": [
+     "La mia",
+     "Il mio",
+     "Mia"
+    ],
+    "answer": "La mia",
+    "explain": "macchina ist weiblich → la mia."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ madre è insegnante.",
+    "options": [
+     "La mia",
+     "Mia",
+     "Mio"
+    ],
+    "answer": "Mia",
+    "explain": "Familie im Singular → ohne Artikel."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Dove sono ___ chiavi?",
+    "options": [
+     "le mie",
+     "i miei",
+     "mie"
+    ],
+    "answer": "le mie",
+    "explain": "chiavi ist weiblich Plural."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Questi sono ___ (mein, Plural) amici.",
+    "answer": [
+     "i miei"
+    ],
+    "explain": "amici männlich Plural → i miei."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Paolo e Anna? ___ figlio studia a Milano.",
+    "options": [
+     "Il loro",
+     "Loro",
+     "Suo"
+    ],
+    "answer": "Il loro",
+    "explain": "loro immer mit Artikel, auch bei Familie."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Le ___ sorelle sono simpatiche.",
+    "options": [
+     "tue",
+     "tua",
+     "tuoi"
+    ],
+    "answer": "tue",
+    "explain": "Plural weiblich → tue (mit Artikel, weil Plural)."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Marco ama ___ (seine) moglie.",
+    "answer": [
+     "sua"
+    ],
+    "explain": "moglie ist weiblich → sua; Familie Singular ohne Artikel."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Questo è ___ ufficio.",
+    "options": [
+     "il nostro",
+     "la nostra",
+     "nostro"
+    ],
+    "answer": "il nostro",
+    "explain": "ufficio ist männlich → il nostro."
+   }
+  ]
+ },
+ {
+  "id": "it-g-pronomi-diretti",
+  "title": "Ihn, sie, es: lo, la, li, le",
+  "level": "A2",
+  "summary": "Wörter nicht wiederholen – mit direkten Objektpronomen.",
+  "explanation": [
+   "Direkte Objektpronomen ersetzen eine Sache oder Person: mi (mich), ti (dich), lo (ihn/es), la (sie/Sie), ci (uns), vi (euch), li (sie, männl. Plural), le (sie, weibl. Plural).",
+   "Sie stehen VOR dem Verb: Il caffè? Lo prendo amaro. La pizza? La mangio sempre.",
+   "Bei Infinitiv werden sie hinten angehängt: Voglio comprarlo. (oder: Lo voglio comprare.)",
+   "In der Vergangenheit: lo/la werden vor avere zu l' und das Partizip passt sich an: La pizza? L'ho mangiata."
+  ],
+  "examples": [
+   {
+    "target": "Conosci Marco? – Sì, lo conosco bene.",
+    "de": "Kennst du Marco? – Ja, ich kenne ihn gut."
+   },
+   {
+    "target": "Dove sono le chiavi? Non le trovo.",
+    "de": "Wo sind die Schlüssel? Ich finde sie nicht."
+   },
+   {
+    "target": "Ti chiamo stasera.",
+    "de": "Ich rufe dich heute Abend an."
+   },
+   {
+    "target": "Il libro? L'ho già letto.",
+    "de": "Das Buch? Das habe ich schon gelesen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Il vino? ___ compro io.",
+    "options": [
+     "Lo",
+     "La",
+     "Li"
+    ],
+    "answer": "Lo",
+    "explain": "il vino → lo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "La signora Rossi? Non ___ conosco.",
+    "options": [
+     "lo",
+     "la",
+     "le"
+    ],
+    "answer": "la",
+    "explain": "weiblich Singular → la."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Gli spaghetti? ___ mangio sempre al dente.",
+    "options": [
+     "Li",
+     "Le",
+     "Lo"
+    ],
+    "answer": "Li",
+    "explain": "männlich Plural → li."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Le foto? ___ guardo dopo.",
+    "answer": [
+     "Le"
+    ],
+    "explain": "weiblich Plural → le."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Domani ___ chiamo, va bene? (dich)",
+    "options": [
+     "ti",
+     "mi",
+     "vi"
+    ],
+    "answer": "ti",
+    "explain": "dich → ti."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "La torta? L'ho ___ ieri.",
+    "options": [
+     "fatto",
+     "fatta",
+     "fatti"
+    ],
+    "answer": "fatta",
+    "explain": "Mit la/l' passt sich das Partizip an: fatta."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Questo film voglio veder___ . (es, angehängt)",
+    "answer": [
+     "lo"
+    ],
+    "explain": "Infinitiv + Pronomen: vederlo."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Marco e Luca? ___ vedo stasera.",
+    "options": [
+     "Li",
+     "Gli",
+     "Le"
+    ],
+    "answer": "Li",
+    "explain": "Personen männlich Plural → li."
+   }
+  ]
  }
 ]

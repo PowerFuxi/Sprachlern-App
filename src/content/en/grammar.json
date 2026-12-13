@@ -628,5 +628,749 @@
     "explain": "Plural, Präsens: are + 3. Form."
    }
   ]
+ },
+ {
+  "id": "en-g-cond3",
+  "title": "Was wäre gewesen, wenn …? (3rd & mixed conditional)",
+  "level": "B2",
+  "summary": "„If I had known, I would have …“ – über Vergangenes spekulieren.",
+  "explanation": [
+   "Third Conditional: Etwas ist in der Vergangenheit NICHT passiert, und du überlegst, was dann gewesen wäre. Form: If + Past Perfect (had + 3. Form), would have + 3. Form.",
+   "„Wenn ich das gewusst hätte, wäre ich gekommen“ = If I had known, I would have come. Im Gespräch: If I'd known, I'd have come.",
+   "Achtung: Nie „would“ im if-Teil! Falsch: „If I would have known …“. Richtig: „If I had known …“.",
+   "Mixed Conditional: Vergangenheit → Folge jetzt. If I had taken that job, I would be rich now. (Hätte ich den Job angenommen, wäre ich jetzt reich.)"
+  ],
+  "examples": [
+   {
+    "target": "If we had left earlier, we wouldn't have missed the train.",
+    "de": "Wenn wir früher losgefahren wären, hätten wir den Zug nicht verpasst."
+   },
+   {
+    "target": "If you'd told me, I would have helped you.",
+    "de": "Wenn du es mir gesagt hättest, hätte ich dir geholfen."
+   },
+   {
+    "target": "If I had studied harder, I would have a better job now.",
+    "de": "Hätte ich mehr gelernt, hätte ich jetzt einen besseren Job."
+   },
+   {
+    "target": "She wouldn't have got lost if she had taken a map.",
+    "de": "Sie hätte sich nicht verlaufen, wenn sie eine Karte mitgenommen hätte."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "If I ___ about the party, I would have come.",
+    "options": [
+     "had known",
+     "would have known",
+     "knew"
+    ],
+    "answer": "had known",
+    "explain": "Im if-Teil steht beim 3rd Conditional das Past Perfect: had known."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "If you had asked me, I ___ you.",
+    "options": [
+     "would help",
+     "would have helped",
+     "had helped"
+    ],
+    "answer": "would have helped",
+    "explain": "Folge in der Vergangenheit: would have + 3. Form."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "If it ___ (not rain), we would have gone to the beach.",
+    "answer": [
+     "hadn't rained",
+     "had not rained"
+    ],
+    "explain": "Verneint im if-Teil: hadn't + 3. Form."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "We would have won if our best player ___ injured.",
+    "options": [
+     "hadn't been",
+     "wouldn't have been",
+     "wasn't"
+    ],
+    "answer": "hadn't been",
+    "explain": "Auch wenn der if-Teil hinten steht: Past Perfect."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "If I had taken the job in London, I ___ in London now.",
+    "options": [
+     "would have lived",
+     "would live",
+     "had lived"
+    ],
+    "answer": "would live",
+    "explain": "Mixed Conditional: Folge JETZT (now) → would + Grundform."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "If she had seen the sign, she ___ (stop).",
+    "answer": [
+     "would have stopped",
+     "she'd have stopped"
+    ],
+    "explain": "would have + 3. Form von stop."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I ___ that if I had known it would upset you.",
+    "options": [
+     "wouldn't have said",
+     "didn't say",
+     "hadn't said"
+    ],
+    "answer": "wouldn't have said",
+    "explain": "Folge-Teil: would (not) have + 3. Form."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "If he ___ to bed so late, he wouldn't be so tired now.",
+    "options": [
+     "hadn't gone",
+     "didn't go",
+     "wouldn't go"
+    ],
+    "answer": "hadn't gone",
+    "explain": "Mixed: Ursache in der Vergangenheit (Past Perfect), Folge jetzt."
+   }
+  ]
+ },
+ {
+  "id": "en-g-reported",
+  "title": "Indirekte Rede (Reported Speech)",
+  "level": "B2",
+  "summary": "Erzählen, was jemand gesagt hat: „She said she was tired.“",
+  "explanation": [
+   "Wenn du erzählst, was jemand gesagt hat, rückt die Zeit meist eine Stufe zurück: am → was, will → would, can → could, have done → had done, did → had done.",
+   "say vs. tell: tell braucht eine Person danach (She told me …), say nicht (She said …). Falsch: „She said me“.",
+   "Auch Orts- und Zeitangaben ändern sich: today → that day, tomorrow → the next day, here → there.",
+   "Fragen werden zu normalen Sätzen ohne do/does: „Where do you live?“ → He asked me where I lived. Ja/Nein-Fragen mit if: She asked if I was coming.",
+   "Bitten und Aufforderungen: tell/ask + to: „Please wait.“ → She asked me to wait."
+  ],
+  "examples": [
+   {
+    "target": "\"I'm tired.\" → She said she was tired.",
+    "de": "„Ich bin müde.“ → Sie sagte, sie sei müde."
+   },
+   {
+    "target": "\"I'll call you.\" → He told me he would call me.",
+    "de": "„Ich ruf dich an.“ → Er sagte mir, er würde mich anrufen."
+   },
+   {
+    "target": "\"Are you coming?\" → She asked if I was coming.",
+    "de": "„Kommst du?“ → Sie fragte, ob ich komme."
+   },
+   {
+    "target": "\"Don't be late.\" → My boss told me not to be late.",
+    "de": "„Sei nicht zu spät.“ → Mein Chef sagte mir, ich solle nicht zu spät kommen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "\"I like jazz.\" → He said he ___ jazz.",
+    "options": [
+     "likes",
+     "liked",
+     "has liked"
+    ],
+    "answer": "liked",
+    "explain": "Present Simple → Past Simple."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "She ___ me she was busy.",
+    "options": [
+     "said",
+     "told",
+     "asked"
+    ],
+    "answer": "told",
+    "explain": "tell + Person: She told me …"
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "\"I will help you.\" → She said she ___ help me.",
+    "options": [
+     "will",
+     "would",
+     "can"
+    ],
+    "answer": "would",
+    "explain": "will → would."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "\"Where do you work?\" → He asked me where I ___ (work).",
+    "answer": [
+     "worked"
+    ],
+    "explain": "Frage wird zur Aussage: where I worked, ohne did."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "\"Do you speak Italian?\" → She asked ___ I spoke Italian.",
+    "options": [
+     "that",
+     "if",
+     "what"
+    ],
+    "answer": "if",
+    "explain": "Ja/Nein-Frage → if oder whether."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "\"Please close the door.\" → He asked me ___ the door.",
+    "options": [
+     "close",
+     "to close",
+     "closing"
+    ],
+    "answer": "to close",
+    "explain": "Bitte → ask sb to do sth."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "\"I have finished.\" → She said she ___ finished.",
+    "answer": [
+     "had"
+    ],
+    "explain": "Present Perfect → Past Perfect: had finished."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "\"I'll see you tomorrow.\" → He said he would see me ___.",
+    "options": [
+     "tomorrow",
+     "the next day",
+     "yesterday"
+    ],
+    "answer": "the next day",
+    "explain": "Erzählst du es später, wird aus tomorrow meist the next day."
+   }
+  ]
+ },
+ {
+  "id": "en-g-relative",
+  "title": "Relativsätze: who, which, that, whose",
+  "level": "B2",
+  "summary": "Mehr Infos in einen Satz packen – mit und ohne Kommas.",
+  "explanation": [
+   "who für Personen, which für Sachen, that für beides (nur ohne Kommas), whose = dessen/deren, where für Orte.",
+   "Notwendiger Relativsatz (ohne Komma): Er sagt, WELCHE Person/Sache gemeint ist. The man who lives next door is a pilot.",
+   "Zusatzinfo (mit Kommas): Die Person ist schon klar, der Satz ist ein Extra. My brother, who lives in Leeds, is a pilot. Hier NIE that!",
+   "Ist das Relativpronomen Objekt, kann man es im notwendigen Relativsatz weglassen: The book (that) I read was great."
+  ],
+  "examples": [
+   {
+    "target": "The woman who called you is my boss.",
+    "de": "Die Frau, die dich angerufen hat, ist meine Chefin."
+   },
+   {
+    "target": "This is the café where we first met.",
+    "de": "Das ist das Café, in dem wir uns kennengelernt haben."
+   },
+   {
+    "target": "My car, which is ten years old, still runs perfectly.",
+    "de": "Mein Auto, das zehn Jahre alt ist, läuft noch perfekt."
+   },
+   {
+    "target": "That's the guy whose dog bit me.",
+    "de": "Das ist der Typ, dessen Hund mich gebissen hat."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "The people ___ live upstairs are very noisy.",
+    "options": [
+     "which",
+     "who",
+     "whose"
+    ],
+    "answer": "who",
+    "explain": "Personen → who (oder that)."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "London, ___ is the capital of the UK, is very expensive.",
+    "options": [
+     "that",
+     "which",
+     "who"
+    ],
+    "answer": "which",
+    "explain": "Mit Kommas (Zusatzinfo) kein that → which."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "I met a woman ___ brother works with you.",
+    "options": [
+     "who",
+     "whose",
+     "which"
+    ],
+    "answer": "whose",
+    "explain": "dessen/deren → whose."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "That's the hotel ___ we stayed last year.",
+    "options": [
+     "which",
+     "where",
+     "who"
+    ],
+    "answer": "where",
+    "explain": "Ort, an dem etwas passiert → where."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "The film ___ we watched last night was boring. (Pronomen für eine Sache, ohne Komma)",
+    "answer": [
+     "that",
+     "which"
+    ],
+    "explain": "Sache, notwendiger Relativsatz → that oder which (oder ganz weglassen)."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "My sister, ___ is a doctor, lives in Berlin.",
+    "options": [
+     "who",
+     "that",
+     "which"
+    ],
+    "answer": "who",
+    "explain": "Person mit Kommas → who, nie that."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Is this the key ___ you were looking for?",
+    "options": [
+     "who",
+     "whose",
+     "that"
+    ],
+    "answer": "that",
+    "explain": "Sache → that/which; hier sogar weglassbar."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "He gave me a present, ___ was really kind of him.",
+    "options": [
+     "which",
+     "that",
+     "what"
+    ],
+    "answer": "which",
+    "explain": "which kann sich auf den ganzen Satz davor beziehen (was sehr nett war)."
+   }
+  ]
+ },
+ {
+  "id": "en-g-narrative",
+  "title": "Geschichten erzählen: Past Simple, Continuous, Perfect",
+  "level": "B2",
+  "summary": "Drei Vergangenheiten, damit deine Erzählung klar und lebendig ist.",
+  "explanation": [
+   "Past Simple: die Handlungen der Geschichte, eine nach der anderen. I got up, had a coffee and left.",
+   "Past Continuous (was/were + -ing): der Hintergrund, was gerade lief. It was raining and people were hurrying home.",
+   "Past Perfect (had + 3. Form): was VORHER schon passiert war. When I arrived, the film had already started.",
+   "Typisch: Eine längere Handlung wird von einer kurzen unterbrochen: I was cooking when the phone rang."
+  ],
+  "examples": [
+   {
+    "target": "I was walking home when I saw an old friend.",
+    "de": "Ich war auf dem Heimweg, als ich einen alten Freund sah."
+   },
+   {
+    "target": "By the time we got there, everyone had left.",
+    "de": "Als wir ankamen, waren schon alle gegangen."
+   },
+   {
+    "target": "She was so tired because she had worked all night.",
+    "de": "Sie war so müde, weil sie die ganze Nacht gearbeitet hatte."
+   },
+   {
+    "target": "While we were having dinner, the lights went out.",
+    "de": "Während wir zu Abend aßen, ging das Licht aus."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "I ___ a shower when the doorbell rang.",
+    "options": [
+     "had",
+     "was having",
+     "have had"
+    ],
+    "answer": "was having",
+    "explain": "Längere Handlung, die unterbrochen wird → Past Continuous."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "When I got to the station, the train ___.",
+    "options": [
+     "already left",
+     "had already left",
+     "was already leaving"
+    ],
+    "answer": "had already left",
+    "explain": "Vorher passiert → Past Perfect."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "While she ___ (drive) to work, she heard the news.",
+    "answer": [
+     "was driving"
+    ],
+    "explain": "Hintergrund (während) → was + -ing."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "He opened the door, ___ in and sat down.",
+    "options": [
+     "came",
+     "was coming",
+     "had come"
+    ],
+    "answer": "came",
+    "explain": "Handlungskette → Past Simple."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "I didn't recognise her because she ___ her hair.",
+    "options": [
+     "cut",
+     "had cut",
+     "was cutting"
+    ],
+    "answer": "had cut",
+    "explain": "Das Haareschneiden war vorher → Past Perfect."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "It was a beautiful morning. The sun ___ and birds were singing.",
+    "options": [
+     "shone",
+     "was shining",
+     "had shone"
+    ],
+    "answer": "was shining",
+    "explain": "Szene beschreiben → Past Continuous."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "We were exhausted because we ___ (walk) for hours.",
+    "answer": [
+     "had walked",
+     "had been walking"
+    ],
+    "explain": "Vorher, über längere Zeit → had walked / had been walking."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "What ___ when the accident happened?",
+    "options": [
+     "did you do",
+     "were you doing",
+     "had you done"
+    ],
+    "answer": "were you doing",
+    "explain": "Was lief gerade in dem Moment → Past Continuous."
+   }
+  ]
+ },
+ {
+  "id": "en-g-deduction",
+  "title": "Vermutungen: must, might, can't (have)",
+  "level": "B2",
+  "summary": "Sagen, wie sicher du dir bist – jetzt und in der Vergangenheit.",
+  "explanation": [
+   "must = Ich bin mir sicher, dass es stimmt. She must be at home – the lights are on.",
+   "might / may / could = vielleicht. He might be stuck in traffic.",
+   "can't = Ich bin mir sicher, dass es NICHT stimmt. That can't be Tom – he's in Spain. (Nicht „mustn't“!)",
+   "Für die Vergangenheit: must have / might have / can't have + 3. Form. You must have been tired. She can't have seen us."
+  ],
+  "examples": [
+   {
+    "target": "You've been travelling all day. You must be exhausted.",
+    "de": "Du warst den ganzen Tag unterwegs. Du musst erschöpft sein."
+   },
+   {
+    "target": "I can't find my phone. I might have left it at work.",
+    "de": "Ich finde mein Handy nicht. Vielleicht habe ich es auf der Arbeit liegen lassen."
+   },
+   {
+    "target": "He can't have forgotten – I reminded him twice.",
+    "de": "Er kann es nicht vergessen haben – ich habe ihn zweimal erinnert."
+   },
+   {
+    "target": "The ground is wet. It must have rained.",
+    "de": "Der Boden ist nass. Es muss geregnet haben."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "She's been working for twelve hours. She ___ be tired.",
+    "options": [
+     "must",
+     "can't",
+     "might not"
+    ],
+    "answer": "must",
+    "explain": "Ziemlich sicher → must."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "That ___ be the right address. It's a car park!",
+    "options": [
+     "must",
+     "can't",
+     "might"
+    ],
+    "answer": "can't",
+    "explain": "Sicher NICHT → can't."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "I'm not sure where Anna is. She ___ be in the garden.",
+    "options": [
+     "must",
+     "might",
+     "can't"
+    ],
+    "answer": "might",
+    "explain": "Unsicher → might."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "The window is broken. Someone ___ (must / break) it.",
+    "answer": [
+     "must have broken"
+    ],
+    "explain": "Sichere Vermutung über Vergangenes: must have + 3. Form."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "He ___ the email – he replied an hour ago.",
+    "options": [
+     "must have read",
+     "can't have read",
+     "might read"
+    ],
+    "answer": "must have read",
+    "explain": "Er hat geantwortet → er hat sie sicher gelesen."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "They ___ left yet. Their car is still here.",
+    "options": [
+     "can't have",
+     "must have",
+     "might have"
+    ],
+    "answer": "can't have",
+    "explain": "Das Auto ist noch da → sicher nicht gegangen."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "I'm not sure why she was late. She ___ (might / miss) the bus.",
+    "answer": [
+     "might have missed",
+     "may have missed",
+     "could have missed"
+    ],
+    "explain": "Vielleicht, Vergangenheit: might have + 3. Form."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "You ___ be serious! That's crazy.",
+    "options": [
+     "can't",
+     "mustn't",
+     "don't have to"
+    ],
+    "answer": "can't",
+    "explain": "Feste Wendung: You can't be serious! = Das ist nicht dein Ernst!"
+   }
+  ]
+ },
+ {
+  "id": "en-g-wish",
+  "title": "Wünsche und Bedauern: I wish / If only",
+  "level": "B2",
+  "summary": "„Ich wünschte, ich hätte …“ richtig ausdrücken.",
+  "explanation": [
+   "Wunsch über JETZT: I wish + Past Simple. I wish I had more time. (Ich hätte gern mehr Zeit – habe ich aber nicht.)",
+   "Bedauern über die VERGANGENHEIT: I wish + Past Perfect. I wish I hadn't said that. (Hätte ich das bloß nicht gesagt.)",
+   "Ärger über das Verhalten anderer: I wish + would. I wish you would stop interrupting me.",
+   "If only … ist dasselbe, nur stärker: If only I had listened to you!",
+   "Bei be sagt man oft were: I wish I were taller. (I was ist im Alltag auch ok.)"
+  ],
+  "examples": [
+   {
+    "target": "I wish I lived closer to the sea.",
+    "de": "Ich wünschte, ich würde näher am Meer wohnen."
+   },
+   {
+    "target": "I wish I hadn't eaten so much.",
+    "de": "Hätte ich bloß nicht so viel gegessen."
+   },
+   {
+    "target": "I wish it would stop raining.",
+    "de": "Ich wünschte, es würde aufhören zu regnen."
+   },
+   {
+    "target": "If only I had bought that flat ten years ago!",
+    "de": "Hätte ich doch nur die Wohnung vor zehn Jahren gekauft!"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "I wish I ___ Italian. It would be so useful.",
+    "options": [
+     "speak",
+     "spoke",
+     "had spoken"
+    ],
+    "answer": "spoke",
+    "explain": "Wunsch über jetzt → Past Simple."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "I wish I ___ to the party last night. Everyone says it was great.",
+    "options": [
+     "went",
+     "had gone",
+     "would go"
+    ],
+    "answer": "had gone",
+    "explain": "Bedauern über gestern → Past Perfect."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "I wish my neighbours ___ so much noise.",
+    "options": [
+     "didn't make",
+     "wouldn't make",
+     "hadn't made"
+    ],
+    "answer": "wouldn't make",
+    "explain": "Ärger über das Verhalten anderer → wouldn't."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "I wish I ___ (have) a car. Then I could visit you more often.",
+    "answer": [
+     "had"
+    ],
+    "explain": "Wunsch über jetzt: had."
+   },
+   {
+    "id": "5",
+    "type": "input",
+    "prompt": "If only I ___ (not lose) my keys yesterday!",
+    "answer": [
+     "hadn't lost",
+     "had not lost"
+    ],
+    "explain": "Vergangenheit → hadn't + 3. Form."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "She wishes she ___ more confident.",
+    "options": [
+     "is",
+     "were",
+     "will be"
+    ],
+    "answer": "were",
+    "explain": "Bei be: were (auch was möglich, aber nicht is)."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I wish you ___ me the truth from the beginning.",
+    "options": [
+     "told",
+     "had told",
+     "would tell"
+    ],
+    "answer": "had told",
+    "explain": "Von Anfang an = Vergangenheit → had told."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "I wish it ___ so cold today.",
+    "options": [
+     "wasn't",
+     "hadn't been",
+     "wouldn't"
+    ],
+    "answer": "wasn't",
+    "explain": "Heute, jetzt → Past Simple: wasn't (oder weren't)."
+   }
+  ]
  }
 ]

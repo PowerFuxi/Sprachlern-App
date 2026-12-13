@@ -602,5 +602,611 @@
     "explain": "„I (really) appreciate it“ ist eine natürliche Dankesformel."
    }
   ]
+ },
+ {
+  "id": "en-s-interview",
+  "title": "Vorstellungsgespräch",
+  "level": "B2",
+  "setting": "Video-Call mit einer Personalerin in London. Du bewirbst dich als Projektmanager.",
+  "goal": "Dich überzeugend vorstellen, Stärken mit Beispielen belegen und eigene Fragen stellen.",
+  "lines": [
+   {
+    "speaker": "Recruiter",
+    "you": false,
+    "text": "Thanks for joining us today. Could you tell me a bit about yourself?",
+    "de": "Danke, dass Sie heute da sind. Könnten Sie mir ein bisschen über sich erzählen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sure. I've been working in project management for about six years, mainly in logistics.",
+    "de": "Gern. Ich arbeite seit etwa sechs Jahren im Projektmanagement, hauptsächlich in der Logistik."
+   },
+   {
+    "speaker": "Recruiter",
+    "you": false,
+    "text": "What would you say is your biggest strength?",
+    "de": "Was würden Sie sagen, ist Ihre größte Stärke?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'd say I'm good at keeping a team focused when things get stressful. For example, last year we had to deliver a project two months early, and we managed it.",
+    "de": "Ich würde sagen, ich kann ein Team gut fokussiert halten, wenn es stressig wird. Letztes Jahr zum Beispiel mussten wir ein Projekt zwei Monate früher liefern, und wir haben es geschafft."
+   },
+   {
+    "speaker": "Recruiter",
+    "you": false,
+    "text": "Impressive. And is there anything you'd like to improve?",
+    "de": "Beeindruckend. Und gibt es etwas, das Sie verbessern möchten?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "To be honest, I sometimes take on too much myself. I'm learning to delegate more.",
+    "de": "Ehrlich gesagt übernehme ich manchmal zu viel selbst. Ich lerne gerade, mehr abzugeben."
+   },
+   {
+    "speaker": "Recruiter",
+    "you": false,
+    "text": "That's a good answer. Do you have any questions for us?",
+    "de": "Gute Antwort. Haben Sie Fragen an uns?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, actually. What would a typical week look like in this role?",
+    "de": "Ja, tatsächlich. Wie würde eine typische Woche in dieser Position aussehen?"
+   },
+   {
+    "speaker": "Recruiter",
+    "you": false,
+    "text": "Good question. It's a mix of client meetings and coordinating the team.",
+    "de": "Gute Frage. Es ist eine Mischung aus Kundenterminen und Teamkoordination."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That sounds great. Thank you for your time.",
+    "de": "Das klingt toll. Vielen Dank für Ihre Zeit."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I've been working in … for … years.",
+    "de": "Ich arbeite seit … Jahren in …"
+   },
+   {
+    "target": "I'd say I'm good at …",
+    "de": "Ich würde sagen, ich bin gut darin, …"
+   },
+   {
+    "target": "For example, …",
+    "de": "Zum Beispiel …"
+   },
+   {
+    "target": "To be honest, …",
+    "de": "Ehrlich gesagt …"
+   },
+   {
+    "target": "What would a typical week look like?",
+    "de": "Wie würde eine typische Woche aussehen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst sagen, dass du seit 2019 bei deiner Firma arbeitest.",
+    "options": [
+     "I've been working there since 2019.",
+     "I work there since 2019.",
+     "I am working there since 2019."
+    ],
+    "answer": 0,
+    "explain": "Seit einem Zeitpunkt bis jetzt → Present Perfect (Continuous), nie Present Simple."
+   },
+   {
+    "id": "2",
+    "prompt": "Nach deiner Schwäche gefragt – welche Antwort wirkt professionell?",
+    "options": [
+     "I have no weaknesses.",
+     "I sometimes take on too much, so I'm learning to delegate.",
+     "I'm always late."
+    ],
+    "answer": 1,
+    "explain": "Eine echte, kleine Schwäche plus was du dagegen tust."
+   },
+   {
+    "id": "3",
+    "prompt": "Am Ende fragt man dich: „Any questions?“ Was sagst du?",
+    "options": [
+     "No.",
+     "How much holiday do I get?",
+     "What would a typical week look like in this role?"
+    ],
+    "answer": 2,
+    "explain": "Zeigt Interesse an der Arbeit. Urlaub fragt man besser später."
+   }
+  ]
+ },
+ {
+  "id": "en-s-complaint",
+  "title": "Beschwerde am Telefon",
+  "level": "B2",
+  "setting": "Du rufst beim Kundenservice eines Online-Shops an. Dein bestelltes Sofa kam beschädigt an.",
+  "goal": "Ruhig, aber bestimmt das Problem schildern und eine Lösung durchsetzen.",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Good afternoon, you're through to customer service. How can I help?",
+    "de": "Guten Tag, Sie sind beim Kundenservice. Wie kann ich helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Hi. I'm calling about an order I received yesterday. Unfortunately, the sofa arrived damaged.",
+    "de": "Hallo. Ich rufe wegen einer Bestellung an, die ich gestern bekommen habe. Leider kam das Sofa beschädigt an."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "I'm sorry to hear that. Could I have your order number, please?",
+    "de": "Das tut mir leid. Könnte ich bitte Ihre Bestellnummer haben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Yes, it's 4-8-2-7-1. There's a large tear on one side.",
+    "de": "Ja, sie lautet 4-8-2-7-1. Auf einer Seite ist ein großer Riss."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Thank you. Would you be happy with a twenty percent discount?",
+    "de": "Danke. Wären Sie mit zwanzig Prozent Rabatt einverstanden?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'm afraid that's not really acceptable. I paid for a new sofa, so I'd like a replacement.",
+    "de": "Das ist leider nicht wirklich akzeptabel. Ich habe für ein neues Sofa bezahlt, deshalb möchte ich einen Ersatz."
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "I understand. Let me check with my manager. … OK, we can arrange a replacement next week.",
+    "de": "Verstehe. Ich frage kurz meine Vorgesetzte. … Gut, wir können nächste Woche einen Ersatz liefern."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That would be great. And will you collect the damaged one?",
+    "de": "Das wäre super. Und holen Sie das beschädigte ab?"
+   },
+   {
+    "speaker": "Agent",
+    "you": false,
+    "text": "Yes, the driver will take it away at no extra cost.",
+    "de": "Ja, der Fahrer nimmt es ohne Zusatzkosten mit."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfect. Could you send me a confirmation by email?",
+    "de": "Perfekt. Könnten Sie mir das per E-Mail bestätigen?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I'm calling about …",
+    "de": "Ich rufe an wegen …"
+   },
+   {
+    "target": "Unfortunately, …",
+    "de": "Leider …"
+   },
+   {
+    "target": "I'm afraid that's not really acceptable.",
+    "de": "Das ist leider nicht wirklich akzeptabel."
+   },
+   {
+    "target": "I'd like a replacement / a refund.",
+    "de": "Ich hätte gern einen Ersatz / mein Geld zurück."
+   },
+   {
+    "target": "Could you send me a confirmation?",
+    "de": "Könnten Sie mir eine Bestätigung schicken?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst höflich, aber klar ablehnen.",
+    "options": [
+     "I'm afraid that's not really acceptable.",
+     "No, that's stupid.",
+     "Maybe, I don't know."
+    ],
+    "answer": 0,
+    "explain": "„I'm afraid …“ macht eine klare Absage höflich."
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst dein Geld zurück.",
+    "options": [
+     "I'd like a refund, please.",
+     "I want my money back now!",
+     "I'd like a receipt, please."
+    ],
+    "answer": 0,
+    "explain": "refund = Rückerstattung. receipt = Kassenbon."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst die Lösung schriftlich haben.",
+    "options": [
+     "Could you write me?",
+     "Could you send me a confirmation by email?",
+     "Please call me again."
+    ],
+    "answer": 1,
+    "explain": "Schriftliche Bestätigung schützt dich."
+   }
+  ]
+ },
+ {
+  "id": "en-s-debate",
+  "title": "Diskussion beim Abendessen",
+  "level": "B2",
+  "setting": "Abendessen bei Freunden in Manchester. Das Gespräch kommt auf Homeoffice.",
+  "goal": "Deine Meinung sagen, begründen und freundlich widersprechen.",
+  "lines": [
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Honestly, I think working from home is overrated. People are just less productive.",
+    "de": "Ehrlich gesagt finde ich Homeoffice überbewertet. Die Leute sind einfach weniger produktiv."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I see what you mean, but I'm not sure that's true for everyone.",
+    "de": "Ich verstehe, was du meinst, aber ich bin nicht sicher, dass das für alle gilt."
+   },
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Really? Why not?",
+    "de": "Wirklich? Warum nicht?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Well, I save almost two hours a day by not commuting. I actually get more done at home.",
+    "de": "Na ja, ich spare fast zwei Stunden am Tag, weil ich nicht pendle. Ich schaffe zu Hause sogar mehr."
+   },
+   {
+    "speaker": "Priya",
+    "you": false,
+    "text": "That's a fair point. But don't you miss your colleagues?",
+    "de": "Da ist was dran. Aber vermisst du deine Kollegen nicht?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sometimes, yes. That's why I think a mix is ideal – maybe two days in the office.",
+    "de": "Manchmal schon. Deshalb finde ich eine Mischung ideal – vielleicht zwei Tage im Büro."
+   },
+   {
+    "speaker": "Sam",
+    "you": false,
+    "text": "Hmm, I suppose that could work.",
+    "de": "Hm, das könnte vielleicht funktionieren."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "At the end of the day, it depends on the job and the person.",
+    "de": "Letztendlich kommt es auf den Job und die Person an."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "I see what you mean, but …",
+    "de": "Ich verstehe, was du meinst, aber …"
+   },
+   {
+    "target": "I'm not sure that's true.",
+    "de": "Ich bin nicht sicher, ob das stimmt."
+   },
+   {
+    "target": "That's a fair point.",
+    "de": "Da ist was dran."
+   },
+   {
+    "target": "That's why I think …",
+    "de": "Deshalb denke ich …"
+   },
+   {
+    "target": "At the end of the day, …",
+    "de": "Letztendlich …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst freundlich widersprechen.",
+    "options": [
+     "I see what you mean, but I'm not sure.",
+     "You're wrong.",
+     "No, never."
+    ],
+    "answer": 0,
+    "explain": "Erst anerkennen, dann widersprechen – klingt auf Englisch viel höflicher."
+   },
+   {
+    "id": "2",
+    "prompt": "Jemand hat ein gutes Argument. Du sagst:",
+    "options": [
+     "That's a fair point.",
+     "That's a fair price.",
+     "That's fair play."
+    ],
+    "answer": 0,
+    "explain": "„That's a fair point“ = Da ist was dran."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst zusammenfassen: „Letztendlich …“",
+    "options": [
+     "In the end of the day, …",
+     "At the end of the day, …",
+     "At the day's end, …"
+    ],
+    "answer": 1,
+    "explain": "Feste Wendung: at the end of the day."
+   }
+  ]
+ },
+ {
+  "id": "en-s-flat",
+  "title": "Wohnungsbesichtigung",
+  "level": "B2",
+  "setting": "Du besichtigst eine Mietwohnung in Bristol. Der Vermieter zeigt dir die Räume.",
+  "goal": "Die wichtigen Fragen zu Miete, Nebenkosten und Vertrag stellen.",
+  "lines": [
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "So, this is the living room. It gets lots of light in the afternoon.",
+    "de": "Das ist also das Wohnzimmer. Nachmittags kommt hier viel Licht rein."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "It's lovely. Could I ask a few questions about the rent?",
+    "de": "Sehr schön. Darf ich ein paar Fragen zur Miete stellen?"
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "Of course. It's twelve hundred a month.",
+    "de": "Natürlich. Es sind zwölfhundert im Monat."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Are utility bills included, or do I pay those separately?",
+    "de": "Sind die Nebenkosten enthalten oder zahle ich die extra?"
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "Water is included, but gas and electricity are separate.",
+    "de": "Wasser ist enthalten, aber Gas und Strom gehen extra."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "And how much is the deposit?",
+    "de": "Und wie hoch ist die Kaution?"
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "Five weeks' rent. It's protected in a deposit scheme.",
+    "de": "Fünf Wochenmieten. Sie liegt bei einer Kautionsstelle."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "OK. What's the minimum contract length?",
+    "de": "Okay. Wie lange ist die Mindestlaufzeit des Vertrags?"
+   },
+   {
+    "speaker": "Landlord",
+    "you": false,
+    "text": "Twelve months, with a break clause after six.",
+    "de": "Zwölf Monate, mit Kündigungsmöglichkeit nach sechs."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "That sounds reasonable. I'll think it over and get back to you by Friday.",
+    "de": "Das klingt fair. Ich überlege es mir und melde mich bis Freitag."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Are utility bills included?",
+    "de": "Sind die Nebenkosten enthalten?"
+   },
+   {
+    "target": "How much is the deposit?",
+    "de": "Wie hoch ist die Kaution?"
+   },
+   {
+    "target": "What's the minimum contract length?",
+    "de": "Wie lange ist die Mindestlaufzeit?"
+   },
+   {
+    "target": "I'll think it over.",
+    "de": "Ich überlege es mir."
+   },
+   {
+    "target": "I'll get back to you.",
+    "de": "Ich melde mich bei Ihnen."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst wissen, ob Strom und Gas in der Miete drin sind.",
+    "options": [
+     "Are utility bills included?",
+     "Is the bill inclusive?",
+     "Are the costs inside?"
+    ],
+    "answer": 0,
+    "explain": "Nebenkosten = utility bills (oder kurz: bills)."
+   },
+   {
+    "id": "2",
+    "prompt": "Kaution heißt auf Englisch …",
+    "options": [
+     "caution",
+     "deposit",
+     "guarantee"
+    ],
+    "answer": 1,
+    "explain": "„caution“ heißt Vorsicht – typischer falscher Freund!"
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst Bedenkzeit.",
+    "options": [
+     "I'll think it over and get back to you.",
+     "I must think.",
+     "Give me thinking."
+    ],
+    "answer": 0,
+    "explain": "think it over = es sich überlegen; get back to sb = sich wieder melden."
+   }
+  ]
+ },
+ {
+  "id": "en-s-meeting",
+  "title": "Ideen im Team-Meeting einbringen",
+  "level": "B2",
+  "setting": "Wöchentliches Team-Meeting per Video. Es geht um ein Projekt, das hinter dem Zeitplan liegt.",
+  "goal": "Dich zu Wort melden, einen Vorschlag machen und Aufgaben klären.",
+  "lines": [
+   {
+    "speaker": "Manager",
+    "you": false,
+    "text": "We're about two weeks behind schedule. Any ideas on how to catch up?",
+    "de": "Wir liegen etwa zwei Wochen hinter dem Zeitplan. Ideen, wie wir aufholen können?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Could I just jump in here? I think we could split the testing between two teams.",
+    "de": "Darf ich kurz einhaken? Ich denke, wir könnten das Testen auf zwei Teams aufteilen."
+   },
+   {
+    "speaker": "Manager",
+    "you": false,
+    "text": "Interesting. Would that cause any problems?",
+    "de": "Interessant. Würde das Probleme machen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Not really, as long as we agree on the same checklist beforehand.",
+    "de": "Eigentlich nicht, solange wir uns vorher auf dieselbe Checkliste einigen."
+   },
+   {
+    "speaker": "Lena",
+    "you": false,
+    "text": "I like that idea. I could take over the second team.",
+    "de": "Die Idee gefällt mir. Ich könnte das zweite Team übernehmen."
+   },
+   {
+    "speaker": "Manager",
+    "you": false,
+    "text": "Great. Who's going to put the checklist together?",
+    "de": "Super. Wer stellt die Checkliste zusammen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "I'll take care of it. I can send it round by Wednesday.",
+    "de": "Darum kümmere ich mich. Ich kann sie bis Mittwoch rumschicken."
+   },
+   {
+    "speaker": "Manager",
+    "you": false,
+    "text": "Perfect. Let's touch base again on Thursday.",
+    "de": "Perfekt. Lasst uns am Donnerstag nochmal abstimmen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Could I just jump in here?",
+    "de": "Darf ich kurz einhaken?"
+   },
+   {
+    "target": "I think we could …",
+    "de": "Ich denke, wir könnten …"
+   },
+   {
+    "target": "as long as …",
+    "de": "solange …"
+   },
+   {
+    "target": "I'll take care of it.",
+    "de": "Ich kümmere mich darum."
+   },
+   {
+    "target": "Let's touch base on Thursday.",
+    "de": "Lass uns am Donnerstag kurz abstimmen."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst im Meeting höflich unterbrechen.",
+    "options": [
+     "Could I just jump in here?",
+     "Stop, now me.",
+     "Wait, listen."
+    ],
+    "answer": 0,
+    "explain": "Höfliche Standardfloskel zum Einhaken."
+   },
+   {
+    "id": "2",
+    "prompt": "Du übernimmst eine Aufgabe.",
+    "options": [
+     "I'll take care of it.",
+     "I take care for it.",
+     "I will care it."
+    ],
+    "answer": 0,
+    "explain": "take care OF sth; spontane Zusage mit will."
+   },
+   {
+    "id": "3",
+    "prompt": "„Lass uns nächste Woche kurz abstimmen.“",
+    "options": [
+     "Let's touch base next week.",
+     "Let's touch the base next week.",
+     "Let's base next week."
+    ],
+    "answer": 0,
+    "explain": "Feste Wendung im Büro-Englisch: touch base."
+   }
+  ]
  }
 ]

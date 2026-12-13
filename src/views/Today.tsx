@@ -4,6 +4,7 @@ import { buildPlan, type PlanStep } from '../lib/plan';
 import { recommend } from '../lib/recommend';
 import { streak, type Progress } from '../lib/progress';
 import { href } from '../lib/route';
+import { currentLevel, LEVEL_INFO } from '../lib/levels';
 
 const ICON: Record<PlanStep['kind'], string> = { review: '🔁', new: '✨', grammar: '📐', situation: '💬' };
 const LABEL: Record<PlanStep['kind'], string> = { review: 'Wiederholen', new: 'Neue Wörter', grammar: 'Grammatik', situation: 'Alltagssituation' };
@@ -32,6 +33,7 @@ export function Today({ content, progress, setLang }: { content: LangContent; pr
   const s = streak(progress);
   const done = plan.steps.filter((x) => x.done).length;
   const hour = new Date().getHours();
+  const lvl = currentLevel(content, progress);
   const hello = hour < 11 ? 'Guten Morgen' : hour < 18 ? 'Hallo' : 'Guten Abend';
 
   return (
@@ -43,6 +45,9 @@ export function Today({ content, progress, setLang }: { content: LangContent; pr
             ? `Tagesplan ${content.name} geschafft. Stark! 🎉`
             : `Dein Plan für ${content.name} heute: ${done} von ${plan.steps.length} erledigt.`}
         </p>
+        <a className="level-chip" href={href({ tab: 'progress' })}>
+          {content.flag} Niveau <b>{lvl.level}</b> · {LEVEL_INFO[lvl.level].name} · {Math.round(lvl.share * 100)} % geschafft
+        </a>
         {s > 0 && <p className="streak">🔥 {s} {s === 1 ? 'Tag' : 'Tage'} in Folge</p>}
       </section>
 
@@ -53,6 +58,7 @@ export function Today({ content, progress, setLang }: { content: LangContent; pr
             <strong className="rec-title">
               {recContent.flag} {recContent.name}: {rec.step.title}
             </strong>
+            {rec.levelNote && <p className="rec-level">🎉 {rec.levelNote}</p>}
             <p className="rec-why">{rec.why}</p>
             {rec.switchHint && <p className="rec-switch">🔄 {rec.switchHint}</p>}
             <a
@@ -93,7 +99,10 @@ export function Today({ content, progress, setLang }: { content: LangContent; pr
             <a href={stepHref(st)} className="card plan-step">
               <span className="step-icon">{st.done ? '✅' : ICON[st.kind]}</span>
               <span className="step-body">
-                <small>{LABEL[st.kind]}</small>
+                <small>
+                  {LABEL[st.kind]}
+                  {st.level && st.kind !== 'review' && <span className="lvl small-lvl">{st.level}</span>}
+                </small>
                 <strong>{st.title}</strong>
                 <span className="muted">{st.reason}</span>
               </span>

@@ -736,5 +736,509 @@
   "target": "injured",
   "example": "He was injured playing football.",
   "exampleDe": "Er hat sich beim Fußball verletzt."
+ },
+ {
+  "id": "en-v083",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "eine Frist einhalten",
+  "target": "to meet a deadline",
+  "example": "We worked late to meet the deadline.",
+  "exampleDe": "Wir haben lange gearbeitet, um die Frist einzuhalten."
+ },
+ {
+  "id": "en-v084",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "befördert werden",
+  "target": "to get promoted",
+  "example": "She got promoted to team leader last spring.",
+  "exampleDe": "Sie wurde letzten Frühling zur Teamleiterin befördert."
+ },
+ {
+  "id": "en-v085",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "Verantwortung übernehmen",
+  "target": "to take responsibility",
+  "example": "I take full responsibility for the mistake.",
+  "exampleDe": "Ich übernehme die volle Verantwortung für den Fehler."
+ },
+ {
+  "id": "en-v086",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "sich (auf eine Stelle) bewerben",
+  "target": "to apply for a job",
+  "example": "I've applied for three jobs this week.",
+  "exampleDe": "Ich habe mich diese Woche auf drei Stellen beworben."
+ },
+ {
+  "id": "en-v087",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "kündigen (selbst)",
+  "target": "to hand in your notice",
+  "example": "He handed in his notice on Friday.",
+  "exampleDe": "Er hat am Freitag gekündigt."
+ },
+ {
+  "id": "en-v088",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "eine Besprechung leiten",
+  "target": "to chair a meeting",
+  "example": "Could you chair the meeting tomorrow?",
+  "exampleDe": "Könntest du morgen die Besprechung leiten?"
+ },
+ {
+  "id": "en-v089",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "Arbeitsbelastung",
+  "target": "workload",
+  "example": "My workload has doubled since January.",
+  "exampleDe": "Meine Arbeitsbelastung hat sich seit Januar verdoppelt."
+ },
+ {
+  "id": "en-v090",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "Fachwissen, Know-how",
+  "target": "expertise",
+  "example": "We need someone with expertise in finance.",
+  "exampleDe": "Wir brauchen jemanden mit Fachwissen im Finanzbereich."
+ },
+ {
+  "id": "en-v091",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "zuständig sein für",
+  "target": "to be in charge of",
+  "example": "Who's in charge of the new project?",
+  "exampleDe": "Wer ist für das neue Projekt zuständig?"
+ },
+ {
+  "id": "en-v092",
+  "topic": "Arbeit & Karriere",
+  "level": "B2",
+  "de": "nachhaken, sich nochmal melden",
+  "target": "to follow up",
+  "example": "I'll follow up with an email tomorrow.",
+  "exampleDe": "Ich melde mich morgen nochmal per E-Mail."
+ },
+ {
+  "id": "en-v093",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "meiner Meinung nach",
+  "target": "in my view",
+  "example": "In my view, the plan is too risky.",
+  "exampleDe": "Meiner Meinung nach ist der Plan zu riskant."
+ },
+ {
+  "id": "en-v094",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Da ist was dran.",
+  "target": "You've got a point.",
+  "example": "You've got a point, but it's expensive.",
+  "exampleDe": "Da ist was dran, aber es ist teuer."
+ },
+ {
+  "id": "en-v095",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Ich sehe das ein bisschen anders.",
+  "target": "I see it a bit differently.",
+  "example": "I see it a bit differently, actually.",
+  "exampleDe": "Ich sehe das eigentlich ein bisschen anders."
+ },
+ {
+  "id": "en-v096",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "andererseits",
+  "target": "on the other hand",
+  "example": "On the other hand, it would save time.",
+  "exampleDe": "Andererseits würde es Zeit sparen."
+ },
+ {
+  "id": "en-v097",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "trotzdem, dennoch",
+  "target": "nevertheless",
+  "example": "It was raining. Nevertheless, we went out.",
+  "exampleDe": "Es regnete. Trotzdem gingen wir raus."
+ },
+ {
+  "id": "en-v098",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "zugeben",
+  "target": "to admit",
+  "example": "I must admit I was wrong.",
+  "exampleDe": "Ich muss zugeben, dass ich falsch lag."
+ },
+ {
+  "id": "en-v099",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "überzeugen",
+  "target": "to convince",
+  "example": "You've convinced me. Let's do it.",
+  "exampleDe": "Du hast mich überzeugt. Machen wir es."
+ },
+ {
+  "id": "en-v100",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Vor- und Nachteile",
+  "target": "pros and cons",
+  "example": "Let's weigh up the pros and cons.",
+  "exampleDe": "Lass uns die Vor- und Nachteile abwägen."
+ },
+ {
+  "id": "en-v101",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "es kommt darauf an",
+  "target": "it depends",
+  "example": "Would I move abroad? It depends on the job.",
+  "exampleDe": "Würde ich ins Ausland ziehen? Es kommt auf den Job an."
+ },
+ {
+  "id": "en-v102",
+  "topic": "Meinung & Diskussion",
+  "level": "B2",
+  "de": "Ich verstehe, was du meinst, aber …",
+  "target": "I see what you mean, but …",
+  "example": "I see what you mean, but I'm not sure it would work.",
+  "exampleDe": "Ich verstehe, was du meinst, aber ich bin nicht sicher, ob es funktionieren würde."
+ },
+ {
+  "id": "en-v103",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "zuverlässig",
+  "target": "reliable",
+  "example": "She's the most reliable person on the team.",
+  "exampleDe": "Sie ist die zuverlässigste Person im Team."
+ },
+ {
+  "id": "en-v104",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "enttäuscht",
+  "target": "disappointed",
+  "example": "I was really disappointed with the film.",
+  "exampleDe": "Ich war von dem Film echt enttäuscht."
+ },
+ {
+  "id": "en-v105",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "erleichtert",
+  "target": "relieved",
+  "example": "I'm so relieved the exam is over.",
+  "exampleDe": "Ich bin so erleichtert, dass die Prüfung vorbei ist."
+ },
+ {
+  "id": "en-v106",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "genervt, verärgert",
+  "target": "annoyed",
+  "example": "I get annoyed when people are late.",
+  "exampleDe": "Ich ärgere mich, wenn Leute zu spät kommen."
+ },
+ {
+  "id": "en-v107",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "selbstbewusst",
+  "target": "confident",
+  "example": "You sound much more confident now.",
+  "exampleDe": "Du klingst jetzt viel selbstbewusster."
+ },
+ {
+  "id": "en-v108",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "stur",
+  "target": "stubborn",
+  "example": "My dad is as stubborn as a mule.",
+  "exampleDe": "Mein Vater ist stur wie ein Esel."
+ },
+ {
+  "id": "en-v109",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "rücksichtsvoll",
+  "target": "considerate",
+  "example": "It was very considerate of you to call.",
+  "exampleDe": "Es war sehr rücksichtsvoll von dir, anzurufen."
+ },
+ {
+  "id": "en-v110",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "überwältigt",
+  "target": "overwhelmed",
+  "example": "I felt overwhelmed in my first week.",
+  "exampleDe": "In meiner ersten Woche war ich überwältigt."
+ },
+ {
+  "id": "en-v111",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "sich auf etwas freuen",
+  "target": "to look forward to sth",
+  "example": "I'm really looking forward to the weekend.",
+  "exampleDe": "Ich freue mich echt aufs Wochenende."
+ },
+ {
+  "id": "en-v112",
+  "topic": "Gefühle & Charakter",
+  "level": "B2",
+  "de": "etwas bereuen",
+  "target": "to regret sth",
+  "example": "I regret not learning Italian earlier.",
+  "exampleDe": "Ich bereue, nicht früher Italienisch gelernt zu haben."
+ },
+ {
+  "id": "en-v113",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "herunterladen",
+  "target": "to download",
+  "example": "You can download the app for free.",
+  "exampleDe": "Du kannst die App kostenlos herunterladen."
+ },
+ {
+  "id": "en-v114",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "zuverlässige Quelle",
+  "target": "a reliable source",
+  "example": "Is that a reliable source?",
+  "exampleDe": "Ist das eine zuverlässige Quelle?"
+ },
+ {
+  "id": "en-v115",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "Schlagzeile",
+  "target": "headline",
+  "example": "Did you see the headlines this morning?",
+  "exampleDe": "Hast du heute Morgen die Schlagzeilen gesehen?"
+ },
+ {
+  "id": "en-v116",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "abstürzen (Computer)",
+  "target": "to crash",
+  "example": "My laptop crashed and I lost everything.",
+  "exampleDe": "Mein Laptop ist abgestürzt und ich habe alles verloren."
+ },
+ {
+  "id": "en-v117",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "ein Update installieren",
+  "target": "to install an update",
+  "example": "You need to install the latest update.",
+  "exampleDe": "Du musst das neueste Update installieren."
+ },
+ {
+  "id": "en-v118",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "Datenschutz",
+  "target": "privacy",
+  "example": "I'm worried about my privacy online.",
+  "exampleDe": "Ich mache mir Sorgen um meinen Datenschutz im Netz."
+ },
+ {
+  "id": "en-v119",
+  "topic": "Medien & Technik",
+  "level": "B2",
+  "de": "abonnieren",
+  "target": "to subscribe (to)",
+  "example": "I've subscribed to a few podcasts.",
+  "exampleDe": "Ich habe ein paar Podcasts abonniert."
+ },
+ {
+  "id": "en-v120",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Vermieter/in",
+  "target": "landlord / landlady",
+  "example": "Our landlord fixed the heating quickly.",
+  "exampleDe": "Unser Vermieter hat die Heizung schnell repariert."
+ },
+ {
+  "id": "en-v121",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Nebenkosten",
+  "target": "utility bills",
+  "example": "Are utility bills included in the rent?",
+  "exampleDe": "Sind die Nebenkosten in der Miete enthalten?"
+ },
+ {
+  "id": "en-v122",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Kaution",
+  "target": "deposit",
+  "example": "We got our deposit back in full.",
+  "exampleDe": "Wir haben unsere Kaution komplett zurückbekommen."
+ },
+ {
+  "id": "en-v123",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Nachbarschaft, Viertel",
+  "target": "neighbourhood",
+  "example": "It's a quiet neighbourhood with lots of parks.",
+  "exampleDe": "Es ist ein ruhiges Viertel mit vielen Parks."
+ },
+ {
+  "id": "en-v124",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "Besorgungen machen",
+  "target": "to run errands",
+  "example": "I spent the morning running errands.",
+  "exampleDe": "Ich habe den Vormittag mit Besorgungen verbracht."
+ },
+ {
+  "id": "en-v125",
+  "topic": "Wohnen & Alltag",
+  "level": "B2",
+  "de": "pendeln",
+  "target": "to commute",
+  "example": "I commute to work by train.",
+  "exampleDe": "Ich pendle mit dem Zug zur Arbeit."
+ },
+ {
+  "id": "en-v126",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "sich etwas ausdenken",
+  "target": "to come up with",
+  "example": "She came up with a brilliant idea.",
+  "exampleDe": "Sie hat sich eine geniale Idee ausgedacht."
+ },
+ {
+  "id": "en-v127",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "herausfinden",
+  "target": "to figure out",
+  "example": "I can't figure out how this works.",
+  "exampleDe": "Ich komme nicht dahinter, wie das funktioniert."
+ },
+ {
+  "id": "en-v128",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "ertragen, sich gefallen lassen",
+  "target": "to put up with",
+  "example": "I can't put up with this noise any longer.",
+  "exampleDe": "Ich ertrage diesen Lärm nicht mehr länger."
+ },
+ {
+  "id": "en-v129",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "absagen",
+  "target": "to call off",
+  "example": "They called off the meeting.",
+  "exampleDe": "Sie haben die Besprechung abgesagt."
+ },
+ {
+  "id": "en-v130",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "verschieben",
+  "target": "to put off",
+  "example": "Stop putting off your tax return!",
+  "exampleDe": "Hör auf, deine Steuererklärung aufzuschieben!"
+ },
+ {
+  "id": "en-v131",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "ausfallen, kaputtgehen",
+  "target": "to break down",
+  "example": "Our car broke down on the motorway.",
+  "exampleDe": "Unser Auto ist auf der Autobahn liegen geblieben."
+ },
+ {
+  "id": "en-v132",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "sich auf etwas einlassen, übernehmen",
+  "target": "to take on",
+  "example": "I can't take on any more work.",
+  "exampleDe": "Ich kann keine weitere Arbeit übernehmen."
+ },
+ {
+  "id": "en-v133",
+  "topic": "Phrasal Verbs",
+  "level": "B2",
+  "de": "zurechtkommen (mit jdm)",
+  "target": "to get on with sb",
+  "example": "I get on really well with my colleagues.",
+  "exampleDe": "Ich verstehe mich richtig gut mit meinen Kollegen."
+ },
+ {
+  "id": "en-v134",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "Das ist nicht mein Ding.",
+  "target": "It's not my cup of tea.",
+  "example": "Opera isn't really my cup of tea.",
+  "exampleDe": "Oper ist nicht so mein Ding."
+ },
+ {
+  "id": "en-v135",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "ganz leicht, ein Kinderspiel",
+  "target": "a piece of cake",
+  "example": "The test was a piece of cake.",
+  "exampleDe": "Der Test war ein Kinderspiel."
+ },
+ {
+  "id": "en-v136",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "Ich drück dir die Daumen.",
+  "target": "I'll keep my fingers crossed.",
+  "example": "Good luck tomorrow, I'll keep my fingers crossed!",
+  "exampleDe": "Viel Glück morgen, ich drück dir die Daumen!"
+ },
+ {
+  "id": "en-v137",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "ins Fettnäpfchen treten",
+  "target": "to put your foot in it",
+  "example": "I really put my foot in it at dinner.",
+  "exampleDe": "Ich bin beim Abendessen voll ins Fettnäpfchen getreten."
+ },
+ {
+  "id": "en-v138",
+  "topic": "Redewendungen",
+  "level": "B2",
+  "de": "Schluss für heute machen",
+  "target": "to call it a day",
+  "example": "It's late. Let's call it a day.",
+  "exampleDe": "Es ist spät. Lass uns Schluss für heute machen."
  }
 ]

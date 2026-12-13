@@ -1015,5 +1015,464 @@
   "target": "Fa freddo",
   "example": "Fa freddo stasera.",
   "exampleDe": "Heute Abend ist es kalt."
+ },
+ {
+  "id": "it-v114",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "die Wohnung",
+  "target": "l'appartamento",
+  "example": "Il mio appartamento è piccolo ma luminoso.",
+  "exampleDe": "Meine Wohnung ist klein, aber hell."
+ },
+ {
+  "id": "it-v115",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "das Zimmer",
+  "target": "la camera",
+  "example": "La camera da letto è in fondo al corridoio.",
+  "exampleDe": "Das Schlafzimmer ist am Ende des Flurs."
+ },
+ {
+  "id": "it-v116",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "die Küche",
+  "target": "la cucina",
+  "example": "Ceniamo sempre in cucina.",
+  "exampleDe": "Wir essen immer in der Küche zu Abend."
+ },
+ {
+  "id": "it-v117",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "das Bad",
+  "target": "il bagno",
+  "example": "Scusi, dov'è il bagno?",
+  "exampleDe": "Entschuldigung, wo ist das Bad?"
+ },
+ {
+  "id": "it-v118",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "der Schlüssel",
+  "target": "la chiave",
+  "example": "Ho perso le chiavi di casa.",
+  "exampleDe": "Ich habe die Hausschlüssel verloren."
+ },
+ {
+  "id": "it-v119",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "putzen, sauber machen",
+  "target": "pulire",
+  "example": "Il sabato puliamo la casa.",
+  "exampleDe": "Samstags putzen wir das Haus."
+ },
+ {
+  "id": "it-v120",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "die Miete",
+  "target": "l'affitto",
+  "example": "L'affitto è di 700 euro al mese.",
+  "exampleDe": "Die Miete beträgt 700 Euro im Monat."
+ },
+ {
+  "id": "it-v121",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "der Nachbar, die Nachbarin",
+  "target": "il vicino, la vicina",
+  "example": "La mia vicina è molto gentile.",
+  "exampleDe": "Meine Nachbarin ist sehr nett."
+ },
+ {
+  "id": "it-v122",
+  "topic": "Wohnung & Haushalt",
+  "level": "A2",
+  "de": "kaputt",
+  "target": "rotto, rotta",
+  "example": "La lavatrice è rotta.",
+  "exampleDe": "Die Waschmaschine ist kaputt."
+ },
+ {
+  "id": "it-v123",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "das Geschäft, der Laden",
+  "target": "il negozio",
+  "example": "Il negozio chiude alle otto.",
+  "exampleDe": "Der Laden schließt um acht."
+ },
+ {
+  "id": "it-v124",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "anprobieren",
+  "target": "provare",
+  "example": "Posso provare questa giacca?",
+  "exampleDe": "Kann ich diese Jacke anprobieren?"
+ },
+ {
+  "id": "it-v125",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "die Größe (Kleidung)",
+  "target": "la taglia",
+  "example": "Che taglia porta?",
+  "exampleDe": "Welche Größe tragen Sie?"
+ },
+ {
+  "id": "it-v126",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "die Schuhe",
+  "target": "le scarpe",
+  "example": "Queste scarpe sono molto comode.",
+  "exampleDe": "Diese Schuhe sind sehr bequem."
+ },
+ {
+  "id": "it-v127",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "das Hemd",
+  "target": "la camicia",
+  "example": "Mi piace questa camicia blu.",
+  "exampleDe": "Mir gefällt dieses blaue Hemd."
+ },
+ {
+  "id": "it-v128",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "die Hose",
+  "target": "i pantaloni",
+  "example": "I pantaloni sono un po' lunghi.",
+  "exampleDe": "Die Hose ist etwas lang."
+ },
+ {
+  "id": "it-v129",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "teuer – billig",
+  "target": "caro – economico",
+  "example": "È troppo caro. Ha qualcosa di più economico?",
+  "exampleDe": "Das ist zu teuer. Haben Sie etwas Günstigeres?"
+ },
+ {
+  "id": "it-v130",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "der Rabatt, Ausverkauf",
+  "target": "lo sconto, i saldi",
+  "example": "Ci sono i saldi fino a domenica.",
+  "exampleDe": "Bis Sonntag ist Ausverkauf."
+ },
+ {
+  "id": "it-v131",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "die Kasse",
+  "target": "la cassa",
+  "example": "Si paga alla cassa.",
+  "exampleDe": "Man bezahlt an der Kasse."
+ },
+ {
+  "id": "it-v132",
+  "topic": "Einkaufen & Kleidung",
+  "level": "A2",
+  "de": "mit Karte bezahlen",
+  "target": "pagare con la carta",
+  "example": "Posso pagare con la carta?",
+  "exampleDe": "Kann ich mit Karte bezahlen?"
+ },
+ {
+  "id": "it-v133",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "die Freizeit",
+  "target": "il tempo libero",
+  "example": "Cosa fai nel tempo libero?",
+  "exampleDe": "Was machst du in deiner Freizeit?"
+ },
+ {
+  "id": "it-v134",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "spazieren gehen",
+  "target": "fare una passeggiata",
+  "example": "Dopo cena facciamo una passeggiata.",
+  "exampleDe": "Nach dem Abendessen gehen wir spazieren."
+ },
+ {
+  "id": "it-v135",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "Sport treiben",
+  "target": "fare sport",
+  "example": "Faccio sport tre volte a settimana.",
+  "exampleDe": "Ich treibe dreimal pro Woche Sport."
+ },
+ {
+  "id": "it-v136",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "ins Kino gehen",
+  "target": "andare al cinema",
+  "example": "Stasera andiamo al cinema?",
+  "exampleDe": "Gehen wir heute Abend ins Kino?"
+ },
+ {
+  "id": "it-v137",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "lesen",
+  "target": "leggere",
+  "example": "Mi piace leggere prima di dormire.",
+  "exampleDe": "Ich lese gern vor dem Schlafen."
+ },
+ {
+  "id": "it-v138",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "das Wochenende",
+  "target": "il fine settimana",
+  "example": "Che fai questo fine settimana?",
+  "exampleDe": "Was machst du dieses Wochenende?"
+ },
+ {
+  "id": "it-v139",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "sich treffen (mit)",
+  "target": "vedersi (con)",
+  "example": "Ci vediamo con gli amici in piazza.",
+  "exampleDe": "Wir treffen uns mit Freunden auf dem Platz."
+ },
+ {
+  "id": "it-v140",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "die Reise",
+  "target": "il viaggio",
+  "example": "Il viaggio è stato bellissimo.",
+  "exampleDe": "Die Reise war wunderschön."
+ },
+ {
+  "id": "it-v141",
+  "topic": "Freizeit & Hobbys",
+  "level": "A2",
+  "de": "der Urlaub",
+  "target": "le vacanze",
+  "example": "Dove vai in vacanza quest'estate?",
+  "exampleDe": "Wohin fährst du diesen Sommer in den Urlaub?"
+ },
+ {
+  "id": "it-v142",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "der Kopf",
+  "target": "la testa",
+  "example": "Ho mal di testa.",
+  "exampleDe": "Ich habe Kopfschmerzen."
+ },
+ {
+  "id": "it-v143",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "der Bauch",
+  "target": "la pancia",
+  "example": "Mi fa male la pancia.",
+  "exampleDe": "Mir tut der Bauch weh."
+ },
+ {
+  "id": "it-v144",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "der Rücken",
+  "target": "la schiena",
+  "example": "Ho mal di schiena da tre giorni.",
+  "exampleDe": "Ich habe seit drei Tagen Rückenschmerzen."
+ },
+ {
+  "id": "it-v145",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "das Fieber",
+  "target": "la febbre",
+  "example": "Mio figlio ha la febbre.",
+  "exampleDe": "Mein Sohn hat Fieber."
+ },
+ {
+  "id": "it-v146",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "die Erkältung",
+  "target": "il raffreddore",
+  "example": "Ho preso il raffreddore.",
+  "exampleDe": "Ich habe mich erkältet."
+ },
+ {
+  "id": "it-v147",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "die Apotheke",
+  "target": "la farmacia",
+  "example": "C'è una farmacia qui vicino?",
+  "exampleDe": "Gibt es hier in der Nähe eine Apotheke?"
+ },
+ {
+  "id": "it-v148",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "das Medikament",
+  "target": "la medicina",
+  "example": "Deve prendere questa medicina due volte al giorno.",
+  "exampleDe": "Sie müssen dieses Medikament zweimal täglich nehmen."
+ },
+ {
+  "id": "it-v149",
+  "topic": "Körper & Gesundheit",
+  "level": "A2",
+  "de": "sich gut / schlecht fühlen",
+  "target": "sentirsi bene / male",
+  "example": "Oggi non mi sento bene.",
+  "exampleDe": "Heute fühle ich mich nicht gut."
+ },
+ {
+  "id": "it-v150",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "Wie ist das Wetter?",
+  "target": "Che tempo fa?",
+  "example": "Che tempo fa a Roma oggi?",
+  "exampleDe": "Wie ist das Wetter heute in Rom?"
+ },
+ {
+  "id": "it-v151",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "Es ist schön / schlecht.",
+  "target": "Fa bello / brutto.",
+  "example": "Oggi fa bello, andiamo al mare!",
+  "exampleDe": "Heute ist schönes Wetter, gehen wir ans Meer!"
+ },
+ {
+  "id": "it-v152",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "Es ist heiß / kalt.",
+  "target": "Fa caldo / freddo.",
+  "example": "Ad agosto fa molto caldo.",
+  "exampleDe": "Im August ist es sehr heiß."
+ },
+ {
+  "id": "it-v153",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "es regnet",
+  "target": "piove",
+  "example": "Piove da stamattina.",
+  "exampleDe": "Es regnet seit heute Morgen."
+ },
+ {
+  "id": "it-v154",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "die Sonne",
+  "target": "il sole",
+  "example": "C'è il sole ma fa freddo.",
+  "exampleDe": "Die Sonne scheint, aber es ist kalt."
+ },
+ {
+  "id": "it-v155",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "der Sommer – der Winter",
+  "target": "l'estate – l'inverno",
+  "example": "In inverno vado in montagna.",
+  "exampleDe": "Im Winter fahre ich in die Berge."
+ },
+ {
+  "id": "it-v156",
+  "topic": "Wetter & Jahreszeiten",
+  "level": "A2",
+  "de": "der Frühling – der Herbst",
+  "target": "la primavera – l'autunno",
+  "example": "La primavera è la mia stagione preferita.",
+  "exampleDe": "Der Frühling ist meine Lieblingsjahreszeit."
+ },
+ {
+  "id": "it-v157",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "gestern",
+  "target": "ieri",
+  "example": "Ieri sono andato al mare.",
+  "exampleDe": "Gestern bin ich ans Meer gefahren."
+ },
+ {
+  "id": "it-v158",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "letzte Woche",
+  "target": "la settimana scorsa",
+  "example": "La settimana scorsa ho lavorato molto.",
+  "exampleDe": "Letzte Woche habe ich viel gearbeitet."
+ },
+ {
+  "id": "it-v159",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "vor (zeitlich)",
+  "target": "fa",
+  "example": "Sono arrivato due ore fa.",
+  "exampleDe": "Ich bin vor zwei Stunden angekommen."
+ },
+ {
+  "id": "it-v160",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "schon",
+  "target": "già",
+  "example": "Hai già mangiato?",
+  "exampleDe": "Hast du schon gegessen?"
+ },
+ {
+  "id": "it-v161",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "noch nicht",
+  "target": "non ancora",
+  "example": "Non ho ancora finito.",
+  "exampleDe": "Ich bin noch nicht fertig."
+ },
+ {
+  "id": "it-v162",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "dann, danach",
+  "target": "poi",
+  "example": "Prima ho fatto colazione, poi sono uscito.",
+  "exampleDe": "Zuerst habe ich gefrühstückt, dann bin ich rausgegangen."
+ },
+ {
+  "id": "it-v163",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "immer – nie",
+  "target": "sempre – mai",
+  "example": "Non bevo mai caffè la sera.",
+  "exampleDe": "Abends trinke ich nie Kaffee."
+ },
+ {
+  "id": "it-v164",
+  "topic": "Zeit & Vergangenheit",
+  "level": "A2",
+  "de": "manchmal",
+  "target": "a volte",
+  "example": "A volte lavoro da casa.",
+  "exampleDe": "Manchmal arbeite ich von zu Hause."
  }
 ]

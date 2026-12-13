@@ -721,5 +721,605 @@
     "explain": "A che ora …? = Um wie viel Uhr …?"
    }
   ]
+ },
+ {
+  "id": "it-s-farmacia",
+  "title": "In der Apotheke",
+  "level": "A2",
+  "setting": "Du bist im Urlaub in Florenz und hast Halsweh und Fieber.",
+  "goal": "Beschwerden beschreiben und ein passendes Mittel bekommen.",
+  "lines": [
+   {
+    "speaker": "Farmacista",
+    "you": false,
+    "text": "Buongiorno, mi dica.",
+    "de": "Guten Tag, was darf es sein?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buongiorno. Ho mal di gola e un po' di febbre.",
+    "de": "Guten Tag. Ich habe Halsweh und etwas Fieber."
+   },
+   {
+    "speaker": "Farmacista",
+    "you": false,
+    "text": "Da quanto tempo?",
+    "de": "Seit wann?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Da ieri sera. Stanotte ho dormito male.",
+    "de": "Seit gestern Abend. Heute Nacht habe ich schlecht geschlafen."
+   },
+   {
+    "speaker": "Farmacista",
+    "you": false,
+    "text": "Prende altre medicine? È allergico a qualcosa?",
+    "de": "Nehmen Sie andere Medikamente? Sind Sie gegen etwas allergisch?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, niente.",
+    "de": "Nein, nichts."
+   },
+   {
+    "speaker": "Farmacista",
+    "you": false,
+    "text": "Allora le do queste pastiglie per la gola e la tachipirina per la febbre.",
+    "de": "Dann gebe ich Ihnen diese Halstabletten und Paracetamol gegen das Fieber."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Quante volte al giorno devo prenderle?",
+    "de": "Wie oft am Tag muss ich sie nehmen?"
+   },
+   {
+    "speaker": "Farmacista",
+    "you": false,
+    "text": "Tre volte al giorno, dopo i pasti. Se la febbre non passa, vada dal medico.",
+    "de": "Dreimal täglich nach dem Essen. Wenn das Fieber nicht weggeht, gehen Sie zum Arzt."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Grazie mille. Quant'è?",
+    "de": "Vielen Dank. Was macht das?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Ho mal di gola / di testa / di pancia.",
+    "de": "Ich habe Hals-/Kopf-/Bauchweh."
+   },
+   {
+    "target": "Ho la febbre.",
+    "de": "Ich habe Fieber."
+   },
+   {
+    "target": "Da ieri.",
+    "de": "Seit gestern."
+   },
+   {
+    "target": "Quante volte al giorno?",
+    "de": "Wie oft am Tag?"
+   },
+   {
+    "target": "Quant'è?",
+    "de": "Was macht das? / Wie viel kostet das?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du hast Kopfweh.",
+    "options": [
+     "Ho mal di testa.",
+     "Sono mal di testa.",
+     "Ho testa male."
+    ],
+    "answer": 0,
+    "explain": "Schmerzen: avere mal di …"
+   },
+   {
+    "id": "2",
+    "prompt": "Die Apothekerin fragt „Da quanto tempo?“. Was will sie wissen?",
+    "options": [
+     "Wie viel du zahlst",
+     "Seit wann du es hast",
+     "Wie alt du bist"
+    ],
+    "answer": 1,
+    "explain": "da quanto tempo = seit wann."
+   },
+   {
+    "id": "3",
+    "prompt": "Du fragst, wie oft du das Mittel nehmen musst.",
+    "options": [
+     "Quante volte al giorno?",
+     "Quanto costa al giorno?",
+     "Quando giorno?"
+    ],
+    "answer": 0,
+    "explain": "quante volte = wie oft."
+   }
+  ]
+ },
+ {
+  "id": "it-s-negozio",
+  "title": "Kleidung kaufen",
+  "level": "A2",
+  "setting": "In einem kleinen Bekleidungsgeschäft in Mailand. Es ist Ausverkauf.",
+  "goal": "Nach Größe fragen, anprobieren und bezahlen.",
+  "lines": [
+   {
+    "speaker": "Commessa",
+    "you": false,
+    "text": "Buongiorno! Posso aiutarla?",
+    "de": "Guten Tag! Kann ich Ihnen helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, grazie. Cerco una giacca leggera.",
+    "de": "Ja, danke. Ich suche eine leichte Jacke."
+   },
+   {
+    "speaker": "Commessa",
+    "you": false,
+    "text": "Che taglia porta?",
+    "de": "Welche Größe tragen Sie?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Di solito la cinquanta. Posso provare questa blu?",
+    "de": "Normalerweise 50. Darf ich diese blaue anprobieren?"
+   },
+   {
+    "speaker": "Commessa",
+    "you": false,
+    "text": "Certo, il camerino è lì in fondo.",
+    "de": "Natürlich, die Umkleide ist dort hinten."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Mi sta un po' stretta. Ha una taglia più grande?",
+    "de": "Sie ist mir etwas eng. Haben Sie eine Nummer größer?"
+   },
+   {
+    "speaker": "Commessa",
+    "you": false,
+    "text": "Ecco la cinquantadue. È anche scontata del trenta per cento.",
+    "de": "Hier ist die 52. Sie ist auch um dreißig Prozent reduziert."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfetta, la prendo. Posso pagare con la carta?",
+    "de": "Perfekt, ich nehme sie. Kann ich mit Karte zahlen?"
+   },
+   {
+    "speaker": "Commessa",
+    "you": false,
+    "text": "Sì, certo. Alla cassa, prego.",
+    "de": "Ja, natürlich. An der Kasse, bitte."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Cerco …",
+    "de": "Ich suche …"
+   },
+   {
+    "target": "Che taglia porta?",
+    "de": "Welche Größe tragen Sie?"
+   },
+   {
+    "target": "Posso provarla?",
+    "de": "Darf ich sie anprobieren?"
+   },
+   {
+    "target": "Mi sta stretto / largo.",
+    "de": "Es ist mir eng / weit."
+   },
+   {
+    "target": "La prendo.",
+    "de": "Ich nehme sie."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst die Jacke anprobieren.",
+    "options": [
+     "Posso provare questa giacca?",
+     "Posso provere questa giacca?",
+     "Provo io la giacca?"
+    ],
+    "answer": 0,
+    "explain": "provare = anprobieren."
+   },
+   {
+    "id": "2",
+    "prompt": "Die Hose ist zu eng. Du sagst:",
+    "options": [
+     "Mi sta stretta.",
+     "Mi sta larga.",
+     "Sono stretto."
+    ],
+    "answer": 0,
+    "explain": "stretto = eng, largo = weit."
+   },
+   {
+    "id": "3",
+    "prompt": "Du entscheidest dich für das Hemd (la camicia).",
+    "options": [
+     "La prendo.",
+     "Lo prendo.",
+     "Prendo la."
+    ],
+    "answer": 0,
+    "explain": "la camicia → la prendo, Pronomen vor dem Verb."
+   }
+  ]
+ },
+ {
+  "id": "it-s-weekend",
+  "title": "Vom Wochenende erzählen",
+  "level": "A2",
+  "setting": "Montagmorgen. Deine Kollegin Chiara fragt, was du am Wochenende gemacht hast.",
+  "goal": "In der Vergangenheit erzählen und zurückfragen.",
+  "lines": [
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "Ciao! Com'è andato il fine settimana?",
+    "de": "Hallo! Wie war dein Wochenende?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Benissimo, grazie! Sabato sono andato al lago con degli amici.",
+    "de": "Sehr gut, danke! Samstag bin ich mit Freunden an den See gefahren."
+   },
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "Che bello! Avete fatto il bagno?",
+    "de": "Wie schön! Seid ihr baden gegangen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, l'acqua era troppo fredda. Ma abbiamo mangiato in un ristorante buonissimo.",
+    "de": "Nein, das Wasser war zu kalt. Aber wir haben in einem sehr guten Restaurant gegessen."
+   },
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "E domenica?",
+    "de": "Und Sonntag?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Domenica mi sono riposato. Ho letto un po' e ho visto un film. E tu?",
+    "de": "Sonntag habe ich mich ausgeruht. Ich habe ein bisschen gelesen und einen Film gesehen. Und du?"
+   },
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "Io sono rimasta a casa, perché ha piovuto tutto il giorno.",
+    "de": "Ich bin zu Hause geblieben, weil es den ganzen Tag geregnet hat."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Peccato! Allora il prossimo fine settimana vieni con noi?",
+    "de": "Schade! Kommst du dann nächstes Wochenende mit uns mit?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Com'è andato il fine settimana?",
+    "de": "Wie war dein Wochenende?"
+   },
+   {
+    "target": "Sabato sono andato/a …",
+    "de": "Samstag bin ich … gefahren/gegangen."
+   },
+   {
+    "target": "Mi sono riposato/a.",
+    "de": "Ich habe mich ausgeruht."
+   },
+   {
+    "target": "E tu?",
+    "de": "Und du?"
+   },
+   {
+    "target": "Peccato!",
+    "de": "Schade!"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du (Mann) erzählst: Ich bin ins Kino gegangen.",
+    "options": [
+     "Sono andato al cinema.",
+     "Ho andato al cinema.",
+     "Sono andata al cinema."
+    ],
+    "answer": 0,
+    "explain": "andare → essere; männlich → andato."
+   },
+   {
+    "id": "2",
+    "prompt": "„Wir haben Pizza gegessen.“",
+    "options": [
+     "Abbiamo mangiato la pizza.",
+     "Siamo mangiati la pizza.",
+     "Abbiamo mangiata la pizza."
+    ],
+    "answer": 0,
+    "explain": "mangiare → avere; Partizip bleibt -o."
+   },
+   {
+    "id": "3",
+    "prompt": "Jemand erzählt, dass es geregnet hat. Du sagst „Schade!“",
+    "options": [
+     "Peccato!",
+     "Pazienza!",
+     "Prego!"
+    ],
+    "answer": 0,
+    "explain": "Peccato = schade."
+   }
+  ]
+ },
+ {
+  "id": "it-s-casa-problema",
+  "title": "Problem in der Ferienwohnung",
+  "level": "A2",
+  "setting": "Du hast eine Ferienwohnung in Sizilien gemietet. Die Dusche hat kein warmes Wasser. Du rufst den Vermieter an.",
+  "goal": "Ein Problem erklären und einen Termin für die Reparatur vereinbaren.",
+  "lines": [
+   {
+    "speaker": "Signor Bruno",
+    "you": false,
+    "text": "Pronto?",
+    "de": "Hallo? (am Telefon)"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buongiorno, signor Bruno. Sono Alex, dell'appartamento in via Roma.",
+    "de": "Guten Tag, Herr Bruno. Hier ist Alex, aus der Wohnung in der Via Roma."
+   },
+   {
+    "speaker": "Signor Bruno",
+    "you": false,
+    "text": "Ah, buongiorno! Tutto bene?",
+    "de": "Ah, guten Tag! Alles in Ordnung?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Purtroppo c'è un problema. Nella doccia non c'è acqua calda.",
+    "de": "Leider gibt es ein Problem. In der Dusche gibt es kein warmes Wasser."
+   },
+   {
+    "speaker": "Signor Bruno",
+    "you": false,
+    "text": "Mi dispiace! Forse è la caldaia. Ha provato a riaccenderla?",
+    "de": "Das tut mir leid! Vielleicht ist es der Boiler. Haben Sie versucht, ihn neu zu starten?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, ma non funziona.",
+    "de": "Ja, aber er funktioniert nicht."
+   },
+   {
+    "speaker": "Signor Bruno",
+    "you": false,
+    "text": "Va bene. Mando un tecnico oggi pomeriggio. Lei è a casa verso le tre?",
+    "de": "In Ordnung. Ich schicke heute Nachmittag einen Techniker. Sind Sie gegen drei zu Hause?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, alle tre va benissimo. Grazie mille!",
+    "de": "Ja, drei Uhr passt sehr gut. Vielen Dank!"
+   },
+   {
+    "speaker": "Signor Bruno",
+    "you": false,
+    "text": "Si figuri. A dopo!",
+    "de": "Keine Ursache. Bis später!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "C'è un problema.",
+    "de": "Es gibt ein Problem."
+   },
+   {
+    "target": "Non funziona.",
+    "de": "Es funktioniert nicht."
+   },
+   {
+    "target": "Non c'è acqua calda.",
+    "de": "Es gibt kein warmes Wasser."
+   },
+   {
+    "target": "Va benissimo.",
+    "de": "Das passt sehr gut."
+   },
+   {
+    "target": "Si figuri.",
+    "de": "Keine Ursache."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Das WLAN (il wifi) geht nicht.",
+    "options": [
+     "Il wifi non funziona.",
+     "Il wifi non va bene.",
+     "Il wifi è rotta."
+    ],
+    "answer": 0,
+    "explain": "non funziona = funktioniert nicht."
+   },
+   {
+    "id": "2",
+    "prompt": "Du nimmst den Anruf an.",
+    "options": [
+     "Pronto?",
+     "Ciao bello!",
+     "Prego?"
+    ],
+    "answer": 0,
+    "explain": "Am Telefon sagt man „Pronto?“."
+   },
+   {
+    "id": "3",
+    "prompt": "Der Vermieter fragt, ob 15 Uhr passt. Du sagst ja.",
+    "options": [
+     "Sì, va benissimo.",
+     "Sì, sta benissimo.",
+     "Sì, è benissimo."
+    ],
+    "answer": 0,
+    "explain": "andare bene = passen."
+   }
+  ]
+ },
+ {
+  "id": "it-s-mercato",
+  "title": "Auf dem Markt",
+  "level": "A2",
+  "setting": "Wochenmarkt in Bologna. Du kaufst Obst und Käse.",
+  "goal": "Mengen angeben, probieren und nach dem Preis fragen.",
+  "lines": [
+   {
+    "speaker": "Venditore",
+    "you": false,
+    "text": "Buongiorno! Cosa le do oggi?",
+    "de": "Guten Tag! Was darf's heute sein?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Vorrei un chilo di pomodori e mezzo chilo di pesche.",
+    "de": "Ich hätte gern ein Kilo Tomaten und ein halbes Kilo Pfirsiche."
+   },
+   {
+    "speaker": "Venditore",
+    "you": false,
+    "text": "Ecco. Altro?",
+    "de": "Bitte. Noch etwas?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, un pezzo di parmigiano. Posso assaggiarlo?",
+    "de": "Ja, ein Stück Parmesan. Darf ich ihn probieren?"
+   },
+   {
+    "speaker": "Venditore",
+    "you": false,
+    "text": "Certo, assaggi pure. È stagionato trenta mesi.",
+    "de": "Natürlich, probieren Sie ruhig. Er ist dreißig Monate gereift."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buonissimo! Ne prendo tre etti.",
+    "de": "Sehr lecker! Davon nehme ich dreihundert Gramm."
+   },
+   {
+    "speaker": "Venditore",
+    "you": false,
+    "text": "Ecco qua. Basta così?",
+    "de": "Bitte schön. Ist das alles?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, basta così, grazie. Quanto le devo?",
+    "de": "Ja, das ist alles, danke. Was schulde ich Ihnen?"
+   },
+   {
+    "speaker": "Venditore",
+    "you": false,
+    "text": "In tutto sono quindici euro e venti.",
+    "de": "Insgesamt fünfzehn Euro zwanzig."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Vorrei un chilo di …",
+    "de": "Ich hätte gern ein Kilo …"
+   },
+   {
+    "target": "un etto = 100 grammi",
+    "de": "ein „Etto“ = 100 Gramm"
+   },
+   {
+    "target": "Posso assaggiare?",
+    "de": "Darf ich probieren?"
+   },
+   {
+    "target": "Basta così.",
+    "de": "Das ist alles."
+   },
+   {
+    "target": "Quanto le devo?",
+    "de": "Was schulde ich Ihnen?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "Du willst 200 Gramm Schinken.",
+    "options": [
+     "Due etti di prosciutto.",
+     "Duecento di prosciutto.",
+     "Due grammi di prosciutto."
+    ],
+    "answer": 0,
+    "explain": "Beim Aufschnitt rechnet man in etti (je 100 g)."
+   },
+   {
+    "id": "2",
+    "prompt": "Der Verkäufer fragt „Altro?“. Du willst nichts mehr.",
+    "options": [
+     "Basta così, grazie.",
+     "Altro, grazie.",
+     "Niente basta."
+    ],
+    "answer": 0,
+    "explain": "Basta così = Das ist alles."
+   },
+   {
+    "id": "3",
+    "prompt": "Du willst den Käse probieren.",
+    "options": [
+     "Posso assaggiarlo?",
+     "Posso provarlo addosso?",
+     "Posso gustarmi?"
+    ],
+    "answer": 0,
+    "explain": "assaggiare = probieren (Essen). provare = anprobieren."
+   }
+  ]
  }
 ]

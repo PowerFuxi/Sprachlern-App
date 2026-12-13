@@ -4,6 +4,7 @@ import { href, useRoute, type Tab } from './lib/route';
 import { useProgress } from './lib/useProgress';
 import type { Settings } from './lib/progress';
 import type { Lang } from './types';
+import type { Level } from './lib/levels';
 import { Today } from './views/Today';
 import { Vocab } from './views/Vocab';
 import { Grammar } from './views/Grammar';
@@ -32,6 +33,7 @@ export default function App() {
 
   const lang = progress.settings.activeLang;
   const content = CONTENT[lang];
+  const unlock = (level: Level) => setSettings({ unlocked: { ...progress.settings.unlocked, [lang]: level } });
   const switchLang = (l: Lang) => {
     setSettings({ activeLang: l });
     // In einer Lektion/Situation zurück zur Liste, da Inhalte sprachabhängig sind
@@ -61,10 +63,10 @@ export default function App() {
       <main>
         {route.tab === 'today' && <Today content={content} progress={progress} setLang={(l) => setSettings({ activeLang: l })} />}
         {route.tab === 'vocab' && (
-          <Vocab key={lang + (route.sub ?? '') + (route.param ?? '')} content={content} progress={progress} updateLang={updateLang} sub={route.sub} param={route.param} />
+          <Vocab key={lang + (route.sub ?? '') + (route.param ?? '')} content={content} progress={progress} updateLang={updateLang} unlock={unlock} sub={route.sub} param={route.param} />
         )}
-        {route.tab === 'grammar' && <Grammar key={lang} content={content} progress={progress} updateLang={updateLang} sub={route.sub} />}
-        {route.tab === 'situations' && <Situations key={lang} content={content} progress={progress} updateLang={updateLang} sub={route.sub} />}
+        {route.tab === 'grammar' && <Grammar key={lang} content={content} progress={progress} updateLang={updateLang} unlock={unlock} sub={route.sub} />}
+        {route.tab === 'situations' && <Situations key={lang} content={content} progress={progress} updateLang={updateLang} unlock={unlock} sub={route.sub} />}
         {route.tab === 'progress' && <ProgressView progress={progress} setSettings={setSettings} replace={replace} />}
       </main>
 

@@ -2,6 +2,7 @@ import type { GrammarLesson, Lang, LangContent, Situation } from '../types';
 import { dayKey, daysBetween } from './dates';
 import { lastActive, today, type Progress } from './progress';
 import { dueItems, newItems, weakItems } from './srs';
+import { COURSE, currentLevel, LEVEL_INFO, learnable, LEVELS, levelProgress, unlockedLevel, type Level } from './levels';
 
 export type StepKind = 'review' | 'new' | 'grammar' | 'situation';
 
@@ -13,6 +14,8 @@ export interface PlanStep {
   /** Lektion bzw. Situation, die empfohlen wird */
   targetId?: string;
   count?: number;
+  /** Niveau des Inhalts (bei neuen Wörtern: des ersten neuen Worts) */
+  level?: string;
 }
 
 export interface DailyPlan {
@@ -54,7 +57,9 @@ export function pickSituation(list: Situation[], p: Progress, lang: Lang, key = 
   return undefined;
 }
 
-export function buildPlan(content: LangContent, p: Progress, now = new Date()): DailyPlan {
+export function buildPlan(fullContent: LangContent, p: Progress, now = new Date()): DailyPlan {
+  // Nur freigeschaltete Niveaus, leichtestes zuerst
+  const content = learnable(fullContent, p);
   const lang = content.lang;
   const key = dayKey(now);
   const lp = p.langs[lang];
@@ -63,7 +68,8 @@ export function buildPlan(content: LangContent, p: Progress, now = new Date()): 
   const tips: string[] = [];
 
   const dueCount = dueItems(content.vocab, lp, now).length;
-  const available = newItems(content.vocab, lp).length;
+  const fresh = newItems(content.vocab, lp);
+  const available = fresh.length;
   let newCount = Math.min(Math.max(0, p.settings.newPerDay - day.newCards), available);
   if (dueCount > 40) newCount = Math.min(newCount, 3);
 
@@ -88,22 +94,27 @@ export function buildPlan(content: LangContent, p: Progress, now = new Date()): 
         : `Heute schon ${day.newCards} neue Wörter gelernt.`,
       done: newCount === 0,
       count: newCount,
+      level: fresh[0]?.level,
     });
   }
 
   const g = pickGrammar(content.grammar, p, lang, key);
   if (g) {
     const doneToday = Object.values(lp.grammar).some((s) => s.lastDone === key);
-    steps.push({ kind: 'grammar', title: g.lesson.title, reason: g.reason, done: doneToday, targetId: g.lesson.id });
+    steps.push({ kind: 'grammar', title: g.lesson.title, reason: g.reason, done: doneToday, targetId: g.lesson.id, level: g.lesson.level });
   }
 
   const s = pickSituation(content.situations, p, lang, key);
   if (s) {
     const doneToday = Object.values(lp.situations).some((st) => st.lastDone === key);
-    steps.push({ kind: 'situation', title: s.situation.title, reason: s.reason, done: doneToday, targetId: s.situation.id });
+    steps.push({ kind: 'situation', title: s.situation.title, reason: s.reason, done: doneToday, targetId: s.situation.id, level: s.situation.level });
   }
 
   // --- Empfehlungen ---
+  const top = unlockedLevel(fullContent, p);
+  if (top !== COURSE[lang].start && levelProgress(fullContent, lp, top).share === 0) {
+    tips.push(`Neues Niveau offen: ${top} (${LEVEL_INFO[top].name}). ${LEVEL_INFO[top].can} Neue Wörter, Grammatik und Dialoge kommen ab jetzt auch von dort.`);
+  }
   const weak = weakItems(content.vocab, lp, 3);
   if (weak.length > 0) {
     tips.push(`Diese Wörter vergisst du öfter: ${weak.map((w) => `„${w.target}“`).join(', ')}. Bilde heute einen eigenen Satz damit und sag ihn laut.`);
@@ -132,13 +143,17 @@ export function buildPlan(content: LangContent, p: Progress, now = new Date()): 
   const doneSituations = Object.keys(lp.situations).length;
   if (doneSituations >= 2) {
     tips.push(lang === 'en'
-      ? 'Sprech-Tipp: Erzähl dir abends in 3–4 englischen Sätzen, was du heute gemacht hast. Das trainiert genau das freie Sprechen, das dir für B2 fehlt.'
+      ? `Sprech-Tipp: Erzähl dir abends in 3–4 englischen Sätzen, was du heute gemacht hast. Das trainiert genau das freie Sprechen, das dir für ${nextOf(currentLevel(fullContent, p).level)} hilft.`
       : 'Sprech-Tipp: Sag beim Einkaufen oder Kochen leise die italienischen Wörter für das, was du siehst. So bleiben sie im Kopf.');
   } else if (lang === 'en') {
-    tips.push('Mit B1 verstehst du schon viel. Am schnellsten wirst du besser, wenn du die Dialoge laut mitsprichst, nicht nur liest.');
+    tips.push('Mit deinem Englisch verstehst du schon viel. Am schnellsten wirst du besser, wenn du die Dialoge laut mitsprichst, nicht nur liest.');
   } else {
     tips.push('Italienisch wird fast so ausgesprochen, wie es geschrieben wird. Hör dir jedes neue Wort an und sprich es direkt nach.');
   }
 
   return { steps, tips, dueCount, newCount };
+}
+
+function nextOf(l: Level): Level {
+  return LEVELS[Math.min(LEVELS.length - 1, LEVELS.indexOf(l) + 1)];
 }
