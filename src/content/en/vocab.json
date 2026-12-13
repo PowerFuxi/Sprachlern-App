@@ -4813,5 +4813,1328 @@
   "target": "Not too shabby!",
   "example": "A promotion? Not too shabby!",
   "exampleDe": "Eine Beförderung? Nicht schlecht!"
+ },
+ {
+  "id": "en-v536",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Spülmaschine",
+  "target": "dishwasher",
+  "example": "Can you empty the dishwasher?",
+  "exampleDe": "Kannst du die Spülmaschine ausräumen?"
+ },
+ {
+  "id": "en-v537",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Waschmaschine",
+  "target": "washing machine",
+  "example": "The washing machine is leaking.",
+  "exampleDe": "Die Waschmaschine ist undicht."
+ },
+ {
+  "id": "en-v538",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Staubsauger",
+  "target": "vacuum cleaner / hoover",
+  "example": "Where's the hoover?",
+  "exampleDe": "Wo ist der Staubsauger?"
+ },
+ {
+  "id": "en-v539",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "staubsaugen",
+  "target": "to vacuum / to hoover",
+  "example": "I'll hoover the living room.",
+  "exampleDe": "Ich sauge das Wohnzimmer."
+ },
+ {
+  "id": "en-v540",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Wäsche waschen",
+  "target": "to do the laundry",
+  "example": "I do the laundry on Sundays.",
+  "exampleDe": "Ich wasche sonntags Wäsche."
+ },
+ {
+  "id": "en-v541",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "bügeln",
+  "target": "to iron",
+  "example": "I hate ironing shirts.",
+  "exampleDe": "Ich hasse es, Hemden zu bügeln."
+ },
+ {
+  "id": "en-v542",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Wasserhahn",
+  "target": "tap",
+  "example": "The tap is dripping.",
+  "exampleDe": "Der Wasserhahn tropft."
+ },
+ {
+  "id": "en-v543",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Heizung",
+  "target": "heating",
+  "example": "Can you turn the heating up?",
+  "exampleDe": "Kannst du die Heizung höher drehen?"
+ },
+ {
+  "id": "en-v544",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Steckdose",
+  "target": "socket",
+  "example": "Is there a socket near the bed?",
+  "exampleDe": "Gibt es eine Steckdose am Bett?"
+ },
+ {
+  "id": "en-v545",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Glühbirne",
+  "target": "light bulb",
+  "example": "We need a new light bulb.",
+  "exampleDe": "Wir brauchen eine neue Glühbirne."
+ },
+ {
+  "id": "en-v546",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Schrank",
+  "target": "cupboard / wardrobe",
+  "example": "The glasses are in the cupboard.",
+  "exampleDe": "Die Gläser sind im Schrank."
+ },
+ {
+  "id": "en-v547",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "die Schublade",
+  "target": "drawer",
+  "example": "Check the top drawer.",
+  "exampleDe": "Schau in der obersten Schublade."
+ },
+ {
+  "id": "en-v548",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "das Regal",
+  "target": "shelf",
+  "example": "Put it on the shelf.",
+  "exampleDe": "Stell es ins Regal."
+ },
+ {
+  "id": "en-v549",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Teppich",
+  "target": "carpet / rug",
+  "example": "We spilled wine on the rug.",
+  "exampleDe": "Wir haben Wein auf den Teppich gekippt."
+ },
+ {
+  "id": "en-v550",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Flur",
+  "target": "hallway",
+  "example": "Leave your shoes in the hallway.",
+  "exampleDe": "Lass die Schuhe im Flur."
+ },
+ {
+  "id": "en-v551",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Dachboden",
+  "target": "attic / loft",
+  "example": "The old photos are in the loft.",
+  "exampleDe": "Die alten Fotos sind auf dem Dachboden."
+ },
+ {
+  "id": "en-v552",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Keller",
+  "target": "basement / cellar",
+  "example": "The bikes are in the cellar.",
+  "exampleDe": "Die Räder sind im Keller."
+ },
+ {
+  "id": "en-v553",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "aufräumen",
+  "target": "to tidy up",
+  "example": "Please tidy up your room.",
+  "exampleDe": "Bitte räum dein Zimmer auf."
+ },
+ {
+  "id": "en-v554",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "der Müll",
+  "target": "rubbish / trash",
+  "example": "Can you take the rubbish out?",
+  "exampleDe": "Kannst du den Müll rausbringen?"
+ },
+ {
+  "id": "en-v555",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "reparieren",
+  "target": "to fix / to repair",
+  "example": "Can you fix my bike?",
+  "exampleDe": "Kannst du mein Rad reparieren?"
+ },
+ {
+  "id": "en-v556",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "kaputt",
+  "target": "broken",
+  "example": "The lift is broken again.",
+  "exampleDe": "Der Aufzug ist wieder kaputt."
+ },
+ {
+  "id": "en-v557",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "ausschalten",
+  "target": "to switch off / to turn off",
+  "example": "Turn off the lights.",
+  "exampleDe": "Mach das Licht aus."
+ },
+ {
+  "id": "en-v558",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "einschalten",
+  "target": "to switch on / to turn on",
+  "example": "Switch on the TV.",
+  "exampleDe": "Schalt den Fernseher ein."
+ },
+ {
+  "id": "en-v559",
+  "topic": "Haus & Alltag",
+  "level": "B1",
+  "de": "leiser / lauter stellen",
+  "target": "to turn down / to turn up",
+  "example": "Could you turn the music down?",
+  "exampleDe": "Könntest du die Musik leiser machen?"
+ },
+ {
+  "id": "en-v560",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "die Zutaten",
+  "target": "ingredients",
+  "example": "We need fresh ingredients.",
+  "exampleDe": "Wir brauchen frische Zutaten."
+ },
+ {
+  "id": "en-v561",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "das Rezept (Kochen)",
+  "target": "recipe",
+  "example": "Can I have the recipe?",
+  "exampleDe": "Kann ich das Rezept haben?"
+ },
+ {
+  "id": "en-v562",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "backen",
+  "target": "to bake",
+  "example": "My grandma bakes amazing bread.",
+  "exampleDe": "Meine Oma backt tolles Brot."
+ },
+ {
+  "id": "en-v563",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "braten (Pfanne)",
+  "target": "to fry",
+  "example": "Fry the onions for five minutes.",
+  "exampleDe": "Brate die Zwiebeln fünf Minuten an."
+ },
+ {
+  "id": "en-v564",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "kochen (Wasser)",
+  "target": "to boil",
+  "example": "Boil the pasta for ten minutes.",
+  "exampleDe": "Koch die Nudeln zehn Minuten."
+ },
+ {
+  "id": "en-v565",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "schälen",
+  "target": "to peel",
+  "example": "Peel the potatoes.",
+  "exampleDe": "Schäl die Kartoffeln."
+ },
+ {
+  "id": "en-v566",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "würzen",
+  "target": "to season",
+  "example": "Season with salt and pepper.",
+  "exampleDe": "Mit Salz und Pfeffer würzen."
+ },
+ {
+  "id": "en-v567",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "die Pfanne",
+  "target": "frying pan",
+  "example": "Heat the oil in a frying pan.",
+  "exampleDe": "Erhitze das Öl in einer Pfanne."
+ },
+ {
+  "id": "en-v568",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "der Topf",
+  "target": "pot / saucepan",
+  "example": "Put the lid on the pot.",
+  "exampleDe": "Mach den Deckel auf den Topf."
+ },
+ {
+  "id": "en-v569",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "der Backofen",
+  "target": "oven",
+  "example": "Preheat the oven to 200 degrees.",
+  "exampleDe": "Heiz den Ofen auf 200 Grad vor."
+ },
+ {
+  "id": "en-v570",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "die Reste",
+  "target": "leftovers",
+  "example": "We're having leftovers tonight.",
+  "exampleDe": "Heute Abend gibt es Reste."
+ },
+ {
+  "id": "en-v571",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "Essen zum Mitnehmen",
+  "target": "takeaway",
+  "example": "Shall we get a takeaway?",
+  "exampleDe": "Holen wir uns was zu essen?"
+ },
+ {
+  "id": "en-v572",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "lecker",
+  "target": "delicious / tasty",
+  "example": "That was absolutely delicious.",
+  "exampleDe": "Das war echt lecker."
+ },
+ {
+  "id": "en-v573",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "fade, geschmacklos",
+  "target": "bland",
+  "example": "The soup is a bit bland.",
+  "exampleDe": "Die Suppe ist etwas fade."
+ },
+ {
+  "id": "en-v574",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "scharf (Essen)",
+  "target": "spicy / hot",
+  "example": "Is it very spicy?",
+  "exampleDe": "Ist es sehr scharf?"
+ },
+ {
+  "id": "en-v575",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "vegetarisch / vegan",
+  "target": "vegetarian / vegan",
+  "example": "Do you have vegan options?",
+  "exampleDe": "Haben Sie vegane Gerichte?"
+ },
+ {
+  "id": "en-v576",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "glutenfrei",
+  "target": "gluten-free",
+  "example": "Is the bread gluten-free?",
+  "exampleDe": "Ist das Brot glutenfrei?"
+ },
+ {
+  "id": "en-v577",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "die Portion",
+  "target": "portion",
+  "example": "The portions are huge here.",
+  "exampleDe": "Die Portionen hier sind riesig."
+ },
+ {
+  "id": "en-v578",
+  "topic": "Essen & Kochen",
+  "level": "B1",
+  "de": "die Rechnung (Restaurant)",
+  "target": "the bill (UK) / the check (US)",
+  "example": "Could we have the bill, please?",
+  "exampleDe": "Könnten wir bitte zahlen?"
+ },
+ {
+  "id": "en-v579",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "der Flug",
+  "target": "flight",
+  "example": "Our flight was delayed.",
+  "exampleDe": "Unser Flug hatte Verspätung."
+ },
+ {
+  "id": "en-v580",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "das Handgepäck",
+  "target": "hand luggage",
+  "example": "Only one piece of hand luggage.",
+  "exampleDe": "Nur ein Handgepäckstück."
+ },
+ {
+  "id": "en-v581",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "einchecken – auschecken",
+  "target": "to check in – to check out",
+  "example": "Check-out is at eleven.",
+  "exampleDe": "Auschecken ist um elf."
+ },
+ {
+  "id": "en-v582",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "der Anschlussflug",
+  "target": "connecting flight",
+  "example": "I missed my connecting flight.",
+  "exampleDe": "Ich habe meinen Anschlussflug verpasst."
+ },
+ {
+  "id": "en-v583",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "annulliert",
+  "target": "cancelled",
+  "example": "The train has been cancelled.",
+  "exampleDe": "Der Zug ist ausgefallen."
+ },
+ {
+  "id": "en-v584",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "die einfache Fahrt",
+  "target": "single ticket",
+  "example": "Just a single, please.",
+  "exampleDe": "Nur eine einfache Fahrt, bitte."
+ },
+ {
+  "id": "en-v585",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "das Gleis",
+  "target": "platform",
+  "example": "The train leaves from platform 4.",
+  "exampleDe": "Der Zug fährt von Gleis 4."
+ },
+ {
+  "id": "en-v586",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "umsteigen",
+  "target": "to change (trains)",
+  "example": "You have to change at Crewe.",
+  "exampleDe": "Sie müssen in Crewe umsteigen."
+ },
+ {
+  "id": "en-v587",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "die U-Bahn",
+  "target": "underground / Tube (London) / subway (US)",
+  "example": "Let's take the Tube.",
+  "exampleDe": "Nehmen wir die U-Bahn."
+ },
+ {
+  "id": "en-v588",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "die Haltestelle",
+  "target": "bus stop",
+  "example": "Get off at the next stop.",
+  "exampleDe": "Steig an der nächsten Haltestelle aus."
+ },
+ {
+  "id": "en-v589",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "der Stau",
+  "target": "traffic jam",
+  "example": "We were stuck in a traffic jam.",
+  "exampleDe": "Wir standen im Stau."
+ },
+ {
+  "id": "en-v590",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "die Umleitung",
+  "target": "diversion / detour",
+  "example": "There's a diversion because of roadworks.",
+  "exampleDe": "Wegen Bauarbeiten gibt es eine Umleitung."
+ },
+ {
+  "id": "en-v591",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "tanken",
+  "target": "to fill up",
+  "example": "We need to fill up soon.",
+  "exampleDe": "Wir müssen bald tanken."
+ },
+ {
+  "id": "en-v592",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "die Autobahn",
+  "target": "motorway (UK) / highway (US)",
+  "example": "Take the motorway to Leeds.",
+  "exampleDe": "Nimm die Autobahn nach Leeds."
+ },
+ {
+  "id": "en-v593",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "der Kreisverkehr",
+  "target": "roundabout",
+  "example": "Take the second exit at the roundabout.",
+  "exampleDe": "Nimm die zweite Ausfahrt im Kreisverkehr."
+ },
+ {
+  "id": "en-v594",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "der Führerschein",
+  "target": "driving licence",
+  "example": "Can I see your driving licence?",
+  "exampleDe": "Darf ich Ihren Führerschein sehen?"
+ },
+ {
+  "id": "en-v595",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "das Andenken",
+  "target": "souvenir",
+  "example": "I bought a souvenir for my mum.",
+  "exampleDe": "Ich habe ein Andenken für meine Mutter gekauft."
+ },
+ {
+  "id": "en-v596",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "der Reiseführer (Buch)",
+  "target": "guidebook",
+  "example": "According to the guidebook, it's free.",
+  "exampleDe": "Laut Reiseführer ist es kostenlos."
+ },
+ {
+  "id": "en-v597",
+  "topic": "Reisen & Verkehr",
+  "level": "B1",
+  "de": "die Ermäßigung",
+  "target": "discount",
+  "example": "Is there a student discount?",
+  "exampleDe": "Gibt es Studentenrabatt?"
+ },
+ {
+  "id": "en-v598",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Husten",
+  "target": "cough",
+  "example": "That's a nasty cough.",
+  "exampleDe": "Das ist ein übler Husten."
+ },
+ {
+  "id": "en-v599",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "übel sein",
+  "target": "to feel sick",
+  "example": "I feel a bit sick.",
+  "exampleDe": "Mir ist ein bisschen übel."
+ },
+ {
+  "id": "en-v600",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "schwindelig",
+  "target": "dizzy",
+  "example": "I feel dizzy.",
+  "exampleDe": "Mir ist schwindelig."
+ },
+ {
+  "id": "en-v601",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "geschwollen",
+  "target": "swollen",
+  "example": "My ankle is swollen.",
+  "exampleDe": "Mein Knöchel ist geschwollen."
+ },
+ {
+  "id": "en-v602",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "verstauchen",
+  "target": "to sprain",
+  "example": "I sprained my ankle.",
+  "exampleDe": "Ich habe mir den Knöchel verstaucht."
+ },
+ {
+  "id": "en-v603",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "brechen (Knochen)",
+  "target": "to break",
+  "example": "She broke her arm skiing.",
+  "exampleDe": "Sie hat sich beim Skifahren den Arm gebrochen."
+ },
+ {
+  "id": "en-v604",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Notaufnahme",
+  "target": "A&E (UK) / ER (US)",
+  "example": "We spent four hours in A&E.",
+  "exampleDe": "Wir waren vier Stunden in der Notaufnahme."
+ },
+ {
+  "id": "en-v605",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Krankenwagen",
+  "target": "ambulance",
+  "example": "Call an ambulance!",
+  "exampleDe": "Ruf einen Krankenwagen!"
+ },
+ {
+  "id": "en-v606",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Apotheke",
+  "target": "chemist's / pharmacy",
+  "example": "Is there a chemist's nearby?",
+  "exampleDe": "Gibt es hier eine Apotheke?"
+ },
+ {
+  "id": "en-v607",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "das Schmerzmittel",
+  "target": "painkiller",
+  "example": "Take a painkiller.",
+  "exampleDe": "Nimm eine Schmerztablette."
+ },
+ {
+  "id": "en-v608",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "krankgeschrieben sein",
+  "target": "to be off sick",
+  "example": "She's been off sick all week.",
+  "exampleDe": "Sie ist die ganze Woche krankgeschrieben."
+ },
+ {
+  "id": "en-v609",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "gesund",
+  "target": "healthy",
+  "example": "She has a very healthy lifestyle.",
+  "exampleDe": "Sie lebt sehr gesund."
+ },
+ {
+  "id": "en-v610",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "die Umkleidekabine",
+  "target": "fitting room / changing room",
+  "example": "Where are the fitting rooms?",
+  "exampleDe": "Wo sind die Umkleiden?"
+ },
+ {
+  "id": "en-v611",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "passen (Größe)",
+  "target": "to fit",
+  "example": "These jeans don't fit.",
+  "exampleDe": "Die Jeans passt nicht."
+ },
+ {
+  "id": "en-v612",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "stehen (gut aussehen)",
+  "target": "to suit",
+  "example": "That colour really suits you.",
+  "exampleDe": "Die Farbe steht dir echt gut."
+ },
+ {
+  "id": "en-v613",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "der Ausverkauf",
+  "target": "the sales",
+  "example": "I got it in the sales.",
+  "exampleDe": "Ich hab's im Schlussverkauf gekauft."
+ },
+ {
+  "id": "en-v614",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "umtauschen",
+  "target": "to exchange",
+  "example": "Can I exchange this for a smaller size?",
+  "exampleDe": "Kann ich das gegen eine kleinere Größe umtauschen?"
+ },
+ {
+  "id": "en-v615",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "zurückgeben",
+  "target": "to return / to take back",
+  "example": "I'd like to return this.",
+  "exampleDe": "Ich möchte das zurückgeben."
+ },
+ {
+  "id": "en-v616",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "der Einkaufswagen",
+  "target": "trolley (UK) / cart (US)",
+  "example": "Grab a trolley.",
+  "exampleDe": "Nimm einen Einkaufswagen."
+ },
+ {
+  "id": "en-v617",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "die Kasse",
+  "target": "till / checkout",
+  "example": "Pay at the till, please.",
+  "exampleDe": "Bitte an der Kasse zahlen."
+ },
+ {
+  "id": "en-v618",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "kontaktlos zahlen",
+  "target": "to pay contactless",
+  "example": "Can I pay contactless?",
+  "exampleDe": "Kann ich kontaktlos zahlen?"
+ },
+ {
+  "id": "en-v619",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "das Wechselgeld",
+  "target": "change",
+  "example": "Keep the change.",
+  "exampleDe": "Stimmt so."
+ },
+ {
+  "id": "en-v620",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "ausverkauft",
+  "target": "sold out",
+  "example": "Sorry, it's sold out.",
+  "exampleDe": "Leider ausverkauft."
+ },
+ {
+  "id": "en-v621",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "ein Schnäppchen sein",
+  "target": "to be a good deal",
+  "example": "That's a really good deal.",
+  "exampleDe": "Das ist ein echt gutes Angebot."
+ },
+ {
+  "id": "en-v622",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "die Größe",
+  "target": "size",
+  "example": "What size are you?",
+  "exampleDe": "Welche Größe hast du?"
+ },
+ {
+  "id": "en-v623",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "das Kapuzenshirt",
+  "target": "hoodie",
+  "example": "I live in this hoodie.",
+  "exampleDe": "Ich lebe praktisch in diesem Hoodie."
+ },
+ {
+  "id": "en-v624",
+  "topic": "Kleidung & Einkaufen",
+  "level": "B1",
+  "de": "die Turnschuhe",
+  "target": "trainers (UK) / sneakers (US)",
+  "example": "New trainers!",
+  "exampleDe": "Neue Turnschuhe!"
+ },
+ {
+  "id": "en-v625",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "die Tagesordnung",
+  "target": "agenda",
+  "example": "What's on the agenda?",
+  "exampleDe": "Was steht auf der Tagesordnung?"
+ },
+ {
+  "id": "en-v626",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "der Anhang",
+  "target": "attachment",
+  "example": "Please see the attachment.",
+  "exampleDe": "Siehe Anhang."
+ },
+ {
+  "id": "en-v627",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "weiterleiten",
+  "target": "to forward",
+  "example": "I'll forward you the email.",
+  "exampleDe": "Ich leite dir die E-Mail weiter."
+ },
+ {
+  "id": "en-v628",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "in Kopie setzen",
+  "target": "to cc",
+  "example": "Please cc me on that.",
+  "exampleDe": "Bitte setz mich in Kopie."
+ },
+ {
+  "id": "en-v629",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "der Urlaubstag",
+  "target": "day off",
+  "example": "I'm taking a day off on Friday.",
+  "exampleDe": "Freitag nehme ich mir frei."
+ },
+ {
+  "id": "en-v630",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "der Jahresurlaub",
+  "target": "annual leave",
+  "example": "I've got ten days' annual leave left.",
+  "exampleDe": "Ich habe noch zehn Tage Urlaub."
+ },
+ {
+  "id": "en-v631",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "von zu Hause arbeiten",
+  "target": "to work from home",
+  "example": "I work from home twice a week.",
+  "exampleDe": "Ich arbeite zweimal die Woche von zu Hause."
+ },
+ {
+  "id": "en-v632",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "die Schicht",
+  "target": "shift",
+  "example": "I'm on the night shift.",
+  "exampleDe": "Ich habe Nachtschicht."
+ },
+ {
+  "id": "en-v633",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "der Arbeitgeber – Arbeitnehmer",
+  "target": "employer – employee",
+  "example": "The company has 200 employees.",
+  "exampleDe": "Die Firma hat 200 Mitarbeiter."
+ },
+ {
+  "id": "en-v634",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "einstellen",
+  "target": "to hire",
+  "example": "They're hiring new staff.",
+  "exampleDe": "Sie stellen neue Leute ein."
+ },
+ {
+  "id": "en-v635",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "entlassen",
+  "target": "to fire / to sack",
+  "example": "He got sacked last week.",
+  "exampleDe": "Er wurde letzte Woche gefeuert."
+ },
+ {
+  "id": "en-v636",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "die Bewerbung",
+  "target": "application",
+  "example": "Thanks for your application.",
+  "exampleDe": "Danke für Ihre Bewerbung."
+ },
+ {
+  "id": "en-v637",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "der Lebenslauf",
+  "target": "CV (UK) / résumé (US)",
+  "example": "Send me your CV.",
+  "exampleDe": "Schick mir deinen Lebenslauf."
+ },
+ {
+  "id": "en-v638",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "die Ausbildung",
+  "target": "training",
+  "example": "The company offers good training.",
+  "exampleDe": "Die Firma bietet gute Weiterbildung."
+ },
+ {
+  "id": "en-v639",
+  "topic": "Arbeit & Büro",
+  "level": "B1",
+  "de": "der Abgabetermin",
+  "target": "due date",
+  "example": "When's the due date?",
+  "exampleDe": "Wann ist der Abgabetermin?"
+ },
+ {
+  "id": "en-v640",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "sich verabreden",
+  "target": "to arrange to meet",
+  "example": "We arranged to meet at eight.",
+  "exampleDe": "Wir haben uns für acht verabredet."
+ },
+ {
+  "id": "en-v641",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "ausgehen mit (Date)",
+  "target": "to go out with",
+  "example": "How long have you been going out with her?",
+  "exampleDe": "Wie lange bist du schon mit ihr zusammen?"
+ },
+ {
+  "id": "en-v642",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "sich trennen",
+  "target": "to break up",
+  "example": "They broke up last year.",
+  "exampleDe": "Sie haben sich letztes Jahr getrennt."
+ },
+ {
+  "id": "en-v643",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "sich verloben",
+  "target": "to get engaged",
+  "example": "They got engaged in Paris.",
+  "exampleDe": "Sie haben sich in Paris verlobt."
+ },
+ {
+  "id": "en-v644",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "sich verstehen",
+  "target": "to get along",
+  "example": "We get along really well.",
+  "exampleDe": "Wir verstehen uns richtig gut."
+ },
+ {
+  "id": "en-v645",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "sich streiten",
+  "target": "to fall out",
+  "example": "They fell out over money.",
+  "exampleDe": "Sie haben sich wegen Geld zerstritten."
+ },
+ {
+  "id": "en-v646",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "sich versöhnen",
+  "target": "to make up",
+  "example": "Have they made up yet?",
+  "exampleDe": "Haben sie sich schon versöhnt?"
+ },
+ {
+  "id": "en-v647",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "einsam",
+  "target": "lonely",
+  "example": "She feels lonely sometimes.",
+  "exampleDe": "Sie fühlt sich manchmal einsam."
+ },
+ {
+  "id": "en-v648",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "besorgt",
+  "target": "worried",
+  "example": "I'm worried about him.",
+  "exampleDe": "Ich mache mir Sorgen um ihn."
+ },
+ {
+  "id": "en-v649",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "verlegen",
+  "target": "embarrassed",
+  "example": "I felt really embarrassed.",
+  "exampleDe": "Es war mir echt peinlich."
+ },
+ {
+  "id": "en-v650",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "stolz",
+  "target": "proud",
+  "example": "I'm proud of you.",
+  "exampleDe": "Ich bin stolz auf dich."
+ },
+ {
+  "id": "en-v651",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "eifersüchtig",
+  "target": "jealous",
+  "example": "Don't be jealous.",
+  "exampleDe": "Sei nicht eifersüchtig."
+ },
+ {
+  "id": "en-v652",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "gelangweilt",
+  "target": "bored",
+  "example": "I'm bored.",
+  "exampleDe": "Mir ist langweilig."
+ },
+ {
+  "id": "en-v653",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "verwirrt",
+  "target": "confused",
+  "example": "I'm a bit confused.",
+  "exampleDe": "Ich bin etwas verwirrt."
+ },
+ {
+  "id": "en-v654",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "verängstigt",
+  "target": "scared",
+  "example": "I'm scared of spiders.",
+  "exampleDe": "Ich habe Angst vor Spinnen."
+ },
+ {
+  "id": "en-v655",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "wütend",
+  "target": "angry",
+  "example": "He was really angry.",
+  "exampleDe": "Er war echt wütend."
+ },
+ {
+  "id": "en-v656",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "gestresst",
+  "target": "stressed",
+  "example": "I'm really stressed at the moment.",
+  "exampleDe": "Ich bin gerade echt gestresst."
+ },
+ {
+  "id": "en-v657",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "beeindruckt",
+  "target": "impressed",
+  "example": "I was really impressed.",
+  "exampleDe": "Ich war echt beeindruckt."
+ },
+ {
+  "id": "en-v658",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "schockiert",
+  "target": "shocked",
+  "example": "We were shocked by the news.",
+  "exampleDe": "Die Nachricht hat uns geschockt."
+ },
+ {
+  "id": "en-v659",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "freundlich",
+  "target": "friendly",
+  "example": "The locals are very friendly.",
+  "exampleDe": "Die Einheimischen sind sehr freundlich."
+ },
+ {
+  "id": "en-v660",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "unhöflich",
+  "target": "rude",
+  "example": "That was really rude.",
+  "exampleDe": "Das war echt unhöflich."
+ },
+ {
+  "id": "en-v661",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "höflich",
+  "target": "polite",
+  "example": "Always be polite.",
+  "exampleDe": "Sei immer höflich."
+ },
+ {
+  "id": "en-v662",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "schüchtern",
+  "target": "shy",
+  "example": "He's quite shy at first.",
+  "exampleDe": "Er ist anfangs ziemlich schüchtern."
+ },
+ {
+  "id": "en-v663",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "großzügig",
+  "target": "generous",
+  "example": "That's very generous of you.",
+  "exampleDe": "Das ist sehr großzügig von dir."
+ },
+ {
+  "id": "en-v664",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "lustig (Person)",
+  "target": "funny",
+  "example": "She's really funny.",
+  "exampleDe": "Sie ist echt lustig."
+ },
+ {
+  "id": "en-v665",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "klug",
+  "target": "clever / smart",
+  "example": "What a clever idea!",
+  "exampleDe": "Was für eine kluge Idee!"
+ },
+ {
+  "id": "en-v666",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "ordentlich",
+  "target": "tidy",
+  "example": "He's very tidy.",
+  "exampleDe": "Er ist sehr ordentlich."
+ },
+ {
+  "id": "en-v667",
+  "topic": "Gefühle & Beziehungen",
+  "level": "B1",
+  "de": "unordentlich",
+  "target": "messy",
+  "example": "My desk is so messy.",
+  "exampleDe": "Mein Schreibtisch ist so unordentlich."
+ },
+ {
+  "id": "en-v668",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "wandern",
+  "target": "to go hiking",
+  "example": "We went hiking in the Lake District.",
+  "exampleDe": "Wir waren im Lake District wandern."
+ },
+ {
+  "id": "en-v669",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "zelten",
+  "target": "to go camping",
+  "example": "We go camping every summer.",
+  "exampleDe": "Wir gehen jeden Sommer zelten."
+ },
+ {
+  "id": "en-v670",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "Rad fahren",
+  "target": "to cycle",
+  "example": "I cycle to work.",
+  "exampleDe": "Ich fahre mit dem Rad zur Arbeit."
+ },
+ {
+  "id": "en-v671",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "ins Fitnessstudio gehen",
+  "target": "to go to the gym",
+  "example": "I go to the gym three times a week.",
+  "exampleDe": "Ich gehe dreimal die Woche ins Fitnessstudio."
+ },
+ {
+  "id": "en-v672",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "joggen",
+  "target": "to go jogging / running",
+  "example": "I go running before work.",
+  "exampleDe": "Ich gehe vor der Arbeit joggen."
+ },
+ {
+  "id": "en-v673",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "der Verein",
+  "target": "club",
+  "example": "I joined a running club.",
+  "exampleDe": "Ich bin einem Laufverein beigetreten."
+ },
+ {
+  "id": "en-v674",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "streamen",
+  "target": "to stream",
+  "example": "We streamed the match.",
+  "exampleDe": "Wir haben das Spiel gestreamt."
+ },
+ {
+  "id": "en-v675",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "die Folge (Serie)",
+  "target": "episode",
+  "example": "Just one more episode!",
+  "exampleDe": "Nur noch eine Folge!"
+ },
+ {
+  "id": "en-v676",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "binge-watchen",
+  "target": "to binge-watch",
+  "example": "We binge-watched the whole series.",
+  "exampleDe": "Wir haben die ganze Serie durchgeschaut."
+ },
+ {
+  "id": "en-v677",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "der Ausflug",
+  "target": "day trip",
+  "example": "Let's go on a day trip to Oxford.",
+  "exampleDe": "Lass uns einen Tagesausflug nach Oxford machen."
+ },
+ {
+  "id": "en-v678",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "ausgehen",
+  "target": "to go out",
+  "example": "Are you going out tonight?",
+  "exampleDe": "Gehst du heute Abend aus?"
+ },
+ {
+  "id": "en-v679",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "zu Hause bleiben",
+  "target": "to stay in",
+  "example": "I'm staying in tonight.",
+  "exampleDe": "Ich bleibe heute Abend zu Hause."
+ },
+ {
+  "id": "en-v680",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "abhängen",
+  "target": "to hang out",
+  "example": "We just hung out at the park.",
+  "exampleDe": "Wir haben einfach im Park abgehangen."
+ },
+ {
+  "id": "en-v681",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "vorbeikommen",
+  "target": "to come round / to come over",
+  "example": "Come round for dinner!",
+  "exampleDe": "Komm zum Abendessen vorbei!"
+ },
+ {
+  "id": "en-v682",
+  "topic": "Freizeit",
+  "level": "B1",
+  "de": "vorbeischauen",
+  "target": "to drop by",
+  "example": "I'll drop by later.",
+  "exampleDe": "Ich schau später vorbei."
  }
 ]
