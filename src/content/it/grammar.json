@@ -13679,5 +13679,1554 @@
     "explain": "Dato che / Visto che = da (Grund)."
    }
   ]
+ },
+ {
+  "id": "it-g-inf-passato",
+  "title": "Nachdem: dopo aver mangiato, prima di uscire",
+  "level": "C1",
+  "summary": "Infinitiv der Vergangenheit – Sätze kürzer und eleganter verbinden.",
+  "explanation": [
+   "dopo + avere/essere + Partizip = nachdem: Dopo aver mangiato, siamo usciti. (avere verliert oft das -e: aver)",
+   "Mit essere passt sich das Partizip an: Dopo essere arrivata, Anna ha chiamato.",
+   "prima di + Infinitiv = bevor: Prima di uscire, chiudi la finestra.",
+   "Gilt nur, wenn beide Satzteile dieselbe Person haben. Sonst: dopo che / prima che + Satz (prima che mit congiuntivo)."
+  ],
+  "examples": [
+   {
+    "target": "Dopo aver finito il lavoro, sono andato a casa.",
+    "de": "Nachdem ich die Arbeit beendet hatte, ging ich nach Hause."
+   },
+   {
+    "target": "Dopo essersi alzata, ha fatto colazione.",
+    "de": "Nachdem sie aufgestanden war, frühstückte sie."
+   },
+   {
+    "target": "Prima di partire, saluta la nonna.",
+    "de": "Bevor du fährst, verabschiede dich von Oma."
+   },
+   {
+    "target": "Mi scuso per averti fatto aspettare.",
+    "de": "Entschuldige, dass ich dich habe warten lassen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Dopo ___ cenato, abbiamo guardato un film.",
+    "options": [
+     "aver",
+     "essere",
+     "avendo"
+    ],
+    "answer": "aver",
+    "explain": "cenare mit avere → dopo aver cenato."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Dopo essere ___ , Maria ha acceso la luce.",
+    "options": [
+     "entrata",
+     "entrato",
+     "entrare"
+    ],
+    "answer": "entrata",
+    "explain": "Maria, essere → entrata."
+   },
+   {
+    "id": "3",
+    "type": "input",
+    "prompt": "___ (bevor) di uscire, spegni il computer.",
+    "answer": [
+     "Prima"
+    ],
+    "explain": "prima di + Infinitiv."
+   },
+   {
+    "id": "4",
+    "type": "choice",
+    "prompt": "Dopo ___ arrivati, ci siamo riposati.",
+    "options": [
+     "essere",
+     "aver",
+     "avere"
+    ],
+    "answer": "essere",
+    "explain": "arrivare mit essere."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Grazie per ___ aiutato.",
+    "options": [
+     "avermi",
+     "mi avere",
+     "avendomi"
+    ],
+    "answer": "avermi",
+    "explain": "Pronomen hängt am Infinitiv: avermi."
+   },
+   {
+    "id": "6",
+    "type": "input",
+    "prompt": "Dopo ___ (leggere) il libro, ho visto il film.",
+    "answer": [
+     "aver letto",
+     "avere letto"
+    ],
+    "explain": "dopo aver letto."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Mi dispiace di ___ detto quella cosa.",
+    "options": [
+     "aver",
+     "essere",
+     "avendo"
+    ],
+    "answer": "aver",
+    "explain": "dire mit avere."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Dopo essersi ___ , i ragazzi sono usciti.",
+    "options": [
+     "vestiti",
+     "vestito",
+     "vestire"
+    ],
+    "answer": "vestiti",
+    "explain": "Reflexiv, Mehrzahl → vestiti."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Prima ___ decidere, pensaci bene.",
+    "options": [
+     "di",
+     "che",
+     "a"
+    ],
+    "answer": "di",
+    "explain": "prima di + Infinitiv."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Dopo ___ (partire, Anna), ci ha scritto. (essere …)",
+    "answer": [
+     "essere partita",
+     "esser partita"
+    ],
+    "explain": "partire mit essere, weiblich."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "È stato licenziato per ___ rubato.",
+    "options": [
+     "aver",
+     "essere",
+     "avere stato"
+    ],
+    "answer": "aver",
+    "explain": "per + Infinitiv der Vergangenheit = weil."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Dopo che tu ___ partito, è arrivato Luca.",
+    "options": [
+     "eri",
+     "fossi",
+     "essere"
+    ],
+    "answer": "eri",
+    "explain": "Verschiedene Personen → dopo che + Satz."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Prima che tu ___ , devo dirti una cosa.",
+    "options": [
+     "parta",
+     "parti",
+     "partire"
+    ],
+    "answer": "parta",
+    "explain": "prima che + congiuntivo."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Ricordo di ___ (vedere) questo film da bambino.",
+    "answer": [
+     "aver visto",
+     "avere visto"
+    ],
+    "explain": "Erinnerung an Vorheriges → aver visto."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Dopo ___ laureata, ha trovato lavoro.",
+    "options": [
+     "essersi",
+     "averla",
+     "aversi"
+    ],
+    "answer": "essersi",
+    "explain": "laurearsi → essersi laureata."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Sono contento di ___ venuto.",
+    "options": [
+     "essere",
+     "aver",
+     "avendo"
+    ],
+    "answer": "essere",
+    "explain": "venire mit essere."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Dopo aver ___ (pagare) il conto, siamo usciti.",
+    "answer": [
+     "pagato"
+    ],
+    "explain": "dopo aver pagato."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Ti ringrazio per ___ ascoltato.",
+    "options": [
+     "avermi",
+     "mi aver",
+     "avendo"
+    ],
+    "answer": "avermi",
+    "explain": "avermi ascoltato."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Prima di ___ , lavati le mani.",
+    "options": [
+     "mangiare",
+     "mangiato",
+     "mangi"
+    ],
+    "answer": "mangiare",
+    "explain": "prima di + Infinitiv."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Dopo ___ visto il prezzo, ha cambiato idea.",
+    "options": [
+     "aver",
+     "essere",
+     "avuto"
+    ],
+    "answer": "aver",
+    "explain": "vedere mit avere."
+   }
+  ]
+ },
+ {
+  "id": "it-g-cong-libero",
+  "title": "Konjunktiv allein: Che entri! Magari! Sia chiaro",
+  "level": "C1",
+  "summary": "Der congiuntivo im Hauptsatz – für Wünsche, Aufforderungen und Zweifel.",
+  "explanation": [
+   "Höfliche Aufforderung an Dritte: Che entri! (Er soll reinkommen!) Che aspettino. (Sie sollen warten.)",
+   "Wünsche: Magari + congiuntivo imperfetto: Magari fosse vero! (Schön wär's!) Che Dio ti benedica!",
+   "Zweifelnde Frage: Che sia già partito? (Ob er schon weg ist?)",
+   "Feste Wendungen: Sia chiaro (Damit das klar ist), Così sia, Che io sappia (Soweit ich weiß), Viva l'Italia!"
+  ],
+  "examples": [
+   {
+    "target": "Magari avessi più tempo!",
+    "de": "Wenn ich doch nur mehr Zeit hätte!"
+   },
+   {
+    "target": "Che sia già arrivato?",
+    "de": "Ob er schon angekommen ist?"
+   },
+   {
+    "target": "Che io sappia, il negozio è chiuso.",
+    "de": "Soweit ich weiß, ist der Laden zu."
+   },
+   {
+    "target": "Sia chiaro: non lo rifaccio.",
+    "de": "Damit das klar ist: Das mache ich nicht nochmal."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "Magari ___ vero!",
+    "options": [
+     "fosse",
+     "sia",
+     "era"
+    ],
+    "answer": "fosse",
+    "explain": "Magari + congiuntivo imperfetto."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Il dottore è libero? – Sì, che ___ pure!",
+    "options": [
+     "entri",
+     "entra",
+     "entrasse"
+    ],
+    "answer": "entri",
+    "explain": "Aufforderung an Dritte → congiuntivo presente."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Che io ___, non c'è nessun problema.",
+    "options": [
+     "sappia",
+     "so",
+     "sapessi"
+    ],
+    "answer": "sappia",
+    "explain": "Che io sappia = soweit ich weiß."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Che ___ (essere) già partiti? (Ob …?)",
+    "answer": [
+     "siano"
+    ],
+    "explain": "Zweifel → congiuntivo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "___ chiaro: domani si lavora!",
+    "options": [
+     "Sia",
+     "È",
+     "Fosse"
+    ],
+    "answer": "Sia",
+    "explain": "Sia chiaro = damit das klar ist."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Magari ___ in vacanza adesso!",
+    "options": [
+     "fossimo",
+     "siamo",
+     "saremmo"
+    ],
+    "answer": "fossimo",
+    "explain": "Wunsch → fossimo."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Che ___ (aspettare, loro) fuori.",
+    "answer": [
+     "aspettino"
+    ],
+    "explain": "Aufforderung → aspettino."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "Che Dio ti ___!",
+    "options": [
+     "benedica",
+     "benedice",
+     "benedicesse"
+    ],
+    "answer": "benedica",
+    "explain": "Segenswunsch → congiuntivo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Non risponde. Che ___ successo qualcosa?",
+    "options": [
+     "sia",
+     "è",
+     "fosse"
+    ],
+    "answer": "sia",
+    "explain": "Sorge/Zweifel → sia successo."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Magari ___ (potere, io) venire!",
+    "answer": [
+     "potessi"
+    ],
+    "explain": "Magari + potessi."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Che ___ la festa!",
+    "options": [
+     "cominci",
+     "comincia",
+     "cominciasse"
+    ],
+    "answer": "cominci",
+    "explain": "Ausruf → Che cominci la festa!"
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "___ l'Italia!",
+    "options": [
+     "Viva",
+     "Vive",
+     "Vivesse"
+    ],
+    "answer": "Viva",
+    "explain": "Viva = Es lebe."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Magari me l'___ detto prima!",
+    "options": [
+     "avessi",
+     "hai",
+     "avrei"
+    ],
+    "answer": "avessi",
+    "explain": "Vergangener Wunsch → congiuntivo trapassato."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Che io ___ (ricordare), si chiamava Paolo.",
+    "answer": [
+     "ricordi"
+    ],
+    "explain": "Che io ricordi = soweit ich mich erinnere."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Che ___ i migliori!",
+    "options": [
+     "vinca",
+     "vince",
+     "vincerà"
+    ],
+    "answer": "vinca",
+    "explain": "Möge der Bessere gewinnen → vinca."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Così ___ .",
+    "options": [
+     "sia",
+     "è",
+     "fosse"
+    ],
+    "answer": "sia",
+    "explain": "Così sia = So sei es / Amen."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Magari ___ (smettere) di piovere!",
+    "answer": [
+     "smettesse"
+    ],
+    "explain": "Magari + smettesse."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Che ___ stanco? Ha una brutta faccia.",
+    "options": [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    "answer": "sia",
+    "explain": "Vermutung als Frage → sia."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Venga ___ , signora!",
+    "options": [
+     "pure",
+     "anche",
+     "già"
+    ],
+    "answer": "pure",
+    "explain": "Venga pure = Kommen Sie ruhig."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Che nessuno ___ niente!",
+    "options": [
+     "sappia",
+     "sa",
+     "saprà"
+    ],
+    "answer": "sappia",
+    "explain": "Wunsch/Aufforderung → sappia."
+   }
+  ]
+ },
+ {
+  "id": "it-g-cong-rel",
+  "title": "Konjunktiv im Relativsatz: il più bello che abbia mai visto",
+  "level": "C1",
+  "summary": "Nach Superlativen, beim Suchen und nach „l'unico“ steht der Konjunktiv.",
+  "explanation": [
+   "Nach Superlativ: È il film più bello che io abbia mai visto.",
+   "Nach l'unico, il solo, il primo, l'ultimo: Sei l'unica persona che mi capisca.",
+   "Bei gesuchten / unsicheren Dingen: Cerco una casa che abbia un giardino. (Gibt es sie? Unklar.) Aber: Ho una casa che ha un giardino. (Real → Indikativ.)",
+   "Nach verneinten Aussagen: Non c'è nessuno che sappia rispondere."
+  ],
+  "examples": [
+   {
+    "target": "È la persona più gentile che conosca.",
+    "de": "Sie ist der netteste Mensch, den ich kenne."
+   },
+   {
+    "target": "Cerchiamo qualcuno che parli tedesco.",
+    "de": "Wir suchen jemanden, der Deutsch spricht."
+   },
+   {
+    "target": "Non c'è niente che tu possa fare.",
+    "de": "Es gibt nichts, was du tun kannst."
+   },
+   {
+    "target": "Era l'unico ristorante che fosse ancora aperto.",
+    "de": "Es war das einzige Restaurant, das noch offen hatte."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "È il libro più bello che io ___ mai letto.",
+    "options": [
+     "abbia",
+     "ho",
+     "avessi"
+    ],
+    "answer": "abbia",
+    "explain": "Nach Superlativ → congiuntivo."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "Cerco un appartamento che ___ vicino al centro.",
+    "options": [
+     "sia",
+     "è",
+     "sarà"
+    ],
+    "answer": "sia",
+    "explain": "Gesucht, unsicher → congiuntivo."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Ho trovato un appartamento che ___ vicino al centro.",
+    "options": [
+     "è",
+     "sia",
+     "fosse"
+    ],
+    "answer": "è",
+    "explain": "Real gefunden → Indikativ."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Sei l'unico che mi ___ (capire).",
+    "answer": [
+     "capisca"
+    ],
+    "explain": "l'unico che + congiuntivo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Non c'è nessuno che ___ aiutarmi.",
+    "options": [
+     "possa",
+     "può",
+     "potrà"
+    ],
+    "answer": "possa",
+    "explain": "Verneinung → congiuntivo."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Era la cosa più strana che ___ mai successa.",
+    "options": [
+     "fosse",
+     "era",
+     "sia"
+    ],
+    "answer": "fosse",
+    "explain": "Vergangenheit + Superlativ → fosse."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "Conosci qualcuno che ___ (sapere) riparare le bici?",
+    "answer": [
+     "sappia"
+    ],
+    "explain": "Gesucht → sappia."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "È il primo italiano che ___ in Germania.",
+    "options": [
+     "conosca",
+     "conosco",
+     "conoscessi"
+    ],
+    "answer": "conosca",
+    "explain": "il primo che + congiuntivo."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Vorrei un lavoro che mi ___ più tempo libero.",
+    "options": [
+     "lasciasse",
+     "lascia",
+     "lasci"
+    ],
+    "answer": "lasciasse",
+    "explain": "Nach vorrei → congiuntivo imperfetto."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Non ho niente che ti ___ (stare) bene.",
+    "answer": [
+     "stia"
+    ],
+    "explain": "Verneinung → stia."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "È la persona più onesta che io ___.",
+    "options": [
+     "conosca",
+     "conosco",
+     "conoscevo"
+    ],
+    "answer": "conosca",
+    "explain": "Superlativ → conosca."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "C'è qualcuno che ___ una penna?",
+    "options": [
+     "abbia",
+     "ha",
+     "avrebbe"
+    ],
+    "answer": "abbia",
+    "explain": "Frage nach Unbekanntem → abbia."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Era l'ultimo treno che ___ quella sera.",
+    "options": [
+     "partisse",
+     "parte",
+     "parta"
+    ],
+    "answer": "partisse",
+    "explain": "Vergangenheit + l'ultimo → partisse."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "Cerchiamo un hotel che ___ (accettare) cani.",
+    "answer": [
+     "accetti"
+    ],
+    "explain": "Gesucht → accetti."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "Non conosco nessuno che ___ così bene.",
+    "options": [
+     "cucini",
+     "cucina",
+     "cucinerà"
+    ],
+    "answer": "cucini",
+    "explain": "Verneinung → cucini."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "È il miglior caffè che ___ mai bevuto.",
+    "options": [
+     "abbia",
+     "ho",
+     "avrei"
+    ],
+    "answer": "abbia",
+    "explain": "Superlativ → abbia."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "Hai un amico che ___ (parlare) cinese? (Frage nach Unbekanntem)",
+    "answer": [
+     "parli"
+    ],
+    "explain": "Gesucht → parli."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Lavoro con una collega che ___ tre lingue.",
+    "options": [
+     "parla",
+     "parli",
+     "parlasse"
+    ],
+    "answer": "parla",
+    "explain": "Reale Person → Indikativ."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Era l'unica soluzione che ___ senso.",
+    "options": [
+     "avesse",
+     "ha",
+     "abbia"
+    ],
+    "answer": "avesse",
+    "explain": "Vergangenheit, l'unica → avesse."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Non c'era niente che ___ fare.",
+    "options": [
+     "potessimo",
+     "possiamo",
+     "potevamo"
+    ],
+    "answer": "potessimo",
+    "explain": "Vergangenheit + Verneinung → potessimo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-dislocazione",
+  "title": "Betonen durch Umstellung: Il caffè lo prendo amaro",
+  "level": "C1",
+  "summary": "Gesprochenes Italienisch: Thema nach vorn oder hinten – mit Pronomen.",
+  "explanation": [
+   "Linksversetzung: Das Objekt steht vorne, ein Pronomen wiederholt es: La pizza la mangio volentieri. I biglietti li ho comprati io.",
+   "Rechtsversetzung: Pronomen zuerst, Objekt am Ende: Lo prendi tu il pane? L'hai visto il film?",
+   "Mit ne / ci: Di pane ne compro due chili. A Roma ci vado domani.",
+   "Betonung des Subjekts durch Stellung am Ende: L'ha fatto Marco. (Marco war es.) – Sehr typisch im Gespräch, aber in formellen Texten seltener."
+  ],
+  "examples": [
+   {
+    "target": "Il vino lo porto io.",
+    "de": "Den Wein bringe ich mit."
+   },
+   {
+    "target": "Li conosci i miei genitori?",
+    "de": "Kennst du meine Eltern?"
+   },
+   {
+    "target": "Di tempo ne ho poco.",
+    "de": "Zeit habe ich wenig."
+   },
+   {
+    "target": "A Venezia non ci sono mai stato.",
+    "de": "In Venedig war ich noch nie."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "La torta ___ ho fatta io.",
+    "options": [
+     "l'",
+     "lo",
+     "le"
+    ],
+    "answer": "l'",
+    "explain": "la torta → la → l' vor ho."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "I compiti ___ hai finiti?",
+    "options": [
+     "li",
+     "le",
+     "lo"
+    ],
+    "answer": "li",
+    "explain": "i compiti → li."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "Le chiavi ___ ho dimenticate in macchina.",
+    "options": [
+     "le",
+     "li",
+     "la"
+    ],
+    "answer": "le",
+    "explain": "le chiavi → le."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "Il pane ___ compri tu? (Pronomen)",
+    "answer": [
+     "lo"
+    ],
+    "explain": "il pane → lo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Di soldi ___ ho pochi.",
+    "options": [
+     "ne",
+     "li",
+     "ci"
+    ],
+    "answer": "ne",
+    "explain": "Menge → ne."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "A Parigi ___ sono stato due volte.",
+    "options": [
+     "ci",
+     "ne",
+     "lo"
+    ],
+    "answer": "ci",
+    "explain": "Ort → ci."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "___ conosci mia sorella?",
+    "options": [
+     "La",
+     "Lo",
+     "Le"
+    ],
+    "answer": "La",
+    "explain": "Rechtsversetzung: La conosci mia sorella?"
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Questo film ___ ho già visto.",
+    "answer": [
+     "l'"
+    ],
+    "explain": "il film → lo → l'."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Lo prendi tu ___ caffè?",
+    "options": [
+     "il",
+     "un",
+     "del"
+    ],
+    "answer": "il",
+    "explain": "Rechtsversetzung mit bestimmtem Artikel."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Agli amici ___ ho già detto.",
+    "options": [
+     "gliel'",
+     "l'",
+     "gli"
+    ],
+    "answer": "gliel'",
+    "explain": "A + Person + Sache → gliel'ho detto."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Di questo ___ parliamo dopo.",
+    "answer": [
+     "ne"
+    ],
+    "explain": "parlare di → ne."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Le foto ___ mando stasera. (dir)",
+    "options": [
+     "te le",
+     "ti le",
+     "te li"
+    ],
+    "answer": "te le",
+    "explain": "ti + le → te le."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Il conto ___ paga Marco.",
+    "options": [
+     "lo",
+     "la",
+     "gli"
+    ],
+    "answer": "lo",
+    "explain": "il conto → lo."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Al mare ___ andiamo domenica.",
+    "options": [
+     "ci",
+     "ne",
+     "lo"
+    ],
+    "answer": "ci",
+    "explain": "Ort → ci."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Le scarpe ___ ho comprate ieri.",
+    "answer": [
+     "le"
+    ],
+    "explain": "le scarpe → le."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Di vino ___ abbiamo bevuto troppo.",
+    "options": [
+     "ne",
+     "lo",
+     "ci"
+    ],
+    "answer": "ne",
+    "explain": "Menge → ne."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Li hai visti ___ ragazzi?",
+    "options": [
+     "i",
+     "gli",
+     "dei"
+    ],
+    "answer": "i",
+    "explain": "Rechtsversetzung: li … i ragazzi."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Questa cosa non ___ sapevo.",
+    "options": [
+     "la",
+     "lo",
+     "le"
+    ],
+    "answer": "la",
+    "explain": "questa cosa → la."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Tua madre ___ (Pronomen) chiami stasera?",
+    "answer": [
+     "la"
+    ],
+    "explain": "tua madre → la."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Il caffè ___ prendo amaro.",
+    "options": [
+     "lo",
+     "la",
+     "ne"
+    ],
+    "answer": "lo",
+    "explain": "il caffè → lo."
+   }
+  ]
+ },
+ {
+  "id": "it-g-formale",
+  "title": "Formell schreiben: Gentile Dottore, La ringrazio",
+  "level": "C1",
+  "summary": "E-Mails und Briefe an Behörden, Firmen und Unbekannte.",
+  "explanation": [
+   "Anrede: Gentile Signora Rossi / Gentile Dottore (Titel wichtig!) / Spettabile Ditta (an Firmen). Schluss: Cordiali saluti / Distinti saluti.",
+   "Sie-Form mit Lei (oft großgeschrieben in Briefen): La ringrazio, Le scrivo, Le sarei grato se …",
+   "Höflich bitten: condizionale + congiuntivo: Le sarei grato se potesse … / Vorrei sapere se fosse possibile …",
+   "Typische Wendungen: In riferimento a (bezüglich), In allegato (im Anhang), Resto in attesa di un Suo riscontro (Ich freue mich auf Ihre Antwort)."
+  ],
+  "examples": [
+   {
+    "target": "Gentile Dottoressa Bianchi,",
+    "de": "Sehr geehrte Frau Dr. Bianchi,"
+   },
+   {
+    "target": "Le scrivo in merito alla Sua offerta.",
+    "de": "Ich schreibe Ihnen bezüglich Ihres Angebots."
+   },
+   {
+    "target": "Le sarei grato se potesse rispondermi entro venerdì.",
+    "de": "Ich wäre Ihnen dankbar, wenn Sie mir bis Freitag antworten könnten."
+   },
+   {
+    "target": "In attesa di un Suo cortese riscontro, porgo distinti saluti.",
+    "de": "In Erwartung Ihrer freundlichen Antwort verbleibe ich mit freundlichen Grüßen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "___ Signor Rossi,",
+    "options": [
+     "Gentile",
+     "Caro mio",
+     "Ciao"
+    ],
+    "answer": "Gentile",
+    "explain": "Formelle Anrede → Gentile."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "___ Ditta, (an eine Firma)",
+    "options": [
+     "Spettabile",
+     "Gentilissimo",
+     "Cara"
+    ],
+    "answer": "Spettabile",
+    "explain": "An Firmen → Spettabile (Spett.le)."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "___ ringrazio per la Sua risposta.",
+    "options": [
+     "La",
+     "Ti",
+     "Le"
+    ],
+    "answer": "La",
+    "explain": "ringraziare qualcuno → La ringrazio (Akkusativ)."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "___ scrivo per chiedere informazioni. (Ihnen)",
+    "answer": [
+     "Le"
+    ],
+    "explain": "scrivere a qualcuno → Le scrivo."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "Le sarei grato se ___ inviarmi il modulo.",
+    "options": [
+     "potesse",
+     "può",
+     "potrebbe"
+    ],
+    "answer": "potesse",
+    "explain": "se + congiuntivo imperfetto."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "In ___ trova il mio curriculum.",
+    "options": [
+     "allegato",
+     "allegata",
+     "attaccato"
+    ],
+    "answer": "allegato",
+    "explain": "In allegato = im Anhang."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "Resto in attesa di un Suo ___.",
+    "options": [
+     "riscontro",
+     "risponde",
+     "ritorno indietro"
+    ],
+    "answer": "riscontro",
+    "explain": "riscontro = Rückmeldung."
+   },
+   {
+    "id": "8",
+    "type": "input",
+    "prompt": "Cordiali ___ (Grüße)",
+    "answer": [
+     "saluti"
+    ],
+    "explain": "Cordiali saluti."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "In ___ alla Sua email del 3 maggio, …",
+    "options": [
+     "riferimento",
+     "riferita",
+     "riguardo di"
+    ],
+    "answer": "riferimento",
+    "explain": "In riferimento a = bezugnehmend auf."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Vorrei sapere se ___ possibile cambiare la data.",
+    "options": [
+     "fosse",
+     "è stato",
+     "sarà"
+    ],
+    "answer": "fosse",
+    "explain": "Höflich → fosse."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "La ___ cordialmente.",
+    "options": [
+     "saluto",
+     "saluta",
+     "salutiamo te"
+    ],
+    "answer": "saluto",
+    "explain": "La saluto cordialmente = Mit freundlichen Grüßen."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Le ___ (chiedere) gentilmente di rispondere entro lunedì.",
+    "answer": [
+     "chiedo",
+     "chiederei"
+    ],
+    "explain": "Le chiedo / Le chiederei gentilmente."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Mi ___ presentare: sono Alex Meyer.",
+    "options": [
+     "permetta di",
+     "permetti di",
+     "lasci a"
+    ],
+    "answer": "permetta di",
+    "explain": "Mi permetta di = Gestatten Sie mir."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Gentile ___ , (an eine Ärztin)",
+    "options": [
+     "Dottoressa",
+     "Dottora",
+     "Dottore"
+    ],
+    "answer": "Dottoressa",
+    "explain": "Ärztin → Dottoressa."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Distinti ___ (Grüße)",
+    "answer": [
+     "saluti"
+    ],
+    "explain": "Distinti saluti = sehr formell."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Rimango a ___ disposizione per ulteriori informazioni.",
+    "options": [
+     "Sua",
+     "tua",
+     "vostra di"
+    ],
+    "answer": "Sua",
+    "explain": "a Sua disposizione = zu Ihrer Verfügung."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "La prego di ___ il modulo firmato.",
+    "options": [
+     "restituire",
+     "restituisce",
+     "restituito"
+    ],
+    "answer": "restituire",
+    "explain": "La prego di + Infinitiv."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Con la presente ___ comunico che …",
+    "options": [
+     "Le",
+     "La",
+     "Ti"
+    ],
+    "answer": "Le",
+    "explain": "comunicare a qualcuno → Le comunico."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Ringraziando___ anticipatamente, … (Ihnen, angehängt)",
+    "answer": [
+     "La"
+    ],
+    "explain": "Ringraziandola anticipatamente = Vielen Dank im Voraus."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ Professore, (Anrede an einen Professor)",
+    "options": [
+     "Egregio",
+     "Caro bello",
+     "Spettabile"
+    ],
+    "answer": "Egregio",
+    "explain": "Egregio = sehr geehrter (sehr formell)."
+   }
+  ]
+ },
+ {
+  "id": "it-g-alterati",
+  "title": "Klein, groß, hässlich: -ino, -one, -accio",
+  "level": "C1",
+  "summary": "Endungen, die Wörtern eine Farbe geben – sehr typisch für gesprochenes Italienisch.",
+  "explanation": [
+   "Verkleinerung / Zärtlichkeit: -ino, -etto, -ello: gatto → gattino, casa → casetta, paese → paesello. Auch: un attimino (ein Momentchen).",
+   "Vergrößerung: -one (oft männlich, auch bei weiblichen Wörtern): libro → librone, porta → portone (großes Tor), naso → nasone.",
+   "Abwertend: -accio: tempo → tempaccio (Mistwetter), parola → parolaccia (Schimpfwort), ragazzo → ragazzaccio.",
+   "Achtung: Manche sind eigene Wörter geworden: cerotto (Pflaster), telefonino (Handy), spaghettini, mattone (Ziegel), panino (Brötchen)."
+  ],
+  "examples": [
+   {
+    "target": "Che bel gattino!",
+    "de": "Was für ein süßes Kätzchen!"
+   },
+   {
+    "target": "Aspetta un attimino.",
+    "de": "Warte einen kleinen Moment."
+   },
+   {
+    "target": "Che tempaccio oggi!",
+    "de": "So ein Mistwetter heute!"
+   },
+   {
+    "target": "Non dire parolacce!",
+    "de": "Sag keine Schimpfwörter!"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1",
+    "type": "choice",
+    "prompt": "un piccolo gatto → un ___",
+    "options": [
+     "gattino",
+     "gattone",
+     "gattaccio"
+    ],
+    "answer": "gattino",
+    "explain": "-ino = klein/süß."
+   },
+   {
+    "id": "2",
+    "type": "choice",
+    "prompt": "un tempo brutto → un ___",
+    "options": [
+     "tempaccio",
+     "tempino",
+     "tempone"
+    ],
+    "answer": "tempaccio",
+    "explain": "-accio = schlecht/hässlich."
+   },
+   {
+    "id": "3",
+    "type": "choice",
+    "prompt": "una grande porta → un ___",
+    "options": [
+     "portone",
+     "portina",
+     "portaccia"
+    ],
+    "answer": "portone",
+    "explain": "-one = groß (Tor)."
+   },
+   {
+    "id": "4",
+    "type": "input",
+    "prompt": "una piccola casa → una ___",
+    "answer": [
+     "casetta",
+     "casina"
+    ],
+    "explain": "-etta / -ina = klein."
+   },
+   {
+    "id": "5",
+    "type": "choice",
+    "prompt": "una parola volgare → una ___",
+    "options": [
+     "parolaccia",
+     "parolina",
+     "parolona"
+    ],
+    "answer": "parolaccia",
+    "explain": "parolaccia = Schimpfwort."
+   },
+   {
+    "id": "6",
+    "type": "choice",
+    "prompt": "Aspetta un ___ ! (ein Momentchen)",
+    "options": [
+     "attimino",
+     "attimone",
+     "attimaccio"
+    ],
+    "answer": "attimino",
+    "explain": "un attimino = einen kleinen Moment."
+   },
+   {
+    "id": "7",
+    "type": "input",
+    "prompt": "un piccolo libro → un ___",
+    "answer": [
+     "libretto",
+     "librino"
+    ],
+    "explain": "libretto = Büchlein (auch: Heft)."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "un grande libro → un ___",
+    "options": [
+     "librone",
+     "libretto",
+     "libraccio"
+    ],
+    "answer": "librone",
+    "explain": "-one = groß."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Che ___ ! Ha mangiato tutta la torta. (großer Esser)",
+    "options": [
+     "mangione",
+     "mangino",
+     "mangetto"
+    ],
+    "answer": "mangione",
+    "explain": "mangione = Vielfraß."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Il ___ (Handy)",
+    "options": [
+     "telefonino",
+     "telefonone",
+     "telefonaccio"
+    ],
+    "answer": "telefonino",
+    "explain": "telefonino = Handy (eigenes Wort)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "una piccola finestra → una ___",
+    "answer": [
+     "finestrella",
+     "finestrina"
+    ],
+    "explain": "-ella / -ina = klein."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "un ragazzo cattivo → un ___",
+    "options": [
+     "ragazzaccio",
+     "ragazzino",
+     "ragazzone"
+    ],
+    "answer": "ragazzaccio",
+    "explain": "-accio = böse/frech."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Un ___ per favore! (Brötchen)",
+    "options": [
+     "panino",
+     "panone",
+     "panaccio"
+    ],
+    "answer": "panino",
+    "explain": "panino = belegtes Brötchen."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Che bel ___ ! (Baby, ganz klein)",
+    "options": [
+     "bambinello",
+     "bambinaccio",
+     "bambinone"
+    ],
+    "answer": "bambinello",
+    "explain": "-ello = klein und zärtlich."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "una grande donna (kräftig) → un ___",
+    "answer": [
+     "donnone"
+    ],
+    "explain": "-one macht das Wort oft männlich: un donnone."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "un po' → un ___ (ein klitzekleines bisschen)",
+    "options": [
+     "pochino",
+     "pocone",
+     "pocaccio"
+    ],
+    "answer": "pochino",
+    "explain": "un pochino."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Abito in un ___ di montagna. (kleines Dorf)",
+    "options": [
+     "paesino",
+     "paesone",
+     "paesaccio"
+    ],
+    "answer": "paesino",
+    "explain": "paesino = Dörfchen."
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "un brutto film → un ___",
+    "answer": [
+     "filmaccio"
+    ],
+    "explain": "-accio = schlecht."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Un ___ di vino? (ein Gläschen)",
+    "options": [
+     "bicchierino",
+     "bicchierone",
+     "bicchieraccio"
+    ],
+    "answer": "bicchierino",
+    "explain": "bicchierino = Gläschen (oft Schnaps)."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Che ___ ! Ha un naso enorme.",
+    "options": [
+     "nasone",
+     "nasino",
+     "nasaccio"
+    ],
+    "answer": "nasone",
+    "explain": "nasone = große Nase / Person mit großer Nase."
+   }
+  ]
  }
 ]
