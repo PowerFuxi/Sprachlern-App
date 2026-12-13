@@ -4030,5 +4030,788 @@
   "target": "not to be underestimated",
   "example": "The risk is not to be underestimated.",
   "exampleDe": "Das Risiko ist nicht zu unterschätzen."
+ },
+ {
+  "id": "en-v449",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "ansprechen, zur Sprache bringen",
+  "target": "to bring up",
+  "example": "She brought up an interesting point.",
+  "exampleDe": "Sie hat einen interessanten Punkt angesprochen."
+ },
+ {
+  "id": "en-v450",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "ausarbeiten, klappen",
+  "target": "to work out",
+  "example": "Don't worry, it'll all work out.",
+  "exampleDe": "Keine Sorge, das wird schon klappen."
+ },
+ {
+  "id": "en-v451",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "sich herausstellen",
+  "target": "to turn out",
+  "example": "It turned out to be a great idea.",
+  "exampleDe": "Es stellte sich als tolle Idee heraus."
+ },
+ {
+  "id": "en-v452",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "aufrechterhalten, durchhalten",
+  "target": "to keep up",
+  "example": "Keep up the good work!",
+  "exampleDe": "Weiter so!"
+ },
+ {
+  "id": "en-v453",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "ausschließen",
+  "target": "to rule out",
+  "example": "We can't rule out a delay.",
+  "exampleDe": "Wir können eine Verzögerung nicht ausschließen."
+ },
+ {
+  "id": "en-v454",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "nachlassen, abflauen",
+  "target": "to wear off",
+  "example": "The painkiller is wearing off.",
+  "exampleDe": "Das Schmerzmittel lässt nach."
+ },
+ {
+  "id": "en-v455",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "wegfallen, abbrechen",
+  "target": "to drop out",
+  "example": "He dropped out of university.",
+  "exampleDe": "Er hat das Studium abgebrochen."
+ },
+ {
+  "id": "en-v456",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "sich auf etwas einlassen",
+  "target": "to go along with",
+  "example": "I'll go along with your plan.",
+  "exampleDe": "Ich mache bei deinem Plan mit."
+ },
+ {
+  "id": "en-v457",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "im Stich lassen",
+  "target": "to let down",
+  "example": "I won't let you down.",
+  "exampleDe": "Ich lasse dich nicht im Stich."
+ },
+ {
+  "id": "en-v458",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "hinauslaufen auf",
+  "target": "to boil down to",
+  "example": "It all boils down to money.",
+  "exampleDe": "Am Ende läuft alles aufs Geld hinaus."
+ },
+ {
+  "id": "en-v459",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "sich anhäufen",
+  "target": "to pile up",
+  "example": "The work is piling up.",
+  "exampleDe": "Die Arbeit stapelt sich."
+ },
+ {
+  "id": "en-v460",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "nachgeben",
+  "target": "to give in",
+  "example": "In the end, I gave in.",
+  "exampleDe": "Am Ende habe ich nachgegeben."
+ },
+ {
+  "id": "en-v461",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "zählen, viel wert sein",
+  "target": "to count for",
+  "example": "Experience counts for a lot.",
+  "exampleDe": "Erfahrung zählt viel."
+ },
+ {
+  "id": "en-v462",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "durchziehen",
+  "target": "to follow through",
+  "example": "You need to follow through on your promises.",
+  "exampleDe": "Du musst deine Versprechen auch umsetzen."
+ },
+ {
+  "id": "en-v463",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "abschwächen, herunterspielen",
+  "target": "to play down",
+  "example": "The government played down the risks.",
+  "exampleDe": "Die Regierung hat die Risiken heruntergespielt."
+ },
+ {
+  "id": "en-v464",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "ausweichen, aus dem Weg gehen",
+  "target": "to shy away from",
+  "example": "Don't shy away from difficult conversations.",
+  "exampleDe": "Geh schwierigen Gesprächen nicht aus dem Weg."
+ },
+ {
+  "id": "en-v465",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "stoßen auf",
+  "target": "to come across",
+  "example": "I came across an old photo.",
+  "exampleDe": "Ich bin auf ein altes Foto gestoßen."
+ },
+ {
+  "id": "en-v466",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "sich beruhigen",
+  "target": "to calm down",
+  "example": "Calm down, it's not that bad.",
+  "exampleDe": "Beruhig dich, so schlimm ist es nicht."
+ },
+ {
+  "id": "en-v467",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "vorankommen",
+  "target": "to get ahead",
+  "example": "You have to work hard to get ahead.",
+  "exampleDe": "Man muss hart arbeiten, um voranzukommen."
+ },
+ {
+  "id": "en-v468",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "aufholen",
+  "target": "to catch up",
+  "example": "I need to catch up on my emails.",
+  "exampleDe": "Ich muss meine E-Mails aufholen."
+ },
+ {
+  "id": "en-v469",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "verzichten, auskommen ohne",
+  "target": "to do without",
+  "example": "I can't do without coffee.",
+  "exampleDe": "Ohne Kaffee komme ich nicht aus."
+ },
+ {
+  "id": "en-v470",
+  "topic": "Phrasal Verbs C1",
+  "level": "C1",
+  "de": "sich zurückziehen",
+  "target": "to back out",
+  "example": "They backed out of the deal.",
+  "exampleDe": "Sie sind aus dem Deal ausgestiegen."
+ },
+ {
+  "id": "en-v471",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "ernsthafte Bedenken",
+  "target": "serious reservations",
+  "example": "I have serious reservations about it.",
+  "exampleDe": "Ich habe ernsthafte Bedenken dagegen."
+ },
+ {
+  "id": "en-v472",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "eine steile Lernkurve",
+  "target": "a steep learning curve",
+  "example": "The new job has a steep learning curve.",
+  "exampleDe": "Im neuen Job lernt man in kurzer Zeit sehr viel."
+ },
+ {
+  "id": "en-v473",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "weit verbreitet",
+  "target": "widespread",
+  "example": "There's widespread concern about prices.",
+  "exampleDe": "Es gibt weit verbreitete Sorge wegen der Preise."
+ },
+ {
+  "id": "en-v474",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "hart umkämpft",
+  "target": "highly competitive",
+  "example": "It's a highly competitive market.",
+  "exampleDe": "Es ist ein hart umkämpfter Markt."
+ },
+ {
+  "id": "en-v475",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "eine Frist versäumen",
+  "target": "to miss a deadline",
+  "example": "We can't afford to miss another deadline.",
+  "exampleDe": "Wir können es uns nicht leisten, noch eine Frist zu versäumen."
+ },
+ {
+  "id": "en-v476",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "Maßnahmen ergreifen",
+  "target": "to take measures",
+  "example": "The city took measures against pollution.",
+  "exampleDe": "Die Stadt hat Maßnahmen gegen die Verschmutzung ergriffen."
+ },
+ {
+  "id": "en-v477",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "Zweifel aufkommen lassen",
+  "target": "to raise doubts",
+  "example": "The report raises doubts about the plan.",
+  "exampleDe": "Der Bericht lässt Zweifel am Plan aufkommen."
+ },
+ {
+  "id": "en-v478",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "eine Lücke schließen",
+  "target": "to bridge the gap",
+  "example": "We need to bridge the gap between theory and practice.",
+  "exampleDe": "Wir müssen die Lücke zwischen Theorie und Praxis schließen."
+ },
+ {
+  "id": "en-v479",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "Fuß fassen",
+  "target": "to gain a foothold",
+  "example": "They're trying to gain a foothold in Asia.",
+  "exampleDe": "Sie versuchen, in Asien Fuß zu fassen."
+ },
+ {
+  "id": "en-v480",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "auf Widerstand stoßen",
+  "target": "to meet with resistance",
+  "example": "The plan met with resistance.",
+  "exampleDe": "Der Plan stieß auf Widerstand."
+ },
+ {
+  "id": "en-v481",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "großen Wert legen auf",
+  "target": "to set great store by",
+  "example": "My parents set great store by good manners.",
+  "exampleDe": "Meine Eltern legen großen Wert auf gute Manieren."
+ },
+ {
+  "id": "en-v482",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "in Frage stellen",
+  "target": "to call into question",
+  "example": "This calls his honesty into question.",
+  "exampleDe": "Das stellt seine Ehrlichkeit in Frage."
+ },
+ {
+  "id": "en-v483",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "zur Geltung kommen",
+  "target": "to come into its own",
+  "example": "The garden really comes into its own in spring.",
+  "exampleDe": "Im Frühling kommt der Garten richtig zur Geltung."
+ },
+ {
+  "id": "en-v484",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "ein offenes Ohr haben",
+  "target": "to lend an ear",
+  "example": "Thanks for lending an ear.",
+  "exampleDe": "Danke, dass du mir zugehört hast."
+ },
+ {
+  "id": "en-v485",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "ein Auge zudrücken",
+  "target": "to turn a blind eye",
+  "example": "The teacher turned a blind eye.",
+  "exampleDe": "Der Lehrer hat ein Auge zugedrückt."
+ },
+ {
+  "id": "en-v486",
+  "topic": "Kollokationen C1",
+  "level": "C1",
+  "de": "etwas in Angriff nehmen",
+  "target": "to get to grips with",
+  "example": "I'm still getting to grips with the new system.",
+  "exampleDe": "Ich arbeite mich noch ins neue System ein."
+ },
+ {
+  "id": "en-v487",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "allgegenwärtig",
+  "target": "ubiquitous",
+  "example": "Smartphones have become ubiquitous.",
+  "exampleDe": "Smartphones sind allgegenwärtig geworden."
+ },
+ {
+  "id": "en-v488",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "pragmatisch",
+  "target": "pragmatic",
+  "example": "We need a pragmatic solution.",
+  "exampleDe": "Wir brauchen eine pragmatische Lösung."
+ },
+ {
+  "id": "en-v489",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "ausgewogen, differenziert",
+  "target": "nuanced",
+  "example": "She gave a nuanced answer.",
+  "exampleDe": "Sie gab eine differenzierte Antwort."
+ },
+ {
+  "id": "en-v490",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "unvermeidlich",
+  "target": "inevitable",
+  "example": "Change is inevitable.",
+  "exampleDe": "Veränderung ist unvermeidlich."
+ },
+ {
+  "id": "en-v491",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "unerbittlich, unermüdlich",
+  "target": "relentless",
+  "example": "The pressure was relentless.",
+  "exampleDe": "Der Druck war unerbittlich."
+ },
+ {
+  "id": "en-v492",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "widerstandsfähig",
+  "target": "resilient",
+  "example": "Children are remarkably resilient.",
+  "exampleDe": "Kinder sind bemerkenswert widerstandsfähig."
+ },
+ {
+  "id": "en-v493",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "willkürlich",
+  "target": "arbitrary",
+  "example": "The rules seem completely arbitrary.",
+  "exampleDe": "Die Regeln wirken völlig willkürlich."
+ },
+ {
+  "id": "en-v494",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "akribisch",
+  "target": "meticulous",
+  "example": "She's meticulous about details.",
+  "exampleDe": "Sie ist akribisch bei Details."
+ },
+ {
+  "id": "en-v495",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "redselig, geschwätzig",
+  "target": "talkative",
+  "example": "He's not very talkative in the mornings.",
+  "exampleDe": "Morgens ist er nicht sehr gesprächig."
+ },
+ {
+  "id": "en-v496",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "lakonisch, wortkarg",
+  "target": "laconic",
+  "example": "His laconic reply made everyone laugh.",
+  "exampleDe": "Seine lakonische Antwort brachte alle zum Lachen."
+ },
+ {
+  "id": "en-v497",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "nachsichtig",
+  "target": "lenient",
+  "example": "The judge was surprisingly lenient.",
+  "exampleDe": "Die Richterin war überraschend milde."
+ },
+ {
+  "id": "en-v498",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "grundlegend",
+  "target": "fundamental",
+  "example": "There's a fundamental flaw in the plan.",
+  "exampleDe": "Der Plan hat einen grundlegenden Fehler."
+ },
+ {
+  "id": "en-v499",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "wechselhaft, launisch",
+  "target": "fickle",
+  "example": "British weather is notoriously fickle.",
+  "exampleDe": "Das britische Wetter ist bekanntlich launisch."
+ },
+ {
+  "id": "en-v500",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "bescheiden",
+  "target": "modest",
+  "example": "He's very modest about his success.",
+  "exampleDe": "Er ist sehr bescheiden, was seinen Erfolg angeht."
+ },
+ {
+  "id": "en-v501",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "herablassend",
+  "target": "condescending",
+  "example": "Don't be so condescending!",
+  "exampleDe": "Sei nicht so herablassend!"
+ },
+ {
+  "id": "en-v502",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "eitel",
+  "target": "vain",
+  "example": "He's terribly vain about his hair.",
+  "exampleDe": "Er ist schrecklich eitel, was seine Haare angeht."
+ },
+ {
+  "id": "en-v503",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "einfallsreich",
+  "target": "resourceful",
+  "example": "She's incredibly resourceful.",
+  "exampleDe": "Sie ist unglaublich findig."
+ },
+ {
+  "id": "en-v504",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "schlagfertig",
+  "target": "quick-witted",
+  "example": "You need to be quick-witted in debates.",
+  "exampleDe": "In Debatten muss man schlagfertig sein."
+ },
+ {
+  "id": "en-v505",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "verblüfft",
+  "target": "baffled",
+  "example": "I was completely baffled.",
+  "exampleDe": "Ich war völlig verblüfft."
+ },
+ {
+  "id": "en-v506",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "entsetzt",
+  "target": "appalled",
+  "example": "We were appalled by the conditions.",
+  "exampleDe": "Wir waren entsetzt über die Zustände."
+ },
+ {
+  "id": "en-v507",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "überwältigend",
+  "target": "overwhelming",
+  "example": "The response was overwhelming.",
+  "exampleDe": "Die Resonanz war überwältigend."
+ },
+ {
+  "id": "en-v508",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "die Erkenntnis",
+  "target": "insight",
+  "example": "It gave me a new insight.",
+  "exampleDe": "Es hat mir eine neue Erkenntnis gebracht."
+ },
+ {
+  "id": "en-v509",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "der Vorwand",
+  "target": "pretext",
+  "example": "He left on the pretext of feeling ill.",
+  "exampleDe": "Er ging unter dem Vorwand, sich krank zu fühlen."
+ },
+ {
+  "id": "en-v510",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "der Rückschlag",
+  "target": "setback",
+  "example": "It's just a temporary setback.",
+  "exampleDe": "Das ist nur ein vorübergehender Rückschlag."
+ },
+ {
+  "id": "en-v511",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "der Meilenstein",
+  "target": "milestone",
+  "example": "Reaching C2 is a real milestone.",
+  "exampleDe": "C2 zu erreichen ist ein echter Meilenstein."
+ },
+ {
+  "id": "en-v512",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "die Gratwanderung",
+  "target": "balancing act",
+  "example": "Work and family is a constant balancing act.",
+  "exampleDe": "Arbeit und Familie ist eine ständige Gratwanderung."
+ },
+ {
+  "id": "en-v513",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "der Nachgeschmack",
+  "target": "aftertaste",
+  "example": "The whole affair left a bitter aftertaste.",
+  "exampleDe": "Die ganze Sache hinterließ einen bitteren Nachgeschmack."
+ },
+ {
+  "id": "en-v514",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "die Nuance",
+  "target": "nuance",
+  "example": "He misses the nuances of the language.",
+  "exampleDe": "Ihm entgehen die Feinheiten der Sprache."
+ },
+ {
+  "id": "en-v515",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "untermauern, stützen",
+  "target": "to underpin",
+  "example": "Trust underpins every good relationship.",
+  "exampleDe": "Vertrauen ist die Basis jeder guten Beziehung."
+ },
+ {
+  "id": "en-v516",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "verdeutlichen, unterstreichen",
+  "target": "to underscore",
+  "example": "The crisis underscores the need for reform.",
+  "exampleDe": "Die Krise unterstreicht die Notwendigkeit von Reformen."
+ },
+ {
+  "id": "en-v517",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "abwägen",
+  "target": "to weigh up",
+  "example": "Let's weigh up the options.",
+  "exampleDe": "Lass uns die Optionen abwägen."
+ },
+ {
+  "id": "en-v518",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "herumdrucksen",
+  "target": "to hum and haw",
+  "example": "Stop humming and hawing and decide!",
+  "exampleDe": "Hör auf herumzudrucksen und entscheide dich!"
+ },
+ {
+  "id": "en-v519",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "ausweichen (Frage)",
+  "target": "to dodge",
+  "example": "The minister dodged the question.",
+  "exampleDe": "Der Minister wich der Frage aus."
+ },
+ {
+  "id": "en-v520",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "sich durchwursteln",
+  "target": "to muddle through",
+  "example": "We'll muddle through somehow.",
+  "exampleDe": "Wir wursteln uns schon irgendwie durch."
+ },
+ {
+  "id": "en-v521",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "meckern",
+  "target": "to grumble",
+  "example": "He's always grumbling about something.",
+  "exampleDe": "Er meckert ständig über irgendwas."
+ },
+ {
+  "id": "en-v522",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "schwärmen von",
+  "target": "to rave about",
+  "example": "Everyone's raving about the new café.",
+  "exampleDe": "Alle schwärmen von dem neuen Café."
+ },
+ {
+  "id": "en-v523",
+  "topic": "Gehobener Wortschatz C2",
+  "level": "C2",
+  "de": "zögern, zaudern",
+  "target": "to dither",
+  "example": "Stop dithering and book the tickets.",
+  "exampleDe": "Hör auf zu zaudern und buch die Tickets."
+ },
+ {
+  "id": "en-v524",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "super, toll",
+  "target": "brilliant",
+  "example": "\"I got the job!\" – \"Brilliant!\"",
+  "exampleDe": "„Ich hab den Job!“ – „Super!“"
+ },
+ {
+  "id": "en-v525",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "erschöpft, k.o.",
+  "target": "knackered",
+  "example": "I'm absolutely knackered.",
+  "exampleDe": "Ich bin völlig k.o."
+ },
+ {
+  "id": "en-v526",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "pleite",
+  "target": "skint",
+  "example": "I can't come, I'm skint.",
+  "exampleDe": "Ich kann nicht mitkommen, ich bin pleite."
+ },
+ {
+  "id": "en-v527",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "quatschen",
+  "target": "to natter",
+  "example": "We nattered for hours.",
+  "exampleDe": "Wir haben stundenlang gequatscht."
+ },
+ {
+  "id": "en-v528",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "Schlange stehen",
+  "target": "to queue up",
+  "example": "Brits love to queue up.",
+  "exampleDe": "Briten stehen gern Schlange."
+ },
+ {
+  "id": "en-v529",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "Kumpel",
+  "target": "mate",
+  "example": "Cheers, mate!",
+  "exampleDe": "Danke, Kumpel!"
+ },
+ {
+  "id": "en-v530",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "Danke / Prost",
+  "target": "cheers",
+  "example": "Cheers for the help!",
+  "exampleDe": "Danke für die Hilfe!"
+ },
+ {
+  "id": "en-v531",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "platt, sprachlos",
+  "target": "gobsmacked",
+  "example": "I was gobsmacked when I heard.",
+  "exampleDe": "Ich war platt, als ich es hörte."
+ },
+ {
+  "id": "en-v532",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "ein Schnäppchen",
+  "target": "a bargain",
+  "example": "It was an absolute bargain.",
+  "exampleDe": "Das war ein echtes Schnäppchen."
+ },
+ {
+  "id": "en-v533",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "vermasseln",
+  "target": "to mess up",
+  "example": "I completely messed up the presentation.",
+  "exampleDe": "Ich habe die Präsentation total vermasselt."
+ },
+ {
+  "id": "en-v534",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "Das ist mir egal.",
+  "target": "I couldn't care less.",
+  "example": "Honestly, I couldn't care less.",
+  "exampleDe": "Ehrlich gesagt ist mir das völlig egal."
+ },
+ {
+  "id": "en-v535",
+  "topic": "Umgangssprache (UK)",
+  "level": "C2",
+  "de": "Nicht schlecht!",
+  "target": "Not too shabby!",
+  "example": "A promotion? Not too shabby!",
+  "exampleDe": "Eine Beförderung? Nicht schlecht!"
  }
 ]
