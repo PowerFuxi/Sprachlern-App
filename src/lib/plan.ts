@@ -72,7 +72,7 @@ export function buildPlan(content: LangContent, p: Progress, now = new Date()): 
       kind: 'review',
       title: dueCount > 0 ? `${dueCount} Wörter wiederholen` : 'Wiederholung erledigt',
       reason: dueCount > 40
-        ? 'Ziemlich viele fällige Wörter. Heute zuerst den Stapel abbauen, dafür weniger neue Wörter.'
+        ? 'Ziemlich viele Wörter zum Wiederholen. Heute zuerst die wiederholen, dafür weniger neue Wörter.'
         : 'Diese Wörter würdest du sonst bald vergessen. Genau jetzt ist der beste Moment.',
       done: dueCount === 0,
       count: dueCount,
