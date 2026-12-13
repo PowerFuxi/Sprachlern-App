@@ -23155,5 +23155,1238 @@
   "target": "Dov'è il bagno?",
   "example": "Scusi, dov'è il bagno?",
   "exampleDe": "Entschuldigung, wo ist die Toilette?"
+ },
+ {
+  "id": "it-v2574",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "die Mama",
+  "target": "la mamma",
+  "example": "La mamma è in cucina.",
+  "exampleDe": "Mama ist in der Küche."
+ },
+ {
+  "id": "it-v2575",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "der Papa",
+  "target": "il papà",
+  "example": "Il papà lavora a Roma.",
+  "exampleDe": "Papa arbeitet in Rom."
+ },
+ {
+  "id": "it-v2576",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "die Eltern (Mama & Papa)",
+  "target": "mamma e papà",
+  "example": "Mamma e papà sono in vacanza.",
+  "exampleDe": "Mama und Papa sind im Urlaub."
+ },
+ {
+  "id": "it-v2577",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "das Kind",
+  "target": "il figlio, la figlia",
+  "example": "Ho un figlio e una figlia.",
+  "exampleDe": "Ich habe einen Sohn und eine Tochter."
+ },
+ {
+  "id": "it-v2578",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "die Kinder",
+  "target": "i bambini",
+  "example": "I bambini giocano in giardino.",
+  "exampleDe": "Die Kinder spielen im Garten."
+ },
+ {
+  "id": "it-v2579",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "die Geschwister",
+  "target": "i fratelli",
+  "example": "Hai fratelli?",
+  "exampleDe": "Hast du Geschwister?"
+ },
+ {
+  "id": "it-v2580",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "der Freund (Kumpel)",
+  "target": "l'amico del cuore",
+  "example": "È il mio amico del cuore.",
+  "exampleDe": "Er ist mein bester Freund."
+ },
+ {
+  "id": "it-v2581",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "die Wohnung (klein)",
+  "target": "il bilocale",
+  "example": "Abito in un bilocale.",
+  "exampleDe": "Ich wohne in einer Zweizimmerwohnung."
+ },
+ {
+  "id": "it-v2582",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "das Haus (Zuhause)",
+  "target": "a casa mia",
+  "example": "Vieni a casa mia?",
+  "exampleDe": "Kommst du zu mir nach Hause?"
+ },
+ {
+  "id": "it-v2583",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "das Zimmer",
+  "target": "la stanza",
+  "example": "La mia stanza è piccola.",
+  "exampleDe": "Mein Zimmer ist klein."
+ },
+ {
+  "id": "it-v2584",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "der Tisch (Esstisch)",
+  "target": "la tavola",
+  "example": "A tavola!",
+  "exampleDe": "Essen ist fertig!"
+ },
+ {
+  "id": "it-v2585",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "das Bett (Doppel-)",
+  "target": "il letto matrimoniale",
+  "example": "Un letto matrimoniale.",
+  "exampleDe": "Ein Doppelbett."
+ },
+ {
+  "id": "it-v2586",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "der Schlüssel (Haus)",
+  "target": "le chiavi di casa",
+  "example": "Hai le chiavi di casa?",
+  "exampleDe": "Hast du die Hausschlüssel?"
+ },
+ {
+  "id": "it-v2587",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "das Licht anmachen",
+  "target": "accendere la luce",
+  "example": "Accendi la luce, per favore.",
+  "exampleDe": "Mach bitte das Licht an."
+ },
+ {
+  "id": "it-v2588",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "der Hund",
+  "target": "il cane",
+  "example": "Ho un cane.",
+  "exampleDe": "Ich habe einen Hund."
+ },
+ {
+  "id": "it-v2589",
+  "topic": "Familie & Zuhause A1",
+  "level": "A1",
+  "de": "die Katze",
+  "target": "il gatto",
+  "example": "Il gatto dorme.",
+  "exampleDe": "Die Katze schläft."
+ },
+ {
+  "id": "it-v2590",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "das Wasser (Glas)",
+  "target": "un bicchiere d'acqua",
+  "example": "Un bicchiere d'acqua, per favore.",
+  "exampleDe": "Ein Glas Wasser, bitte."
+ },
+ {
+  "id": "it-v2591",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "der Kaffee (Espresso)",
+  "target": "un caffè",
+  "example": "Un caffè, per favore.",
+  "exampleDe": "Einen Espresso, bitte."
+ },
+ {
+  "id": "it-v2592",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "der Milchkaffee",
+  "target": "il caffellatte",
+  "example": "Un caffellatte caldo.",
+  "exampleDe": "Einen heißen Milchkaffee."
+ },
+ {
+  "id": "it-v2593",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "das Brot mit",
+  "target": "il panino con",
+  "example": "Un panino con il formaggio.",
+  "exampleDe": "Ein Brötchen mit Käse."
+ },
+ {
+  "id": "it-v2594",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "die Pizza",
+  "target": "la pizza",
+  "example": "Una pizza margherita.",
+  "exampleDe": "Eine Pizza Margherita."
+ },
+ {
+  "id": "it-v2595",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "die Spaghetti",
+  "target": "gli spaghetti",
+  "example": "Spaghetti al pomodoro.",
+  "exampleDe": "Spaghetti mit Tomatensoße."
+ },
+ {
+  "id": "it-v2596",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "das Steak",
+  "target": "la bistecca",
+  "example": "Una bistecca alla fiorentina.",
+  "exampleDe": "Ein Florentiner Steak."
+ },
+ {
+  "id": "it-v2597",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "der Lachs",
+  "target": "il salmone",
+  "example": "Salmone affumicato.",
+  "exampleDe": "Räucherlachs."
+ },
+ {
+  "id": "it-v2598",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "das Gemüse",
+  "target": "la verdura",
+  "example": "Mangio molta verdura.",
+  "exampleDe": "Ich esse viel Gemüse."
+ },
+ {
+  "id": "it-v2599",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "der Obstsalat",
+  "target": "la macedonia",
+  "example": "Per dolce, una macedonia.",
+  "exampleDe": "Zum Nachtisch einen Obstsalat."
+ },
+ {
+  "id": "it-v2600",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "das Ei",
+  "target": "l'uovo sodo",
+  "example": "Un uovo sodo.",
+  "exampleDe": "Ein hartgekochtes Ei."
+ },
+ {
+  "id": "it-v2601",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "das Salz",
+  "target": "il sale",
+  "example": "Passami il sale.",
+  "exampleDe": "Gib mir das Salz."
+ },
+ {
+  "id": "it-v2602",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "der Süßstoff",
+  "target": "il dolcificante",
+  "example": "Prendo il dolcificante.",
+  "exampleDe": "Ich nehme Süßstoff."
+ },
+ {
+  "id": "it-v2603",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "lecker!",
+  "target": "buono!",
+  "example": "Mmm, buono!",
+  "exampleDe": "Mmm, lecker!"
+ },
+ {
+  "id": "it-v2604",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "Ich habe Hunger.",
+  "target": "Ho fame.",
+  "example": "Ho fame, mangiamo?",
+  "exampleDe": "Ich habe Hunger, essen wir?"
+ },
+ {
+  "id": "it-v2605",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "Ich habe Durst.",
+  "target": "Ho sete.",
+  "example": "Ho sete, c'è acqua?",
+  "exampleDe": "Ich habe Durst, gibt es Wasser?"
+ },
+ {
+  "id": "it-v2606",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "Ich bin satt.",
+  "target": "Sono pieno.",
+  "example": "Basta, sono pieno.",
+  "exampleDe": "Genug, ich bin satt."
+ },
+ {
+  "id": "it-v2607",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "Noch ein …",
+  "target": "Un altro …",
+  "example": "Un altro caffè, per favore.",
+  "exampleDe": "Noch einen Kaffee, bitte."
+ },
+ {
+  "id": "it-v2608",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "Die Speisekarte, bitte.",
+  "target": "Il menù, per favore.",
+  "example": "Il menù, per favore.",
+  "exampleDe": "Die Speisekarte, bitte."
+ },
+ {
+  "id": "it-v2609",
+  "topic": "Essen A1",
+  "level": "A1",
+  "de": "Zahlen, bitte.",
+  "target": "Possiamo pagare?",
+  "example": "Scusi, possiamo pagare?",
+  "exampleDe": "Entschuldigung, können wir zahlen?"
+ },
+ {
+  "id": "it-v2610",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "die Farbe",
+  "target": "il colore",
+  "example": "Che colore ti piace?",
+  "exampleDe": "Welche Farbe magst du?"
+ },
+ {
+  "id": "it-v2611",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "schwarz",
+  "target": "nero",
+  "example": "Un caffè nero.",
+  "exampleDe": "Ein schwarzer Kaffee."
+ },
+ {
+  "id": "it-v2612",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "weiß",
+  "target": "bianco",
+  "example": "Vino bianco.",
+  "exampleDe": "Weißwein."
+ },
+ {
+  "id": "it-v2613",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "mittelgroß",
+  "target": "di statura media",
+  "example": "È di statura media.",
+  "exampleDe": "Er ist mittelgroß."
+ },
+ {
+  "id": "it-v2614",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "kräftig",
+  "target": "robusto",
+  "example": "È un uomo robusto.",
+  "exampleDe": "Er ist ein kräftiger Mann."
+ },
+ {
+  "id": "it-v2615",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "schön (Wetter)",
+  "target": "bel tempo",
+  "example": "Oggi c'è bel tempo.",
+  "exampleDe": "Heute ist schönes Wetter."
+ },
+ {
+  "id": "it-v2616",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "neu (ganz)",
+  "target": "nuovo di zecca",
+  "example": "La macchina è nuova di zecca.",
+  "exampleDe": "Das Auto ist nagelneu."
+ },
+ {
+  "id": "it-v2617",
+  "topic": "Farben & Formen A1",
+  "level": "A1",
+  "de": "gebraucht",
+  "target": "usato",
+  "example": "Ho comprato una macchina usata.",
+  "exampleDe": "Ich habe ein gebrauchtes Auto gekauft."
+ },
+ {
+  "id": "it-v2618",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "schreiben (Nachricht)",
+  "target": "scrivere un messaggio",
+  "example": "Ti scrivo un messaggio.",
+  "exampleDe": "Ich schreibe dir eine Nachricht."
+ },
+ {
+  "id": "it-v2619",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "lesen (Zeitung)",
+  "target": "leggere il giornale",
+  "example": "Leggo il giornale ogni mattina.",
+  "exampleDe": "Ich lese jeden Morgen Zeitung."
+ },
+ {
+  "id": "it-v2620",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "sprechen (Sprache)",
+  "target": "parlare una lingua",
+  "example": "Parli inglese?",
+  "exampleDe": "Sprichst du Englisch?"
+ },
+ {
+  "id": "it-v2621",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "kennen (Person)",
+  "target": "conoscere qualcuno",
+  "example": "Conosci Marco?",
+  "exampleDe": "Kennst du Marco?"
+ },
+ {
+  "id": "it-v2622",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "wissen",
+  "target": "sapere qualcosa",
+  "example": "Sai dov'è la stazione?",
+  "exampleDe": "Weißt du, wo der Bahnhof ist?"
+ },
+ {
+  "id": "it-v2623",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "können (fähig)",
+  "target": "sapere fare",
+  "example": "Sai nuotare?",
+  "exampleDe": "Kannst du schwimmen?"
+ },
+ {
+  "id": "it-v2624",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "dürfen",
+  "target": "potere (permesso)",
+  "example": "Posso entrare?",
+  "exampleDe": "Darf ich reinkommen?"
+ },
+ {
+  "id": "it-v2625",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "müssen",
+  "target": "dovere fare",
+  "example": "Devo andare.",
+  "exampleDe": "Ich muss gehen."
+ },
+ {
+  "id": "it-v2626",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "mögen (Speise)",
+  "target": "piacere (cibo)",
+  "example": "Ti piace il pesce?",
+  "exampleDe": "Magst du Fisch?"
+ },
+ {
+  "id": "it-v2627",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "nicht mögen",
+  "target": "non piacere",
+  "example": "Non mi piace il caffè.",
+  "exampleDe": "Ich mag keinen Kaffee."
+ },
+ {
+  "id": "it-v2628",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "brauchen",
+  "target": "servire (a qualcuno)",
+  "example": "Mi serve una penna.",
+  "exampleDe": "Ich brauche einen Stift."
+ },
+ {
+  "id": "it-v2629",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "dauern",
+  "target": "durare",
+  "example": "Quanto dura il film?",
+  "exampleDe": "Wie lange dauert der Film?"
+ },
+ {
+  "id": "it-v2630",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "kosten (zusammen)",
+  "target": "venire (prezzo)",
+  "example": "Quanto viene in tutto?",
+  "exampleDe": "Was macht das zusammen?"
+ },
+ {
+  "id": "it-v2631",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "helfen",
+  "target": "dare una mano",
+  "example": "Mi dai una mano?",
+  "exampleDe": "Hilfst du mir?"
+ },
+ {
+  "id": "it-v2632",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "zeigen (Weg)",
+  "target": "indicare",
+  "example": "Mi può indicare la strada?",
+  "exampleDe": "Können Sie mir den Weg zeigen?"
+ },
+ {
+  "id": "it-v2633",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "fragen (nach)",
+  "target": "domandare",
+  "example": "Domanda al vigile.",
+  "exampleDe": "Frag den Verkehrspolizisten."
+ },
+ {
+  "id": "it-v2634",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "antworten",
+  "target": "rispondere al telefono",
+  "example": "Non risponde al telefono.",
+  "exampleDe": "Er geht nicht ans Telefon."
+ },
+ {
+  "id": "it-v2635",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "öffnen (aufmachen)",
+  "target": "aprire la porta",
+  "example": "Apri la porta, per favore.",
+  "exampleDe": "Mach bitte die Tür auf."
+ },
+ {
+  "id": "it-v2636",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "schließen (Fenster)",
+  "target": "chiudere la finestra",
+  "example": "Chiudi la finestra, fa freddo.",
+  "exampleDe": "Mach das Fenster zu, es ist kalt."
+ },
+ {
+  "id": "it-v2637",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "kommen (an)",
+  "target": "arrivare a casa",
+  "example": "Arrivo a casa alle sei.",
+  "exampleDe": "Ich komme um sechs nach Hause."
+ },
+ {
+  "id": "it-v2638",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "fahren (mit)",
+  "target": "andare in macchina",
+  "example": "Andiamo in macchina.",
+  "exampleDe": "Wir fahren mit dem Auto."
+ },
+ {
+  "id": "it-v2639",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "zu Fuß gehen",
+  "target": "andare a piedi",
+  "example": "Vado a piedi.",
+  "exampleDe": "Ich gehe zu Fuß."
+ },
+ {
+  "id": "it-v2640",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "einsteigen",
+  "target": "salire sul treno",
+  "example": "Saliamo sul treno.",
+  "exampleDe": "Steigen wir in den Zug."
+ },
+ {
+  "id": "it-v2641",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "aussteigen",
+  "target": "scendere dall'autobus",
+  "example": "Scendo alla prossima fermata.",
+  "exampleDe": "Ich steige an der nächsten Haltestelle aus."
+ },
+ {
+  "id": "it-v2642",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "wechseln (Geld)",
+  "target": "cambiare i soldi",
+  "example": "Dove posso cambiare i soldi?",
+  "exampleDe": "Wo kann ich Geld wechseln?"
+ },
+ {
+  "id": "it-v2643",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "spielen (Instrument)",
+  "target": "suonare il piano",
+  "example": "Suono il piano.",
+  "exampleDe": "Ich spiele Klavier."
+ },
+ {
+  "id": "it-v2644",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "spielen (Spiel)",
+  "target": "giocare a calcio",
+  "example": "Giochiamo a calcio?",
+  "exampleDe": "Spielen wir Fußball?"
+ },
+ {
+  "id": "it-v2645",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "gewinnen (Spiel)",
+  "target": "vincere la partita",
+  "example": "Abbiamo vinto la partita!",
+  "exampleDe": "Wir haben das Spiel gewonnen!"
+ },
+ {
+  "id": "it-v2646",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "verlieren (Spiel)",
+  "target": "perdere la partita",
+  "example": "Hanno perso la partita.",
+  "exampleDe": "Sie haben das Spiel verloren."
+ },
+ {
+  "id": "it-v2647",
+  "topic": "Verben A2 (2)",
+  "level": "A2",
+  "de": "Urlaub machen",
+  "target": "andare in vacanza",
+  "example": "Andiamo in vacanza in Puglia.",
+  "exampleDe": "Wir machen Urlaub in Apulien."
+ },
+ {
+  "id": "it-v2648",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "fröhlich",
+  "target": "allegro",
+  "example": "È una persona allegra.",
+  "exampleDe": "Sie ist ein fröhlicher Mensch."
+ },
+ {
+  "id": "it-v2649",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "krank",
+  "target": "ammalato",
+  "example": "Sono ammalato.",
+  "exampleDe": "Ich bin krank."
+ },
+ {
+  "id": "it-v2650",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "gesund",
+  "target": "in salute",
+  "example": "Sono in salute.",
+  "exampleDe": "Ich bin gesund."
+ },
+ {
+  "id": "it-v2651",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "hungrig",
+  "target": "affamato",
+  "example": "Sono affamato!",
+  "exampleDe": "Ich bin hungrig!"
+ },
+ {
+  "id": "it-v2652",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "durstig",
+  "target": "assetato",
+  "example": "Sono assetato.",
+  "exampleDe": "Ich bin durstig."
+ },
+ {
+  "id": "it-v2653",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "lauwarm",
+  "target": "tiepido",
+  "example": "L'acqua è tiepida.",
+  "exampleDe": "Das Wasser ist lauwarm."
+ },
+ {
+  "id": "it-v2654",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "eiskalt",
+  "target": "ghiacciato",
+  "example": "Una birra ghiacciata.",
+  "exampleDe": "Ein eiskaltes Bier."
+ },
+ {
+  "id": "it-v2655",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "süß (Person)",
+  "target": "tenero",
+  "example": "Che bambino tenero!",
+  "exampleDe": "Was für ein süßes Kind!"
+ },
+ {
+  "id": "it-v2656",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "sauer",
+  "target": "acido",
+  "example": "Il limone è acido.",
+  "exampleDe": "Die Zitrone ist sauer."
+ },
+ {
+  "id": "it-v2657",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "Ist noch Platz?",
+  "target": "C'è posto?",
+  "example": "Scusi, c'è posto per due?",
+  "exampleDe": "Entschuldigung, ist noch Platz für zwei?"
+ },
+ {
+  "id": "it-v2658",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "proppenvoll",
+  "target": "pieno zeppo",
+  "example": "Il treno è pieno zeppo.",
+  "exampleDe": "Der Zug ist proppenvoll."
+ },
+ {
+  "id": "it-v2659",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "durchgehend geöffnet",
+  "target": "orario continuato",
+  "example": "Il negozio fa orario continuato.",
+  "exampleDe": "Das Geschäft hat durchgehend geöffnet."
+ },
+ {
+  "id": "it-v2660",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "wegen Urlaub geschlossen",
+  "target": "chiuso per ferie",
+  "example": "Il ristorante è chiuso per ferie.",
+  "exampleDe": "Das Restaurant ist wegen Urlaub geschlossen."
+ },
+ {
+  "id": "it-v2661",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "nah",
+  "target": "vicino a casa",
+  "example": "Il supermercato è vicino a casa.",
+  "exampleDe": "Der Supermarkt ist nah."
+ },
+ {
+  "id": "it-v2662",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "weit (entfernt)",
+  "target": "lontano da qui",
+  "example": "È lontano da qui?",
+  "exampleDe": "Ist es weit von hier?"
+ },
+ {
+  "id": "it-v2663",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "schnell (Adverb)",
+  "target": "velocemente",
+  "example": "Parla velocemente.",
+  "exampleDe": "Er spricht schnell."
+ },
+ {
+  "id": "it-v2664",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "langsam (Adverb)",
+  "target": "lentamente",
+  "example": "Guida lentamente.",
+  "exampleDe": "Fahr langsam."
+ },
+ {
+  "id": "it-v2665",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "laut (Stimme)",
+  "target": "ad alta voce",
+  "example": "Leggi ad alta voce.",
+  "exampleDe": "Lies laut vor."
+ },
+ {
+  "id": "it-v2666",
+  "topic": "Adjektive A2",
+  "level": "A2",
+  "de": "leise (Stimme)",
+  "target": "a bassa voce",
+  "example": "Parla a bassa voce.",
+  "exampleDe": "Sprich leise."
+ },
+ {
+  "id": "it-v2667",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Was fehlt Ihnen?",
+  "target": "Che cosa si sente?",
+  "example": "Che cosa si sente? – Ho mal di testa.",
+  "exampleDe": "Was fehlt Ihnen? – Ich habe Kopfschmerzen."
+ },
+ {
+  "id": "it-v2668",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Wo tut es weh?",
+  "target": "Dove le fa male?",
+  "example": "Dove le fa male?",
+  "exampleDe": "Wo tut es Ihnen weh?"
+ },
+ {
+  "id": "it-v2669",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Seit wann?",
+  "target": "Da quando?",
+  "example": "Da quando ha la febbre?",
+  "exampleDe": "Seit wann haben Sie Fieber?"
+ },
+ {
+  "id": "it-v2670",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Ich fühle mich nicht wohl.",
+  "target": "Non mi sento bene.",
+  "example": "Non mi sento bene oggi.",
+  "exampleDe": "Ich fühle mich heute nicht wohl."
+ },
+ {
+  "id": "it-v2671",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Kopfschmerzen haben",
+  "target": "avere mal di testa",
+  "example": "Ho mal di testa da ieri.",
+  "exampleDe": "Ich habe seit gestern Kopfschmerzen."
+ },
+ {
+  "id": "it-v2672",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Bauchschmerzen haben",
+  "target": "avere mal di pancia",
+  "example": "Il bambino ha mal di pancia.",
+  "exampleDe": "Das Kind hat Bauchschmerzen."
+ },
+ {
+  "id": "it-v2673",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Zahnschmerzen haben",
+  "target": "avere mal di denti",
+  "example": "Ho un forte mal di denti.",
+  "exampleDe": "Ich habe starke Zahnschmerzen."
+ },
+ {
+  "id": "it-v2674",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Fieber messen",
+  "target": "misurare la febbre",
+  "example": "Misurati la febbre.",
+  "exampleDe": "Miss dein Fieber."
+ },
+ {
+  "id": "it-v2675",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "sich hinlegen",
+  "target": "stendersi",
+  "example": "Si stenda sul lettino.",
+  "exampleDe": "Legen Sie sich auf die Liege."
+ },
+ {
+  "id": "it-v2676",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "tief einatmen",
+  "target": "respirare profondamente",
+  "example": "Respiri profondamente.",
+  "exampleDe": "Atmen Sie tief ein."
+ },
+ {
+  "id": "it-v2677",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "untersuchen",
+  "target": "visitare (medico)",
+  "example": "Il medico mi ha visitato.",
+  "exampleDe": "Der Arzt hat mich untersucht."
+ },
+ {
+  "id": "it-v2678",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "verschreiben",
+  "target": "prescrivere",
+  "example": "Le prescrivo un antibiotico.",
+  "exampleDe": "Ich verschreibe Ihnen ein Antibiotikum."
+ },
+ {
+  "id": "it-v2679",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "das Antibiotikum",
+  "target": "l'antibiotico",
+  "example": "Prenda l'antibiotico per una settimana.",
+  "exampleDe": "Nehmen Sie das Antibiotikum eine Woche lang."
+ },
+ {
+  "id": "it-v2680",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "das Schmerzmittel",
+  "target": "l'antidolorifico",
+  "example": "Ho preso un antidolorifico.",
+  "exampleDe": "Ich habe ein Schmerzmittel genommen."
+ },
+ {
+  "id": "it-v2681",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "die Tropfen",
+  "target": "le gocce",
+  "example": "Dieci gocce tre volte al giorno.",
+  "exampleDe": "Zehn Tropfen dreimal täglich."
+ },
+ {
+  "id": "it-v2682",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "das Pflaster",
+  "target": "il cerotto",
+  "example": "Hai un cerotto?",
+  "exampleDe": "Hast du ein Pflaster?"
+ },
+ {
+  "id": "it-v2683",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "dreimal täglich",
+  "target": "tre volte al giorno",
+  "example": "Da prendere tre volte al giorno.",
+  "exampleDe": "Dreimal täglich einzunehmen."
+ },
+ {
+  "id": "it-v2684",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "nüchtern",
+  "target": "a digiuno",
+  "example": "Le analisi si fanno a digiuno.",
+  "exampleDe": "Die Blutuntersuchung macht man nüchtern."
+ },
+ {
+  "id": "it-v2685",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "die Blutuntersuchung",
+  "target": "le analisi del sangue",
+  "example": "Devo fare le analisi del sangue.",
+  "exampleDe": "Ich muss eine Blutuntersuchung machen."
+ },
+ {
+  "id": "it-v2686",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "das Röntgenbild",
+  "target": "la radiografia",
+  "example": "Facciamo una radiografia.",
+  "exampleDe": "Machen wir ein Röntgenbild."
+ },
+ {
+  "id": "it-v2687",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "der Facharzt",
+  "target": "lo specialista",
+  "example": "Vada da uno specialista.",
+  "exampleDe": "Gehen Sie zu einem Facharzt."
+ },
+ {
+  "id": "it-v2688",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "der Hausarzt",
+  "target": "il medico di base",
+  "example": "Chiama il medico di base.",
+  "exampleDe": "Ruf den Hausarzt an."
+ },
+ {
+  "id": "it-v2689",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "die Krankmeldung",
+  "target": "il certificato di malattia",
+  "example": "Mi serve il certificato di malattia.",
+  "exampleDe": "Ich brauche eine Krankmeldung."
+ },
+ {
+  "id": "it-v2690",
+  "topic": "Beim Arzt B1",
+  "level": "B1",
+  "de": "Gute Besserung!",
+  "target": "Buona guarigione!",
+  "example": "Buona guarigione!",
+  "exampleDe": "Gute Besserung!"
+ },
+ {
+  "id": "it-v2691",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "einräumen (zugestehen)",
+  "target": "concedere",
+  "example": "Ti concedo che hai ragione.",
+  "exampleDe": "Ich gestehe dir zu, dass du recht hast."
+ },
+ {
+  "id": "it-v2692",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "entgegnen",
+  "target": "ribattere",
+  "example": "Ha ribattuto con calma.",
+  "exampleDe": "Er entgegnete ruhig."
+ },
+ {
+  "id": "it-v2693",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "andeuten",
+  "target": "alludere a",
+  "example": "A cosa alludi?",
+  "exampleDe": "Worauf spielst du an?"
+ },
+ {
+  "id": "it-v2694",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "bekräftigen",
+  "target": "ribadire",
+  "example": "Il ministro ha ribadito la sua posizione.",
+  "exampleDe": "Der Minister bekräftigte seine Position."
+ },
+ {
+  "id": "it-v2695",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "erläutern",
+  "target": "illustrare",
+  "example": "Illustro il progetto.",
+  "exampleDe": "Ich erläutere das Projekt."
+ },
+ {
+  "id": "it-v2696",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "ergänzen",
+  "target": "integrare",
+  "example": "Vorrei integrare quanto detto.",
+  "exampleDe": "Ich möchte das Gesagte ergänzen."
+ },
+ {
+  "id": "it-v2697",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "abweichen",
+  "target": "discostarsi",
+  "example": "Ci discostiamo dal tema.",
+  "exampleDe": "Wir weichen vom Thema ab."
+ },
+ {
+  "id": "it-v2698",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "übereinstimmen",
+  "target": "coincidere",
+  "example": "Le versioni non coincidono.",
+  "exampleDe": "Die Versionen stimmen nicht überein."
+ },
+ {
+  "id": "it-v2699",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "sich herausstellen",
+  "target": "rivelarsi",
+  "example": "Si è rivelato un errore.",
+  "exampleDe": "Es hat sich als Fehler herausgestellt."
+ },
+ {
+  "id": "it-v2700",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "bewältigen",
+  "target": "far fronte a",
+  "example": "Dobbiamo far fronte alla crisi.",
+  "exampleDe": "Wir müssen die Krise bewältigen."
+ },
+ {
+  "id": "it-v2701",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "ausschließen",
+  "target": "escludere",
+  "example": "Non escludo niente.",
+  "exampleDe": "Ich schließe nichts aus."
+ },
+ {
+  "id": "it-v2702",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "einbeziehen",
+  "target": "coinvolgere",
+  "example": "Coinvolgiamo tutti.",
+  "exampleDe": "Beziehen wir alle ein."
+ },
+ {
+  "id": "it-v2703",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "vorantreiben",
+  "target": "portare avanti",
+  "example": "Portiamo avanti il progetto.",
+  "exampleDe": "Treiben wir das Projekt voran."
+ },
+ {
+  "id": "it-v2704",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "aufschieben",
+  "target": "rinviare",
+  "example": "Hanno rinviato la decisione.",
+  "exampleDe": "Sie haben die Entscheidung aufgeschoben."
+ },
+ {
+  "id": "it-v2705",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "beanspruchen",
+  "target": "rivendicare",
+  "example": "Rivendicano i loro diritti.",
+  "exampleDe": "Sie fordern ihre Rechte ein."
+ },
+ {
+  "id": "it-v2706",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "verzichten (formell)",
+  "target": "rinunciare formalmente",
+  "example": "Ha rinunciato formalmente all'incarico.",
+  "exampleDe": "Er hat formell auf das Amt verzichtet."
+ },
+ {
+  "id": "it-v2707",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "würdigen",
+  "target": "apprezzare",
+  "example": "Apprezzo molto il tuo lavoro.",
+  "exampleDe": "Ich schätze deine Arbeit sehr."
+ },
+ {
+  "id": "it-v2708",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "bemängeln",
+  "target": "lamentare",
+  "example": "I clienti lamentano ritardi.",
+  "exampleDe": "Die Kunden bemängeln Verspätungen."
+ },
+ {
+  "id": "it-v2709",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "anregen",
+  "target": "stimolare",
+  "example": "La lettura stimola la mente.",
+  "exampleDe": "Lesen regt den Geist an."
+ },
+ {
+  "id": "it-v2710",
+  "topic": "Verben C1 (2)",
+  "level": "C1",
+  "de": "verdeutlichen",
+  "target": "chiarire meglio",
+  "example": "Puoi chiarire meglio il concetto?",
+  "exampleDe": "Kannst du das Konzept verdeutlichen?"
  }
 ]
