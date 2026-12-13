@@ -7207,5 +7207,2039 @@
   "target": "review",
   "example": "The film got great reviews.",
   "exampleDe": "Der Film bekam tolle Kritiken."
+ },
+ {
+  "id": "en-v802",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Wäsche aufhängen",
+  "target": "to hang out the washing",
+  "example": "I'll hang out the washing.",
+  "exampleDe": "Ich hänge die Wäsche auf."
+ },
+ {
+  "id": "en-v803",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Staub wischen",
+  "target": "to dust",
+  "example": "I dust the shelves every week.",
+  "exampleDe": "Ich wische jede Woche die Regale ab."
+ },
+ {
+  "id": "en-v804",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "den Tisch decken",
+  "target": "to lay the table",
+  "example": "Can you lay the table?",
+  "exampleDe": "Kannst du den Tisch decken?"
+ },
+ {
+  "id": "en-v805",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "abwaschen",
+  "target": "to do the washing-up",
+  "example": "It's your turn to do the washing-up.",
+  "exampleDe": "Du bist mit Abwaschen dran."
+ },
+ {
+  "id": "en-v806",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "den Müll rausbringen",
+  "target": "to take out the bins",
+  "example": "Don't forget to take out the bins.",
+  "exampleDe": "Vergiss nicht, den Müll rauszubringen."
+ },
+ {
+  "id": "en-v807",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Vorhang",
+  "target": "curtain",
+  "example": "Close the curtains, please.",
+  "exampleDe": "Zieh bitte die Vorhänge zu."
+ },
+ {
+  "id": "en-v808",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Kissen",
+  "target": "pillow",
+  "example": "I need a softer pillow.",
+  "exampleDe": "Ich brauche ein weicheres Kissen."
+ },
+ {
+  "id": "en-v809",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Bettdecke",
+  "target": "duvet",
+  "example": "It's cold – get another duvet.",
+  "exampleDe": "Es ist kalt – hol noch eine Decke."
+ },
+ {
+  "id": "en-v810",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Handtuch",
+  "target": "towel",
+  "example": "Can I borrow a towel?",
+  "exampleDe": "Kann ich mir ein Handtuch leihen?"
+ },
+ {
+  "id": "en-v811",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Wasserkocher",
+  "target": "kettle",
+  "example": "Put the kettle on.",
+  "exampleDe": "Setz Wasser auf."
+ },
+ {
+  "id": "en-v812",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Toaster",
+  "target": "toaster",
+  "example": "The toaster is broken.",
+  "exampleDe": "Der Toaster ist kaputt."
+ },
+ {
+  "id": "en-v813",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Mikrowelle",
+  "target": "microwave",
+  "example": "Heat it in the microwave.",
+  "exampleDe": "Wärm es in der Mikrowelle auf."
+ },
+ {
+  "id": "en-v814",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Kühlschrank",
+  "target": "fridge",
+  "example": "Put the milk in the fridge.",
+  "exampleDe": "Stell die Milch in den Kühlschrank."
+ },
+ {
+  "id": "en-v815",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Gefrierschrank",
+  "target": "freezer",
+  "example": "There's ice cream in the freezer.",
+  "exampleDe": "Im Gefrierfach ist Eis."
+ },
+ {
+  "id": "en-v816",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Spüle",
+  "target": "sink",
+  "example": "The sink is full of dishes.",
+  "exampleDe": "Die Spüle ist voller Geschirr."
+ },
+ {
+  "id": "en-v817",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Badewanne",
+  "target": "bath",
+  "example": "I'm going to have a bath.",
+  "exampleDe": "Ich nehme ein Bad."
+ },
+ {
+  "id": "en-v818",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Dusche",
+  "target": "shower",
+  "example": "The shower isn't working.",
+  "exampleDe": "Die Dusche funktioniert nicht."
+ },
+ {
+  "id": "en-v819",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Treppe",
+  "target": "stairs",
+  "example": "Go up the stairs.",
+  "exampleDe": "Geh die Treppe hoch."
+ },
+ {
+  "id": "en-v820",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Aufzug",
+  "target": "lift (UK) / elevator (US)",
+  "example": "Let's take the lift.",
+  "exampleDe": "Lass uns den Aufzug nehmen."
+ },
+ {
+  "id": "en-v821",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Erdgeschoss",
+  "target": "ground floor",
+  "example": "We live on the ground floor.",
+  "exampleDe": "Wir wohnen im Erdgeschoss."
+ },
+ {
+  "id": "en-v822",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Zaun",
+  "target": "fence",
+  "example": "The dog jumped over the fence.",
+  "exampleDe": "Der Hund ist über den Zaun gesprungen."
+ },
+ {
+  "id": "en-v823",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Nachbar(in)",
+  "target": "neighbour",
+  "example": "Our neighbours are very nice.",
+  "exampleDe": "Unsere Nachbarn sind sehr nett."
+ },
+ {
+  "id": "en-v824",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Mitbewohner(in)",
+  "target": "flatmate",
+  "example": "My flatmate is from Spain.",
+  "exampleDe": "Mein Mitbewohner ist aus Spanien."
+ },
+ {
+  "id": "en-v825",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "einziehen",
+  "target": "to move in",
+  "example": "We moved in last week.",
+  "exampleDe": "Wir sind letzte Woche eingezogen."
+ },
+ {
+  "id": "en-v826",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "umziehen",
+  "target": "to move house",
+  "example": "We're moving house next month.",
+  "exampleDe": "Wir ziehen nächsten Monat um."
+ },
+ {
+  "id": "en-v827",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "möbliert",
+  "target": "furnished",
+  "example": "Is the flat furnished?",
+  "exampleDe": "Ist die Wohnung möbliert?"
+ },
+ {
+  "id": "en-v828",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Ersatzschlüssel",
+  "target": "spare key",
+  "example": "Leave a spare key with me.",
+  "exampleDe": "Lass einen Ersatzschlüssel bei mir."
+ },
+ {
+  "id": "en-v829",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "Glühbirne wechseln",
+  "target": "to change a light bulb",
+  "example": "Can you change the light bulb?",
+  "exampleDe": "Kannst du die Glühbirne wechseln?"
+ },
+ {
+  "id": "en-v830",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "undicht sein",
+  "target": "to leak",
+  "example": "The roof is leaking.",
+  "exampleDe": "Das Dach ist undicht."
+ },
+ {
+  "id": "en-v831",
+  "topic": "Haus & Alltag (2)",
+  "level": "B1",
+  "de": "verstopft",
+  "target": "blocked",
+  "example": "The sink is blocked.",
+  "exampleDe": "Das Waschbecken ist verstopft."
+ },
+ {
+  "id": "en-v832",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Frühstück",
+  "target": "breakfast",
+  "example": "What do you have for breakfast?",
+  "exampleDe": "Was isst du zum Frühstück?"
+ },
+ {
+  "id": "en-v833",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Mittagessen",
+  "target": "lunch",
+  "example": "Let's have lunch together.",
+  "exampleDe": "Lass uns zusammen zu Mittag essen."
+ },
+ {
+  "id": "en-v834",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Abendessen",
+  "target": "dinner",
+  "example": "Dinner is ready!",
+  "exampleDe": "Das Abendessen ist fertig!"
+ },
+ {
+  "id": "en-v835",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Snack, Imbiss",
+  "target": "snack",
+  "example": "I'm having a quick snack.",
+  "exampleDe": "Ich esse schnell eine Kleinigkeit."
+ },
+ {
+  "id": "en-v836",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Mahlzeit",
+  "target": "meal",
+  "example": "Enjoy your meal!",
+  "exampleDe": "Guten Appetit!"
+ },
+ {
+  "id": "en-v837",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Rindfleisch",
+  "target": "beef",
+  "example": "I don't eat beef.",
+  "exampleDe": "Ich esse kein Rindfleisch."
+ },
+ {
+  "id": "en-v838",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Schweinefleisch",
+  "target": "pork",
+  "example": "Is there pork in it?",
+  "exampleDe": "Ist da Schweinefleisch drin?"
+ },
+ {
+  "id": "en-v839",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Lammfleisch",
+  "target": "lamb",
+  "example": "Roast lamb is a classic.",
+  "exampleDe": "Lammbraten ist ein Klassiker."
+ },
+ {
+  "id": "en-v840",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Meeresfrüchte",
+  "target": "seafood",
+  "example": "I'm allergic to seafood.",
+  "exampleDe": "Ich bin allergisch gegen Meeresfrüchte."
+ },
+ {
+  "id": "en-v841",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Brot (Scheibe)",
+  "target": "a slice of bread",
+  "example": "Can I have a slice of bread?",
+  "exampleDe": "Kann ich eine Scheibe Brot haben?"
+ },
+ {
+  "id": "en-v842",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Erbsen",
+  "target": "peas",
+  "example": "Fish, chips and peas.",
+  "exampleDe": "Fisch, Pommes und Erbsen."
+ },
+ {
+  "id": "en-v843",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Pilze",
+  "target": "mushrooms",
+  "example": "I love mushroom soup.",
+  "exampleDe": "Ich liebe Pilzsuppe."
+ },
+ {
+  "id": "en-v844",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Knoblauch",
+  "target": "garlic",
+  "example": "Too much garlic!",
+  "exampleDe": "Zu viel Knoblauch!"
+ },
+ {
+  "id": "en-v845",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Zwiebel",
+  "target": "onion",
+  "example": "Chop the onion.",
+  "exampleDe": "Hack die Zwiebel."
+ },
+ {
+  "id": "en-v846",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Gurke",
+  "target": "cucumber",
+  "example": "Add some cucumber to the salad.",
+  "exampleDe": "Gib etwas Gurke in den Salat."
+ },
+ {
+  "id": "en-v847",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Nudeln",
+  "target": "pasta",
+  "example": "We're having pasta tonight.",
+  "exampleDe": "Heute Abend gibt es Nudeln."
+ },
+ {
+  "id": "en-v848",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Sahne",
+  "target": "cream",
+  "example": "Strawberries and cream.",
+  "exampleDe": "Erdbeeren mit Sahne."
+ },
+ {
+  "id": "en-v849",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Kekse",
+  "target": "biscuits (UK) / cookies (US)",
+  "example": "Would you like a biscuit with your tea?",
+  "exampleDe": "Möchtest du einen Keks zum Tee?"
+ },
+ {
+  "id": "en-v850",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Leitungswasser",
+  "target": "tap water",
+  "example": "Just tap water, please.",
+  "exampleDe": "Nur Leitungswasser, bitte."
+ },
+ {
+  "id": "en-v851",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "Sprudelwasser",
+  "target": "sparkling water",
+  "example": "Still or sparkling water?",
+  "exampleDe": "Stilles oder Sprudelwasser?"
+ },
+ {
+  "id": "en-v852",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "durchgebraten",
+  "target": "well done",
+  "example": "I'd like my steak well done.",
+  "exampleDe": "Ich hätte mein Steak gern durchgebraten."
+ },
+ {
+  "id": "en-v853",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "roh",
+  "target": "raw",
+  "example": "Don't eat raw chicken.",
+  "exampleDe": "Iss kein rohes Hähnchen."
+ },
+ {
+  "id": "en-v854",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "frisch",
+  "target": "fresh",
+  "example": "The fish is very fresh.",
+  "exampleDe": "Der Fisch ist sehr frisch."
+ },
+ {
+  "id": "en-v855",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "abgelaufen",
+  "target": "out of date",
+  "example": "This milk is out of date.",
+  "exampleDe": "Diese Milch ist abgelaufen."
+ },
+ {
+  "id": "en-v856",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "satt",
+  "target": "full",
+  "example": "No more, thanks – I'm full.",
+  "exampleDe": "Nichts mehr, danke – ich bin satt."
+ },
+ {
+  "id": "en-v857",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "hungrig",
+  "target": "hungry",
+  "example": "I'm so hungry – let's eat!",
+  "exampleDe": "Ich habe solchen Hunger – lass uns essen!"
+ },
+ {
+  "id": "en-v858",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "durstig",
+  "target": "thirsty",
+  "example": "Are you thirsty?",
+  "exampleDe": "Hast du Durst?"
+ },
+ {
+  "id": "en-v859",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "schneiden",
+  "target": "to cut",
+  "example": "Cut the bread, please.",
+  "exampleDe": "Schneid bitte das Brot."
+ },
+ {
+  "id": "en-v860",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "umrühren",
+  "target": "to stir",
+  "example": "Stir the sauce slowly.",
+  "exampleDe": "Rühr die Soße langsam um."
+ },
+ {
+  "id": "en-v861",
+  "topic": "Essen & Trinken (2)",
+  "level": "B1",
+  "de": "probieren (Essen)",
+  "target": "to try",
+  "example": "Try this cake – it's amazing.",
+  "exampleDe": "Probier diesen Kuchen – er ist toll."
+ },
+ {
+  "id": "en-v862",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Reisepass",
+  "target": "passport",
+  "example": "Don't forget your passport!",
+  "exampleDe": "Vergiss deinen Pass nicht!"
+ },
+ {
+  "id": "en-v863",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Visum",
+  "target": "visa",
+  "example": "Do I need a visa?",
+  "exampleDe": "Brauche ich ein Visum?"
+ },
+ {
+  "id": "en-v864",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Zoll",
+  "target": "customs",
+  "example": "We went through customs.",
+  "exampleDe": "Wir sind durch den Zoll gegangen."
+ },
+ {
+  "id": "en-v865",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Ausgang (Flughafen)",
+  "target": "gate",
+  "example": "The flight leaves from gate 12.",
+  "exampleDe": "Der Flug geht von Gate 12."
+ },
+ {
+  "id": "en-v866",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Gepäckausgabe",
+  "target": "baggage reclaim",
+  "example": "Meet me at baggage reclaim.",
+  "exampleDe": "Triff mich an der Gepäckausgabe."
+ },
+ {
+  "id": "en-v867",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "landen",
+  "target": "to land",
+  "example": "We landed on time.",
+  "exampleDe": "Wir sind pünktlich gelandet."
+ },
+ {
+  "id": "en-v868",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "abheben (Flugzeug)",
+  "target": "to take off",
+  "example": "The plane took off late.",
+  "exampleDe": "Das Flugzeug ist verspätet gestartet."
+ },
+ {
+  "id": "en-v869",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Fahrplan",
+  "target": "timetable",
+  "example": "Check the timetable.",
+  "exampleDe": "Schau auf den Fahrplan."
+ },
+ {
+  "id": "en-v870",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "umsteigen",
+  "target": "to change trains",
+  "example": "You have to change trains in Leeds.",
+  "exampleDe": "Du musst in Leeds umsteigen."
+ },
+ {
+  "id": "en-v871",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Fahrpreis",
+  "target": "fare",
+  "example": "How much is the fare?",
+  "exampleDe": "Wie viel kostet die Fahrt?"
+ },
+ {
+  "id": "en-v872",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "ein Auto mieten",
+  "target": "to hire a car",
+  "example": "We hired a car for a week.",
+  "exampleDe": "Wir haben für eine Woche ein Auto gemietet."
+ },
+ {
+  "id": "en-v873",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "tanken",
+  "target": "to fill up the tank",
+  "example": "We need to fill up the tank.",
+  "exampleDe": "Wir müssen tanken."
+ },
+ {
+  "id": "en-v874",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Tankstelle",
+  "target": "petrol station",
+  "example": "Is there a petrol station nearby?",
+  "exampleDe": "Gibt es hier eine Tankstelle?"
+ },
+ {
+  "id": "en-v875",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Panne",
+  "target": "breakdown",
+  "example": "We had a breakdown on the motorway.",
+  "exampleDe": "Wir hatten eine Panne auf der Autobahn."
+ },
+ {
+  "id": "en-v876",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Reifen",
+  "target": "tyre",
+  "example": "I've got a flat tyre.",
+  "exampleDe": "Ich habe einen Platten."
+ },
+ {
+  "id": "en-v877",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Ausflug (Rundfahrt)",
+  "target": "tour",
+  "example": "We went on a tour of the city.",
+  "exampleDe": "Wir haben eine Stadtrundfahrt gemacht."
+ },
+ {
+  "id": "en-v878",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Rezeption",
+  "target": "reception",
+  "example": "Ask at reception.",
+  "exampleDe": "Frag an der Rezeption."
+ },
+ {
+  "id": "en-v879",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Einzelzimmer",
+  "target": "single room",
+  "example": "I'd like a single room.",
+  "exampleDe": "Ich hätte gern ein Einzelzimmer."
+ },
+ {
+  "id": "en-v880",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Doppelzimmer",
+  "target": "double room",
+  "example": "A double room for two nights.",
+  "exampleDe": "Ein Doppelzimmer für zwei Nächte."
+ },
+ {
+  "id": "en-v881",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Frühstück inklusive",
+  "target": "breakfast included",
+  "example": "Is breakfast included?",
+  "exampleDe": "Ist das Frühstück inklusive?"
+ },
+ {
+  "id": "en-v882",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Aussicht",
+  "target": "view",
+  "example": "What a view!",
+  "exampleDe": "Was für eine Aussicht!"
+ },
+ {
+  "id": "en-v883",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Strand",
+  "target": "beach",
+  "example": "Let's go to the beach.",
+  "exampleDe": "Lass uns an den Strand gehen."
+ },
+ {
+  "id": "en-v884",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Sonnencreme",
+  "target": "sun cream",
+  "example": "Put on some sun cream.",
+  "exampleDe": "Creme dich mit Sonnencreme ein."
+ },
+ {
+  "id": "en-v885",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Sonnenbrand",
+  "target": "sunburn",
+  "example": "I've got terrible sunburn.",
+  "exampleDe": "Ich habe einen schlimmen Sonnenbrand."
+ },
+ {
+  "id": "en-v886",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Reisebüro",
+  "target": "travel agent",
+  "example": "We booked through a travel agent.",
+  "exampleDe": "Wir haben über ein Reisebüro gebucht."
+ },
+ {
+  "id": "en-v887",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "im Ausland",
+  "target": "abroad",
+  "example": "Have you ever lived abroad?",
+  "exampleDe": "Hast du schon mal im Ausland gelebt?"
+ },
+ {
+  "id": "en-v888",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "Jetlag",
+  "target": "jet lag",
+  "example": "I've still got jet lag.",
+  "exampleDe": "Ich habe noch Jetlag."
+ },
+ {
+  "id": "en-v889",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "auspacken",
+  "target": "to unpack",
+  "example": "I haven't unpacked yet.",
+  "exampleDe": "Ich habe noch nicht ausgepackt."
+ },
+ {
+  "id": "en-v890",
+  "topic": "Reisen (2)",
+  "level": "B1",
+  "de": "packen",
+  "target": "to pack",
+  "example": "Have you packed your suitcase?",
+  "exampleDe": "Hast du deinen Koffer gepackt?"
+ },
+ {
+  "id": "en-v891",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Vertrauen",
+  "target": "trust",
+  "example": "Trust is everything.",
+  "exampleDe": "Vertrauen ist alles."
+ },
+ {
+  "id": "en-v892",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Eifersucht",
+  "target": "jealousy",
+  "example": "Jealousy ruined their relationship.",
+  "exampleDe": "Eifersucht hat ihre Beziehung zerstört."
+ },
+ {
+  "id": "en-v893",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Mitgefühl",
+  "target": "sympathy",
+  "example": "You have my sympathy.",
+  "exampleDe": "Du hast mein Mitgefühl."
+ },
+ {
+  "id": "en-v894",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Einfühlungsvermögen",
+  "target": "empathy",
+  "example": "Good doctors show empathy.",
+  "exampleDe": "Gute Ärzte zeigen Einfühlungsvermögen."
+ },
+ {
+  "id": "en-v895",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Selbstvertrauen",
+  "target": "self-confidence",
+  "example": "She lacks self-confidence.",
+  "exampleDe": "Ihr fehlt Selbstvertrauen."
+ },
+ {
+  "id": "en-v896",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Schuldgefühl",
+  "target": "guilt",
+  "example": "I felt a lot of guilt.",
+  "exampleDe": "Ich hatte große Schuldgefühle."
+ },
+ {
+  "id": "en-v897",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Bedauern",
+  "target": "regret",
+  "example": "I have no regrets.",
+  "exampleDe": "Ich bereue nichts."
+ },
+ {
+  "id": "en-v898",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Sehnsucht, Heimweh",
+  "target": "homesickness",
+  "example": "Homesickness is normal at first.",
+  "exampleDe": "Heimweh ist anfangs normal."
+ },
+ {
+  "id": "en-v899",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Heimweh haben",
+  "target": "to be homesick",
+  "example": "I was homesick for weeks.",
+  "exampleDe": "Ich hatte wochenlang Heimweh."
+ },
+ {
+  "id": "en-v900",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "verärgert, beleidigt",
+  "target": "offended",
+  "example": "I hope you're not offended.",
+  "exampleDe": "Ich hoffe, du bist nicht beleidigt."
+ },
+ {
+  "id": "en-v901",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "verletzt (Gefühle)",
+  "target": "hurt",
+  "example": "I was really hurt by what he said.",
+  "exampleDe": "Was er sagte, hat mich echt verletzt."
+ },
+ {
+  "id": "en-v902",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "dankbar sein für",
+  "target": "to appreciate",
+  "example": "I really appreciate your help.",
+  "exampleDe": "Ich weiß deine Hilfe sehr zu schätzen."
+ },
+ {
+  "id": "en-v903",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "bewundern",
+  "target": "to admire",
+  "example": "I admire her courage.",
+  "exampleDe": "Ich bewundere ihren Mut."
+ },
+ {
+  "id": "en-v904",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "verachten",
+  "target": "to despise",
+  "example": "He despises liars.",
+  "exampleDe": "Er verachtet Lügner."
+ },
+ {
+  "id": "en-v905",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "sich sehnen nach",
+  "target": "to long for",
+  "example": "She longed for a quiet life.",
+  "exampleDe": "Sie sehnte sich nach einem ruhigen Leben."
+ },
+ {
+  "id": "en-v906",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "jemanden vermissen",
+  "target": "to miss someone",
+  "example": "I miss you.",
+  "exampleDe": "Ich vermisse dich."
+ },
+ {
+  "id": "en-v907",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "sich versöhnen",
+  "target": "to make up (with sb)",
+  "example": "They argued but made up quickly.",
+  "exampleDe": "Sie stritten, versöhnten sich aber schnell."
+ },
+ {
+  "id": "en-v908",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "jemanden trösten",
+  "target": "to comfort",
+  "example": "She comforted her friend.",
+  "exampleDe": "Sie tröstete ihre Freundin."
+ },
+ {
+  "id": "en-v909",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "ermutigen",
+  "target": "to encourage",
+  "example": "My parents always encouraged me.",
+  "exampleDe": "Meine Eltern haben mich immer ermutigt."
+ },
+ {
+  "id": "en-v910",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "enttäuschen",
+  "target": "to disappoint",
+  "example": "I don't want to disappoint you.",
+  "exampleDe": "Ich will dich nicht enttäuschen."
+ },
+ {
+  "id": "en-v911",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "jemandem vertrauen",
+  "target": "to confide in",
+  "example": "You can confide in me.",
+  "exampleDe": "Du kannst dich mir anvertrauen."
+ },
+ {
+  "id": "en-v912",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Bekannte(r)",
+  "target": "acquaintance",
+  "example": "He's just an acquaintance.",
+  "exampleDe": "Er ist nur ein Bekannter."
+ },
+ {
+  "id": "en-v913",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Partner(in)",
+  "target": "partner",
+  "example": "Bring your partner along.",
+  "exampleDe": "Bring deinen Partner mit."
+ },
+ {
+  "id": "en-v914",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Verlobte(r)",
+  "target": "fiancé / fiancée",
+  "example": "This is my fiancée.",
+  "exampleDe": "Das ist meine Verlobte."
+ },
+ {
+  "id": "en-v915",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Hochzeit",
+  "target": "wedding",
+  "example": "The wedding is in June.",
+  "exampleDe": "Die Hochzeit ist im Juni."
+ },
+ {
+  "id": "en-v916",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Scheidung",
+  "target": "divorce",
+  "example": "They're getting a divorce.",
+  "exampleDe": "Sie lassen sich scheiden."
+ },
+ {
+  "id": "en-v917",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "getrennt",
+  "target": "separated",
+  "example": "My parents are separated.",
+  "exampleDe": "Meine Eltern leben getrennt."
+ },
+ {
+  "id": "en-v918",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Schwiegereltern",
+  "target": "in-laws",
+  "example": "We're visiting the in-laws.",
+  "exampleDe": "Wir besuchen die Schwiegereltern."
+ },
+ {
+  "id": "en-v919",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Geschwister",
+  "target": "siblings",
+  "example": "Do you have any siblings?",
+  "exampleDe": "Hast du Geschwister?"
+ },
+ {
+  "id": "en-v920",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "Erziehung",
+  "target": "upbringing",
+  "example": "She had a strict upbringing.",
+  "exampleDe": "Sie hatte eine strenge Erziehung."
+ },
+ {
+  "id": "en-v921",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "aufziehen (Kinder)",
+  "target": "to raise",
+  "example": "They raised three children.",
+  "exampleDe": "Sie haben drei Kinder großgezogen."
+ },
+ {
+  "id": "en-v922",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "nach jemandem kommen",
+  "target": "to take after",
+  "example": "She takes after her mother.",
+  "exampleDe": "Sie kommt nach ihrer Mutter."
+ },
+ {
+  "id": "en-v923",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "aufwachsen",
+  "target": "to grow up",
+  "example": "I grew up in a small town.",
+  "exampleDe": "Ich bin in einer kleinen Stadt aufgewachsen."
+ },
+ {
+  "id": "en-v924",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "sich gut verstehen",
+  "target": "to get on well",
+  "example": "We get on really well.",
+  "exampleDe": "Wir verstehen uns sehr gut."
+ },
+ {
+  "id": "en-v925",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "in Kontakt bleiben",
+  "target": "to keep in touch",
+  "example": "Let's keep in touch!",
+  "exampleDe": "Lass uns in Kontakt bleiben!"
+ },
+ {
+  "id": "en-v926",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "den Kontakt verlieren",
+  "target": "to lose touch",
+  "example": "We lost touch after school.",
+  "exampleDe": "Nach der Schule haben wir uns aus den Augen verloren."
+ },
+ {
+  "id": "en-v927",
+  "topic": "Gefühle & Beziehungen (2)",
+  "level": "B2",
+  "de": "auf einer Wellenlänge sein",
+  "target": "to be on the same wavelength",
+  "example": "We're on the same wavelength.",
+  "exampleDe": "Wir sind auf einer Wellenlänge."
+ },
+ {
+  "id": "en-v928",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Blutdruck",
+  "target": "blood pressure",
+  "example": "My blood pressure is a bit high.",
+  "exampleDe": "Mein Blutdruck ist etwas hoch."
+ },
+ {
+  "id": "en-v929",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Ausschlag",
+  "target": "rash",
+  "example": "I've got a rash on my arm.",
+  "exampleDe": "Ich habe einen Ausschlag am Arm."
+ },
+ {
+  "id": "en-v930",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "jucken",
+  "target": "to itch",
+  "example": "My eyes itch.",
+  "exampleDe": "Meine Augen jucken."
+ },
+ {
+  "id": "en-v931",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Heuschnupfen",
+  "target": "hay fever",
+  "example": "I suffer from hay fever.",
+  "exampleDe": "Ich habe Heuschnupfen."
+ },
+ {
+  "id": "en-v932",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Impfung",
+  "target": "vaccination",
+  "example": "Have you had your vaccination?",
+  "exampleDe": "Bist du geimpft?"
+ },
+ {
+  "id": "en-v933",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Spritze",
+  "target": "injection",
+  "example": "The nurse gave me an injection.",
+  "exampleDe": "Die Krankenschwester gab mir eine Spritze."
+ },
+ {
+  "id": "en-v934",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Operation",
+  "target": "operation",
+  "example": "He needs an operation.",
+  "exampleDe": "Er muss operiert werden."
+ },
+ {
+  "id": "en-v935",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Narbe",
+  "target": "scar",
+  "example": "How did you get that scar?",
+  "exampleDe": "Woher hast du diese Narbe?"
+ },
+ {
+  "id": "en-v936",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Gips",
+  "target": "plaster cast",
+  "example": "His leg is in a plaster cast.",
+  "exampleDe": "Sein Bein ist in Gips."
+ },
+ {
+  "id": "en-v937",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Krücken",
+  "target": "crutches",
+  "example": "She's on crutches.",
+  "exampleDe": "Sie geht an Krücken."
+ },
+ {
+  "id": "en-v938",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Physiotherapie",
+  "target": "physiotherapy",
+  "example": "I need physiotherapy for my knee.",
+  "exampleDe": "Ich brauche Physiotherapie für mein Knie."
+ },
+ {
+  "id": "en-v939",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Hausarzt",
+  "target": "GP",
+  "example": "You should see your GP.",
+  "exampleDe": "Du solltest zum Hausarzt gehen."
+ },
+ {
+  "id": "en-v940",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Überweisung (Arzt)",
+  "target": "referral",
+  "example": "My GP gave me a referral.",
+  "exampleDe": "Mein Hausarzt hat mir eine Überweisung gegeben."
+ },
+ {
+  "id": "en-v941",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Symptom",
+  "target": "symptom",
+  "example": "What are your symptoms?",
+  "exampleDe": "Was für Symptome haben Sie?"
+ },
+ {
+  "id": "en-v942",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Diagnose",
+  "target": "diagnosis",
+  "example": "The diagnosis was clear.",
+  "exampleDe": "Die Diagnose war eindeutig."
+ },
+ {
+  "id": "en-v943",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Behandlung",
+  "target": "treatment",
+  "example": "The treatment worked.",
+  "exampleDe": "Die Behandlung hat gewirkt."
+ },
+ {
+  "id": "en-v944",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "ansteckend",
+  "target": "contagious",
+  "example": "Is it contagious?",
+  "exampleDe": "Ist es ansteckend?"
+ },
+ {
+  "id": "en-v945",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "chronisch",
+  "target": "chronic",
+  "example": "She has chronic back pain.",
+  "exampleDe": "Sie hat chronische Rückenschmerzen."
+ },
+ {
+  "id": "en-v946",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "psychische Gesundheit",
+  "target": "mental health",
+  "example": "Mental health matters.",
+  "exampleDe": "Psychische Gesundheit ist wichtig."
+ },
+ {
+  "id": "en-v947",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "Burnout",
+  "target": "burnout",
+  "example": "He's suffering from burnout.",
+  "exampleDe": "Er leidet an Burnout."
+ },
+ {
+  "id": "en-v948",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "schlaflos",
+  "target": "sleepless",
+  "example": "I had a sleepless night.",
+  "exampleDe": "Ich hatte eine schlaflose Nacht."
+ },
+ {
+  "id": "en-v949",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "sich ausgewogen ernähren",
+  "target": "to eat a balanced diet",
+  "example": "Try to eat a balanced diet.",
+  "exampleDe": "Versuch, dich ausgewogen zu ernähren."
+ },
+ {
+  "id": "en-v950",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "abnehmen",
+  "target": "to lose weight",
+  "example": "I want to lose weight.",
+  "exampleDe": "Ich will abnehmen."
+ },
+ {
+  "id": "en-v951",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "zunehmen",
+  "target": "to put on weight",
+  "example": "I've put on weight.",
+  "exampleDe": "Ich habe zugenommen."
+ },
+ {
+  "id": "en-v952",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "in Form",
+  "target": "in shape",
+  "example": "I'm not in shape at the moment.",
+  "exampleDe": "Ich bin gerade nicht in Form."
+ },
+ {
+  "id": "en-v953",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "sich dehnen",
+  "target": "to stretch",
+  "example": "Stretch before you run.",
+  "exampleDe": "Dehn dich vor dem Laufen."
+ },
+ {
+  "id": "en-v954",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "ohnmächtig werden",
+  "target": "to faint",
+  "example": "She fainted in the heat.",
+  "exampleDe": "Sie ist in der Hitze ohnmächtig geworden."
+ },
+ {
+  "id": "en-v955",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "husten",
+  "target": "to cough",
+  "example": "He couldn't stop coughing.",
+  "exampleDe": "Er konnte nicht aufhören zu husten."
+ },
+ {
+  "id": "en-v956",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "niesen",
+  "target": "to sneeze",
+  "example": "Pepper makes me sneeze.",
+  "exampleDe": "Von Pfeffer muss ich niesen."
+ },
+ {
+  "id": "en-v957",
+  "topic": "Gesundheit & Körper (2)",
+  "level": "B2",
+  "de": "bluten",
+  "target": "to bleed",
+  "example": "Your finger is bleeding.",
+  "exampleDe": "Dein Finger blutet."
+ },
+ {
+  "id": "en-v958",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "untergraben, aushöhlen",
+  "target": "to erode",
+  "example": "Trust has been eroded.",
+  "exampleDe": "Das Vertrauen wurde ausgehöhlt."
+ },
+ {
+  "id": "en-v959",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "target": "to uphold",
+  "example": "We must uphold the law.",
+  "exampleDe": "Wir müssen das Gesetz wahren."
+ },
+ {
+  "id": "en-v960",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "vereinfachen",
+  "target": "to streamline",
+  "example": "We streamlined the process.",
+  "exampleDe": "Wir haben den Ablauf vereinfacht."
+ },
+ {
+  "id": "en-v961",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "wiederbeleben",
+  "target": "to revive",
+  "example": "They tried to revive the economy.",
+  "exampleDe": "Sie versuchten, die Wirtschaft wiederzubeleben."
+ },
+ {
+  "id": "en-v962",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "umgehen (vermeiden)",
+  "target": "to circumvent",
+  "example": "They found a way to circumvent the rules.",
+  "exampleDe": "Sie fanden einen Weg, die Regeln zu umgehen."
+ },
+ {
+  "id": "en-v963",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "vorwegnehmen, zuvorkommen",
+  "target": "to pre-empt",
+  "example": "We tried to pre-empt any questions.",
+  "exampleDe": "Wir versuchten, Fragen vorwegzunehmen."
+ },
+ {
+  "id": "en-v964",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "ausnutzen",
+  "target": "to exploit",
+  "example": "They exploited the situation.",
+  "exampleDe": "Sie haben die Lage ausgenutzt."
+ },
+ {
+  "id": "en-v965",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "einsetzen (Mittel)",
+  "target": "to deploy",
+  "example": "The company deployed new software.",
+  "exampleDe": "Die Firma setzte neue Software ein."
+ },
+ {
+  "id": "en-v966",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "verfeinern",
+  "target": "to refine",
+  "example": "We need to refine the plan.",
+  "exampleDe": "Wir müssen den Plan verfeinern."
+ },
+ {
+  "id": "en-v967",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "ergänzen",
+  "target": "to complement",
+  "example": "The wine complements the food.",
+  "exampleDe": "Der Wein ergänzt das Essen."
+ },
+ {
+  "id": "en-v968",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "ausgleichen",
+  "target": "to offset",
+  "example": "Higher prices offset the losses.",
+  "exampleDe": "Höhere Preise gleichen die Verluste aus."
+ },
+ {
+  "id": "en-v969",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "beschleunigen (Prozess)",
+  "target": "to expedite",
+  "example": "Can we expedite the order?",
+  "exampleDe": "Können wir die Bestellung beschleunigen?"
+ },
+ {
+  "id": "en-v970",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "zusammenfassen",
+  "target": "to summarise",
+  "example": "Let me summarise the main points.",
+  "exampleDe": "Lass mich die Hauptpunkte zusammenfassen."
+ },
+ {
+  "id": "en-v971",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "ausarbeiten",
+  "target": "to draw up",
+  "example": "We drew up a new contract.",
+  "exampleDe": "Wir haben einen neuen Vertrag aufgesetzt."
+ },
+ {
+  "id": "en-v972",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "überdenken",
+  "target": "to reconsider",
+  "example": "Please reconsider your decision.",
+  "exampleDe": "Bitte überdenke deine Entscheidung."
+ },
+ {
+  "id": "en-v973",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "widerlegen",
+  "target": "to refute",
+  "example": "She refuted the claims.",
+  "exampleDe": "Sie widerlegte die Behauptungen."
+ },
+ {
+  "id": "en-v974",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "sich auswirken auf",
+  "target": "to impact on",
+  "example": "This will impact on sales.",
+  "exampleDe": "Das wird sich auf den Umsatz auswirken."
+ },
+ {
+  "id": "en-v975",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "zurückführen auf",
+  "target": "to trace back to",
+  "example": "The problem can be traced back to 2010.",
+  "exampleDe": "Das Problem lässt sich auf 2010 zurückführen."
+ },
+ {
+  "id": "en-v976",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "fördern",
+  "target": "to foster",
+  "example": "We want to foster creativity.",
+  "exampleDe": "Wir wollen Kreativität fördern."
+ },
+ {
+  "id": "en-v977",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "hemmen, behindern",
+  "target": "to hinder",
+  "example": "Bad weather hindered the rescue.",
+  "exampleDe": "Schlechtes Wetter behinderte die Rettung."
+ },
+ {
+  "id": "en-v978",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "verschärfen",
+  "target": "to tighten",
+  "example": "The rules have been tightened.",
+  "exampleDe": "Die Regeln wurden verschärft."
+ },
+ {
+  "id": "en-v979",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "lockern",
+  "target": "to relax (rules)",
+  "example": "They relaxed the restrictions.",
+  "exampleDe": "Sie lockerten die Beschränkungen."
+ },
+ {
+  "id": "en-v980",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "sich durchsetzen",
+  "target": "to prevail",
+  "example": "Common sense prevailed.",
+  "exampleDe": "Der gesunde Menschenverstand setzte sich durch."
+ },
+ {
+  "id": "en-v981",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "zugestehen",
+  "target": "to concede",
+  "example": "He conceded that he was wrong.",
+  "exampleDe": "Er räumte ein, dass er falsch lag."
+ },
+ {
+  "id": "en-v982",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "anfechten",
+  "target": "to challenge",
+  "example": "They challenged the decision in court.",
+  "exampleDe": "Sie fochten die Entscheidung vor Gericht an."
+ },
+ {
+  "id": "en-v983",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "umsetzen (Plan)",
+  "target": "to put into practice",
+  "example": "It's time to put the plan into practice.",
+  "exampleDe": "Es ist Zeit, den Plan umzusetzen."
+ },
+ {
+  "id": "en-v984",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "nachkommen (Pflicht)",
+  "target": "to comply with",
+  "example": "All products comply with EU rules.",
+  "exampleDe": "Alle Produkte entsprechen den EU-Regeln."
+ },
+ {
+  "id": "en-v985",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "verhandeln",
+  "target": "to negotiate",
+  "example": "We negotiated a better price.",
+  "exampleDe": "Wir haben einen besseren Preis ausgehandelt."
+ },
+ {
+  "id": "en-v986",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "vermitteln (Streit)",
+  "target": "to mediate",
+  "example": "She mediated between the two sides.",
+  "exampleDe": "Sie vermittelte zwischen beiden Seiten."
+ },
+ {
+  "id": "en-v987",
+  "topic": "Gehobene Verben (2)",
+  "level": "C1",
+  "de": "eskalieren",
+  "target": "to escalate",
+  "example": "The conflict escalated quickly.",
+  "exampleDe": "Der Konflikt eskalierte schnell."
+ },
+ {
+  "id": "en-v988",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "gründlich, umfassend",
+  "target": "in-depth",
+  "example": "We did an in-depth analysis.",
+  "exampleDe": "Wir haben eine gründliche Analyse gemacht."
+ },
+ {
+  "id": "en-v989",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "wegweisend",
+  "target": "groundbreaking",
+  "example": "It was a groundbreaking study.",
+  "exampleDe": "Es war eine bahnbrechende Studie."
+ },
+ {
+  "id": "en-v990",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "veraltet",
+  "target": "outdated",
+  "example": "The software is outdated.",
+  "exampleDe": "Die Software ist veraltet."
+ },
+ {
+  "id": "en-v991",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "unverzichtbar",
+  "target": "indispensable",
+  "example": "She's indispensable to the team.",
+  "exampleDe": "Sie ist für das Team unverzichtbar."
+ },
+ {
+  "id": "en-v992",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "vernachlässigbar",
+  "target": "negligible",
+  "example": "The risk is negligible.",
+  "exampleDe": "Das Risiko ist vernachlässigbar."
+ },
+ {
+  "id": "en-v993",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "beträchtlich, erheblich",
+  "target": "substantial",
+  "example": "There's been a substantial increase.",
+  "exampleDe": "Es gab einen erheblichen Anstieg."
+ },
+ {
+  "id": "en-v994",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "vorläufig",
+  "target": "provisional",
+  "example": "These are provisional results.",
+  "exampleDe": "Das sind vorläufige Ergebnisse."
+ },
+ {
+  "id": "en-v995",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "vorherrschend",
+  "target": "prevailing",
+  "example": "The prevailing view is that…",
+  "exampleDe": "Die vorherrschende Meinung ist, dass …"
+ },
+ {
+  "id": "en-v996",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "umstritten",
+  "target": "disputed",
+  "example": "The figures are disputed.",
+  "exampleDe": "Die Zahlen sind umstritten."
+ },
+ {
+  "id": "en-v997",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "unbestreitbar",
+  "target": "undeniable",
+  "example": "There's an undeniable link.",
+  "exampleDe": "Es gibt einen unbestreitbaren Zusammenhang."
+ },
+ {
+  "id": "en-v998",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "zweifelhaft",
+  "target": "questionable",
+  "example": "His methods are questionable.",
+  "exampleDe": "Seine Methoden sind fragwürdig."
+ },
+ {
+  "id": "en-v999",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "irreführend",
+  "target": "misleading",
+  "example": "The headline is misleading.",
+  "exampleDe": "Die Schlagzeile ist irreführend."
+ },
+ {
+  "id": "en-v1000",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "überflüssig",
+  "target": "redundant",
+  "example": "This paragraph is redundant.",
+  "exampleDe": "Dieser Absatz ist überflüssig."
+ },
+ {
+  "id": "en-v1001",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "entlassen (arbeitslos)",
+  "target": "made redundant",
+  "example": "He was made redundant last year.",
+  "exampleDe": "Er wurde letztes Jahr entlassen."
+ },
+ {
+  "id": "en-v1002",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "kostengünstig",
+  "target": "cost-effective",
+  "example": "It's a cost-effective solution.",
+  "exampleDe": "Es ist eine kostengünstige Lösung."
+ },
+ {
+  "id": "en-v1003",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "zeitaufwendig",
+  "target": "time-consuming",
+  "example": "The process is very time-consuming.",
+  "exampleDe": "Der Vorgang ist sehr zeitaufwendig."
+ },
+ {
+  "id": "en-v1004",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "langfristig",
+  "target": "long-term",
+  "example": "We need a long-term plan.",
+  "exampleDe": "Wir brauchen einen langfristigen Plan."
+ },
+ {
+  "id": "en-v1005",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "kurzfristig",
+  "target": "short-term",
+  "example": "It's only a short-term fix.",
+  "exampleDe": "Das ist nur eine kurzfristige Lösung."
+ },
+ {
+  "id": "en-v1006",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "bewusst, gezielt",
+  "target": "deliberate",
+  "example": "It was a deliberate decision.",
+  "exampleDe": "Es war eine bewusste Entscheidung."
+ },
+ {
+  "id": "en-v1007",
+  "topic": "Gehobene Adjektive (2)",
+  "level": "C1",
+  "de": "beiläufig",
+  "target": "casual",
+  "example": "He made a casual remark.",
+  "exampleDe": "Er machte eine beiläufige Bemerkung."
+ },
+ {
+  "id": "en-v1008",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Abwägung, Kompromiss",
+  "target": "trade-off",
+  "example": "There's always a trade-off.",
+  "exampleDe": "Man muss immer abwägen."
+ },
+ {
+  "id": "en-v1009",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Schlupfloch",
+  "target": "loophole",
+  "example": "They found a legal loophole.",
+  "exampleDe": "Sie fanden eine Gesetzeslücke."
+ },
+ {
+  "id": "en-v1010",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Engpass, Mangel",
+  "target": "shortage",
+  "example": "There's a shortage of nurses.",
+  "exampleDe": "Es gibt einen Pflegekräftemangel."
+ },
+ {
+  "id": "en-v1011",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Überschuss",
+  "target": "surplus",
+  "example": "The budget has a surplus.",
+  "exampleDe": "Der Haushalt hat einen Überschuss."
+ },
+ {
+  "id": "en-v1012",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Anreiz",
+  "target": "incentive",
+  "example": "There's no incentive to save.",
+  "exampleDe": "Es gibt keinen Anreiz zu sparen."
+ },
+ {
+  "id": "en-v1013",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Abschreckung",
+  "target": "deterrent",
+  "example": "Fines act as a deterrent.",
+  "exampleDe": "Bußgelder wirken abschreckend."
+ },
+ {
+  "id": "en-v1014",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Rückschlag (Gegenreaktion)",
+  "target": "backlash",
+  "example": "There was a public backlash.",
+  "exampleDe": "Es gab eine öffentliche Gegenreaktion."
+ },
+ {
+  "id": "en-v1015",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Durchbruch",
+  "target": "breakthrough",
+  "example": "Scientists made a breakthrough.",
+  "exampleDe": "Wissenschaftler erzielten einen Durchbruch."
+ },
+ {
+  "id": "en-v1016",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Grundlage",
+  "target": "foundation",
+  "example": "Trust is the foundation of any team.",
+  "exampleDe": "Vertrauen ist die Grundlage jedes Teams."
+ },
+ {
+  "id": "en-v1017",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Lücke",
+  "target": "gap",
+  "example": "There's a gap in the market.",
+  "exampleDe": "Es gibt eine Marktlücke."
+ },
+ {
+  "id": "en-v1018",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Ansatzpunkt, Hebel",
+  "target": "leverage",
+  "example": "We have little leverage.",
+  "exampleDe": "Wir haben wenig Druckmittel."
+ },
+ {
+  "id": "en-v1019",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Voreingenommenheit",
+  "target": "bias",
+  "example": "The report shows clear bias.",
+  "exampleDe": "Der Bericht ist deutlich voreingenommen."
+ },
+ {
+  "id": "en-v1020",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Verhältnis, Anteil",
+  "target": "proportion",
+  "example": "A large proportion of people agree.",
+  "exampleDe": "Ein großer Anteil der Leute stimmt zu."
+ },
+ {
+  "id": "en-v1021",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Umfang",
+  "target": "scope",
+  "example": "That's beyond the scope of this project.",
+  "exampleDe": "Das geht über den Rahmen dieses Projekts hinaus."
+ },
+ {
+  "id": "en-v1022",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Zeitrahmen",
+  "target": "timeframe",
+  "example": "What's the timeframe?",
+  "exampleDe": "Wie ist der Zeitrahmen?"
+ },
+ {
+  "id": "en-v1023",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Kriterium",
+  "target": "criterion (Pl. criteria)",
+  "example": "What are the criteria?",
+  "exampleDe": "Was sind die Kriterien?"
+ },
+ {
+  "id": "en-v1024",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Phänomen",
+  "target": "phenomenon",
+  "example": "It's a global phenomenon.",
+  "exampleDe": "Es ist ein weltweites Phänomen."
+ },
+ {
+  "id": "en-v1025",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Zusammenhang",
+  "target": "correlation",
+  "example": "There's a correlation between sleep and mood.",
+  "exampleDe": "Es gibt einen Zusammenhang zwischen Schlaf und Stimmung."
+ },
+ {
+  "id": "en-v1026",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Ursache",
+  "target": "cause",
+  "example": "What was the cause of the fire?",
+  "exampleDe": "Was war die Brandursache?"
+ },
+ {
+  "id": "en-v1027",
+  "topic": "Gehobene Nomen (2)",
+  "level": "C1",
+  "de": "Auslöser",
+  "target": "trigger",
+  "example": "Stress can be a trigger.",
+  "exampleDe": "Stress kann ein Auslöser sein."
  }
 ]
