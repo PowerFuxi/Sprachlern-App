@@ -13777,5 +13777,1463 @@
   "target": "red tape",
   "example": "There's too much red tape.",
   "exampleDe": "Es gibt zu viel Bürokratie."
+ },
+ {
+  "id": "en-v1532",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Büro",
+  "target": "office",
+  "example": "I work in an office.",
+  "exampleDe": "Ich arbeite in einem Büro."
+ },
+ {
+  "id": "en-v1533",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Chef(in)",
+  "target": "boss",
+  "example": "My boss is on holiday.",
+  "exampleDe": "Meine Chefin ist im Urlaub."
+ },
+ {
+  "id": "en-v1534",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Firma",
+  "target": "company (business)",
+  "example": "She runs her own company.",
+  "exampleDe": "Sie leitet ihre eigene Firma."
+ },
+ {
+  "id": "en-v1535",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Stelle, Job",
+  "target": "job",
+  "example": "I've got a new job!",
+  "exampleDe": "Ich habe einen neuen Job!"
+ },
+ {
+  "id": "en-v1536",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Beruf",
+  "target": "profession",
+  "example": "What's your profession?",
+  "exampleDe": "Was ist dein Beruf?"
+ },
+ {
+  "id": "en-v1537",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "arbeitslos",
+  "target": "unemployed",
+  "example": "He's been unemployed for a year.",
+  "exampleDe": "Er ist seit einem Jahr arbeitslos."
+ },
+ {
+  "id": "en-v1538",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Mittagspause",
+  "target": "lunch break",
+  "example": "I'll call you on my lunch break.",
+  "exampleDe": "Ich rufe dich in der Mittagspause an."
+ },
+ {
+  "id": "en-v1539",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Schreibtisch",
+  "target": "desk",
+  "example": "Leave it on my desk.",
+  "exampleDe": "Leg es auf meinen Schreibtisch."
+ },
+ {
+  "id": "en-v1540",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Aufgabe",
+  "target": "task",
+  "example": "I have three tasks today.",
+  "exampleDe": "Ich habe heute drei Aufgaben."
+ },
+ {
+  "id": "en-v1541",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "beschäftigt",
+  "target": "busy",
+  "example": "I'm really busy this week.",
+  "exampleDe": "Ich bin diese Woche richtig beschäftigt."
+ },
+ {
+  "id": "en-v1542",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Geschäftsreise",
+  "target": "business trip",
+  "example": "She's on a business trip.",
+  "exampleDe": "Sie ist auf Geschäftsreise."
+ },
+ {
+  "id": "en-v1543",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Handwerker(in)",
+  "target": "tradesperson",
+  "example": "We need a tradesperson.",
+  "exampleDe": "Wir brauchen einen Handwerker."
+ },
+ {
+  "id": "en-v1544",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Elektriker(in)",
+  "target": "electrician",
+  "example": "Call an electrician.",
+  "exampleDe": "Ruf einen Elektriker."
+ },
+ {
+  "id": "en-v1545",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Klempner(in)",
+  "target": "plumber",
+  "example": "The plumber is coming tomorrow.",
+  "exampleDe": "Der Klempner kommt morgen."
+ },
+ {
+  "id": "en-v1546",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Koch, Köchin",
+  "target": "chef",
+  "example": "He's a chef in a hotel.",
+  "exampleDe": "Er ist Koch in einem Hotel."
+ },
+ {
+  "id": "en-v1547",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Kellner(in)",
+  "target": "waiter / waitress",
+  "example": "The waiter was very friendly.",
+  "exampleDe": "Der Kellner war sehr freundlich."
+ },
+ {
+  "id": "en-v1548",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Anwalt, Anwältin",
+  "target": "lawyer",
+  "example": "You should talk to a lawyer.",
+  "exampleDe": "Du solltest mit einem Anwalt sprechen."
+ },
+ {
+  "id": "en-v1549",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Buchhalter(in)",
+  "target": "accountant",
+  "example": "My accountant does my taxes.",
+  "exampleDe": "Mein Buchhalter macht meine Steuern."
+ },
+ {
+  "id": "en-v1550",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Ingenieur(in)",
+  "target": "engineer",
+  "example": "She's an engineer.",
+  "exampleDe": "Sie ist Ingenieurin."
+ },
+ {
+  "id": "en-v1551",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Bauarbeiter(in)",
+  "target": "builder",
+  "example": "The builders start at seven.",
+  "exampleDe": "Die Bauarbeiter fangen um sieben an."
+ },
+ {
+  "id": "en-v1552",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Landwirt(in)",
+  "target": "farmer",
+  "example": "My uncle is a farmer.",
+  "exampleDe": "Mein Onkel ist Landwirt."
+ },
+ {
+  "id": "en-v1553",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Polizist(in)",
+  "target": "police officer",
+  "example": "Ask a police officer.",
+  "exampleDe": "Frag einen Polizisten."
+ },
+ {
+  "id": "en-v1554",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Feuerwehr",
+  "target": "fire brigade",
+  "example": "Call the fire brigade!",
+  "exampleDe": "Ruf die Feuerwehr!"
+ },
+ {
+  "id": "en-v1555",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Apotheker(in)",
+  "target": "pharmacist",
+  "example": "Ask the pharmacist.",
+  "exampleDe": "Frag den Apotheker."
+ },
+ {
+  "id": "en-v1556",
+  "topic": "Büro & Arbeit (B1)",
+  "level": "B1",
+  "de": "Rentner(in)",
+  "target": "pensioner",
+  "example": "My parents are pensioners.",
+  "exampleDe": "Meine Eltern sind Rentner."
+ },
+ {
+  "id": "en-v1557",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "pünktlich",
+  "target": "on time",
+  "example": "The train was on time.",
+  "exampleDe": "Der Zug war pünktlich."
+ },
+ {
+  "id": "en-v1558",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "verspätet",
+  "target": "late",
+  "example": "Sorry I'm late.",
+  "exampleDe": "Entschuldige die Verspätung."
+ },
+ {
+  "id": "en-v1559",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "früh",
+  "target": "early",
+  "example": "We arrived early.",
+  "exampleDe": "Wir kamen früh an."
+ },
+ {
+  "id": "en-v1560",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "bereit",
+  "target": "ready",
+  "example": "Are you ready?",
+  "exampleDe": "Bist du bereit?"
+ },
+ {
+  "id": "en-v1561",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "fertig (beendet)",
+  "target": "finished",
+  "example": "Are you finished?",
+  "exampleDe": "Bist du fertig?"
+ },
+ {
+  "id": "en-v1562",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "einfach",
+  "target": "easy",
+  "example": "The test was easy.",
+  "exampleDe": "Der Test war einfach."
+ },
+ {
+  "id": "en-v1563",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "schwierig",
+  "target": "difficult",
+  "example": "It's a difficult question.",
+  "exampleDe": "Das ist eine schwierige Frage."
+ },
+ {
+  "id": "en-v1564",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "kompliziert",
+  "target": "complicated",
+  "example": "It's complicated.",
+  "exampleDe": "Es ist kompliziert."
+ },
+ {
+  "id": "en-v1565",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "klar, deutlich",
+  "target": "clear",
+  "example": "Is that clear?",
+  "exampleDe": "Ist das klar?"
+ },
+ {
+  "id": "en-v1566",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "dunkel",
+  "target": "dark",
+  "example": "It gets dark early in winter.",
+  "exampleDe": "Im Winter wird es früh dunkel."
+ },
+ {
+  "id": "en-v1567",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "hell (Licht)",
+  "target": "bright",
+  "example": "The room is very bright.",
+  "exampleDe": "Das Zimmer ist sehr hell."
+ },
+ {
+  "id": "en-v1568",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "weich",
+  "target": "soft",
+  "example": "The bed is too soft.",
+  "exampleDe": "Das Bett ist zu weich."
+ },
+ {
+  "id": "en-v1569",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "hart",
+  "target": "hard",
+  "example": "The bread is hard.",
+  "exampleDe": "Das Brot ist hart."
+ },
+ {
+  "id": "en-v1570",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "glatt",
+  "target": "smooth",
+  "example": "Her skin is very smooth.",
+  "exampleDe": "Ihre Haut ist sehr glatt."
+ },
+ {
+  "id": "en-v1571",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "scharf (Messer)",
+  "target": "sharp",
+  "example": "Careful, the knife is sharp.",
+  "exampleDe": "Vorsicht, das Messer ist scharf."
+ },
+ {
+  "id": "en-v1572",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "stumpf",
+  "target": "blunt (knife)",
+  "example": "This knife is blunt.",
+  "exampleDe": "Dieses Messer ist stumpf."
+ },
+ {
+  "id": "en-v1573",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "tief",
+  "target": "deep",
+  "example": "The lake is very deep.",
+  "exampleDe": "Der See ist sehr tief."
+ },
+ {
+  "id": "en-v1574",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "flach",
+  "target": "flat",
+  "example": "The Netherlands is very flat.",
+  "exampleDe": "Die Niederlande sind sehr flach."
+ },
+ {
+  "id": "en-v1575",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "dick (Gegenstand)",
+  "target": "thick",
+  "example": "It's a thick book.",
+  "exampleDe": "Es ist ein dickes Buch."
+ },
+ {
+  "id": "en-v1576",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "dünn",
+  "target": "thin",
+  "example": "The walls are very thin.",
+  "exampleDe": "Die Wände sind sehr dünn."
+ },
+ {
+  "id": "en-v1577",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "breit",
+  "target": "wide",
+  "example": "The road is very wide.",
+  "exampleDe": "Die Straße ist sehr breit."
+ },
+ {
+  "id": "en-v1578",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "schmal",
+  "target": "narrow",
+  "example": "The streets are narrow.",
+  "exampleDe": "Die Straßen sind schmal."
+ },
+ {
+  "id": "en-v1579",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "schwer (Gewicht)",
+  "target": "heavy",
+  "example": "This bag is heavy.",
+  "exampleDe": "Diese Tasche ist schwer."
+ },
+ {
+  "id": "en-v1580",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "leicht (Gewicht)",
+  "target": "light",
+  "example": "It's light enough to carry.",
+  "exampleDe": "Es ist leicht genug zum Tragen."
+ },
+ {
+  "id": "en-v1581",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "sauber",
+  "target": "clean",
+  "example": "Is the kitchen clean?",
+  "exampleDe": "Ist die Küche sauber?"
+ },
+ {
+  "id": "en-v1582",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "schmutzig",
+  "target": "dirty",
+  "example": "My shoes are dirty.",
+  "exampleDe": "Meine Schuhe sind schmutzig."
+ },
+ {
+  "id": "en-v1583",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "ordentlich",
+  "target": "neat",
+  "example": "Her handwriting is very neat.",
+  "exampleDe": "Ihre Schrift ist sehr ordentlich."
+ },
+ {
+  "id": "en-v1584",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "schrecklich",
+  "target": "terrible",
+  "example": "The food was terrible.",
+  "exampleDe": "Das Essen war schrecklich."
+ },
+ {
+  "id": "en-v1585",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "wunderbar",
+  "target": "wonderful",
+  "example": "We had a wonderful time.",
+  "exampleDe": "Wir hatten eine wunderbare Zeit."
+ },
+ {
+  "id": "en-v1586",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "großartig",
+  "target": "amazing",
+  "example": "The view is amazing.",
+  "exampleDe": "Die Aussicht ist großartig."
+ },
+ {
+  "id": "en-v1587",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "seltsam",
+  "target": "weird",
+  "example": "That's weird.",
+  "exampleDe": "Das ist seltsam."
+ },
+ {
+  "id": "en-v1588",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "ekelhaft",
+  "target": "disgusting",
+  "example": "That smells disgusting.",
+  "exampleDe": "Das riecht ekelhaft."
+ },
+ {
+  "id": "en-v1589",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "berühmt",
+  "target": "famous",
+  "example": "She's a famous singer.",
+  "exampleDe": "Sie ist eine berühmte Sängerin."
+ },
+ {
+  "id": "en-v1590",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "beliebt",
+  "target": "popular",
+  "example": "It's a popular restaurant.",
+  "exampleDe": "Es ist ein beliebtes Restaurant."
+ },
+ {
+  "id": "en-v1591",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "eigen",
+  "target": "own",
+  "example": "I have my own room.",
+  "exampleDe": "Ich habe mein eigenes Zimmer."
+ },
+ {
+  "id": "en-v1592",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "fremd (unbekannt)",
+  "target": "strange",
+  "example": "I was in a strange city.",
+  "exampleDe": "Ich war in einer fremden Stadt."
+ },
+ {
+  "id": "en-v1593",
+  "topic": "Adjektive B1 (3)",
+  "level": "B1",
+  "de": "dringend",
+  "target": "urgent",
+  "example": "It's urgent!",
+  "exampleDe": "Es ist dringend!"
+ },
+ {
+  "id": "en-v1594",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Wissenschaftler(in)",
+  "target": "scientist",
+  "example": "Scientists agree on this.",
+  "exampleDe": "Wissenschaftler sind sich darüber einig."
+ },
+ {
+  "id": "en-v1595",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "künstliche Intelligenz",
+  "target": "artificial intelligence (AI)",
+  "example": "AI is changing many jobs.",
+  "exampleDe": "KI verändert viele Berufe."
+ },
+ {
+  "id": "en-v1596",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Roboter",
+  "target": "robot",
+  "example": "A robot cleans the floor.",
+  "exampleDe": "Ein Roboter putzt den Boden."
+ },
+ {
+  "id": "en-v1597",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Daten",
+  "target": "data",
+  "example": "The data is stored securely.",
+  "exampleDe": "Die Daten werden sicher gespeichert."
+ },
+ {
+  "id": "en-v1598",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Software",
+  "target": "software",
+  "example": "Update the software.",
+  "exampleDe": "Aktualisiere die Software."
+ },
+ {
+  "id": "en-v1599",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Hardware",
+  "target": "hardware",
+  "example": "The hardware is outdated.",
+  "exampleDe": "Die Hardware ist veraltet."
+ },
+ {
+  "id": "en-v1600",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Netzwerk",
+  "target": "network",
+  "example": "The network is down.",
+  "exampleDe": "Das Netzwerk ist ausgefallen."
+ },
+ {
+  "id": "en-v1601",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Virus (PC)",
+  "target": "computer virus",
+  "example": "My laptop has a virus.",
+  "exampleDe": "Mein Laptop hat einen Virus."
+ },
+ {
+  "id": "en-v1602",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "hacken",
+  "target": "to hack",
+  "example": "My account was hacked.",
+  "exampleDe": "Mein Konto wurde gehackt."
+ },
+ {
+  "id": "en-v1603",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Sicherheitskopie",
+  "target": "backup",
+  "example": "Always make a backup.",
+  "exampleDe": "Mach immer eine Sicherungskopie."
+ },
+ {
+  "id": "en-v1604",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Cloud",
+  "target": "the cloud",
+  "example": "My photos are in the cloud.",
+  "exampleDe": "Meine Fotos sind in der Cloud."
+ },
+ {
+  "id": "en-v1605",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Algorithmus",
+  "target": "algorithm",
+  "example": "The algorithm decides what you see.",
+  "exampleDe": "Der Algorithmus entscheidet, was du siehst."
+ },
+ {
+  "id": "en-v1606",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "digital",
+  "target": "digital",
+  "example": "We live in a digital world.",
+  "exampleDe": "Wir leben in einer digitalen Welt."
+ },
+ {
+  "id": "en-v1607",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "kabellos",
+  "target": "wireless",
+  "example": "Wireless headphones.",
+  "exampleDe": "Kabellose Kopfhörer."
+ },
+ {
+  "id": "en-v1608",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Strom",
+  "target": "electricity",
+  "example": "The electricity went off.",
+  "exampleDe": "Der Strom fiel aus."
+ },
+ {
+  "id": "en-v1609",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Stromausfall",
+  "target": "power cut",
+  "example": "There was a power cut last night.",
+  "exampleDe": "Gestern Abend gab es einen Stromausfall."
+ },
+ {
+  "id": "en-v1610",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Elektroauto",
+  "target": "electric car",
+  "example": "They bought an electric car.",
+  "exampleDe": "Sie haben ein Elektroauto gekauft."
+ },
+ {
+  "id": "en-v1611",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Sonnenkollektor",
+  "target": "solar panel",
+  "example": "We have solar panels on the roof.",
+  "exampleDe": "Wir haben Solarzellen auf dem Dach."
+ },
+ {
+  "id": "en-v1612",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Windkraftanlage",
+  "target": "wind turbine",
+  "example": "There are wind turbines on the hill.",
+  "exampleDe": "Auf dem Hügel stehen Windräder."
+ },
+ {
+  "id": "en-v1613",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Gehirn",
+  "target": "brain",
+  "example": "The brain is amazing.",
+  "exampleDe": "Das Gehirn ist erstaunlich."
+ },
+ {
+  "id": "en-v1614",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Chemie",
+  "target": "chemistry",
+  "example": "I was bad at chemistry.",
+  "exampleDe": "Ich war schlecht in Chemie."
+ },
+ {
+  "id": "en-v1615",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Physik",
+  "target": "physics",
+  "example": "Physics is hard.",
+  "exampleDe": "Physik ist schwer."
+ },
+ {
+  "id": "en-v1616",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Biologie",
+  "target": "biology",
+  "example": "She teaches biology.",
+  "exampleDe": "Sie unterrichtet Biologie."
+ },
+ {
+  "id": "en-v1617",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Statistik",
+  "target": "statistics",
+  "example": "According to statistics…",
+  "exampleDe": "Laut Statistik …"
+ },
+ {
+  "id": "en-v1618",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Prozentsatz",
+  "target": "percentage",
+  "example": "A high percentage of people agree.",
+  "exampleDe": "Ein hoher Prozentsatz stimmt zu."
+ },
+ {
+  "id": "en-v1619",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Durchschnitt",
+  "target": "average",
+  "example": "On average, we sleep seven hours.",
+  "exampleDe": "Im Durchschnitt schlafen wir sieben Stunden."
+ },
+ {
+  "id": "en-v1620",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "Labor",
+  "target": "laboratory (lab)",
+  "example": "She works in a lab.",
+  "exampleDe": "Sie arbeitet in einem Labor."
+ },
+ {
+  "id": "en-v1621",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "analysieren",
+  "target": "to analyse",
+  "example": "We analysed the data.",
+  "exampleDe": "Wir haben die Daten analysiert."
+ },
+ {
+  "id": "en-v1622",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "testen",
+  "target": "to test",
+  "example": "They tested the new drug.",
+  "exampleDe": "Sie haben das neue Medikament getestet."
+ },
+ {
+  "id": "en-v1623",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "beweisen",
+  "target": "to prove",
+  "example": "Can you prove it?",
+  "exampleDe": "Kannst du es beweisen?"
+ },
+ {
+  "id": "en-v1624",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "erfinden",
+  "target": "to invent",
+  "example": "Who invented the telephone?",
+  "exampleDe": "Wer hat das Telefon erfunden?"
+ },
+ {
+  "id": "en-v1625",
+  "topic": "Wissenschaft & Technik (2)",
+  "level": "B2",
+  "de": "entdecken",
+  "target": "to discover",
+  "example": "They discovered a new species.",
+  "exampleDe": "Sie entdeckten eine neue Art."
+ },
+ {
+  "id": "en-v1626",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "zuverlässig",
+  "target": "dependable",
+  "example": "She's very dependable.",
+  "exampleDe": "Sie ist sehr zuverlässig."
+ },
+ {
+  "id": "en-v1627",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "ehrgeizig",
+  "target": "ambitious",
+  "example": "He's very ambitious.",
+  "exampleDe": "Er ist sehr ehrgeizig."
+ },
+ {
+  "id": "en-v1628",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "aufgeschlossen",
+  "target": "open-minded",
+  "example": "My grandma is very open-minded.",
+  "exampleDe": "Meine Oma ist sehr aufgeschlossen."
+ },
+ {
+  "id": "en-v1629",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "engstirnig",
+  "target": "narrow-minded",
+  "example": "Don't be so narrow-minded.",
+  "exampleDe": "Sei nicht so engstirnig."
+ },
+ {
+  "id": "en-v1630",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "gelassen",
+  "target": "laid-back",
+  "example": "He's very laid-back.",
+  "exampleDe": "Er ist sehr entspannt."
+ },
+ {
+  "id": "en-v1631",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "leicht reizbar",
+  "target": "bad-tempered",
+  "example": "He's bad-tempered in the morning.",
+  "exampleDe": "Morgens ist er schlecht gelaunt."
+ },
+ {
+  "id": "en-v1632",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "gutmütig",
+  "target": "good-natured",
+  "example": "She's a good-natured person.",
+  "exampleDe": "Sie ist ein gutmütiger Mensch."
+ },
+ {
+  "id": "en-v1633",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "selbstbewusst",
+  "target": "self-assured",
+  "example": "She's calm and self-assured.",
+  "exampleDe": "Sie ist ruhig und selbstsicher."
+ },
+ {
+  "id": "en-v1634",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "unsicher",
+  "target": "insecure",
+  "example": "He feels insecure about his looks.",
+  "exampleDe": "Er ist unsicher wegen seines Aussehens."
+ },
+ {
+  "id": "en-v1635",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "egoistisch",
+  "target": "selfish",
+  "example": "Don't be so selfish.",
+  "exampleDe": "Sei nicht so egoistisch."
+ },
+ {
+  "id": "en-v1636",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "selbstlos",
+  "target": "selfless",
+  "example": "It was a selfless act.",
+  "exampleDe": "Es war eine selbstlose Tat."
+ },
+ {
+  "id": "en-v1637",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "geizig",
+  "target": "stingy",
+  "example": "He's too stingy to buy a round.",
+  "exampleDe": "Er ist zu geizig, eine Runde auszugeben."
+ },
+ {
+  "id": "en-v1638",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "arrogant",
+  "target": "arrogant",
+  "example": "He's arrogant.",
+  "exampleDe": "Er ist arrogant."
+ },
+ {
+  "id": "en-v1639",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "bescheiden (Person)",
+  "target": "humble",
+  "example": "She's very humble about her success.",
+  "exampleDe": "Sie ist sehr bescheiden, was ihren Erfolg angeht."
+ },
+ {
+  "id": "en-v1640",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "fleißig",
+  "target": "hard-working",
+  "example": "She's very hard-working.",
+  "exampleDe": "Sie ist sehr fleißig."
+ },
+ {
+  "id": "en-v1641",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "kreativ",
+  "target": "creative",
+  "example": "You're so creative!",
+  "exampleDe": "Du bist so kreativ!"
+ },
+ {
+  "id": "en-v1642",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "einfallsreich",
+  "target": "imaginative",
+  "example": "It's an imaginative story.",
+  "exampleDe": "Es ist eine fantasievolle Geschichte."
+ },
+ {
+  "id": "en-v1643",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "verantwortungsvoll",
+  "target": "responsible",
+  "example": "She's very responsible.",
+  "exampleDe": "Sie ist sehr verantwortungsbewusst."
+ },
+ {
+  "id": "en-v1644",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "unreif",
+  "target": "immature",
+  "example": "He's a bit immature.",
+  "exampleDe": "Er ist etwas unreif."
+ },
+ {
+  "id": "en-v1645",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "reif",
+  "target": "mature",
+  "example": "She's very mature for her age.",
+  "exampleDe": "Sie ist sehr reif für ihr Alter."
+ },
+ {
+  "id": "en-v1646",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "launisch",
+  "target": "moody",
+  "example": "Teenagers can be moody.",
+  "exampleDe": "Teenager können launisch sein."
+ },
+ {
+  "id": "en-v1647",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "kontaktfreudig",
+  "target": "outgoing",
+  "example": "She's very outgoing.",
+  "exampleDe": "Sie ist sehr kontaktfreudig."
+ },
+ {
+  "id": "en-v1648",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "zurückhaltend",
+  "target": "reserved",
+  "example": "He's quite reserved.",
+  "exampleDe": "Er ist ziemlich zurückhaltend."
+ },
+ {
+  "id": "en-v1649",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "taktvoll",
+  "target": "tactful",
+  "example": "Try to be tactful.",
+  "exampleDe": "Versuch, taktvoll zu sein."
+ },
+ {
+  "id": "en-v1650",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "taktlos",
+  "target": "tactless",
+  "example": "That was tactless.",
+  "exampleDe": "Das war taktlos."
+ },
+ {
+  "id": "en-v1651",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "zuverlässig, vertrauenswürdig",
+  "target": "trustworthy",
+  "example": "He's not trustworthy.",
+  "exampleDe": "Er ist nicht vertrauenswürdig."
+ },
+ {
+  "id": "en-v1652",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "entschlossen",
+  "target": "determined",
+  "example": "She's determined to succeed.",
+  "exampleDe": "Sie ist entschlossen, Erfolg zu haben."
+ },
+ {
+  "id": "en-v1653",
+  "topic": "Charakter (B2)",
+  "level": "B2",
+  "de": "unentschlossen",
+  "target": "indecisive",
+  "example": "I'm so indecisive.",
+  "exampleDe": "Ich bin so unentschlossen."
+ },
+ {
+  "id": "en-v1654",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "demnach",
+  "target": "accordingly",
+  "example": "The rules changed and we acted accordingly.",
+  "exampleDe": "Die Regeln änderten sich und wir handelten entsprechend."
+ },
+ {
+  "id": "en-v1655",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "folglich",
+  "target": "thus",
+  "example": "Thus, the plan failed.",
+  "exampleDe": "Folglich scheiterte der Plan."
+ },
+ {
+  "id": "en-v1656",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "dennoch",
+  "target": "nonetheless",
+  "example": "It was hard; nonetheless, we finished.",
+  "exampleDe": "Es war schwer; dennoch wurden wir fertig."
+ },
+ {
+  "id": "en-v1657",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "zudem",
+  "target": "moreover",
+  "example": "Moreover, it's cheaper.",
+  "exampleDe": "Zudem ist es günstiger."
+ },
+ {
+  "id": "en-v1658",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "hingegen",
+  "target": "conversely",
+  "example": "Conversely, prices in the north fell.",
+  "exampleDe": "Im Norden hingegen fielen die Preise."
+ },
+ {
+  "id": "en-v1659",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "insofern",
+  "target": "insofar as",
+  "example": "Insofar as I know, it's fine.",
+  "exampleDe": "Soweit ich weiß, ist es in Ordnung."
+ },
+ {
+  "id": "en-v1660",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "solange",
+  "target": "as long as",
+  "example": "As long as you're happy.",
+  "exampleDe": "Solange du glücklich bist."
+ },
+ {
+  "id": "en-v1661",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "sofern",
+  "target": "providing that",
+  "example": "Providing that it doesn't rain, we'll go.",
+  "exampleDe": "Sofern es nicht regnet, gehen wir."
+ },
+ {
+  "id": "en-v1662",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "ungeachtet",
+  "target": "regardless of",
+  "example": "Regardless of the cost, we'll do it.",
+  "exampleDe": "Ungeachtet der Kosten machen wir es."
+ },
+ {
+  "id": "en-v1663",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "angesichts",
+  "target": "in light of",
+  "example": "In light of the facts, we agree.",
+  "exampleDe": "Angesichts der Fakten stimmen wir zu."
+ },
+ {
+  "id": "en-v1664",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "aufgrund",
+  "target": "owing to",
+  "example": "Owing to the strike, trains are cancelled.",
+  "exampleDe": "Aufgrund des Streiks fallen Züge aus."
+ },
+ {
+  "id": "en-v1665",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "mittels",
+  "target": "by means of",
+  "example": "by means of a simple test",
+  "exampleDe": "mittels eines einfachen Tests"
+ },
+ {
+  "id": "en-v1666",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "im Hinblick auf",
+  "target": "with regard to",
+  "example": "With regard to your question…",
+  "exampleDe": "Im Hinblick auf deine Frage …"
+ },
+ {
+  "id": "en-v1667",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "im Gegensatz zu",
+  "target": "in contrast to",
+  "example": "In contrast to London, it's quiet.",
+  "exampleDe": "Im Gegensatz zu London ist es ruhig."
+ },
+ {
+  "id": "en-v1668",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "ebenso",
+  "target": "likewise",
+  "example": "Likewise, the other team agreed.",
+  "exampleDe": "Ebenso stimmte das andere Team zu."
+ },
+ {
+  "id": "en-v1669",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "und zwar",
+  "target": "namely",
+  "example": "Two countries, namely Spain and Italy.",
+  "exampleDe": "Zwei Länder, und zwar Spanien und Italien."
+ },
+ {
+  "id": "en-v1670",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "beziehungsweise",
+  "target": "respectively",
+  "example": "They are 5 and 7 respectively.",
+  "exampleDe": "Sie sind 5 beziehungsweise 7."
+ },
+ {
+  "id": "en-v1671",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "im Übrigen",
+  "target": "incidentally",
+  "example": "Incidentally, have you seen Alex?",
+  "exampleDe": "Übrigens, hast du Alex gesehen?"
+ },
+ {
+  "id": "en-v1672",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "kurz gesagt",
+  "target": "in short",
+  "example": "In short, it was a disaster.",
+  "exampleDe": "Kurz gesagt, es war eine Katastrophe."
+ },
+ {
+  "id": "en-v1673",
+  "topic": "Satzverbindungen C1",
+  "level": "C1",
+  "de": "alles in allem",
+  "target": "all in all",
+  "example": "All in all, a good day.",
+  "exampleDe": "Alles in allem ein guter Tag."
+ },
+ {
+  "id": "en-v1674",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "beiläufig, nebenbei",
+  "target": "in passing",
+  "example": "She mentioned it in passing.",
+  "exampleDe": "Sie erwähnte es beiläufig."
+ },
+ {
+  "id": "en-v1675",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "schwerfällig",
+  "target": "cumbersome",
+  "example": "The process is cumbersome.",
+  "exampleDe": "Der Ablauf ist umständlich."
+ },
+ {
+  "id": "en-v1676",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "undurchsichtig",
+  "target": "opaque",
+  "example": "The rules are opaque.",
+  "exampleDe": "Die Regeln sind undurchsichtig."
+ },
+ {
+  "id": "en-v1677",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "unerbittlich",
+  "target": "inexorable",
+  "example": "the inexorable rise of prices",
+  "exampleDe": "der unaufhaltsame Anstieg der Preise"
+ },
+ {
+  "id": "en-v1678",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "leichtsinnig",
+  "target": "reckless",
+  "example": "That was reckless driving.",
+  "exampleDe": "Das war leichtsinniges Fahren."
+ },
+ {
+  "id": "en-v1679",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "unverfroren",
+  "target": "brazen",
+  "example": "It was a brazen lie.",
+  "exampleDe": "Es war eine dreiste Lüge."
+ },
+ {
+  "id": "en-v1680",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "scheinheilig",
+  "target": "hypocritical",
+  "example": "That's a bit hypocritical.",
+  "exampleDe": "Das ist etwas scheinheilig."
+ },
+ {
+  "id": "en-v1681",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "selbstgefällig",
+  "target": "complacent",
+  "example": "We can't afford to be complacent.",
+  "exampleDe": "Wir dürfen nicht selbstzufrieden werden."
+ },
+ {
+  "id": "en-v1682",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "gleichgültig",
+  "target": "indifferent",
+  "example": "He seemed indifferent.",
+  "exampleDe": "Er wirkte gleichgültig."
+ },
+ {
+  "id": "en-v1683",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "unerschrocken",
+  "target": "undaunted",
+  "example": "She was undaunted by the challenge.",
+  "exampleDe": "Sie ließ sich von der Herausforderung nicht abschrecken."
+ },
+ {
+  "id": "en-v1684",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "rätselhaft",
+  "target": "enigmatic",
+  "example": "He gave an enigmatic smile.",
+  "exampleDe": "Er lächelte rätselhaft."
+ },
+ {
+  "id": "en-v1685",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "überschwänglich",
+  "target": "effusive",
+  "example": "She was effusive in her praise.",
+  "exampleDe": "Sie lobte überschwänglich."
+ },
+ {
+  "id": "en-v1686",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "mürrisch",
+  "target": "sullen",
+  "example": "a sullen teenager",
+  "exampleDe": "ein mürrischer Teenager"
+ },
+ {
+  "id": "en-v1687",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "gesellig",
+  "target": "gregarious",
+  "example": "He's very gregarious.",
+  "exampleDe": "Er ist sehr gesellig."
+ },
+ {
+  "id": "en-v1688",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "einsiedlerisch",
+  "target": "reclusive",
+  "example": "a reclusive writer",
+  "exampleDe": "ein zurückgezogen lebender Schriftsteller"
+ },
+ {
+  "id": "en-v1689",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "Gelassenheit",
+  "target": "equanimity",
+  "example": "She accepted the news with equanimity.",
+  "exampleDe": "Sie nahm die Nachricht gelassen auf."
+ },
+ {
+  "id": "en-v1690",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "Feingefühl",
+  "target": "finesse",
+  "example": "He handled it with finesse.",
+  "exampleDe": "Er ging mit Feingefühl damit um."
+ },
+ {
+  "id": "en-v1691",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "Scharfsinn",
+  "target": "acumen",
+  "example": "She has great business acumen.",
+  "exampleDe": "Sie hat großen Geschäftssinn."
+ },
+ {
+  "id": "en-v1692",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "Wankelmut",
+  "target": "vacillation",
+  "example": "After months of vacillation, he agreed.",
+  "exampleDe": "Nach Monaten des Zögerns stimmte er zu."
+ },
+ {
+  "id": "en-v1693",
+  "topic": "Gehobener Wortschatz C2 (3)",
+  "level": "C2",
+  "de": "Unbehagen",
+  "target": "unease",
+  "example": "There's growing unease.",
+  "exampleDe": "Es gibt wachsendes Unbehagen."
  }
 ]

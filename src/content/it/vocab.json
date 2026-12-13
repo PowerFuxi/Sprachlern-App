@@ -17170,5 +17170,1301 @@
   "target": "parlare chiaro",
   "example": "Parliamo chiaro.",
   "exampleDe": "Reden wir Klartext."
+ },
+ {
+  "id": "it-v1909",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Arbeitsplatz",
+  "target": "il posto di lavoro",
+  "example": "Ho cambiato posto di lavoro.",
+  "exampleDe": "Ich habe die Stelle gewechselt."
+ },
+ {
+  "id": "it-v1910",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "das Büro (Firma)",
+  "target": "la sede",
+  "example": "La sede è a Milano.",
+  "exampleDe": "Der Firmensitz ist in Mailand."
+ },
+ {
+  "id": "it-v1911",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Chef (Vorgesetzter)",
+  "target": "il responsabile",
+  "example": "Parla con il responsabile.",
+  "exampleDe": "Sprich mit dem Verantwortlichen."
+ },
+ {
+  "id": "it-v1912",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Direktor",
+  "target": "il direttore",
+  "example": "Il direttore è in riunione.",
+  "exampleDe": "Der Direktor ist in einer Besprechung."
+ },
+ {
+  "id": "it-v1913",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Sekretärin",
+  "target": "la segretaria",
+  "example": "Chieda alla segretaria.",
+  "exampleDe": "Fragen Sie die Sekretärin."
+ },
+ {
+  "id": "it-v1914",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Praktikant",
+  "target": "il tirocinante",
+  "example": "Abbiamo due tirocinanti.",
+  "exampleDe": "Wir haben zwei Praktikanten."
+ },
+ {
+  "id": "it-v1915",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "das Praktikum",
+  "target": "il tirocinio",
+  "example": "Faccio un tirocinio di sei mesi.",
+  "exampleDe": "Ich mache ein sechsmonatiges Praktikum."
+ },
+ {
+  "id": "it-v1916",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Arbeitszeit",
+  "target": "l'orario di lavoro",
+  "example": "Qual è il tuo orario di lavoro?",
+  "exampleDe": "Wie sind deine Arbeitszeiten?"
+ },
+ {
+  "id": "it-v1917",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Teilzeit",
+  "target": "il part-time",
+  "example": "Lavoro part-time.",
+  "exampleDe": "Ich arbeite Teilzeit."
+ },
+ {
+  "id": "it-v1918",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Vollzeit",
+  "target": "il tempo pieno",
+  "example": "Cerco un lavoro a tempo pieno.",
+  "exampleDe": "Ich suche eine Vollzeitstelle."
+ },
+ {
+  "id": "it-v1919",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Pause",
+  "target": "la pausa",
+  "example": "Facciamo una pausa caffè.",
+  "exampleDe": "Machen wir eine Kaffeepause."
+ },
+ {
+  "id": "it-v1920",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Mittagspause",
+  "target": "la pausa pranzo",
+  "example": "In pausa pranzo vado al bar.",
+  "exampleDe": "In der Mittagspause gehe ich in die Bar."
+ },
+ {
+  "id": "it-v1921",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Urlaub (Arbeit)",
+  "target": "le ferie",
+  "example": "Quando vai in ferie?",
+  "exampleDe": "Wann hast du Urlaub?"
+ },
+ {
+  "id": "it-v1922",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "krankgeschrieben",
+  "target": "in malattia",
+  "example": "È in malattia da una settimana.",
+  "exampleDe": "Er ist seit einer Woche krankgeschrieben."
+ },
+ {
+  "id": "it-v1923",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Dienstreise",
+  "target": "il viaggio di lavoro",
+  "example": "Sono in viaggio di lavoro.",
+  "exampleDe": "Ich bin auf Dienstreise."
+ },
+ {
+  "id": "it-v1924",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Aufgabe",
+  "target": "il compito (lavoro)",
+  "example": "È un compito difficile.",
+  "exampleDe": "Das ist eine schwierige Aufgabe."
+ },
+ {
+  "id": "it-v1925",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Akte",
+  "target": "la pratica",
+  "example": "La pratica è sulla scrivania.",
+  "exampleDe": "Die Akte liegt auf dem Schreibtisch."
+ },
+ {
+  "id": "it-v1926",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Ordner",
+  "target": "la cartella",
+  "example": "Metti i documenti nella cartella.",
+  "exampleDe": "Leg die Dokumente in den Ordner."
+ },
+ {
+  "id": "it-v1927",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Tabelle",
+  "target": "la tabella",
+  "example": "Guarda la tabella.",
+  "exampleDe": "Schau dir die Tabelle an."
+ },
+ {
+  "id": "it-v1928",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Termin (geschäftlich)",
+  "target": "l'incontro",
+  "example": "Ho un incontro con un cliente.",
+  "exampleDe": "Ich habe einen Termin mit einem Kunden."
+ },
+ {
+  "id": "it-v1929",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "die Videokonferenz",
+  "target": "la videochiamata",
+  "example": "Facciamo una videochiamata.",
+  "exampleDe": "Machen wir eine Videokonferenz."
+ },
+ {
+  "id": "it-v1930",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "im Homeoffice arbeiten",
+  "target": "lavorare da casa",
+  "example": "Oggi lavoro da casa.",
+  "exampleDe": "Heute arbeite ich im Homeoffice."
+ },
+ {
+  "id": "it-v1931",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "beschäftigt",
+  "target": "occupato (impegnato)",
+  "example": "Sono molto occupato questa settimana.",
+  "exampleDe": "Ich bin diese Woche sehr beschäftigt."
+ },
+ {
+  "id": "it-v1932",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "erledigen",
+  "target": "sbrigare",
+  "example": "Devo sbrigare alcune cose.",
+  "exampleDe": "Ich muss ein paar Dinge erledigen."
+ },
+ {
+  "id": "it-v1933",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "ausdrucken",
+  "target": "stampare un documento",
+  "example": "Puoi stampare il contratto?",
+  "exampleDe": "Kannst du den Vertrag ausdrucken?"
+ },
+ {
+  "id": "it-v1934",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "weiterleiten",
+  "target": "inoltrare",
+  "example": "Ti inoltro la mail.",
+  "exampleDe": "Ich leite dir die Mail weiter."
+ },
+ {
+  "id": "it-v1935",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "antworten (Mail)",
+  "target": "rispondere a una mail",
+  "example": "Non ha ancora risposto alla mail.",
+  "exampleDe": "Er hat noch nicht auf die Mail geantwortet."
+ },
+ {
+  "id": "it-v1936",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "verdienen (Geld)",
+  "target": "guadagnare bene",
+  "example": "Guadagna bene.",
+  "exampleDe": "Er verdient gut."
+ },
+ {
+  "id": "it-v1937",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Beruf",
+  "target": "la professione",
+  "example": "Che professione fai?",
+  "exampleDe": "Welchen Beruf hast du?"
+ },
+ {
+  "id": "it-v1938",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Handwerker",
+  "target": "l'artigiano",
+  "example": "Cerchiamo un artigiano.",
+  "exampleDe": "Wir suchen einen Handwerker."
+ },
+ {
+  "id": "it-v1939",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Elektriker",
+  "target": "l'elettricista",
+  "example": "Chiama l'elettricista.",
+  "exampleDe": "Ruf den Elektriker."
+ },
+ {
+  "id": "it-v1940",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Klempner",
+  "target": "l'idraulico",
+  "example": "Il rubinetto perde, serve un idraulico.",
+  "exampleDe": "Der Wasserhahn tropft, wir brauchen einen Klempner."
+ },
+ {
+  "id": "it-v1941",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Bauer",
+  "target": "il contadino",
+  "example": "Il contadino vende verdura.",
+  "exampleDe": "Der Bauer verkauft Gemüse."
+ },
+ {
+  "id": "it-v1942",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Polizist",
+  "target": "il poliziotto",
+  "example": "Chiedi al poliziotto.",
+  "exampleDe": "Frag den Polizisten."
+ },
+ {
+  "id": "it-v1943",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Feuerwehrmann",
+  "target": "il vigile del fuoco",
+  "example": "I vigili del fuoco sono arrivati.",
+  "exampleDe": "Die Feuerwehr ist gekommen."
+ },
+ {
+  "id": "it-v1944",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Verkäufer",
+  "target": "il venditore",
+  "example": "È un bravo venditore.",
+  "exampleDe": "Er ist ein guter Verkäufer."
+ },
+ {
+  "id": "it-v1945",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Apotheker",
+  "target": "il farmacista",
+  "example": "Chiedi consiglio al farmacista.",
+  "exampleDe": "Frag den Apotheker um Rat."
+ },
+ {
+  "id": "it-v1946",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Architekt",
+  "target": "l'architetto",
+  "example": "L'architetto ha progettato la casa.",
+  "exampleDe": "Der Architekt hat das Haus entworfen."
+ },
+ {
+  "id": "it-v1947",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Buchhalter",
+  "target": "il commercialista",
+  "example": "Il commercialista fa la dichiarazione dei redditi.",
+  "exampleDe": "Der Steuerberater macht die Steuererklärung."
+ },
+ {
+  "id": "it-v1948",
+  "topic": "Büro & Arbeit B1",
+  "level": "B1",
+  "de": "der Rentner",
+  "target": "il pensionato (in pensione)",
+  "example": "Mio padre è in pensione.",
+  "exampleDe": "Mein Vater ist in Rente."
+ },
+ {
+  "id": "it-v1949",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "wichtig (dringend)",
+  "target": "urgente",
+  "example": "È urgente!",
+  "exampleDe": "Es ist dringend!"
+ },
+ {
+  "id": "it-v1950",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "pünktlich",
+  "target": "puntuale",
+  "example": "Sii puntuale!",
+  "exampleDe": "Sei pünktlich!"
+ },
+ {
+  "id": "it-v1951",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "spät dran",
+  "target": "in ritardo",
+  "example": "Sono in ritardo.",
+  "exampleDe": "Ich bin spät dran."
+ },
+ {
+  "id": "it-v1952",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "früh dran",
+  "target": "in anticipo",
+  "example": "Siamo arrivati in anticipo.",
+  "exampleDe": "Wir sind zu früh angekommen."
+ },
+ {
+  "id": "it-v1953",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "voll (besetzt)",
+  "target": "completo",
+  "example": "L'albergo è completo.",
+  "exampleDe": "Das Hotel ist ausgebucht."
+ },
+ {
+  "id": "it-v1954",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "kaputt (Gerät)",
+  "target": "guasto",
+  "example": "L'ascensore è guasto.",
+  "exampleDe": "Der Aufzug ist kaputt."
+ },
+ {
+  "id": "it-v1955",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "fertig",
+  "target": "finito",
+  "example": "Hai finito?",
+  "exampleDe": "Bist du fertig?"
+ },
+ {
+  "id": "it-v1956",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "bereit",
+  "target": "pronto (preparato)",
+  "example": "Sei pronto per partire?",
+  "exampleDe": "Bist du bereit loszufahren?"
+ },
+ {
+  "id": "it-v1957",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "einfach (schlicht)",
+  "target": "semplice",
+  "example": "È una ricetta semplice.",
+  "exampleDe": "Das ist ein einfaches Rezept."
+ },
+ {
+  "id": "it-v1958",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "kompliziert",
+  "target": "complicato",
+  "example": "È troppo complicato.",
+  "exampleDe": "Es ist zu kompliziert."
+ },
+ {
+  "id": "it-v1959",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "klar",
+  "target": "chiaro",
+  "example": "È chiaro?",
+  "exampleDe": "Ist das klar?"
+ },
+ {
+  "id": "it-v1960",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "dunkel",
+  "target": "scuro",
+  "example": "La stanza è scura.",
+  "exampleDe": "Das Zimmer ist dunkel."
+ },
+ {
+  "id": "it-v1961",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "hell",
+  "target": "luminoso",
+  "example": "L'appartamento è luminoso.",
+  "exampleDe": "Die Wohnung ist hell."
+ },
+ {
+  "id": "it-v1962",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "weich",
+  "target": "morbido",
+  "example": "Il cuscino è morbido.",
+  "exampleDe": "Das Kissen ist weich."
+ },
+ {
+  "id": "it-v1963",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "hart",
+  "target": "duro",
+  "example": "Il pane è duro.",
+  "exampleDe": "Das Brot ist hart."
+ },
+ {
+  "id": "it-v1964",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "glatt (Oberfläche)",
+  "target": "liscio",
+  "example": "La superficie è liscia.",
+  "exampleDe": "Die Oberfläche ist glatt."
+ },
+ {
+  "id": "it-v1965",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "rau",
+  "target": "ruvido",
+  "example": "Ha le mani ruvide.",
+  "exampleDe": "Er hat raue Hände."
+ },
+ {
+  "id": "it-v1966",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "scharf (Messer)",
+  "target": "affilato",
+  "example": "Il coltello è affilato.",
+  "exampleDe": "Das Messer ist scharf."
+ },
+ {
+  "id": "it-v1967",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "tief",
+  "target": "profondo",
+  "example": "L'acqua è profonda.",
+  "exampleDe": "Das Wasser ist tief."
+ },
+ {
+  "id": "it-v1968",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "flach",
+  "target": "piatto (forma)",
+  "example": "La zona è piatta.",
+  "exampleDe": "Die Gegend ist flach."
+ },
+ {
+  "id": "it-v1969",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "dünn (Gegenstand)",
+  "target": "sottile",
+  "example": "Una fetta sottile.",
+  "exampleDe": "Eine dünne Scheibe."
+ },
+ {
+  "id": "it-v1970",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "rund",
+  "target": "rotondo",
+  "example": "Un tavolo rotondo.",
+  "exampleDe": "Ein runder Tisch."
+ },
+ {
+  "id": "it-v1971",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "eckig",
+  "target": "quadrato",
+  "example": "Una scatola quadrata.",
+  "exampleDe": "Eine eckige Schachtel."
+ },
+ {
+  "id": "it-v1972",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "bunt",
+  "target": "colorato",
+  "example": "Un vestito colorato.",
+  "exampleDe": "Ein buntes Kleid."
+ },
+ {
+  "id": "it-v1973",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "grau",
+  "target": "grigio",
+  "example": "Il cielo è grigio.",
+  "exampleDe": "Der Himmel ist grau."
+ },
+ {
+  "id": "it-v1974",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "braun",
+  "target": "marrone",
+  "example": "Ha gli occhi marroni.",
+  "exampleDe": "Er hat braune Augen."
+ },
+ {
+  "id": "it-v1975",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "rosa",
+  "target": "rosa",
+  "example": "Una maglietta rosa.",
+  "exampleDe": "Ein rosa T-Shirt."
+ },
+ {
+  "id": "it-v1976",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "lila",
+  "target": "viola",
+  "example": "Il mio colore preferito è il viola.",
+  "exampleDe": "Meine Lieblingsfarbe ist Lila."
+ },
+ {
+  "id": "it-v1977",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "orange",
+  "target": "arancione",
+  "example": "Una giacca arancione.",
+  "exampleDe": "Eine orangefarbene Jacke."
+ },
+ {
+  "id": "it-v1978",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "hellblau",
+  "target": "azzurro",
+  "example": "Il mare è azzurro.",
+  "exampleDe": "Das Meer ist hellblau."
+ },
+ {
+  "id": "it-v1979",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "eigen",
+  "target": "proprio",
+  "example": "Ha una casa propria.",
+  "exampleDe": "Er hat ein eigenes Haus."
+ },
+ {
+  "id": "it-v1980",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "fremd",
+  "target": "estraneo",
+  "example": "È una persona estranea.",
+  "exampleDe": "Das ist eine fremde Person."
+ },
+ {
+  "id": "it-v1981",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "berühmt (bekannt)",
+  "target": "celebre",
+  "example": "È un pittore celebre.",
+  "exampleDe": "Er ist ein berühmter Maler."
+ },
+ {
+  "id": "it-v1982",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "herrlich",
+  "target": "splendido",
+  "example": "Che giornata splendida!",
+  "exampleDe": "Was für ein herrlicher Tag!"
+ },
+ {
+  "id": "it-v1983",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "schrecklich",
+  "target": "terribile",
+  "example": "È stato terribile.",
+  "exampleDe": "Es war schrecklich."
+ },
+ {
+  "id": "it-v1984",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "toll",
+  "target": "fantastico",
+  "example": "È fantastico!",
+  "exampleDe": "Das ist toll!"
+ },
+ {
+  "id": "it-v1985",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "komisch, seltsam",
+  "target": "strano (bizzarro)",
+  "example": "Che tipo bizzarro!",
+  "exampleDe": "Was für ein komischer Typ!"
+ },
+ {
+  "id": "it-v1986",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "lecker",
+  "target": "squisito",
+  "example": "Il dolce è squisito.",
+  "exampleDe": "Der Nachtisch ist köstlich."
+ },
+ {
+  "id": "it-v1987",
+  "topic": "Adjektive B1",
+  "level": "B1",
+  "de": "ekelhaft",
+  "target": "disgustoso",
+  "example": "Che odore disgustoso!",
+  "exampleDe": "Was für ein ekelhafter Geruch!"
+ },
+ {
+  "id": "it-v1988",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Wissenschaft",
+  "target": "la scienza",
+  "example": "La scienza fa progressi.",
+  "exampleDe": "Die Wissenschaft macht Fortschritte."
+ },
+ {
+  "id": "it-v1989",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Wissenschaftler",
+  "target": "lo scienziato",
+  "example": "Gli scienziati sono d'accordo.",
+  "exampleDe": "Die Wissenschaftler sind sich einig."
+ },
+ {
+  "id": "it-v1990",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Forschung",
+  "target": "la ricerca",
+  "example": "Lavora nella ricerca.",
+  "exampleDe": "Sie arbeitet in der Forschung."
+ },
+ {
+  "id": "it-v1991",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Experiment",
+  "target": "l'esperimento",
+  "example": "L'esperimento è riuscito.",
+  "exampleDe": "Das Experiment ist gelungen."
+ },
+ {
+  "id": "it-v1992",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Entdeckung",
+  "target": "la scoperta",
+  "example": "È una scoperta importante.",
+  "exampleDe": "Das ist eine wichtige Entdeckung."
+ },
+ {
+  "id": "it-v1993",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "entdecken",
+  "target": "scoprire",
+  "example": "Hanno scoperto un nuovo pianeta.",
+  "exampleDe": "Sie haben einen neuen Planeten entdeckt."
+ },
+ {
+  "id": "it-v1994",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Erfindung",
+  "target": "l'invenzione",
+  "example": "Il telefono è un'invenzione italiana?",
+  "exampleDe": "Ist das Telefon eine italienische Erfindung?"
+ },
+ {
+  "id": "it-v1995",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "erfinden",
+  "target": "inventare",
+  "example": "Chi ha inventato la radio?",
+  "exampleDe": "Wer hat das Radio erfunden?"
+ },
+ {
+  "id": "it-v1996",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Technologie",
+  "target": "la tecnologia",
+  "example": "La tecnologia cambia in fretta.",
+  "exampleDe": "Die Technologie ändert sich schnell."
+ },
+ {
+  "id": "it-v1997",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die künstliche Intelligenz",
+  "target": "l'intelligenza artificiale",
+  "example": "L'intelligenza artificiale è ovunque.",
+  "exampleDe": "Künstliche Intelligenz ist überall."
+ },
+ {
+  "id": "it-v1998",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Roboter",
+  "target": "il robot",
+  "example": "Un robot pulisce il pavimento.",
+  "exampleDe": "Ein Roboter putzt den Boden."
+ },
+ {
+  "id": "it-v1999",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Daten",
+  "target": "i dati",
+  "example": "Proteggi i tuoi dati.",
+  "exampleDe": "Schütze deine Daten."
+ },
+ {
+  "id": "it-v2000",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Datenschutz",
+  "target": "la privacy",
+  "example": "La privacy è importante.",
+  "exampleDe": "Datenschutz ist wichtig."
+ },
+ {
+  "id": "it-v2001",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Software",
+  "target": "il software",
+  "example": "Aggiorna il software.",
+  "exampleDe": "Aktualisiere die Software."
+ },
+ {
+  "id": "it-v2002",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Programm (PC)",
+  "target": "il programma informatico",
+  "example": "Uso un programma informatico.",
+  "exampleDe": "Ich benutze ein Computerprogramm."
+ },
+ {
+  "id": "it-v2003",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "herunterladen (Update)",
+  "target": "installare",
+  "example": "Installa l'aggiornamento.",
+  "exampleDe": "Installiere das Update."
+ },
+ {
+  "id": "it-v2004",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Update",
+  "target": "l'aggiornamento",
+  "example": "C'è un aggiornamento disponibile.",
+  "exampleDe": "Es gibt ein Update."
+ },
+ {
+  "id": "it-v2005",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Bildschirm (Monitor)",
+  "target": "il monitor",
+  "example": "Ho due monitor.",
+  "exampleDe": "Ich habe zwei Bildschirme."
+ },
+ {
+  "id": "it-v2006",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "digital",
+  "target": "digitale",
+  "example": "Il mondo digitale.",
+  "exampleDe": "Die digitale Welt."
+ },
+ {
+  "id": "it-v2007",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Netzwerk",
+  "target": "la rete (informatica)",
+  "example": "La rete non funziona.",
+  "exampleDe": "Das Netzwerk funktioniert nicht."
+ },
+ {
+  "id": "it-v2008",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Virus (PC)",
+  "target": "il virus",
+  "example": "Il computer ha un virus.",
+  "exampleDe": "Der Computer hat einen Virus."
+ },
+ {
+  "id": "it-v2009",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "hacken",
+  "target": "hackerare",
+  "example": "Gli hanno hackerato l'account.",
+  "exampleDe": "Sein Konto wurde gehackt."
+ },
+ {
+  "id": "it-v2010",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Energie",
+  "target": "l'energia",
+  "example": "Risparmiamo energia.",
+  "exampleDe": "Sparen wir Energie."
+ },
+ {
+  "id": "it-v2011",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Strom",
+  "target": "la corrente",
+  "example": "È andata via la corrente.",
+  "exampleDe": "Der Strom ist ausgefallen."
+ },
+ {
+  "id": "it-v2012",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Gas",
+  "target": "il gas",
+  "example": "Hai chiuso il gas?",
+  "exampleDe": "Hast du das Gas abgedreht?"
+ },
+ {
+  "id": "it-v2013",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Elektroauto",
+  "target": "l'auto elettrica",
+  "example": "Ho comprato un'auto elettrica.",
+  "exampleDe": "Ich habe ein Elektroauto gekauft."
+ },
+ {
+  "id": "it-v2014",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Weltraum",
+  "target": "lo spazio (universo)",
+  "example": "Vuole andare nello spazio.",
+  "exampleDe": "Er will ins Weltall."
+ },
+ {
+  "id": "it-v2015",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Planet",
+  "target": "il pianeta",
+  "example": "Marte è un pianeta.",
+  "exampleDe": "Der Mars ist ein Planet."
+ },
+ {
+  "id": "it-v2016",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Gehirn",
+  "target": "il cervello",
+  "example": "Il cervello è complesso.",
+  "exampleDe": "Das Gehirn ist komplex."
+ },
+ {
+  "id": "it-v2017",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Medizin (Fach)",
+  "target": "la medicina (scienza)",
+  "example": "Studia medicina.",
+  "exampleDe": "Er studiert Medizin."
+ },
+ {
+  "id": "it-v2018",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Chemie",
+  "target": "la chimica",
+  "example": "Non capisco la chimica.",
+  "exampleDe": "Ich verstehe Chemie nicht."
+ },
+ {
+  "id": "it-v2019",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Physik",
+  "target": "la fisica",
+  "example": "Fermi era un esperto di fisica.",
+  "exampleDe": "Fermi war ein Physikexperte."
+ },
+ {
+  "id": "it-v2020",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Biologie",
+  "target": "la biologia",
+  "example": "Insegna biologia.",
+  "exampleDe": "Sie unterrichtet Biologie."
+ },
+ {
+  "id": "it-v2021",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Statistik",
+  "target": "la statistica",
+  "example": "Secondo le statistiche…",
+  "exampleDe": "Laut Statistik …"
+ },
+ {
+  "id": "it-v2022",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "der Prozentsatz",
+  "target": "la percentuale",
+  "example": "Una percentuale alta.",
+  "exampleDe": "Ein hoher Prozentsatz."
+ },
+ {
+  "id": "it-v2023",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "das Ergebnis (Studie)",
+  "target": "il risultato",
+  "example": "I risultati sono chiari.",
+  "exampleDe": "Die Ergebnisse sind eindeutig."
+ },
+ {
+  "id": "it-v2024",
+  "topic": "Wissenschaft & Technik",
+  "level": "B2",
+  "de": "die Theorie",
+  "target": "la teoria",
+  "example": "È solo una teoria.",
+  "exampleDe": "Das ist nur eine Theorie."
+ },
+ {
+  "id": "it-v2025",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "daher",
+  "target": "pertanto",
+  "example": "Pertanto, la riunione è annullata.",
+  "exampleDe": "Daher ist die Besprechung abgesagt."
+ },
+ {
+  "id": "it-v2026",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "dennoch",
+  "target": "tuttavia",
+  "example": "È caro; tuttavia lo compro.",
+  "exampleDe": "Es ist teuer; dennoch kaufe ich es."
+ },
+ {
+  "id": "it-v2027",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "jedoch",
+  "target": "però",
+  "example": "Mi piace, però è caro.",
+  "exampleDe": "Es gefällt mir, aber es ist teuer."
+ },
+ {
+  "id": "it-v2028",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "sobald",
+  "target": "non appena",
+  "example": "Ti chiamo non appena arrivo.",
+  "exampleDe": "Ich rufe dich an, sobald ich ankomme."
+ },
+ {
+  "id": "it-v2029",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "solange",
+  "target": "finché (purché)",
+  "example": "Finché ci sei tu, sono tranquillo.",
+  "exampleDe": "Solange du da bist, bin ich ruhig."
+ },
+ {
+  "id": "it-v2030",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "obwohl",
+  "target": "sebbene",
+  "example": "Sebbene sia stanco, esco.",
+  "exampleDe": "Obwohl ich müde bin, gehe ich aus."
+ },
+ {
+  "id": "it-v2031",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "damit",
+  "target": "in modo che",
+  "example": "Parla piano in modo che capisca.",
+  "exampleDe": "Sprich langsam, damit er versteht."
+ },
+ {
+  "id": "it-v2032",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "falls",
+  "target": "nel caso in cui",
+  "example": "Nel caso in cui piova, restiamo a casa.",
+  "exampleDe": "Falls es regnet, bleiben wir zu Hause."
+ },
+ {
+  "id": "it-v2033",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "ohne dass",
+  "target": "senza che",
+  "example": "È uscito senza che lo vedessi.",
+  "exampleDe": "Er ist rausgegangen, ohne dass ich ihn gesehen habe."
+ },
+ {
+  "id": "it-v2034",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "bevor",
+  "target": "prima che",
+  "example": "Partiamo prima che faccia buio.",
+  "exampleDe": "Fahren wir los, bevor es dunkel wird."
+ },
+ {
+  "id": "it-v2035",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "nachdem",
+  "target": "dopo che",
+  "example": "Dopo che hai finito, chiamami.",
+  "exampleDe": "Nachdem du fertig bist, ruf mich an."
+ },
+ {
+  "id": "it-v2036",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "während (Gegensatz)",
+  "target": "mentre invece",
+  "example": "Lui è alto, mentre invece lei è bassa.",
+  "exampleDe": "Er ist groß, während sie klein ist."
+ },
+ {
+  "id": "it-v2037",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "deswegen",
+  "target": "ecco perché",
+  "example": "Ecco perché sono in ritardo.",
+  "exampleDe": "Deswegen bin ich zu spät."
+ },
+ {
+  "id": "it-v2038",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "also (Fazit)",
+  "target": "dunque",
+  "example": "Dunque, cosa facciamo?",
+  "exampleDe": "Also, was machen wir?"
+ },
+ {
+  "id": "it-v2039",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "zum Beispiel",
+  "target": "per esempio",
+  "example": "Per esempio, la pasta.",
+  "exampleDe": "Zum Beispiel Nudeln."
+ },
+ {
+  "id": "it-v2040",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "das heißt",
+  "target": "cioè",
+  "example": "Domani, cioè sabato.",
+  "exampleDe": "Morgen, also Samstag."
+ },
+ {
+  "id": "it-v2041",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "im Gegenteil",
+  "target": "anzi",
+  "example": "Non sono stanco, anzi!",
+  "exampleDe": "Ich bin nicht müde, im Gegenteil!"
+ },
+ {
+  "id": "it-v2042",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "einerseits",
+  "target": "da una parte",
+  "example": "Da una parte mi piace…",
+  "exampleDe": "Einerseits gefällt es mir …"
+ },
+ {
+  "id": "it-v2043",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "schließlich (zuletzt)",
+  "target": "infine",
+  "example": "Infine, vorrei ringraziarvi.",
+  "exampleDe": "Zum Schluss möchte ich euch danken."
+ },
+ {
+  "id": "it-v2044",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "außerdem (zudem)",
+  "target": "per di più",
+  "example": "Per di più, è gratis.",
+  "exampleDe": "Zudem ist es kostenlos."
+ },
+ {
+  "id": "it-v2045",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "trotz",
+  "target": "malgrado",
+  "example": "Malgrado la pioggia, siamo usciti.",
+  "exampleDe": "Trotz des Regens sind wir rausgegangen."
+ },
+ {
+  "id": "it-v2046",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "dank",
+  "target": "grazie a",
+  "example": "Grazie a te ce l'ho fatta.",
+  "exampleDe": "Dank dir habe ich es geschafft."
+ },
+ {
+  "id": "it-v2047",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "wegen",
+  "target": "a causa di",
+  "example": "A causa del traffico, sono in ritardo.",
+  "exampleDe": "Wegen des Verkehrs bin ich spät dran."
+ },
+ {
+  "id": "it-v2048",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "anstatt",
+  "target": "anziché",
+  "example": "Anziché lamentarti, aiutami.",
+  "exampleDe": "Anstatt dich zu beschweren, hilf mir."
+ },
+ {
+  "id": "it-v2049",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "laut, gemäß",
+  "target": "secondo",
+  "example": "Secondo il giornale, domani piove.",
+  "exampleDe": "Laut Zeitung regnet es morgen."
+ },
+ {
+  "id": "it-v2050",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "bezüglich",
+  "target": "riguardo a",
+  "example": "Riguardo alla tua domanda…",
+  "exampleDe": "Bezüglich deiner Frage …"
+ },
+ {
+  "id": "it-v2051",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "abgesehen von",
+  "target": "a parte",
+  "example": "A parte il prezzo, è perfetto.",
+  "exampleDe": "Abgesehen vom Preis ist es perfekt."
+ },
+ {
+  "id": "it-v2052",
+  "topic": "Verbindungen B2",
+  "level": "B2",
+  "de": "je nach",
+  "target": "a seconda di",
+  "example": "A seconda del tempo, andiamo al mare.",
+  "exampleDe": "Je nach Wetter fahren wir ans Meer."
  }
 ]
