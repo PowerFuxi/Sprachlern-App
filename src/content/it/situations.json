@@ -5281,6 +5281,1536 @@
   ]
  },
  {
+  "id": "it-s-pronto-soccorso",
+  "title": "In der Notaufnahme",
+  "level": "B1",
+  "setting": "Du bist beim Wandern in den Dolomiten umgeknickt und kommst in die Notaufnahme in Bozen.",
+  "goal": "Den Unfall schildern, Schmerzen beschreiben und Anweisungen verstehen.",
+  "lines": [
+   {
+    "speaker": "Infermiera",
+    "you": false,
+    "text": "Buongiorno. Cosa le è successo?",
+    "de": "Guten Tag. Was ist Ihnen passiert?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Stavo scendendo da un sentiero e mi sono storto la caviglia.",
+    "de": "Ich bin einen Pfad hinuntergegangen und habe mir den Knöchel verstaucht."
+   },
+   {
+    "speaker": "Infermiera",
+    "you": false,
+    "text": "Quando è successo?",
+    "de": "Wann ist das passiert?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Circa due ore fa. Si è gonfiata subito e non riesco ad appoggiare il piede.",
+    "de": "Vor etwa zwei Stunden. Er ist sofort angeschwollen und ich kann den Fuß nicht aufsetzen."
+   },
+   {
+    "speaker": "Infermiera",
+    "you": false,
+    "text": "Da uno a dieci, quanto è forte il dolore?",
+    "de": "Von eins bis zehn, wie stark ist der Schmerz?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Direi sette.",
+    "de": "Ich würde sagen sieben."
+   },
+   {
+    "speaker": "Infermiera",
+    "you": false,
+    "text": "È allergico a qualche farmaco?",
+    "de": "Sind Sie gegen ein Medikament allergisch?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, a niente.",
+    "de": "Nein, gegen nichts."
+   },
+   {
+    "speaker": "Medico",
+    "you": false,
+    "text": "Facciamo una radiografia per escludere una frattura.",
+    "de": "Wir machen ein Röntgenbild, um einen Bruch auszuschließen."
+   },
+   {
+    "speaker": "Medico",
+    "you": false,
+    "text": "Per fortuna non è rotta. È una distorsione: ghiaccio, riposo e niente sentieri per due settimane.",
+    "de": "Zum Glück ist nichts gebrochen. Es ist eine Verstauchung: Eis, Ruhe und zwei Wochen keine Wanderwege."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Che peccato, ma meglio così! Grazie, dottore.",
+    "de": "Wie schade, aber besser so! Danke, Herr Doktor."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Cosa le è successo?",
+    "de": "Was ist Ihnen passiert?"
+   },
+   {
+    "target": "mi sono storto la caviglia",
+    "de": "ich habe mir den Knöchel verstaucht"
+   },
+   {
+    "target": "non riesco a …",
+    "de": "ich schaffe es nicht, …"
+   },
+   {
+    "target": "escludere una frattura",
+    "de": "einen Bruch ausschließen"
+   },
+   {
+    "target": "Per fortuna …",
+    "de": "Zum Glück …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich bin hingefallen.“",
+    "options": [
+     "Sono caduto / caduta.",
+     "Ho caduto.",
+     "Mi sono caduto giù."
+    ],
+    "answer": 0,
+    "explain": "cadere mit essere."
+   },
+   {
+    "id": "2",
+    "prompt": "„Ich kann den Arm nicht bewegen.“",
+    "options": [
+     "Non riesco a muovere il braccio.",
+     "Non posso muovere mio braccio io.",
+     "Il braccio non muove."
+    ],
+    "answer": 0,
+    "explain": "riuscire a = schaffen."
+   },
+   {
+    "id": "3",
+    "prompt": "„Bruch“ (Knochen)",
+    "options": [
+     "la frattura",
+     "la rottura dell'osso",
+     "il crack"
+    ],
+    "answer": 0,
+    "explain": "frattura."
+   },
+   {
+    "id": "4",
+    "prompt": "„Es ist angeschwollen.“ (la caviglia)",
+    "options": [
+     "Si è gonfiata.",
+     "È gonfiato.",
+     "Ha gonfiata."
+    ],
+    "answer": 0,
+    "explain": "gonfiarsi, mit essere, weiblich."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Ärztin sagt „Per fortuna non è rotta“. Das heißt:",
+    "options": [
+     "Zum Glück ist nichts gebrochen.",
+     "Leider ist es gebrochen.",
+     "Es ist zu früh zu sagen."
+    ],
+    "answer": 0,
+    "explain": "rotto = gebrochen."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, ob du Schmerzmittel nehmen darfst.",
+    "options": [
+     "Posso prendere un antidolorifico?",
+     "Posso mangiare una medicina dolore?",
+     "Antidolore va bene?"
+    ],
+    "answer": 0,
+    "explain": "antidolorifico = Schmerzmittel."
+   }
+  ]
+ },
+ {
+  "id": "it-s-carabinieri",
+  "title": "Diebstahl anzeigen",
+  "level": "B1",
+  "setting": "Dir wurde in Rom in der Metro das Portemonnaie gestohlen. Du gehst zu den Carabinieri.",
+  "goal": "Den Diebstahl melden und eine Anzeige für die Versicherung bekommen.",
+  "lines": [
+   {
+    "speaker": "Carabiniere",
+    "you": false,
+    "text": "Buongiorno. Mi dica.",
+    "de": "Guten Tag. Bitte."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buongiorno. Vorrei denunciare un furto. Mi hanno rubato il portafoglio.",
+    "de": "Guten Tag. Ich möchte einen Diebstahl anzeigen. Man hat mir das Portemonnaie gestohlen."
+   },
+   {
+    "speaker": "Carabiniere",
+    "you": false,
+    "text": "Dove e quando è successo?",
+    "de": "Wo und wann ist das passiert?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Stamattina in metropolitana, sulla linea A. C'era tantissima gente.",
+    "de": "Heute Morgen in der Metro, auf der Linie A. Es waren sehr viele Leute da."
+   },
+   {
+    "speaker": "Carabiniere",
+    "you": false,
+    "text": "Cosa c'era nel portafoglio?",
+    "de": "Was war im Portemonnaie?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Circa ottanta euro, la carta di credito e la patente. Ho già bloccato la carta.",
+    "de": "Etwa achtzig Euro, die Kreditkarte und der Führerschein. Ich habe die Karte schon gesperrt."
+   },
+   {
+    "speaker": "Carabiniere",
+    "you": false,
+    "text": "Bene. Ha notato qualcuno di sospetto?",
+    "de": "Gut. Haben Sie jemand Verdächtigen bemerkt?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, purtroppo non mi sono accorto di niente.",
+    "de": "Nein, leider habe ich nichts bemerkt."
+   },
+   {
+    "speaker": "Carabiniere",
+    "you": false,
+    "text": "Compiliamo la denuncia. Gliene do una copia per l'assicurazione.",
+    "de": "Wir nehmen die Anzeige auf. Ich gebe Ihnen eine Kopie für die Versicherung."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "denunciare un furto",
+    "de": "einen Diebstahl anzeigen"
+   },
+   {
+    "target": "Mi hanno rubato …",
+    "de": "Man hat mir … gestohlen"
+   },
+   {
+    "target": "bloccare la carta",
+    "de": "die Karte sperren"
+   },
+   {
+    "target": "accorgersi di",
+    "de": "bemerken"
+   },
+   {
+    "target": "la denuncia",
+    "de": "die Anzeige"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Man hat mir das Handy gestohlen.“",
+    "options": [
+     "Mi hanno rubato il cellulare.",
+     "Mi ha rubato il cellulare qualcuno è.",
+     "Il cellulare è rubato da me."
+    ],
+    "answer": 0,
+    "explain": "Unpersönlich: Mi hanno rubato …"
+   },
+   {
+    "id": "2",
+    "prompt": "„Ich habe nichts bemerkt.“",
+    "options": [
+     "Non mi sono accorto di niente.",
+     "Non ho accorto niente.",
+     "Non mi sono accorto niente di."
+    ],
+    "answer": 0,
+    "explain": "accorgersi di, mit essere."
+   },
+   {
+    "id": "3",
+    "prompt": "„Anzeige“ (Polizei)",
+    "options": [
+     "la denuncia",
+     "l'annuncio",
+     "la segnalazione di furto carta"
+    ],
+    "answer": 0,
+    "explain": "denuncia."
+   },
+   {
+    "id": "4",
+    "prompt": "„Führerschein“",
+    "options": [
+     "la patente",
+     "la licenza di guida",
+     "il permesso auto"
+    ],
+    "answer": 0,
+    "explain": "patente."
+   },
+   {
+    "id": "5",
+    "prompt": "Du brauchst eine Kopie für die Versicherung.",
+    "options": [
+     "Mi serve una copia per l'assicurazione.",
+     "Devo una copia per la sicurezza.",
+     "Copia assicurazione voglio."
+    ],
+    "answer": 0,
+    "explain": "assicurazione = Versicherung."
+   },
+   {
+    "id": "6",
+    "prompt": "„verdächtig“",
+    "options": [
+     "sospetto",
+     "suspicioso",
+     "dubbioso"
+    ],
+    "answer": 0,
+    "explain": "sospetto."
+   }
+  ]
+ },
+ {
+  "id": "it-s-bnb",
+  "title": "Probleme beim Check-in im B&B",
+  "level": "B1",
+  "setting": "Du kommst spät abends in einem B&B in Lecce an. Niemand öffnet.",
+  "goal": "Den Gastgeber anrufen, das Problem erklären und eine Lösung finden.",
+  "lines": [
+   {
+    "speaker": "Host",
+    "you": false,
+    "text": "Pronto?",
+    "de": "Hallo?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buonasera, sono Alex, ho prenotato una camera per stanotte. Sono davanti alla porta, ma non risponde nessuno.",
+    "de": "Guten Abend, ich bin Alex, ich habe ein Zimmer für heute Nacht gebucht. Ich stehe vor der Tür, aber niemand macht auf."
+   },
+   {
+    "speaker": "Host",
+    "you": false,
+    "text": "Ah, mi scusi! Non ha ricevuto il messaggio con il codice?",
+    "de": "Ach, Entschuldigung! Haben Sie die Nachricht mit dem Code nicht bekommen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "No, non mi è arrivato niente. Forse l'ha mandato a un altro numero?",
+    "de": "Nein, bei mir ist nichts angekommen. Vielleicht haben Sie sie an eine andere Nummer geschickt?"
+   },
+   {
+    "speaker": "Host",
+    "you": false,
+    "text": "Può darsi. Il codice della cassetta delle chiavi è 4821.",
+    "de": "Kann sein. Der Code des Schlüsselkastens ist 4821."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Un attimo… ecco, l'ho aperta. Qual è la mia camera?",
+    "de": "Einen Moment … so, ich habe ihn geöffnet. Welches ist mein Zimmer?"
+   },
+   {
+    "speaker": "Host",
+    "you": false,
+    "text": "La numero tre, al primo piano. La colazione è dalle otto alle dieci.",
+    "de": "Nummer drei, im ersten Stock. Frühstück ist von acht bis zehn."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfetto. E la password del wifi?",
+    "de": "Perfekt. Und das WLAN-Passwort?"
+   },
+   {
+    "speaker": "Host",
+    "you": false,
+    "text": "È scritta sul frigo. Mi scusi ancora per il disagio!",
+    "de": "Steht am Kühlschrank. Nochmals Entschuldigung für die Unannehmlichkeit!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Non risponde nessuno.",
+    "de": "Niemand antwortet / macht auf."
+   },
+   {
+    "target": "Non mi è arrivato niente.",
+    "de": "Bei mir ist nichts angekommen."
+   },
+   {
+    "target": "Può darsi.",
+    "de": "Kann sein."
+   },
+   {
+    "target": "la cassetta delle chiavi",
+    "de": "der Schlüsselkasten"
+   },
+   {
+    "target": "il disagio",
+    "de": "die Unannehmlichkeit"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Bei mir ist keine Nachricht angekommen.“",
+    "options": [
+     "Non mi è arrivato nessun messaggio.",
+     "Non ho arrivato un messaggio.",
+     "Messaggio non è a me."
+    ],
+    "answer": 0,
+    "explain": "arrivare mit essere."
+   },
+   {
+    "id": "2",
+    "prompt": "„Kann sein.“",
+    "options": [
+     "Può darsi.",
+     "Può essere darsi.",
+     "Sarà forse può."
+    ],
+    "answer": 0,
+    "explain": "Può darsi = vielleicht."
+   },
+   {
+    "id": "3",
+    "prompt": "Du erklärst, wo du bist.",
+    "options": [
+     "Sono davanti alla porta.",
+     "Sono avanti la porta.",
+     "Sto prima della porta."
+    ],
+    "answer": 0,
+    "explain": "davanti a = vor."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich habe ein Zimmer gebucht.“",
+    "options": [
+     "Ho prenotato una camera.",
+     "Ho riservato una stanza io è.",
+     "Sono prenotato una camera."
+    ],
+    "answer": 0,
+    "explain": "prenotare mit avere."
+   },
+   {
+    "id": "5",
+    "prompt": "Der Gastgeber sagt „Mi scusi per il disagio“. Das heißt:",
+    "options": [
+     "Entschuldigung für die Unannehmlichkeit.",
+     "Entschuldigung, ich bin krank.",
+     "Entschuldigung für die Verspätung des Zuges."
+    ],
+    "answer": 0,
+    "explain": "disagio."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, wann Frühstück ist.",
+    "options": [
+     "A che ora è la colazione?",
+     "Quando c'è il pranzo mattina?",
+     "Colazione che ore?"
+    ],
+    "answer": 0,
+    "explain": "colazione = Frühstück."
+   }
+  ]
+ },
+ {
+  "id": "it-s-sim",
+  "title": "Eine italienische SIM-Karte kaufen",
+  "level": "B1",
+  "setting": "In einem Handyladen in Bologna.",
+  "goal": "Einen Tarif auswählen und die nötigen Dokumente vorzeigen.",
+  "lines": [
+   {
+    "speaker": "Commesso",
+    "you": false,
+    "text": "Buongiorno, come posso aiutarla?",
+    "de": "Guten Tag, wie kann ich Ihnen helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Vorrei una SIM ricaricabile. Resto in Italia tre mesi.",
+    "de": "Ich hätte gern eine Prepaid-SIM. Ich bleibe drei Monate in Italien."
+   },
+   {
+    "speaker": "Commesso",
+    "you": false,
+    "text": "Abbiamo un'offerta con cento giga e minuti illimitati a dieci euro al mese.",
+    "de": "Wir haben ein Angebot mit hundert Gigabyte und unbegrenzten Minuten für zehn Euro im Monat."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sono incluse anche le chiamate verso la Germania?",
+    "de": "Sind auch Anrufe nach Deutschland inklusive?"
+   },
+   {
+    "speaker": "Commesso",
+    "you": false,
+    "text": "No, per l'estero c'è un'opzione aggiuntiva da tre euro.",
+    "de": "Nein, fürs Ausland gibt es eine Zusatzoption für drei Euro."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Va bene, la prendo. Cosa le serve?",
+    "de": "In Ordnung, ich nehme sie. Was brauchen Sie?"
+   },
+   {
+    "speaker": "Commesso",
+    "you": false,
+    "text": "Un documento d'identità e il codice fiscale, se ce l'ha.",
+    "de": "Einen Ausweis und die Steuernummer, falls Sie eine haben."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ecco il passaporto. Il codice fiscale non ce l'ho.",
+    "de": "Hier ist der Pass. Die Steuernummer habe ich nicht."
+   },
+   {
+    "speaker": "Commesso",
+    "you": false,
+    "text": "Nessun problema, glielo calcolo io.",
+    "de": "Kein Problem, die berechne ich Ihnen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "una SIM ricaricabile",
+    "de": "eine Prepaid-SIM"
+   },
+   {
+    "target": "minuti illimitati",
+    "de": "unbegrenzte Minuten"
+   },
+   {
+    "target": "le chiamate verso …",
+    "de": "Anrufe nach …"
+   },
+   {
+    "target": "un'opzione aggiuntiva",
+    "de": "eine Zusatzoption"
+   },
+   {
+    "target": "Non ce l'ho.",
+    "de": "Ich habe es/sie nicht."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich habe ihn nicht.“ (den Pass)",
+    "options": [
+     "Non ce l'ho.",
+     "Non l'ho ce.",
+     "Non ho lui."
+    ],
+    "answer": 0,
+    "explain": "averlo → ce l'ho."
+   },
+   {
+    "id": "2",
+    "prompt": "Du fragst, ob Roaming in der EU inklusive ist.",
+    "options": [
+     "Il roaming in Europa è incluso?",
+     "Roaming Europa c'è dentro?",
+     "È compreso Europa roaming no?"
+    ],
+    "answer": 0,
+    "explain": "incluso / compreso."
+   },
+   {
+    "id": "3",
+    "prompt": "„aufladen“ (Guthaben)",
+    "options": [
+     "ricaricare",
+     "caricare su",
+     "rifornire"
+    ],
+    "answer": 0,
+    "explain": "ricaricare."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich nehme sie.“ (la SIM)",
+    "options": [
+     "La prendo.",
+     "Lo prendo.",
+     "Prendo lei."
+    ],
+    "answer": 0,
+    "explain": "la SIM → la."
+   },
+   {
+    "id": "5",
+    "prompt": "Der Verkäufer fragt nach dem „codice fiscale“. Das ist …",
+    "options": [
+     "die italienische Steuernummer",
+     "die Postleitzahl",
+     "der PIN-Code"
+    ],
+    "answer": 0,
+    "explain": "codice fiscale."
+   },
+   {
+    "id": "6",
+    "prompt": "„pro Monat“",
+    "options": [
+     "al mese",
+     "per mese uno",
+     "ogni mesi"
+    ],
+    "answer": 0,
+    "explain": "al mese."
+   }
+  ]
+ },
+ {
+  "id": "it-s-primo-giorno",
+  "title": "Der erste Arbeitstag",
+  "level": "B1",
+  "setting": "Erster Tag in einem Büro in Mailand. Dein Kollege Matteo zeigt dir alles.",
+  "goal": "Dich vorstellen, Fragen zu Abläufen stellen und dir Namen merken.",
+  "lines": [
+   {
+    "speaker": "Matteo",
+    "you": false,
+    "text": "Benvenuto! Io sono Matteo, lavoro nell'ufficio acquisti.",
+    "de": "Willkommen! Ich bin Matteo, ich arbeite im Einkauf."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Piacere, Alex. Sono il nuovo responsabile per i clienti tedeschi.",
+    "de": "Freut mich, Alex. Ich bin der neue Zuständige für die deutschen Kunden."
+   },
+   {
+    "speaker": "Matteo",
+    "you": false,
+    "text": "Ti faccio fare un giro. Qui c'è la cucina, la macchinetta del caffè è sacra!",
+    "de": "Ich zeige dir alles. Hier ist die Küche, die Kaffeemaschine ist heilig!"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ottimo, la userò spesso. A che ora si fa la pausa pranzo di solito?",
+    "de": "Prima, die werde ich oft benutzen. Um wie viel Uhr macht man normalerweise Mittagspause?"
+   },
+   {
+    "speaker": "Matteo",
+    "you": false,
+    "text": "Verso l'una. Molti mangiano alla mensa, altri vanno al bar qui sotto.",
+    "de": "Gegen eins. Viele essen in der Kantine, andere gehen in die Bar unten."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "E se ho domande sul sistema, a chi mi devo rivolgere?",
+    "de": "Und wenn ich Fragen zum System habe, an wen soll ich mich wenden?"
+   },
+   {
+    "speaker": "Matteo",
+    "you": false,
+    "text": "A Giulia dell'IT. Te la presento dopo.",
+    "de": "An Giulia aus der IT. Ich stelle sie dir nachher vor."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Grazie, sei gentilissimo. Scusa, come si chiama la signora alla reception?",
+    "de": "Danke, du bist sehr nett. Entschuldige, wie heißt die Dame am Empfang?"
+   },
+   {
+    "speaker": "Matteo",
+    "you": false,
+    "text": "Anna. Tranquillo, tra una settimana conoscerai tutti!",
+    "de": "Anna. Keine Sorge, in einer Woche kennst du alle!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Ti faccio fare un giro.",
+    "de": "Ich zeige dir alles."
+   },
+   {
+    "target": "la pausa pranzo",
+    "de": "die Mittagspause"
+   },
+   {
+    "target": "la mensa",
+    "de": "die Kantine"
+   },
+   {
+    "target": "A chi mi devo rivolgere?",
+    "de": "An wen soll ich mich wenden?"
+   },
+   {
+    "target": "Te la presento.",
+    "de": "Ich stelle sie dir vor."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„An wen soll ich mich wenden?“",
+    "options": [
+     "A chi mi devo rivolgere?",
+     "Chi devo rivolgermi a?",
+     "A chi devo girare?"
+    ],
+    "answer": 0,
+    "explain": "rivolgersi a."
+   },
+   {
+    "id": "2",
+    "prompt": "„Kantine“",
+    "options": [
+     "la mensa",
+     "la cantina",
+     "la cucina grande"
+    ],
+    "answer": 0,
+    "explain": "cantina = Keller/Weinkeller!"
+   },
+   {
+    "id": "3",
+    "prompt": "„Ich stelle dir Giulia vor.“",
+    "options": [
+     "Ti presento Giulia.",
+     "Ti mostro Giulia.",
+     "Ti faccio conoscere a Giulia."
+    ],
+    "answer": 0,
+    "explain": "presentare."
+   },
+   {
+    "id": "4",
+    "prompt": "Du fragst, wie die Kollegin heißt.",
+    "options": [
+     "Come si chiama la collega?",
+     "Che nome ha la collega lei?",
+     "Chi chiama la collega?"
+    ],
+    "answer": 0,
+    "explain": "chiamarsi."
+   },
+   {
+    "id": "5",
+    "prompt": "Matteo sagt „Tranquillo!“. Das heißt:",
+    "options": [
+     "Keine Sorge!",
+     "Sei leise!",
+     "Langsam!"
+    ],
+    "answer": 0,
+    "explain": "tranquillo = ruhig, keine Sorge."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich bin zuständig für …“",
+    "options": [
+     "Sono responsabile di …",
+     "Sono competente in per …",
+     "Ho la responsabilità a …"
+    ],
+    "answer": 0,
+    "explain": "responsabile di/per."
+   }
+  ]
+ },
+ {
+  "id": "it-s-libreria",
+  "title": "In der Buchhandlung",
+  "level": "B1",
+  "setting": "Du suchst in einer Buchhandlung in Triest ein Buch, um Italienisch zu üben.",
+  "goal": "Um Rat fragen, deine Wünsche beschreiben und dich entscheiden.",
+  "lines": [
+   {
+    "speaker": "Libraia",
+    "you": false,
+    "text": "Cerca qualcosa in particolare?",
+    "de": "Suchen Sie etwas Bestimmtes?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, vorrei un romanzo italiano, non troppo difficile. Sto imparando la lingua.",
+    "de": "Ja, ich hätte gern einen italienischen Roman, nicht zu schwer. Ich lerne die Sprache."
+   },
+   {
+    "speaker": "Libraia",
+    "you": false,
+    "text": "Che genere le piace? Gialli, storie d'amore, romanzi storici?",
+    "de": "Welches Genre mögen Sie? Krimis, Liebesgeschichten, historische Romane?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Mi piacciono i gialli.",
+    "de": "Ich mag Krimis."
+   },
+   {
+    "speaker": "Libraia",
+    "you": false,
+    "text": "Allora le consiglio Camilleri. Le frasi sono brevi, anche se c'è un po' di siciliano.",
+    "de": "Dann empfehle ich Ihnen Camilleri. Die Sätze sind kurz, auch wenn etwas Sizilianisch drin ist."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Il siciliano mi spaventa un po'. Ha qualcosa di più semplice?",
+    "de": "Das Sizilianische macht mir etwas Angst. Haben Sie etwas Einfacheres?"
+   },
+   {
+    "speaker": "Libraia",
+    "you": false,
+    "text": "Questo romanzo di Carofiglio è scritto in un italiano molto chiaro.",
+    "de": "Dieser Roman von Carofiglio ist in einem sehr klaren Italienisch geschrieben."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfetto, lo prendo. Me lo può incartare? È un regalo per me stesso!",
+    "de": "Perfekt, ich nehme ihn. Können Sie ihn mir einpacken? Ist ein Geschenk für mich selbst!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Cerca qualcosa in particolare?",
+    "de": "Suchen Sie etwas Bestimmtes?"
+   },
+   {
+    "target": "un giallo",
+    "de": "ein Krimi"
+   },
+   {
+    "target": "Le consiglio …",
+    "de": "Ich empfehle Ihnen …"
+   },
+   {
+    "target": "qualcosa di più semplice",
+    "de": "etwas Einfacheres"
+   },
+   {
+    "target": "Me lo può incartare?",
+    "de": "Können Sie es mir einpacken?"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Krimi“ auf Italienisch",
+    "options": [
+     "un giallo",
+     "un criminale",
+     "un poliziotto libro"
+    ],
+    "answer": 0,
+    "explain": "giallo (wegen der gelben Umschläge)."
+   },
+   {
+    "id": "2",
+    "prompt": "„etwas Einfacheres“",
+    "options": [
+     "qualcosa di più semplice",
+     "qualcosa più semplice di",
+     "una cosa semplicissima più"
+    ],
+    "answer": 0,
+    "explain": "qualcosa di + Adjektiv."
+   },
+   {
+    "id": "3",
+    "prompt": "„Können Sie es als Geschenk einpacken?“",
+    "options": [
+     "Me lo può incartare?",
+     "Mi può pacchettare?",
+     "Lo fa regalo?"
+    ],
+    "answer": 0,
+    "explain": "incartare = einpacken."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich lerne gerade Italienisch.“",
+    "options": [
+     "Sto imparando l'italiano.",
+     "Sto imparo l'italiano.",
+     "Imparando sono l'italiano."
+    ],
+    "answer": 0,
+    "explain": "stare + Gerundium."
+   },
+   {
+    "id": "5",
+    "prompt": "Die Buchhändlerin fragt „Che genere le piace?“",
+    "options": [
+     "Welches Genre du magst.",
+     "Welches Geschlecht du hast.",
+     "Ob es dir gefällt."
+    ],
+    "answer": 0,
+    "explain": "genere = Genre."
+   },
+   {
+    "id": "6",
+    "prompt": "Du willst wissen, ob es das Buch auch als Hörbuch gibt.",
+    "options": [
+     "Esiste anche come audiolibro?",
+     "C'è anche libro per ascoltare?",
+     "È audio anche?"
+    ],
+    "answer": 0,
+    "explain": "audiolibro."
+   }
+  ]
+ },
+ {
+  "id": "it-s-agenzia",
+  "title": "Einen Ausflug buchen",
+  "level": "B1",
+  "setting": "In einem Reisebüro in Sorrent willst du einen Ausflug nach Capri buchen.",
+  "goal": "Optionen vergleichen, nach Details fragen und buchen.",
+  "lines": [
+   {
+    "speaker": "Impiegato",
+    "you": false,
+    "text": "Buongiorno, desidera?",
+    "de": "Guten Tag, was wünschen Sie?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Vorrei fare una gita a Capri. Che cosa offrite?",
+    "de": "Ich möchte einen Ausflug nach Capri machen. Was bieten Sie an?"
+   },
+   {
+    "speaker": "Impiegato",
+    "you": false,
+    "text": "C'è il giro in barca dell'isola con sosta alla Grotta Azzurra, oppure il traghetto e poi visita libera.",
+    "de": "Es gibt die Bootsrundfahrt um die Insel mit Halt an der Blauen Grotte oder die Fähre und dann freie Besichtigung."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Qual è la differenza di prezzo?",
+    "de": "Wie groß ist der Preisunterschied?"
+   },
+   {
+    "speaker": "Impiegato",
+    "you": false,
+    "text": "Il giro in barca costa ottanta euro, il traghetto trentacinque andata e ritorno.",
+    "de": "Die Bootsfahrt kostet achtzig Euro, die Fähre fünfunddreißig hin und zurück."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Nel giro in barca è compreso l'ingresso alla grotta?",
+    "de": "Ist bei der Bootsfahrt der Eintritt zur Grotte inklusive?"
+   },
+   {
+    "speaker": "Impiegato",
+    "you": false,
+    "text": "No, quello si paga a parte, diciotto euro. E se il mare è mosso, la grotta è chiusa.",
+    "de": "Nein, der wird extra bezahlt, achtzehn Euro. Und wenn das Meer unruhig ist, ist die Grotte zu."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Allora preferisco il traghetto, così sono più libero. Per domani, due persone.",
+    "de": "Dann nehme ich lieber die Fähre, so bin ich freier. Für morgen, zwei Personen."
+   },
+   {
+    "speaker": "Impiegato",
+    "you": false,
+    "text": "Benissimo. Il traghetto parte alle nove dal porto.",
+    "de": "Sehr gut. Die Fähre fährt um neun vom Hafen ab."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "fare una gita",
+    "de": "einen Ausflug machen"
+   },
+   {
+    "target": "Qual è la differenza?",
+    "de": "Was ist der Unterschied?"
+   },
+   {
+    "target": "compreso",
+    "de": "inklusive"
+   },
+   {
+    "target": "si paga a parte",
+    "de": "wird extra bezahlt"
+   },
+   {
+    "target": "il mare è mosso",
+    "de": "das Meer ist unruhig"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ist das Mittagessen inklusive?“",
+    "options": [
+     "Il pranzo è compreso?",
+     "Il pranzo è dentro?",
+     "Pranzo c'è incluso lui?"
+    ],
+    "answer": 0,
+    "explain": "compreso / incluso."
+   },
+   {
+    "id": "2",
+    "prompt": "„wird extra bezahlt“",
+    "options": [
+     "si paga a parte",
+     "si paga in più fuori",
+     "si paga da solo"
+    ],
+    "answer": 0,
+    "explain": "a parte = separat."
+   },
+   {
+    "id": "3",
+    "prompt": "„Ausflug“",
+    "options": [
+     "la gita",
+     "il giro di fuori",
+     "l'uscita lunga"
+    ],
+    "answer": 0,
+    "explain": "gita."
+   },
+   {
+    "id": "4",
+    "prompt": "Du entscheidest dich für die Fähre.",
+    "options": [
+     "Preferisco il traghetto.",
+     "Preferisco di traghetto.",
+     "Prendo più il traghetto meglio."
+    ],
+    "answer": 0,
+    "explain": "preferire + Nomen."
+   },
+   {
+    "id": "5",
+    "prompt": "„Das Meer ist unruhig.“",
+    "options": [
+     "Il mare è mosso.",
+     "Il mare è nervoso.",
+     "Il mare si muove tanto."
+    ],
+    "answer": 0,
+    "explain": "mosso."
+   },
+   {
+    "id": "6",
+    "prompt": "Du fragst, wann ihr zurück seid.",
+    "options": [
+     "A che ora si torna?",
+     "Quando ritorno è?",
+     "Che ore siamo indietro?"
+    ],
+    "answer": 0,
+    "explain": "si torna = man kommt zurück."
+   }
+  ]
+ },
+ {
+  "id": "it-s-film",
+  "title": "Von einem Film erzählen",
+  "level": "B1",
+  "setting": "Beim Aperitivo fragt deine Freundin Chiara, ob du den neuen Film schon gesehen hast.",
+  "goal": "Die Handlung kurz erzählen und deine Meinung begründen.",
+  "lines": [
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "Hai visto il nuovo film di Sorrentino?",
+    "de": "Hast du den neuen Film von Sorrentino gesehen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, sabato. Mi è piaciuto molto, anche se all'inizio è un po' lento.",
+    "de": "Ja, am Samstag. Er hat mir sehr gefallen, auch wenn er am Anfang etwas langsam ist."
+   },
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "Di cosa parla? Non voglio spoiler, eh!",
+    "de": "Worum geht es? Aber keine Spoiler!"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Parla di un uomo anziano che torna a Napoli dopo quarant'anni e ripensa alla sua vita.",
+    "de": "Es geht um einen älteren Mann, der nach vierzig Jahren nach Neapel zurückkehrt und über sein Leben nachdenkt."
+   },
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "Sembra un po' triste.",
+    "de": "Klingt ein bisschen traurig."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Malinconico, più che triste. Le immagini sono bellissime e la musica è fantastica.",
+    "de": "Eher melancholisch als traurig. Die Bilder sind wunderschön und die Musik ist fantastisch."
+   },
+   {
+    "speaker": "Chiara",
+    "you": false,
+    "text": "E gli attori?",
+    "de": "Und die Schauspieler?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Il protagonista è bravissimo. Te lo consiglio, ma guardalo al cinema, non sul telefono!",
+    "de": "Der Hauptdarsteller ist großartig. Ich empfehle ihn dir, aber schau ihn im Kino, nicht auf dem Handy!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Di cosa parla?",
+    "de": "Worum geht es?"
+   },
+   {
+    "target": "anche se …",
+    "de": "auch wenn …"
+   },
+   {
+    "target": "più che …",
+    "de": "eher als …"
+   },
+   {
+    "target": "il protagonista",
+    "de": "der Hauptdarsteller / die Hauptfigur"
+   },
+   {
+    "target": "Te lo consiglio.",
+    "de": "Ich empfehle es dir."
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Worum geht es?“",
+    "options": [
+     "Di cosa parla?",
+     "Cosa parla di?",
+     "Di che è il parlare?"
+    ],
+    "answer": 0,
+    "explain": "parlare di."
+   },
+   {
+    "id": "2",
+    "prompt": "„Es geht um eine Familie, die …“",
+    "options": [
+     "Parla di una famiglia che …",
+     "Parla una famiglia cui …",
+     "È su famiglia che …"
+    ],
+    "answer": 0,
+    "explain": "Relativsatz mit che."
+   },
+   {
+    "id": "3",
+    "prompt": "„Er hat mir nicht gefallen.“ (il film)",
+    "options": [
+     "Non mi è piaciuto.",
+     "Non mi ha piaciuto.",
+     "Non mi piaceva lui."
+    ],
+    "answer": 0,
+    "explain": "piacere mit essere."
+   },
+   {
+    "id": "4",
+    "prompt": "„Hauptdarsteller“",
+    "options": [
+     "il protagonista",
+     "l'attore primo",
+     "il capo attore"
+    ],
+    "answer": 0,
+    "explain": "protagonista."
+   },
+   {
+    "id": "5",
+    "prompt": "„auch wenn er langsam ist“",
+    "options": [
+     "anche se è lento",
+     "anche se sia lento",
+     "benché è lento"
+    ],
+    "answer": 0,
+    "explain": "anche se + Indikativ."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ich empfehle ihn dir.“",
+    "options": [
+     "Te lo consiglio.",
+     "Ti lo consiglio.",
+     "Lo ti consiglio."
+    ],
+    "answer": 0,
+    "explain": "ti + lo → te lo."
+   }
+  ]
+ },
+ {
+  "id": "it-s-banca",
+  "title": "Geld wechseln und Konto eröffnen",
+  "level": "B1",
+  "setting": "Du ziehst für ein halbes Jahr nach Padua und gehst zur Bank.",
+  "goal": "Fragen, welche Unterlagen du brauchst, und Gebühren verstehen.",
+  "lines": [
+   {
+    "speaker": "Impiegata",
+    "you": false,
+    "text": "Buongiorno, come posso esserle utile?",
+    "de": "Guten Tag, wie kann ich Ihnen behilflich sein?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Vorrei aprire un conto corrente. Lavorerò qui per sei mesi.",
+    "de": "Ich möchte ein Girokonto eröffnen. Ich werde sechs Monate hier arbeiten."
+   },
+   {
+    "speaker": "Impiegata",
+    "you": false,
+    "text": "Certo. Ha un contratto di lavoro e il codice fiscale?",
+    "de": "Natürlich. Haben Sie einen Arbeitsvertrag und die Steuernummer?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, li ho portati tutti e due. Ci sono costi mensili?",
+    "de": "Ja, ich habe beides mitgebracht. Gibt es monatliche Kosten?"
+   },
+   {
+    "speaker": "Impiegata",
+    "you": false,
+    "text": "Il canone è di tre euro al mese, ma per i primi sei mesi è gratuito.",
+    "de": "Die Gebühr beträgt drei Euro im Monat, aber die ersten sechs Monate ist sie kostenlos."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ottimo. E la carta di debito, quando arriva?",
+    "de": "Super. Und die Debitkarte, wann kommt die?"
+   },
+   {
+    "speaker": "Impiegata",
+    "you": false,
+    "text": "In circa dieci giorni, a casa sua. Nel frattempo può usare l'app.",
+    "de": "In etwa zehn Tagen, zu Ihnen nach Hause. In der Zwischenzeit können Sie die App nutzen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Perfetto. Un'ultima domanda: posso fare bonifici gratuiti verso la Germania?",
+    "de": "Perfekt. Eine letzte Frage: Kann ich kostenlose Überweisungen nach Deutschland machen?"
+   },
+   {
+    "speaker": "Impiegata",
+    "you": false,
+    "text": "Sì, i bonifici SEPA sono gratuiti.",
+    "de": "Ja, SEPA-Überweisungen sind kostenlos."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "aprire un conto corrente",
+    "de": "ein Girokonto eröffnen"
+   },
+   {
+    "target": "il canone",
+    "de": "die Kontoführungsgebühr"
+   },
+   {
+    "target": "gratuito",
+    "de": "kostenlos"
+   },
+   {
+    "target": "nel frattempo",
+    "de": "in der Zwischenzeit"
+   },
+   {
+    "target": "il bonifico",
+    "de": "die Überweisung"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Überweisung“",
+    "options": [
+     "il bonifico",
+     "il trasferimento di soldi",
+     "la spedizione"
+    ],
+    "answer": 0,
+    "explain": "bonifico."
+   },
+   {
+    "id": "2",
+    "prompt": "„Ich möchte ein Konto eröffnen.“",
+    "options": [
+     "Vorrei aprire un conto.",
+     "Vorrei fare un conto aperto.",
+     "Voglio aprire conto."
+    ],
+    "answer": 0,
+    "explain": "aprire un conto."
+   },
+   {
+    "id": "3",
+    "prompt": "„Gibt es monatliche Kosten?“",
+    "options": [
+     "Ci sono costi mensili?",
+     "Sono costi del mese?",
+     "Ha costi mese?"
+    ],
+    "answer": 0,
+    "explain": "mensile = monatlich."
+   },
+   {
+    "id": "4",
+    "prompt": "„in der Zwischenzeit“",
+    "options": [
+     "nel frattempo",
+     "nel tempo fra",
+     "intanto di tempo"
+    ],
+    "answer": 0,
+    "explain": "nel frattempo / intanto."
+   },
+   {
+    "id": "5",
+    "prompt": "„Ich habe beide mitgebracht.“",
+    "options": [
+     "Li ho portati tutti e due.",
+     "Ho portato tutti due di loro.",
+     "Li ho portato entrambi."
+    ],
+    "answer": 0,
+    "explain": "Partizip passt sich an: portati."
+   },
+   {
+    "id": "6",
+    "prompt": "Die Angestellte sagt „È gratuito“. Das heißt:",
+    "options": [
+     "Es ist kostenlos.",
+     "Es ist dankbar.",
+     "Es ist teuer."
+    ],
+    "answer": 0,
+    "explain": "gratuito = gratis."
+   }
+  ]
+ },
+ {
+  "id": "it-s-cucina",
+  "title": "Im Kochkurs",
+  "level": "B1",
+  "setting": "Kochkurs in einem Agriturismo in der Toskana. Die Köchin Nonna Pina erklärt die Pici.",
+  "goal": "Anweisungen verstehen, nachfragen und um Wiederholung bitten.",
+  "lines": [
+   {
+    "speaker": "Pina",
+    "you": false,
+    "text": "Allora, mettete la farina sul tavolo e fate un buco al centro.",
+    "de": "Also, gebt das Mehl auf den Tisch und macht eine Mulde in der Mitte."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Quanta farina, più o meno?",
+    "de": "Wie viel Mehl ungefähr?"
+   },
+   {
+    "speaker": "Pina",
+    "you": false,
+    "text": "Mezzo chilo per quattro persone. Poi aggiungete l'acqua piano piano.",
+    "de": "Ein halbes Kilo für vier Personen. Dann gebt nach und nach das Wasser dazu."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Mi scusi, può ripetere? Quanta acqua?",
+    "de": "Entschuldigung, können Sie das wiederholen? Wie viel Wasser?"
+   },
+   {
+    "speaker": "Pina",
+    "you": false,
+    "text": "Non c'è una misura precisa: quanto basta perché l'impasto sia morbido.",
+    "de": "Es gibt kein genaues Maß: so viel, dass der Teig weich wird."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Così va bene o è troppo appiccicoso?",
+    "de": "Ist es so gut oder zu klebrig?"
+   },
+   {
+    "speaker": "Pina",
+    "you": false,
+    "text": "Un po' troppo. Aggiungi un pizzico di farina e impasta per dieci minuti.",
+    "de": "Ein bisschen zu sehr. Gib eine Prise Mehl dazu und knete zehn Minuten."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Dieci minuti! Mi faranno male le braccia.",
+    "de": "Zehn Minuten! Da tun mir die Arme weh."
+   },
+   {
+    "speaker": "Pina",
+    "you": false,
+    "text": "Così mangi la pasta con la coscienza pulita!",
+    "de": "Dann isst du die Pasta mit gutem Gewissen!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "piano piano",
+    "de": "nach und nach, langsam"
+   },
+   {
+    "target": "Può ripetere?",
+    "de": "Können Sie das wiederholen?"
+   },
+   {
+    "target": "quanto basta (q.b.)",
+    "de": "so viel wie nötig"
+   },
+   {
+    "target": "l'impasto",
+    "de": "der Teig"
+   },
+   {
+    "target": "un pizzico di …",
+    "de": "eine Prise …"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Können Sie das wiederholen?“",
+    "options": [
+     "Può ripetere, per favore?",
+     "Può dire di nuovo ancora?",
+     "Ripeti lei?"
+    ],
+    "answer": 0,
+    "explain": "ripetere."
+   },
+   {
+    "id": "2",
+    "prompt": "In Rezepten steht „sale q.b.“. Das heißt:",
+    "options": [
+     "Salz nach Bedarf.",
+     "Salz, ein Kilo.",
+     "Ohne Salz."
+    ],
+    "answer": 0,
+    "explain": "q.b. = quanto basta."
+   },
+   {
+    "id": "3",
+    "prompt": "„Teig“",
+    "options": [
+     "l'impasto",
+     "la pasta cruda",
+     "il pane molle"
+    ],
+    "answer": 0,
+    "explain": "impasto."
+   },
+   {
+    "id": "4",
+    "prompt": "„eine Prise Salz“",
+    "options": [
+     "un pizzico di sale",
+     "un poco di sale piccolo",
+     "una presa di sale"
+    ],
+    "answer": 0,
+    "explain": "pizzico."
+   },
+   {
+    "id": "5",
+    "prompt": "Pina sagt „Impasta!“. Was sollst du tun?",
+    "options": [
+     "Kneten.",
+     "Schneiden.",
+     "Kochen."
+    ],
+    "answer": 0,
+    "explain": "impastare = kneten."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ist es zu klebrig?“",
+    "options": [
+     "È troppo appiccicoso?",
+     "È troppo colla?",
+     "Attacca troppo è?"
+    ],
+    "answer": 0,
+    "explain": "appiccicoso."
+   }
+  ]
+ },
+ {
   "id": "it-s-colloquio",
   "title": "Vorstellungsgespräch",
   "level": "B2",
@@ -6030,6 +7560,1494 @@
     ],
     "answer": 0,
     "explain": "andare da + Person."
+   }
+  ]
+ },
+ {
+  "id": "it-s-incidente",
+  "title": "Ein kleiner Autounfall",
+  "level": "B2",
+  "setting": "Auf einem Parkplatz in Verona fährt dir jemand beim Ausparken ins Auto.",
+  "goal": "Ruhig klären, was passiert ist, und den Unfallbericht gemeinsam ausfüllen.",
+  "lines": [
+   {
+    "speaker": "Automobilista",
+    "you": false,
+    "text": "Mi dispiace tantissimo, non l'avevo proprio vista!",
+    "de": "Es tut mir furchtbar leid, ich hatte Sie wirklich nicht gesehen!"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Non si preoccupi, l'importante è che nessuno si sia fatto male.",
+    "de": "Keine Sorge, Hauptsache, niemand hat sich verletzt."
+   },
+   {
+    "speaker": "Automobilista",
+    "you": false,
+    "text": "Per fortuna no. Il paraurti però è ammaccato.",
+    "de": "Zum Glück nicht. Die Stoßstange ist aber verbeult."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Allora direi di compilare la constatazione amichevole. Ce l'ha il modulo?",
+    "de": "Dann würde ich vorschlagen, den Unfallbericht auszufüllen. Haben Sie das Formular?"
+   },
+   {
+    "speaker": "Automobilista",
+    "you": false,
+    "text": "Sì, ce l'ho in macchina. Mi dà i dati della sua assicurazione?",
+    "de": "Ja, ich habe es im Auto. Geben Sie mir die Daten Ihrer Versicherung?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Certo. Ecco la polizza. È un'auto a noleggio, quindi devo avvisare anche l'agenzia.",
+    "de": "Natürlich. Hier ist die Police. Es ist ein Mietwagen, also muss ich auch die Agentur informieren."
+   },
+   {
+    "speaker": "Automobilista",
+    "you": false,
+    "text": "Capisco. Scriviamo che io stavo uscendo dal parcheggio in retromarcia.",
+    "de": "Verstehe. Schreiben wir, dass ich rückwärts aus der Parklücke gefahren bin."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Va bene. Facciamo anche qualche foto dei danni, così è tutto chiaro.",
+    "de": "In Ordnung. Machen wir auch ein paar Fotos von den Schäden, dann ist alles klar."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "la constatazione amichevole",
+    "de": "der (gemeinsame) Unfallbericht"
+   },
+   {
+    "target": "la polizza",
+    "de": "die Versicherungspolice"
+   },
+   {
+    "target": "il paraurti ammaccato",
+    "de": "die verbeulte Stoßstange"
+   },
+   {
+    "target": "in retromarcia",
+    "de": "im Rückwärtsgang"
+   },
+   {
+    "target": "l'importante è che …",
+    "de": "Hauptsache, … (+ Konjunktiv)"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Hauptsache, niemand hat sich verletzt.“",
+    "options": [
+     "L'importante è che nessuno si sia fatto male.",
+     "L'importante è che nessuno si è fatto male di.",
+     "Importa che nessuno abbia fatto male."
+    ],
+    "answer": 0,
+    "explain": "Nach „l'importante è che“ folgt der Konjunktiv (si sia fatto)."
+   },
+   {
+    "id": "2",
+    "prompt": "„Stoßstange“",
+    "options": [
+     "il paraurti",
+     "il paracolpi del muro",
+     "il parabrezza"
+    ],
+    "answer": 0,
+    "explain": "Der parabrezza ist die Windschutzscheibe."
+   },
+   {
+    "id": "3",
+    "prompt": "Wie heißt der gemeinsame Unfallbericht in Italien?",
+    "options": [
+     "la constatazione amichevole",
+     "la denuncia amichevole",
+     "il verbale di amicizia"
+    ],
+    "answer": 0,
+    "explain": "constatazione amichevole = einvernehmliche Feststellung."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich hatte Sie nicht gesehen.“",
+    "options": [
+     "Non l'avevo vista.",
+     "Non la vedevo stata.",
+     "Non ho avuto vista."
+    ],
+    "answer": 0,
+    "explain": "Trapassato prossimo: avevo + Partizip."
+   },
+   {
+    "id": "5",
+    "prompt": "„rückwärts aus der Parklücke fahren“",
+    "options": [
+     "uscire dal parcheggio in retromarcia",
+     "uscire dal parcheggio a ritroso marcia",
+     "andare indietro di parcheggio"
+    ],
+    "answer": 0,
+    "explain": "in retromarcia = rückwärts."
+   },
+   {
+    "id": "6",
+    "prompt": "Warum muss Alex auch die Agentur informieren?",
+    "options": [
+     "Weil es ein Mietwagen ist.",
+     "Weil die Polizei es verlangt.",
+     "Weil der Schaden sehr groß ist."
+    ],
+    "answer": 0,
+    "explain": "un'auto a noleggio = ein Mietwagen."
+   }
+  ]
+ },
+ {
+  "id": "it-s-vicini",
+  "title": "Ärger mit dem Nachbarn",
+  "level": "B2",
+  "setting": "Dein Nachbar in Bologna hört fast jede Nacht bis spät laute Musik. Du klingelst bei ihm.",
+  "goal": "Ein Problem höflich, aber deutlich ansprechen und eine Lösung finden.",
+  "lines": [
+   {
+    "speaker": "Vicino",
+    "you": false,
+    "text": "Sì? Ah, buonasera. Mi dica.",
+    "de": "Ja? Ah, guten Abend. Was gibt's?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buonasera. Scusi il disturbo, sono la vicina del piano di sotto.",
+    "de": "Guten Abend. Entschuldigen Sie die Störung, ich bin die Nachbarin aus dem Stock darunter."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Volevo parlarle della musica. Ultimamente si sente fino all'una di notte.",
+    "de": "Ich wollte mit Ihnen über die Musik sprechen. In letzter Zeit hört man sie bis ein Uhr nachts."
+   },
+   {
+    "speaker": "Vicino",
+    "you": false,
+    "text": "Davvero? Non pensavo che si sentisse così tanto.",
+    "de": "Wirklich? Ich hätte nicht gedacht, dass man sie so stark hört."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Purtroppo sì. Io mi alzo alle sei per lavoro e faccio fatica a dormire.",
+    "de": "Leider ja. Ich stehe um sechs für die Arbeit auf und kann schlecht schlafen."
+   },
+   {
+    "speaker": "Vicino",
+    "you": false,
+    "text": "Mi dispiace, non me ne ero reso conto. Cosa proporrebbe?",
+    "de": "Tut mir leid, das war mir nicht bewusst. Was würden Sie vorschlagen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Se potesse abbassare il volume dopo le dieci e mezza, sarebbe perfetto.",
+    "de": "Wenn Sie die Lautstärke nach halb elf leiser stellen könnten, wäre das perfekt."
+   },
+   {
+    "speaker": "Vicino",
+    "you": false,
+    "text": "Ma certo, nessun problema. E se succede ancora, me lo dica pure.",
+    "de": "Aber sicher, kein Problem. Und wenn es wieder passiert, sagen Sie es mir ruhig."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Scusi il disturbo.",
+    "de": "Entschuldigen Sie die Störung."
+   },
+   {
+    "target": "ultimamente",
+    "de": "in letzter Zeit"
+   },
+   {
+    "target": "fare fatica a …",
+    "de": "Mühe haben zu …"
+   },
+   {
+    "target": "rendersi conto",
+    "de": "merken, bemerken"
+   },
+   {
+    "target": "abbassare il volume",
+    "de": "leiser stellen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Entschuldigen Sie die Störung.“",
+    "options": [
+     "Scusi il disturbo.",
+     "Scusi la disturbazione.",
+     "Mi scusi del disturbare."
+    ],
+    "answer": 0,
+    "explain": "il disturbo = die Störung."
+   },
+   {
+    "id": "2",
+    "prompt": "„Wenn Sie leiser stellen könnten, wäre das perfekt.“",
+    "options": [
+     "Se potesse abbassare il volume, sarebbe perfetto.",
+     "Se può abbassare il volume, sarebbe perfetto stato.",
+     "Se potrebbe abbassare il volume, è perfetto."
+    ],
+    "answer": 0,
+    "explain": "Höflicher Wunsch: se + congiuntivo imperfetto, dann condizionale."
+   },
+   {
+    "id": "3",
+    "prompt": "„Das war mir nicht bewusst.“",
+    "options": [
+     "Non me ne ero reso conto.",
+     "Non mi ero conto.",
+     "Non ne ho reso conto a me."
+    ],
+    "answer": 0,
+    "explain": "rendersi conto di qualcosa = etwas merken."
+   },
+   {
+    "id": "4",
+    "prompt": "„Ich kann schlecht schlafen.“",
+    "options": [
+     "Faccio fatica a dormire.",
+     "Faccio fatica di dormire.",
+     "Ho fatica dormendo."
+    ],
+    "answer": 0,
+    "explain": "fare fatica a + Infinitiv."
+   },
+   {
+    "id": "5",
+    "prompt": "Wie reagiert der Nachbar?",
+    "options": [
+     "Er entschuldigt sich und ist einverstanden.",
+     "Er wird wütend und schließt die Tür.",
+     "Er sagt, die Musik kommt nicht von ihm."
+    ],
+    "answer": 0,
+    "explain": "Mi dispiace … nessun problema."
+   },
+   {
+    "id": "6",
+    "prompt": "„in letzter Zeit“",
+    "options": [
+     "ultimamente",
+     "all'ultimo tempo",
+     "finalmente"
+    ],
+    "answer": 0,
+    "explain": "finalmente bedeutet „endlich“."
+   }
+  ]
+ },
+ {
+  "id": "it-s-volontariato",
+  "title": "Sich ehrenamtlich melden",
+  "level": "B2",
+  "setting": "Du lebst seit einem Jahr in Trient und möchtest bei einem Verein mithelfen, der Lebensmittel verteilt.",
+  "goal": "Dich vorstellen, Motivation erklären und Einsatzzeiten absprechen.",
+  "lines": [
+   {
+    "speaker": "Coordinatrice",
+    "you": false,
+    "text": "Ciao, benvenuta! Mi hanno detto che vorresti fare volontariato con noi.",
+    "de": "Hallo, willkommen! Man hat mir gesagt, dass du bei uns ehrenamtlich mitmachen möchtest."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, esatto. Vivo qui da un anno e mi piacerebbe rendermi utile.",
+    "de": "Ja, genau. Ich lebe seit einem Jahr hier und würde mich gern nützlich machen."
+   },
+   {
+    "speaker": "Coordinatrice",
+    "you": false,
+    "text": "Che bello. Hai già esperienze di questo tipo?",
+    "de": "Wie schön. Hast du schon solche Erfahrungen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "In Germania ho aiutato per due anni in una mensa per i senzatetto.",
+    "de": "In Deutschland habe ich zwei Jahre in einer Suppenküche für Obdachlose geholfen."
+   },
+   {
+    "speaker": "Coordinatrice",
+    "you": false,
+    "text": "Perfetto. Qui smistiamo le donazioni dei supermercati e prepariamo i pacchi per le famiglie.",
+    "de": "Perfekt. Hier sortieren wir die Spenden der Supermärkte und packen Pakete für die Familien."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Quanto tempo dovrei dedicare? Lavoro a tempo pieno.",
+    "de": "Wie viel Zeit müsste ich aufbringen? Ich arbeite Vollzeit."
+   },
+   {
+    "speaker": "Coordinatrice",
+    "you": false,
+    "text": "Non preoccuparti, anche tre ore a settimana ci aiutano tantissimo. Il sabato mattina andrebbe bene?",
+    "de": "Keine Sorge, auch drei Stunden pro Woche helfen uns enorm. Ginge Samstagvormittag?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, il sabato sono libera. Posso cominciare già questa settimana?",
+    "de": "Ja, samstags habe ich frei. Kann ich schon diese Woche anfangen?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "fare volontariato",
+    "de": "ehrenamtlich arbeiten"
+   },
+   {
+    "target": "rendersi utile",
+    "de": "sich nützlich machen"
+   },
+   {
+    "target": "smistare",
+    "de": "sortieren"
+   },
+   {
+    "target": "dedicare tempo",
+    "de": "Zeit aufbringen/widmen"
+   },
+   {
+    "target": "a tempo pieno",
+    "de": "in Vollzeit"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich würde mich gern nützlich machen.“",
+    "options": [
+     "Mi piacerebbe rendermi utile.",
+     "Mi piacerebbe fare utile.",
+     "Mi piacerei rendermi utile."
+    ],
+    "answer": 0,
+    "explain": "rendersi utile; mi piacerebbe = ich würde gern."
+   },
+   {
+    "id": "2",
+    "prompt": "„ehrenamtlich arbeiten“",
+    "options": [
+     "fare volontariato",
+     "fare il volontario lavoro",
+     "lavorare gratis di"
+    ],
+    "answer": 0,
+    "explain": "fare volontariato."
+   },
+   {
+    "id": "3",
+    "prompt": "„in Vollzeit arbeiten“",
+    "options": [
+     "lavorare a tempo pieno",
+     "lavorare a tempo intero di",
+     "lavorare tutto tempo"
+    ],
+    "answer": 0,
+    "explain": "a tempo pieno / a tempo parziale (Teilzeit)."
+   },
+   {
+    "id": "4",
+    "prompt": "Was macht der Verein?",
+    "options": [
+     "Er sortiert Supermarkt-Spenden und packt Pakete für Familien.",
+     "Er kocht jeden Tag für Obdachlose.",
+     "Er sammelt Kleidung."
+    ],
+    "answer": 0,
+    "explain": "smistiamo le donazioni … prepariamo i pacchi."
+   },
+   {
+    "id": "5",
+    "prompt": "„Wie viel Zeit müsste ich aufbringen?“",
+    "options": [
+     "Quanto tempo dovrei dedicare?",
+     "Quanto tempo devessi dedicare?",
+     "Quanto tempo dovrò dedicato?"
+    ],
+    "answer": 0,
+    "explain": "Konditional: dovrei."
+   },
+   {
+    "id": "6",
+    "prompt": "„Ginge Samstagvormittag?“",
+    "options": [
+     "Il sabato mattina andrebbe bene?",
+     "Il sabato mattina va bene sarebbe?",
+     "Sabato mattina andasse bene?"
+    ],
+    "answer": 0,
+    "explain": "andare bene im Konditional: andrebbe bene."
+   }
+  ]
+ },
+ {
+  "id": "it-s-bagaglio",
+  "title": "Koffer verloren",
+  "level": "B2",
+  "setting": "Du landest in Palermo, aber dein Koffer kommt nicht auf dem Band an.",
+  "goal": "Den Verlust melden, den Koffer beschreiben und klären, wie es weitergeht.",
+  "lines": [
+   {
+    "speaker": "Addetta",
+    "you": false,
+    "text": "Buonasera, ufficio bagagli smarriti. Come posso aiutarla?",
+    "de": "Guten Abend, Gepäckermittlung. Wie kann ich Ihnen helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Il mio bagaglio non è arrivato. Ero sul volo da Monaco.",
+    "de": "Mein Gepäck ist nicht angekommen. Ich war auf dem Flug aus München."
+   },
+   {
+    "speaker": "Addetta",
+    "you": false,
+    "text": "Mi può dare la carta d'imbarco e lo scontrino del bagaglio?",
+    "de": "Können Sie mir die Bordkarte und den Gepäckabschnitt geben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Eccoli. Avevo uno scalo a Roma, forse è rimasto lì.",
+    "de": "Hier, bitte. Ich hatte einen Zwischenstopp in Rom, vielleicht ist er dort geblieben."
+   },
+   {
+    "speaker": "Addetta",
+    "you": false,
+    "text": "È possibile. Com'è la valigia?",
+    "de": "Das ist möglich. Wie sieht der Koffer aus?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "È una valigia rigida, blu scuro, con un nastro rosso sul manico.",
+    "de": "Es ist ein Hartschalenkoffer, dunkelblau, mit einem roten Band am Griff."
+   },
+   {
+    "speaker": "Addetta",
+    "you": false,
+    "text": "Grazie. Appena la ritroviamo, gliela consegniamo direttamente in albergo.",
+    "de": "Danke. Sobald wir ihn finden, liefern wir ihn Ihnen direkt ins Hotel."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "E nel frattempo? Non ho nemmeno uno spazzolino.",
+    "de": "Und in der Zwischenzeit? Ich habe nicht einmal eine Zahnbürste."
+   },
+   {
+    "speaker": "Addetta",
+    "you": false,
+    "text": "Conservi gli scontrini degli acquisti necessari: la compagnia glieli rimborserà.",
+    "de": "Heben Sie die Kassenbons der nötigen Einkäufe auf: Die Fluggesellschaft erstattet sie Ihnen."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "il bagaglio smarrito",
+    "de": "das verlorene Gepäck"
+   },
+   {
+    "target": "la carta d'imbarco",
+    "de": "die Bordkarte"
+   },
+   {
+    "target": "lo scalo",
+    "de": "der Zwischenstopp"
+   },
+   {
+    "target": "nel frattempo",
+    "de": "in der Zwischenzeit"
+   },
+   {
+    "target": "rimborsare",
+    "de": "erstatten"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Zwischenstopp“",
+    "options": [
+     "lo scalo",
+     "la scala",
+     "la fermata aerea"
+    ],
+    "answer": 0,
+    "explain": "la scala ist die Treppe."
+   },
+   {
+    "id": "2",
+    "prompt": "„Sobald wir ihn finden, bringen wir ihn Ihnen.“",
+    "options": [
+     "Appena la ritroviamo, gliela portiamo.",
+     "Appena la ritroviamo, le la portiamo.",
+     "Appena ritrovata, gli portiamo."
+    ],
+    "answer": 0,
+    "explain": "le + la wird zu gliela."
+   },
+   {
+    "id": "3",
+    "prompt": "„in der Zwischenzeit“",
+    "options": [
+     "nel frattempo",
+     "nell'intertempo",
+     "frattanto di tempo"
+    ],
+    "answer": 0,
+    "explain": "nel frattempo."
+   },
+   {
+    "id": "4",
+    "prompt": "Was sollst du mit den Kassenbons machen?",
+    "options": [
+     "Aufheben, damit die Fluggesellschaft die Kosten erstattet.",
+     "Sofort an der Theke abgeben.",
+     "Wegwerfen, sie sind nicht wichtig."
+    ],
+    "answer": 0,
+    "explain": "Conservi gli scontrini … rimborserà."
+   },
+   {
+    "id": "5",
+    "prompt": "„Bordkarte“",
+    "options": [
+     "la carta d'imbarco",
+     "il biglietto di bordo",
+     "la carta di volo"
+    ],
+    "answer": 0,
+    "explain": "imbarcarsi = an Bord gehen."
+   },
+   {
+    "id": "6",
+    "prompt": "Du beschreibst: „ein dunkelblauer Hartschalenkoffer“.",
+    "options": [
+     "una valigia rigida blu scuro",
+     "una valigia dura blu scura di",
+     "un bagaglio duro scuro blu"
+    ],
+    "answer": 0,
+    "explain": "Farben mit scuro/chiaro bleiben unverändert: blu scuro."
+   }
+  ]
+ },
+ {
+  "id": "it-s-disdetta",
+  "title": "Einen Vertrag kündigen",
+  "level": "B2",
+  "setting": "Du ziehst aus Mailand weg und willst deinen Vertrag im Fitnessstudio kündigen.",
+  "goal": "Eine Kündigung durchsetzen, ohne dich zu einer Verlängerung überreden zu lassen.",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Ciao! Come posso aiutarti?",
+    "de": "Hallo! Wie kann ich dir helfen?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Vorrei disdire il mio abbonamento. A fine mese mi trasferisco a Napoli.",
+    "de": "Ich möchte mein Abo kündigen. Ende des Monats ziehe ich nach Neapel."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Peccato! Sai che abbiamo una sede anche a Napoli? Potresti semplicemente trasferire l'abbonamento.",
+    "de": "Schade! Weißt du, dass wir auch ein Studio in Neapel haben? Du könntest das Abo einfach übertragen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Grazie, ci ho già pensato, ma è troppo lontana da dove abiterò.",
+    "de": "Danke, daran habe ich schon gedacht, aber es ist zu weit weg von dort, wo ich wohnen werde."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Capisco. Però il contratto prevede un preavviso di due mesi.",
+    "de": "Verstehe. Aber der Vertrag sieht eine Kündigungsfrist von zwei Monaten vor."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ho letto le condizioni: in caso di trasferimento si può recedere con un mese di preavviso.",
+    "de": "Ich habe die Bedingungen gelesen: Bei Umzug kann man mit einem Monat Frist kündigen."
+   },
+   {
+    "speaker": "Receptionist",
+    "you": false,
+    "text": "Hai ragione, scusa. Mi serve però un documento che lo dimostri.",
+    "de": "Du hast recht, Entschuldigung. Ich brauche aber ein Dokument, das es beweist."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ecco il nuovo contratto d'affitto. Mi può dare una conferma scritta della disdetta?",
+    "de": "Hier ist der neue Mietvertrag. Können Sie mir eine schriftliche Bestätigung der Kündigung geben?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "disdire un abbonamento",
+    "de": "ein Abo kündigen"
+   },
+   {
+    "target": "il preavviso",
+    "de": "die Kündigungsfrist"
+   },
+   {
+    "target": "recedere dal contratto",
+    "de": "vom Vertrag zurücktreten"
+   },
+   {
+    "target": "trasferirsi",
+    "de": "umziehen"
+   },
+   {
+    "target": "una conferma scritta",
+    "de": "eine schriftliche Bestätigung"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich möchte mein Abo kündigen.“",
+    "options": [
+     "Vorrei disdire il mio abbonamento.",
+     "Vorrei disdicere il mio abbonamento.",
+     "Vorrei licenziare il mio abbonamento."
+    ],
+    "answer": 0,
+    "explain": "disdire (wie dire). licenziare heißt jemanden entlassen."
+   },
+   {
+    "id": "2",
+    "prompt": "„Kündigungsfrist“",
+    "options": [
+     "il preavviso",
+     "il preannuncio",
+     "la scadenza avvisata"
+    ],
+    "answer": 0,
+    "explain": "preavviso = Vorankündigung, Frist."
+   },
+   {
+    "id": "3",
+    "prompt": "„ein Dokument, das es beweist“",
+    "options": [
+     "un documento che lo dimostri",
+     "un documento che lo dimostra di",
+     "un documento chi lo dimostri"
+    ],
+    "answer": 0,
+    "explain": "Relativsatz mit Anforderung: oft Konjunktiv (dimostri)."
+   },
+   {
+    "id": "4",
+    "prompt": "Wie lässt sich Alex nicht überreden?",
+    "options": [
+     "Alex nennt einen klaren Grund und kennt die Vertragsbedingungen.",
+     "Alex wird laut und droht mit dem Anwalt.",
+     "Alex nimmt doch das Angebot für Neapel an."
+    ],
+    "answer": 0,
+    "explain": "Ho letto le condizioni …"
+   },
+   {
+    "id": "5",
+    "prompt": "„Daran habe ich schon gedacht.“",
+    "options": [
+     "Ci ho già pensato.",
+     "Ne ho già pensato.",
+     "Lo ho già pensato a."
+    ],
+    "answer": 0,
+    "explain": "pensare a qualcosa → ci."
+   },
+   {
+    "id": "6",
+    "prompt": "„wo ich wohnen werde“",
+    "options": [
+     "dove abiterò",
+     "dove abito sarò",
+     "dove abiterei stato"
+    ],
+    "answer": 0,
+    "explain": "Futur: abiterò."
+   }
+  ]
+ },
+ {
+  "id": "it-s-internet",
+  "title": "Internet funktioniert nicht",
+  "level": "B2",
+  "setting": "In deiner Ferienwohnung in Lecce geht das WLAN seit zwei Tagen nicht. Du rufst die Hotline an.",
+  "goal": "Eine Störung genau beschreiben und einen Technikertermin vereinbaren.",
+  "lines": [
+   {
+    "speaker": "Operatore",
+    "you": false,
+    "text": "Assistenza tecnica, buongiorno. Mi dice il codice cliente?",
+    "de": "Technischer Support, guten Tag. Sagen Sie mir die Kundennummer?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, è 4471-82. Da due giorni la connessione non funziona.",
+    "de": "Ja, sie lautet 4471-82. Seit zwei Tagen funktioniert die Verbindung nicht."
+   },
+   {
+    "speaker": "Operatore",
+    "you": false,
+    "text": "Che luci vede sul modem?",
+    "de": "Welche Lämpchen sehen Sie am Modem?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "La luce della corrente è verde, ma quella di internet lampeggia rossa.",
+    "de": "Das Stromlämpchen ist grün, aber das für Internet blinkt rot."
+   },
+   {
+    "speaker": "Operatore",
+    "you": false,
+    "text": "Ha già provato a spegnerlo e riaccenderlo?",
+    "de": "Haben Sie schon versucht, es aus- und wieder einzuschalten?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, più volte, e ho anche controllato i cavi. Non è cambiato niente.",
+    "de": "Ja, mehrmals, und ich habe auch die Kabel geprüft. Es hat sich nichts geändert."
+   },
+   {
+    "speaker": "Operatore",
+    "you": false,
+    "text": "Allora dev'essere un guasto sulla linea. Le mando un tecnico.",
+    "de": "Dann muss es eine Störung in der Leitung sein. Ich schicke Ihnen einen Techniker."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Quando potrebbe venire? Lavoro da qui e mi serve la connessione.",
+    "de": "Wann könnte er kommen? Ich arbeite von hier aus und brauche die Verbindung."
+   },
+   {
+    "speaker": "Operatore",
+    "you": false,
+    "text": "Il primo appuntamento è domani tra le nove e le tredici. Va bene?",
+    "de": "Der erste Termin ist morgen zwischen neun und dreizehn Uhr. Passt das?"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "la connessione",
+    "de": "die (Internet-)Verbindung"
+   },
+   {
+    "target": "lampeggiare",
+    "de": "blinken"
+   },
+   {
+    "target": "spegnere e riaccendere",
+    "de": "aus- und wieder einschalten"
+   },
+   {
+    "target": "il guasto",
+    "de": "die Störung, der Defekt"
+   },
+   {
+    "target": "più volte",
+    "de": "mehrmals"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Das Lämpchen blinkt rot.“",
+    "options": [
+     "La luce lampeggia rossa.",
+     "La luce lampa rossa.",
+     "La luce brilla in rosso di."
+    ],
+    "answer": 0,
+    "explain": "lampeggiare = blinken."
+   },
+   {
+    "id": "2",
+    "prompt": "„Haben Sie versucht, es aus- und wieder einzuschalten?“",
+    "options": [
+     "Ha provato a spegnerlo e riaccenderlo?",
+     "Ha provato di spegnerlo e riaccenderlo?",
+     "Ha provato spegnere e riaccende?"
+    ],
+    "answer": 0,
+    "explain": "provare a + Infinitiv."
+   },
+   {
+    "id": "3",
+    "prompt": "„Störung in der Leitung“",
+    "options": [
+     "un guasto sulla linea",
+     "un rotto sulla linea",
+     "una rottura di filo"
+    ],
+    "answer": 0,
+    "explain": "il guasto = Defekt."
+   },
+   {
+    "id": "4",
+    "prompt": "„Es hat sich nichts geändert.“",
+    "options": [
+     "Non è cambiato niente.",
+     "Non ha cambiato niente se.",
+     "Niente non è cambiato."
+    ],
+    "answer": 0,
+    "explain": "Mit Subjekt „niente“ hinter dem Verb: non … niente."
+   },
+   {
+    "id": "5",
+    "prompt": "Warum braucht Alex schnell einen Termin?",
+    "options": [
+     "Alex arbeitet von der Wohnung aus.",
+     "Alex reist morgen ab.",
+     "Der Vermieter verlangt es."
+    ],
+    "answer": 0,
+    "explain": "Lavoro da qui."
+   },
+   {
+    "id": "6",
+    "prompt": "„mehrmals“",
+    "options": [
+     "più volte",
+     "molte volta",
+     "più di volte"
+    ],
+    "answer": 0,
+    "explain": "più volte = mehrere Male."
+   }
+  ]
+ },
+ {
+  "id": "it-s-festa",
+  "title": "Eine Feier organisieren",
+  "level": "B2",
+  "setting": "Du willst in einem Restaurant in Parma den 40. Geburtstag einer Freundin feiern und rufst an.",
+  "goal": "Gruppe, Menü und Sonderwünsche verhandeln.",
+  "lines": [
+   {
+    "speaker": "Ristoratore",
+    "you": false,
+    "text": "Trattoria Da Gino, buongiorno.",
+    "de": "Trattoria Da Gino, guten Tag."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Buongiorno. Vorrei organizzare una cena di compleanno per sabato 14, saremmo circa venti persone.",
+    "de": "Guten Tag. Ich möchte ein Geburtstagsessen für Samstag, den 14., organisieren, wir wären etwa zwanzig Personen."
+   },
+   {
+    "speaker": "Ristoratore",
+    "you": false,
+    "text": "Per un gruppo così di solito proponiamo un menù fisso. Avete delle preferenze?",
+    "de": "Für eine solche Gruppe schlagen wir normalerweise ein festes Menü vor. Haben Sie Vorlieben?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ci sono tre vegetariani e una persona celiaca. Sarebbe un problema?",
+    "de": "Es gibt drei Vegetarier und eine Person mit Zöliakie. Wäre das ein Problem?"
+   },
+   {
+    "speaker": "Ristoratore",
+    "you": false,
+    "text": "Assolutamente no, prepariamo dei piatti a parte. Il menù viene quaranta euro a testa, bevande incluse.",
+    "de": "Überhaupt nicht, wir bereiten eigene Gerichte zu. Das Menü kostet vierzig Euro pro Kopf, Getränke inklusive."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Ottimo. Potremmo portare noi la torta?",
+    "de": "Sehr gut. Könnten wir die Torte selbst mitbringen?"
+   },
+   {
+    "speaker": "Ristoratore",
+    "you": false,
+    "text": "Certo, chiediamo solo due euro a persona per il servizio.",
+    "de": "Natürlich, wir verlangen nur zwei Euro pro Person für den Service."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Va bene. Vi serve un acconto per confermare?",
+    "de": "In Ordnung. Brauchen Sie eine Anzahlung zur Bestätigung?"
+   },
+   {
+    "speaker": "Ristoratore",
+    "you": false,
+    "text": "Sì, cento euro entro mercoledì. Le mando i dati via email.",
+    "de": "Ja, hundert Euro bis Mittwoch. Ich schicke Ihnen die Daten per E-Mail."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "a testa",
+    "de": "pro Kopf"
+   },
+   {
+    "target": "il menù fisso",
+    "de": "das feste Menü"
+   },
+   {
+    "target": "celiaco/celiaca",
+    "de": "mit Zöliakie (glutenfrei)"
+   },
+   {
+    "target": "a parte",
+    "de": "separat"
+   },
+   {
+    "target": "l'acconto",
+    "de": "die Anzahlung"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„pro Kopf“",
+    "options": [
+     "a testa",
+     "per capo",
+     "di testa"
+    ],
+    "answer": 0,
+    "explain": "a testa = pro Person."
+   },
+   {
+    "id": "2",
+    "prompt": "„Wir wären etwa zwanzig Personen.“",
+    "options": [
+     "Saremmo circa venti persone.",
+     "Sarebbero circa venti di persone.",
+     "Eravamo circa venti persone."
+    ],
+    "answer": 0,
+    "explain": "Höflicher Konditional: saremmo."
+   },
+   {
+    "id": "3",
+    "prompt": "„Anzahlung“",
+    "options": [
+     "l'acconto",
+     "il conto prima",
+     "l'anticipo di conto"
+    ],
+    "answer": 0,
+    "explain": "acconto."
+   },
+   {
+    "id": "4",
+    "prompt": "Was kostet es, die eigene Torte mitzubringen?",
+    "options": [
+     "Zwei Euro pro Person.",
+     "Nichts.",
+     "Zwanzig Euro insgesamt."
+    ],
+    "answer": 0,
+    "explain": "due euro a persona per il servizio."
+   },
+   {
+    "id": "5",
+    "prompt": "„Könnten wir die Torte mitbringen?“",
+    "options": [
+     "Potremmo portare la torta?",
+     "Possiamo portassimo la torta?",
+     "Potessimo portare la torta?"
+    ],
+    "answer": 0,
+    "explain": "Bitte im Konditional: potremmo."
+   },
+   {
+    "id": "6",
+    "prompt": "Eine Person darf kein Gluten essen. Wie sagt man das?",
+    "options": [
+     "È celiaca.",
+     "È glutina.",
+     "È vegetariana."
+    ],
+    "answer": 0,
+    "explain": "celiaco = mit Zöliakie."
+   }
+  ]
+ },
+ {
+  "id": "it-s-insegnante",
+  "title": "Gespräch mit der Lehrerin",
+  "level": "B2",
+  "setting": "Dein Neffe geht in Florenz zur Schule. Seine Eltern sind verreist, also gehst du zum Elternsprechtag.",
+  "goal": "Die Rückmeldung der Lehrerin verstehen und gezielt nachfragen.",
+  "lines": [
+   {
+    "speaker": "Insegnante",
+    "you": false,
+    "text": "Buonasera, lei è la zia di Luca, vero? Si accomodi.",
+    "de": "Guten Abend, Sie sind Lucas Tante, nicht wahr? Setzen Sie sich."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Sì, i genitori sono fuori per lavoro. Come va Luca?",
+    "de": "Ja, die Eltern sind beruflich unterwegs. Wie läuft es bei Luca?"
+   },
+   {
+    "speaker": "Insegnante",
+    "you": false,
+    "text": "In generale bene. È un ragazzo sveglio e partecipa volentieri.",
+    "de": "Im Allgemeinen gut. Er ist ein aufgeweckter Junge und macht gern mit."
+   },
+   {
+    "speaker": "Insegnante",
+    "you": false,
+    "text": "In matematica, però, ultimamente è un po' calato. Non sempre fa i compiti.",
+    "de": "In Mathe hat er aber in letzter Zeit etwas nachgelassen. Er macht nicht immer die Hausaufgaben."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Capisco. Secondo lei, dipende dal fatto che non capisce o che non ha voglia?",
+    "de": "Verstehe. Liegt es Ihrer Meinung nach daran, dass er es nicht versteht oder dass er keine Lust hat?"
+   },
+   {
+    "speaker": "Insegnante",
+    "you": false,
+    "text": "Direi più la seconda. Quando si impegna, ci riesce benissimo.",
+    "de": "Ich würde eher das Zweite sagen. Wenn er sich anstrengt, schafft er es sehr gut."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Cosa ci consiglia di fare a casa?",
+    "de": "Was raten Sie uns, zu Hause zu tun?"
+   },
+   {
+    "speaker": "Insegnante",
+    "you": false,
+    "text": "Che qualcuno controlli i compiti ogni sera, almeno per un mese.",
+    "de": "Dass jemand jeden Abend die Hausaufgaben kontrolliert, zumindest einen Monat lang."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "D'accordo, lo riferirò ai genitori. Grazie per il suo tempo.",
+    "de": "In Ordnung, ich werde es den Eltern ausrichten. Danke für Ihre Zeit."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "sveglio",
+    "de": "aufgeweckt, clever"
+   },
+   {
+    "target": "è calato",
+    "de": "er hat nachgelassen"
+   },
+   {
+    "target": "impegnarsi",
+    "de": "sich anstrengen"
+   },
+   {
+    "target": "riuscirci",
+    "de": "es schaffen"
+   },
+   {
+    "target": "riferire",
+    "de": "ausrichten, weitergeben"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Er ist ein aufgeweckter Junge.“",
+    "options": [
+     "È un ragazzo sveglio.",
+     "È un ragazzo svegliato.",
+     "È un ragazzo acceso."
+    ],
+    "answer": 0,
+    "explain": "sveglio = wach, aufgeweckt."
+   },
+   {
+    "id": "2",
+    "prompt": "„Wenn er sich anstrengt, schafft er es.“",
+    "options": [
+     "Quando si impegna, ci riesce.",
+     "Quando impegna, ne riesce.",
+     "Quando si impegna, lo riesce."
+    ],
+    "answer": 0,
+    "explain": "riuscire a qualcosa → ci riesce."
+   },
+   {
+    "id": "3",
+    "prompt": "„Ich werde es den Eltern ausrichten.“",
+    "options": [
+     "Lo riferirò ai genitori.",
+     "Lo riferisco dai genitori.",
+     "Gli riferirò ai genitori."
+    ],
+    "answer": 0,
+    "explain": "riferire qualcosa a qualcuno."
+   },
+   {
+    "id": "4",
+    "prompt": "Was rät die Lehrerin?",
+    "options": [
+     "Jeden Abend die Hausaufgaben zu kontrollieren.",
+     "Nachhilfe in Mathe zu nehmen.",
+     "Weniger Hausaufgaben zu geben."
+    ],
+    "answer": 0,
+    "explain": "Che qualcuno controlli i compiti ogni sera."
+   },
+   {
+    "id": "5",
+    "prompt": "„Was raten Sie uns?“",
+    "options": [
+     "Cosa ci consiglia?",
+     "Cosa ci consigli lei?",
+     "Che cosa consiglia a noi di?"
+    ],
+    "answer": 0,
+    "explain": "Höflichkeitsform: consiglia."
+   },
+   {
+    "id": "6",
+    "prompt": "Warum hat Luca in Mathe nachgelassen?",
+    "options": [
+     "Eher aus fehlender Lust als aus Unverständnis.",
+     "Weil er den Stoff nicht versteht.",
+     "Weil er oft krank war."
+    ],
+    "answer": 0,
+    "explain": "Direi più la seconda."
+   }
+  ]
+ },
+ {
+  "id": "it-s-ztl",
+  "title": "Über eine Stadtpolitik diskutieren",
+  "level": "B2",
+  "setting": "In einer Bar in Pisa diskutierst du mit einer Bekannten über die neue verkehrsberuhigte Zone (ZTL) in der Altstadt.",
+  "goal": "Eine Meinung begründen, zustimmen und widersprechen.",
+  "lines": [
+   {
+    "speaker": "Giulia",
+    "you": false,
+    "text": "Hai sentito? Hanno allargato la ZTL a tutto il centro. Secondo me è un disastro.",
+    "de": "Hast du gehört? Sie haben die ZTL auf die ganze Altstadt ausgeweitet. Meiner Meinung nach ist das eine Katastrophe."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Davvero? Io invece penso che sia una buona idea. Il centro è molto più vivibile.",
+    "de": "Wirklich? Ich finde dagegen, dass es eine gute Idee ist. Die Altstadt ist viel lebenswerter."
+   },
+   {
+    "speaker": "Giulia",
+    "you": false,
+    "text": "Per i turisti forse. Ma i negozianti si lamentano che hanno perso clienti.",
+    "de": "Für Touristen vielleicht. Aber die Ladenbesitzer beschweren sich, dass sie Kunden verloren haben."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "È vero che all'inizio può essere difficile. Però in altre città i negozi alla fine ci hanno guadagnato.",
+    "de": "Es stimmt, dass es am Anfang schwierig sein kann. Aber in anderen Städten haben die Läden am Ende davon profitiert."
+   },
+   {
+    "speaker": "Giulia",
+    "you": false,
+    "text": "Sì, ma lì i mezzi pubblici funzionano. Qui gli autobus passano ogni mezz'ora.",
+    "de": "Ja, aber dort funktionieren die öffentlichen Verkehrsmittel. Hier fahren die Busse alle halbe Stunde."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Su questo hai ragione. Il comune dovrebbe migliorare i trasporti prima di chiudere le strade.",
+    "de": "Da hast du recht. Die Gemeinde sollte die Verkehrsmittel verbessern, bevor sie die Straßen sperrt."
+   },
+   {
+    "speaker": "Giulia",
+    "you": false,
+    "text": "Ecco, almeno su questo siamo d'accordo!",
+    "de": "Na also, wenigstens darin sind wir uns einig!"
+   }
+  ],
+  "phrases": [
+   {
+    "target": "secondo me",
+    "de": "meiner Meinung nach"
+   },
+   {
+    "target": "penso che sia …",
+    "de": "ich denke, dass es … ist (Konjunktiv)"
+   },
+   {
+    "target": "È vero che …, però …",
+    "de": "Es stimmt, dass …, aber …"
+   },
+   {
+    "target": "Su questo hai ragione.",
+    "de": "Da hast du recht."
+   },
+   {
+    "target": "vivibile",
+    "de": "lebenswert"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Ich denke, dass es eine gute Idee ist.“",
+    "options": [
+     "Penso che sia una buona idea.",
+     "Penso che è una buona idea di.",
+     "Penso di essere una buona idea."
+    ],
+    "answer": 0,
+    "explain": "Nach pensare che folgt der Konjunktiv."
+   },
+   {
+    "id": "2",
+    "prompt": "Du willst teilweise zustimmen.",
+    "options": [
+     "È vero che è difficile, però …",
+     "Non è vero niente.",
+     "Hai torto completamente."
+    ],
+    "answer": 0,
+    "explain": "È vero che …, però … = zugeben und einschränken."
+   },
+   {
+    "id": "3",
+    "prompt": "„Da hast du recht.“",
+    "options": [
+     "Su questo hai ragione.",
+     "Su questo hai diritto.",
+     "Questo sei giusto."
+    ],
+    "answer": 0,
+    "explain": "avere ragione = recht haben."
+   },
+   {
+    "id": "4",
+    "prompt": "„Die Gemeinde sollte die Verkehrsmittel verbessern.“",
+    "options": [
+     "Il comune dovrebbe migliorare i trasporti.",
+     "Il comune doveva migliorasse i trasporti.",
+     "Il comune deve che migliori i trasporti."
+    ],
+    "answer": 0,
+    "explain": "Ratschlag: dovrebbe + Infinitiv."
+   },
+   {
+    "id": "5",
+    "prompt": "Worin sind sich Alex und Giulia am Ende einig?",
+    "options": [
+     "Dass der Nahverkehr besser werden muss.",
+     "Dass die ZTL abgeschafft werden soll.",
+     "Dass die Läden profitiert haben."
+    ],
+    "answer": 0,
+    "explain": "Il comune dovrebbe migliorare i trasporti."
+   },
+   {
+    "id": "6",
+    "prompt": "„lebenswert“",
+    "options": [
+     "vivibile",
+     "vivente",
+     "vitale di vita"
+    ],
+    "answer": 0,
+    "explain": "vivibile = man kann gut darin leben."
+   }
+  ]
+ },
+ {
+  "id": "it-s-consiglio",
+  "title": "Ein Freund bittet um Rat",
+  "level": "B2",
+  "setting": "Dein Freund Marco aus Genua hat ein Jobangebot in einer anderen Stadt und weiß nicht, was er tun soll.",
+  "goal": "Zuhören, nachfragen und einen Rat geben, ohne zu bevormunden.",
+  "lines": [
+   {
+    "speaker": "Marco",
+    "you": false,
+    "text": "Mi hanno offerto un posto a Torino. Lo stipendio è migliore, ma non so se accettare.",
+    "de": "Man hat mir eine Stelle in Turin angeboten. Das Gehalt ist besser, aber ich weiß nicht, ob ich annehmen soll."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Complimenti! Cosa ti trattiene?",
+    "de": "Glückwunsch! Was hält dich zurück?"
+   },
+   {
+    "speaker": "Marco",
+    "you": false,
+    "text": "Qui ho tutti i miei amici e la mia famiglia. Ho paura di sentirmi solo.",
+    "de": "Hier habe ich alle meine Freunde und meine Familie. Ich habe Angst, mich allein zu fühlen."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "È comprensibile. Il lavoro in sé ti interessa?",
+    "de": "Das ist verständlich. Interessiert dich die Arbeit an sich?"
+   },
+   {
+    "speaker": "Marco",
+    "you": false,
+    "text": "Moltissimo. È esattamente quello che ho sempre voluto fare.",
+    "de": "Sehr. Es ist genau das, was ich immer machen wollte."
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Allora, se fossi in te, ci proverei. Torino non è così lontana, potresti tornare spesso.",
+    "de": "Also, wenn ich du wäre, würde ich es versuchen. Turin ist nicht so weit weg, du könntest oft zurückkommen."
+   },
+   {
+    "speaker": "Marco",
+    "you": false,
+    "text": "Forse hai ragione. E se non mi trovo bene?",
+    "de": "Vielleicht hast du recht. Und wenn es mir dort nicht gefällt?"
+   },
+   {
+    "speaker": "Du",
+    "you": true,
+    "text": "Beh, nessuna scelta è per sempre. Ma alla fine decidi tu, io ti appoggio comunque.",
+    "de": "Na ja, keine Entscheidung ist für immer. Aber am Ende entscheidest du, ich unterstütze dich so oder so."
+   }
+  ],
+  "phrases": [
+   {
+    "target": "Cosa ti trattiene?",
+    "de": "Was hält dich zurück?"
+   },
+   {
+    "target": "se fossi in te",
+    "de": "wenn ich du wäre"
+   },
+   {
+    "target": "in sé",
+    "de": "an sich"
+   },
+   {
+    "target": "trovarsi bene",
+    "de": "sich wohlfühlen"
+   },
+   {
+    "target": "appoggiare qualcuno",
+    "de": "jemanden unterstützen"
+   }
+  ],
+  "practice": [
+   {
+    "id": "1",
+    "prompt": "„Wenn ich du wäre, würde ich es versuchen.“",
+    "options": [
+     "Se fossi in te, ci proverei.",
+     "Se ero in te, ci proverei.",
+     "Se sarei in te, ci provassi."
+    ],
+    "answer": 0,
+    "explain": "se + congiuntivo imperfetto, dann condizionale."
+   },
+   {
+    "id": "2",
+    "prompt": "„Was hält dich zurück?“",
+    "options": [
+     "Cosa ti trattiene?",
+     "Cosa ti tiene indietro di?",
+     "Cosa ti ritorna?"
+    ],
+    "answer": 0,
+    "explain": "trattenere = zurückhalten."
+   },
+   {
+    "id": "3",
+    "prompt": "„Ich unterstütze dich so oder so.“",
+    "options": [
+     "Ti appoggio comunque.",
+     "Ti appoggio come sempre che.",
+     "Ti sostengo qualunque."
+    ],
+    "answer": 0,
+    "explain": "comunque = jedenfalls, so oder so."
+   },
+   {
+    "id": "4",
+    "prompt": "„Und wenn es mir dort nicht gefällt?“",
+    "options": [
+     "E se non mi trovo bene?",
+     "E se non mi trovo buono?",
+     "E se non mi piaccio lì?"
+    ],
+    "answer": 0,
+    "explain": "trovarsi bene = sich wohlfühlen."
+   },
+   {
+    "id": "5",
+    "prompt": "Was macht Alex im Gespräch gut?",
+    "options": [
+     "Nachfragen, einen Rat geben und die Entscheidung Marco überlassen.",
+     "Marco sagen, dass er unbedingt bleiben muss.",
+     "Das Thema schnell wechseln."
+    ],
+    "answer": 0,
+    "explain": "Ma alla fine decidi tu."
+   },
+   {
+    "id": "6",
+    "prompt": "„Das ist verständlich.“",
+    "options": [
+     "È comprensibile.",
+     "È capibile.",
+     "È comprendente."
+    ],
+    "answer": 0,
+    "explain": "comprensibile."
    }
   ]
  },
