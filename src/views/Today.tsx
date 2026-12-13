@@ -1,5 +1,7 @@
-import type { LangContent } from '../types';
+import type { Lang, LangContent } from '../types';
+import { CONTENT } from '../content';
 import { buildPlan, type PlanStep } from '../lib/plan';
+import { recommend } from '../lib/recommend';
 import { streak, type Progress } from '../lib/progress';
 import { href } from '../lib/route';
 
@@ -23,8 +25,10 @@ function isStandalone() {
   return window.matchMedia('(display-mode: standalone)').matches || (navigator as unknown as { standalone?: boolean }).standalone === true;
 }
 
-export function Today({ content, progress }: { content: LangContent; progress: Progress }) {
+export function Today({ content, progress, setLang }: { content: LangContent; progress: Progress; setLang: (l: Lang) => void }) {
   const plan = buildPlan(content, progress);
+  const rec = recommend(CONTENT, progress);
+  const recContent = CONTENT[rec.lang];
   const s = streak(progress);
   const done = plan.steps.filter((x) => x.done).length;
   const hour = new Date().getHours();
@@ -42,7 +46,47 @@ export function Today({ content, progress }: { content: LangContent; progress: P
         {s > 0 && <p className="streak">🔥 {s} {s === 1 ? 'Tag' : 'Tage'} in Folge</p>}
       </section>
 
-      <h2>Tagesplan</h2>
+      <section className={`card rec rec-${rec.lang}`} aria-label="Heute empfohlen">
+        <small className="rec-label">⭐ Heute empfohlen</small>
+        {rec.step ? (
+          <>
+            <strong className="rec-title">
+              {recContent.flag} {recContent.name}: {rec.step.title}
+            </strong>
+            <p className="rec-why">{rec.why}</p>
+            {rec.switchHint && <p className="rec-switch">🔄 {rec.switchHint}</p>}
+            <a
+              className="btn primary rec-go"
+              href={stepHref(rec.step)}
+              onClick={() => rec.lang !== progress.settings.activeLang && setLang(rec.lang)}
+            >
+              Los geht&apos;s
+            </a>
+            {rec.then && <p className="muted rec-then">{rec.then}</p>}
+          </>
+        ) : (
+          <>
+            <strong className="rec-title">Für heute ist alles geschafft 🎉</strong>
+            <p className="rec-why">
+              Mehr Pensum bringt jetzt wenig. Wenn du Lust hast: Sprich einen Dialog aus „Alltag“ laut, ohne mitzulesen. Morgen geht es weiter.
+            </p>
+          </>
+        )}
+        <details className="rec-info">
+          <summary>Englisch und Italienisch am selben Tag – ist das klug?</summary>
+          <p>
+            <strong>Ja.</strong> Beides am selben Tag ist gut, solange du die Sprachen in <strong>getrennten Blöcken</strong> lernst:
+            erst die eine fertig, kurz Pause, dann die andere. So kommen sie sich kaum in die Quere.
+          </p>
+          <p>
+            Italienisch zuerst, solange der Kopf frisch ist. Englisch kannst du dann entspannter dranhängen.
+            Dass dir beim Italienisch-Sprechen mal ein englisches Wort rausrutscht, ist normal und kein schlechtes Zeichen.
+          </p>
+          <p>Wichtiger als die Reihenfolge: jeden Tag ein bisschen, und fällige Wiederholungen vor neuen Wörtern.</p>
+        </details>
+      </section>
+
+      <h2>Tagesplan {content.flag} {content.name}</h2>
       <ol className="plan">
         {plan.steps.map((st) => (
           <li key={st.kind} className={st.done ? 'done' : ''}>
