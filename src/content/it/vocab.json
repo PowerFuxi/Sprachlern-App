@@ -6730,5 +6730,1715 @@
   "target": "piuttosto che",
   "example": "Prendo il treno piuttosto che la macchina.",
   "exampleDe": "Ich nehme eher den Zug als das Auto."
+ },
+ {
+  "id": "it-v749",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Butter",
+  "target": "il burro",
+  "example": "Pane, burro e marmellata.",
+  "exampleDe": "Brot, Butter und Marmelade."
+ },
+ {
+  "id": "it-v750",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Marmelade",
+  "target": "la marmellata",
+  "example": "Questa marmellata è fatta in casa.",
+  "exampleDe": "Diese Marmelade ist selbst gemacht."
+ },
+ {
+  "id": "it-v751",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Honig",
+  "target": "il miele",
+  "example": "Un tè con miele, per favore.",
+  "exampleDe": "Einen Tee mit Honig, bitte."
+ },
+ {
+  "id": "it-v752",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Joghurt",
+  "target": "lo yogurt",
+  "example": "Mangio uno yogurt a colazione.",
+  "exampleDe": "Ich esse zum Frühstück einen Joghurt."
+ },
+ {
+  "id": "it-v753",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Schinken",
+  "target": "il prosciutto",
+  "example": "Prosciutto crudo o cotto?",
+  "exampleDe": "Roher oder gekochter Schinken?"
+ },
+ {
+  "id": "it-v754",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Wurst",
+  "target": "la salsiccia",
+  "example": "Pasta con salsiccia e funghi.",
+  "exampleDe": "Pasta mit Wurst und Pilzen."
+ },
+ {
+  "id": "it-v755",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Pilz",
+  "target": "il fungo",
+  "example": "I funghi porcini sono buonissimi.",
+  "exampleDe": "Steinpilze sind sehr lecker."
+ },
+ {
+  "id": "it-v756",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Zwiebel",
+  "target": "la cipolla",
+  "example": "Taglia la cipolla.",
+  "exampleDe": "Schneid die Zwiebel."
+ },
+ {
+  "id": "it-v757",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Knoblauch",
+  "target": "l'aglio",
+  "example": "Senza aglio, per favore.",
+  "exampleDe": "Ohne Knoblauch, bitte."
+ },
+ {
+  "id": "it-v758",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Salat",
+  "target": "l'insalata",
+  "example": "Un'insalata mista.",
+  "exampleDe": "Ein gemischter Salat."
+ },
+ {
+  "id": "it-v759",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Karotte",
+  "target": "la carota",
+  "example": "Carote, sedano e cipolla.",
+  "exampleDe": "Karotten, Sellerie und Zwiebel."
+ },
+ {
+  "id": "it-v760",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Paprika",
+  "target": "il peperone",
+  "example": "Peperoni rossi e gialli.",
+  "exampleDe": "Rote und gelbe Paprika."
+ },
+ {
+  "id": "it-v761",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Aubergine",
+  "target": "la melanzana",
+  "example": "Parmigiana di melanzane.",
+  "exampleDe": "Auberginenauflauf."
+ },
+ {
+  "id": "it-v762",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Zucchini",
+  "target": "la zucchina",
+  "example": "Zucchine grigliate.",
+  "exampleDe": "Gegrillte Zucchini."
+ },
+ {
+  "id": "it-v763",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Bohnen",
+  "target": "i fagioli",
+  "example": "Pasta e fagioli.",
+  "exampleDe": "Pasta mit Bohnen."
+ },
+ {
+  "id": "it-v764",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Erbsen",
+  "target": "i piselli",
+  "example": "Risotto con i piselli.",
+  "exampleDe": "Risotto mit Erbsen."
+ },
+ {
+  "id": "it-v765",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Apfel",
+  "target": "la mela",
+  "example": "Una mela al giorno.",
+  "exampleDe": "Ein Apfel am Tag."
+ },
+ {
+  "id": "it-v766",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Birne",
+  "target": "la pera",
+  "example": "Formaggio e pere.",
+  "exampleDe": "Käse und Birnen."
+ },
+ {
+  "id": "it-v767",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Orange",
+  "target": "l'arancia",
+  "example": "Una spremuta d'arancia.",
+  "exampleDe": "Ein frisch gepresster Orangensaft."
+ },
+ {
+  "id": "it-v768",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Zitrone",
+  "target": "il limone",
+  "example": "Acqua con limone.",
+  "exampleDe": "Wasser mit Zitrone."
+ },
+ {
+  "id": "it-v769",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Erdbeere",
+  "target": "la fragola",
+  "example": "Fragole con panna.",
+  "exampleDe": "Erdbeeren mit Sahne."
+ },
+ {
+  "id": "it-v770",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Traube",
+  "target": "l'uva",
+  "example": "L'uva è dolcissima.",
+  "exampleDe": "Die Trauben sind sehr süß."
+ },
+ {
+  "id": "it-v771",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Banane",
+  "target": "la banana",
+  "example": "Due banane, per favore.",
+  "exampleDe": "Zwei Bananen, bitte."
+ },
+ {
+  "id": "it-v772",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Pfirsich",
+  "target": "la pesca",
+  "example": "Le pesche sono mature.",
+  "exampleDe": "Die Pfirsiche sind reif."
+ },
+ {
+  "id": "it-v773",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Wassermelone",
+  "target": "l'anguria",
+  "example": "In estate mangiamo l'anguria.",
+  "exampleDe": "Im Sommer essen wir Wassermelone."
+ },
+ {
+  "id": "it-v774",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Kuchen",
+  "target": "la torta",
+  "example": "Una fetta di torta.",
+  "exampleDe": "Ein Stück Kuchen."
+ },
+ {
+  "id": "it-v775",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "das Eis",
+  "target": "il gelato",
+  "example": "Un gelato al pistacchio.",
+  "exampleDe": "Ein Pistazieneis."
+ },
+ {
+  "id": "it-v776",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Schokolade",
+  "target": "il cioccolato",
+  "example": "Adoro il cioccolato fondente.",
+  "exampleDe": "Ich liebe Zartbitterschokolade."
+ },
+ {
+  "id": "it-v777",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Saft",
+  "target": "il succo",
+  "example": "Un succo di mela.",
+  "exampleDe": "Einen Apfelsaft."
+ },
+ {
+  "id": "it-v778",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Tee",
+  "target": "il tè",
+  "example": "Un tè freddo alla pesca.",
+  "exampleDe": "Einen Pfirsich-Eistee."
+ },
+ {
+  "id": "it-v779",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Sahne",
+  "target": "la panna",
+  "example": "Senza panna, grazie.",
+  "exampleDe": "Ohne Sahne, danke."
+ },
+ {
+  "id": "it-v780",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "das Mehl",
+  "target": "la farina",
+  "example": "Farina, uova e acqua.",
+  "exampleDe": "Mehl, Eier und Wasser."
+ },
+ {
+  "id": "it-v781",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "der Pfeffer",
+  "target": "il pepe",
+  "example": "Sale e pepe.",
+  "exampleDe": "Salz und Pfeffer."
+ },
+ {
+  "id": "it-v782",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "das Brötchen",
+  "target": "il panino",
+  "example": "Un panino al prosciutto.",
+  "exampleDe": "Ein Schinkenbrötchen."
+ },
+ {
+  "id": "it-v783",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Nudeln",
+  "target": "la pasta",
+  "example": "Che pasta facciamo stasera?",
+  "exampleDe": "Welche Nudeln machen wir heute Abend?"
+ },
+ {
+  "id": "it-v784",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "die Soße",
+  "target": "il sugo",
+  "example": "Il sugo della nonna è il migliore.",
+  "exampleDe": "Omas Soße ist die beste."
+ },
+ {
+  "id": "it-v785",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "braten",
+  "target": "friggere",
+  "example": "Friggo le patate.",
+  "exampleDe": "Ich frittiere die Kartoffeln."
+ },
+ {
+  "id": "it-v786",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "kochen (Wasser)",
+  "target": "bollire",
+  "example": "L'acqua bolle.",
+  "exampleDe": "Das Wasser kocht."
+ },
+ {
+  "id": "it-v787",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "schneiden",
+  "target": "tagliare",
+  "example": "Taglia il pane, per favore.",
+  "exampleDe": "Schneid bitte das Brot."
+ },
+ {
+  "id": "it-v788",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "probieren, kosten",
+  "target": "assaggiare",
+  "example": "Assaggia questo!",
+  "exampleDe": "Probier das mal!"
+ },
+ {
+  "id": "it-v789",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "süß",
+  "target": "dolce",
+  "example": "Il dolce è troppo dolce.",
+  "exampleDe": "Der Nachtisch ist zu süß."
+ },
+ {
+  "id": "it-v790",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "salzig",
+  "target": "salato",
+  "example": "La pasta è un po' salata.",
+  "exampleDe": "Die Pasta ist etwas salzig."
+ },
+ {
+  "id": "it-v791",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "bitter",
+  "target": "amaro",
+  "example": "Il caffè amaro, senza zucchero.",
+  "exampleDe": "Den Kaffee bitter, ohne Zucker."
+ },
+ {
+  "id": "it-v792",
+  "topic": "Essen & Lebensmittel",
+  "level": "A2",
+  "de": "roh – gekocht",
+  "target": "crudo – cotto",
+  "example": "La carne è ancora cruda.",
+  "exampleDe": "Das Fleisch ist noch roh."
+ },
+ {
+  "id": "it-v793",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Pullover",
+  "target": "il maglione",
+  "example": "Porta un maglione, fa freddo.",
+  "exampleDe": "Nimm einen Pullover mit, es ist kalt."
+ },
+ {
+  "id": "it-v794",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "das T-Shirt",
+  "target": "la maglietta",
+  "example": "Una maglietta bianca.",
+  "exampleDe": "Ein weißes T-Shirt."
+ },
+ {
+  "id": "it-v795",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "die Jacke",
+  "target": "la giacca",
+  "example": "Ho dimenticato la giacca.",
+  "exampleDe": "Ich habe die Jacke vergessen."
+ },
+ {
+  "id": "it-v796",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Mantel",
+  "target": "il cappotto",
+  "example": "Un cappotto pesante per l'inverno.",
+  "exampleDe": "Ein dicker Mantel für den Winter."
+ },
+ {
+  "id": "it-v797",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "das Kleid",
+  "target": "il vestito",
+  "example": "Che bel vestito!",
+  "exampleDe": "Was für ein schönes Kleid!"
+ },
+ {
+  "id": "it-v798",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Rock",
+  "target": "la gonna",
+  "example": "Una gonna lunga.",
+  "exampleDe": "Ein langer Rock."
+ },
+ {
+  "id": "it-v799",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "die Jeans",
+  "target": "i jeans",
+  "example": "Porto sempre i jeans.",
+  "exampleDe": "Ich trage immer Jeans."
+ },
+ {
+  "id": "it-v800",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "die Socken",
+  "target": "i calzini",
+  "example": "Un paio di calzini.",
+  "exampleDe": "Ein Paar Socken."
+ },
+ {
+  "id": "it-v801",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Hut, die Mütze",
+  "target": "il cappello",
+  "example": "Metti il cappello, c'è sole.",
+  "exampleDe": "Setz den Hut auf, die Sonne scheint."
+ },
+ {
+  "id": "it-v802",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Schal",
+  "target": "la sciarpa",
+  "example": "Una sciarpa di lana.",
+  "exampleDe": "Ein Wollschal."
+ },
+ {
+  "id": "it-v803",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "die Handschuhe",
+  "target": "i guanti",
+  "example": "Ho perso un guanto.",
+  "exampleDe": "Ich habe einen Handschuh verloren."
+ },
+ {
+  "id": "it-v804",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Gürtel",
+  "target": "la cintura",
+  "example": "Una cintura di pelle.",
+  "exampleDe": "Ein Ledergürtel."
+ },
+ {
+  "id": "it-v805",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "der Badeanzug, die Badehose",
+  "target": "il costume da bagno",
+  "example": "Non dimenticare il costume!",
+  "exampleDe": "Vergiss die Badesachen nicht!"
+ },
+ {
+  "id": "it-v806",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "die Sonnenbrille",
+  "target": "gli occhiali da sole",
+  "example": "Dove sono gli occhiali da sole?",
+  "exampleDe": "Wo ist die Sonnenbrille?"
+ },
+ {
+  "id": "it-v807",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "anziehen (sich)",
+  "target": "vestirsi",
+  "example": "Mi vesto e arrivo.",
+  "exampleDe": "Ich zieh mich an und komme."
+ },
+ {
+  "id": "it-v808",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "ausziehen (Kleidung)",
+  "target": "togliersi",
+  "example": "Togliti le scarpe, per favore.",
+  "exampleDe": "Zieh bitte die Schuhe aus."
+ },
+ {
+  "id": "it-v809",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "passen (Kleidung)",
+  "target": "stare bene",
+  "example": "Questa giacca ti sta benissimo.",
+  "exampleDe": "Diese Jacke steht dir super."
+ },
+ {
+  "id": "it-v810",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "die Umkleidekabine",
+  "target": "il camerino",
+  "example": "Dov'è il camerino?",
+  "exampleDe": "Wo ist die Umkleide?"
+ },
+ {
+  "id": "it-v811",
+  "topic": "Kleidung",
+  "level": "A2",
+  "de": "aus Baumwolle / Wolle / Leder",
+  "target": "di cotone / lana / pelle",
+  "example": "È di cotone?",
+  "exampleDe": "Ist das aus Baumwolle?"
+ },
+ {
+  "id": "it-v812",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "das Gesicht",
+  "target": "la faccia, il viso",
+  "example": "Lavati la faccia.",
+  "exampleDe": "Wasch dir das Gesicht."
+ },
+ {
+  "id": "it-v813",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "die Haare",
+  "target": "i capelli",
+  "example": "Ha i capelli lunghi.",
+  "exampleDe": "Sie hat lange Haare."
+ },
+ {
+  "id": "it-v814",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "die Nase",
+  "target": "il naso",
+  "example": "Mi cola il naso.",
+  "exampleDe": "Mir läuft die Nase."
+ },
+ {
+  "id": "it-v815",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "das Ohr",
+  "target": "l'orecchio (Pl. le orecchie)",
+  "example": "Mi fa male l'orecchio.",
+  "exampleDe": "Mir tut das Ohr weh."
+ },
+ {
+  "id": "it-v816",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "der Zahn",
+  "target": "il dente",
+  "example": "Mi fa male un dente.",
+  "exampleDe": "Mir tut ein Zahn weh."
+ },
+ {
+  "id": "it-v817",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "der Hals",
+  "target": "il collo",
+  "example": "Ho un dolore al collo.",
+  "exampleDe": "Ich habe Nackenschmerzen."
+ },
+ {
+  "id": "it-v818",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "die Schulter",
+  "target": "la spalla",
+  "example": "Ho male alla spalla.",
+  "exampleDe": "Mir tut die Schulter weh."
+ },
+ {
+  "id": "it-v819",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "der Arm",
+  "target": "il braccio (Pl. le braccia)",
+  "example": "Si è rotto un braccio.",
+  "exampleDe": "Er hat sich einen Arm gebrochen."
+ },
+ {
+  "id": "it-v820",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "der Finger",
+  "target": "il dito (Pl. le dita)",
+  "example": "Mi sono tagliato un dito.",
+  "exampleDe": "Ich habe mich in den Finger geschnitten."
+ },
+ {
+  "id": "it-v821",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "das Knie",
+  "target": "il ginocchio",
+  "example": "Ho male al ginocchio.",
+  "exampleDe": "Mir tut das Knie weh."
+ },
+ {
+  "id": "it-v822",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "der Magen",
+  "target": "lo stomaco",
+  "example": "Ho mal di stomaco.",
+  "exampleDe": "Ich habe Magenschmerzen."
+ },
+ {
+  "id": "it-v823",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "die Haut",
+  "target": "la pelle",
+  "example": "Ho la pelle sensibile.",
+  "exampleDe": "Ich habe empfindliche Haut."
+ },
+ {
+  "id": "it-v824",
+  "topic": "Körper",
+  "level": "A2",
+  "de": "das Blut",
+  "target": "il sangue",
+  "example": "Gli hanno fatto le analisi del sangue.",
+  "exampleDe": "Man hat bei ihm eine Blutuntersuchung gemacht."
+ },
+ {
+  "id": "it-v825",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Himmel",
+  "target": "il cielo",
+  "example": "Il cielo è sereno.",
+  "exampleDe": "Der Himmel ist klar."
+ },
+ {
+  "id": "it-v826",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "die Wolke",
+  "target": "la nuvola",
+  "example": "Ci sono molte nuvole.",
+  "exampleDe": "Es gibt viele Wolken."
+ },
+ {
+  "id": "it-v827",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Wind",
+  "target": "il vento",
+  "example": "C'è molto vento oggi.",
+  "exampleDe": "Heute ist es sehr windig."
+ },
+ {
+  "id": "it-v828",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Schnee",
+  "target": "la neve",
+  "example": "Domani arriva la neve.",
+  "exampleDe": "Morgen kommt Schnee."
+ },
+ {
+  "id": "it-v829",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "es schneit",
+  "target": "nevica",
+  "example": "In montagna nevica.",
+  "exampleDe": "In den Bergen schneit es."
+ },
+ {
+  "id": "it-v830",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "das Gewitter",
+  "target": "il temporale",
+  "example": "Stanotte c'è stato un temporale.",
+  "exampleDe": "Heute Nacht gab es ein Gewitter."
+ },
+ {
+  "id": "it-v831",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Nebel",
+  "target": "la nebbia",
+  "example": "In Pianura Padana c'è spesso nebbia.",
+  "exampleDe": "In der Poebene gibt es oft Nebel."
+ },
+ {
+  "id": "it-v832",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "die Temperatur",
+  "target": "la temperatura",
+  "example": "La temperatura scende di notte.",
+  "exampleDe": "Nachts sinkt die Temperatur."
+ },
+ {
+  "id": "it-v833",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "bewölkt",
+  "target": "nuvoloso",
+  "example": "Oggi è nuvoloso.",
+  "exampleDe": "Heute ist es bewölkt."
+ },
+ {
+  "id": "it-v834",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "feucht, schwül",
+  "target": "umido",
+  "example": "D'estate a Milano è molto umido.",
+  "exampleDe": "Im Sommer ist es in Mailand sehr schwül."
+ },
+ {
+  "id": "it-v835",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Baum",
+  "target": "l'albero",
+  "example": "Un albero di ulivo.",
+  "exampleDe": "Ein Olivenbaum."
+ },
+ {
+  "id": "it-v836",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "die Blume",
+  "target": "il fiore",
+  "example": "Ti ho comprato dei fiori.",
+  "exampleDe": "Ich habe dir Blumen gekauft."
+ },
+ {
+  "id": "it-v837",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Fluss",
+  "target": "il fiume",
+  "example": "Il Tevere è il fiume di Roma.",
+  "exampleDe": "Der Tiber ist der Fluss Roms."
+ },
+ {
+  "id": "it-v838",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "die Insel",
+  "target": "l'isola",
+  "example": "Andiamo sulle isole Eolie.",
+  "exampleDe": "Wir fahren auf die Liparischen Inseln."
+ },
+ {
+  "id": "it-v839",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Sand",
+  "target": "la sabbia",
+  "example": "Ho sabbia dappertutto.",
+  "exampleDe": "Ich habe überall Sand."
+ },
+ {
+  "id": "it-v840",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Hügel",
+  "target": "la collina",
+  "example": "Le colline toscane.",
+  "exampleDe": "Die toskanischen Hügel."
+ },
+ {
+  "id": "it-v841",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "das Feld, das Land",
+  "target": "la campagna",
+  "example": "Abitiamo in campagna.",
+  "exampleDe": "Wir wohnen auf dem Land."
+ },
+ {
+  "id": "it-v842",
+  "topic": "Natur & Wetter",
+  "level": "A2",
+  "de": "der Garten",
+  "target": "il giardino",
+  "example": "Abbiamo un piccolo giardino.",
+  "exampleDe": "Wir haben einen kleinen Garten."
+ },
+ {
+  "id": "it-v843",
+  "topic": "Tiere",
+  "level": "A2",
+  "de": "der Vogel",
+  "target": "l'uccello",
+  "example": "Senti gli uccelli?",
+  "exampleDe": "Hörst du die Vögel?"
+ },
+ {
+  "id": "it-v844",
+  "topic": "Tiere",
+  "level": "A2",
+  "de": "das Pferd",
+  "target": "il cavallo",
+  "example": "Andiamo a cavallo.",
+  "exampleDe": "Wir gehen reiten."
+ },
+ {
+  "id": "it-v845",
+  "topic": "Tiere",
+  "level": "A2",
+  "de": "die Kuh",
+  "target": "la mucca",
+  "example": "Le mucche in montagna.",
+  "exampleDe": "Die Kühe in den Bergen."
+ },
+ {
+  "id": "it-v846",
+  "topic": "Tiere",
+  "level": "A2",
+  "de": "das Schwein",
+  "target": "il maiale",
+  "example": "Carne di maiale.",
+  "exampleDe": "Schweinefleisch."
+ },
+ {
+  "id": "it-v847",
+  "topic": "Tiere",
+  "level": "A2",
+  "de": "das Schaf",
+  "target": "la pecora",
+  "example": "Formaggio di pecora.",
+  "exampleDe": "Schafskäse."
+ },
+ {
+  "id": "it-v848",
+  "topic": "Tiere",
+  "level": "A2",
+  "de": "die Mücke",
+  "target": "la zanzara",
+  "example": "Ci sono tantissime zanzare!",
+  "exampleDe": "Es gibt unglaublich viele Mücken!"
+ },
+ {
+  "id": "it-v849",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "das Zentrum",
+  "target": "il centro",
+  "example": "Abito in centro.",
+  "exampleDe": "Ich wohne im Zentrum."
+ },
+ {
+  "id": "it-v850",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "das Viertel",
+  "target": "il quartiere",
+  "example": "È un quartiere tranquillo.",
+  "exampleDe": "Das ist ein ruhiges Viertel."
+ },
+ {
+  "id": "it-v851",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "der Park",
+  "target": "il parco",
+  "example": "Corro al parco.",
+  "exampleDe": "Ich laufe im Park."
+ },
+ {
+  "id": "it-v852",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "das Museum",
+  "target": "il museo",
+  "example": "Il museo è chiuso il lunedì.",
+  "exampleDe": "Das Museum ist montags geschlossen."
+ },
+ {
+  "id": "it-v853",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "das Theater",
+  "target": "il teatro",
+  "example": "Stasera andiamo a teatro.",
+  "exampleDe": "Heute Abend gehen wir ins Theater."
+ },
+ {
+  "id": "it-v854",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "die Bank",
+  "target": "la banca",
+  "example": "La banca chiude alle tredici.",
+  "exampleDe": "Die Bank schließt um dreizehn Uhr."
+ },
+ {
+  "id": "it-v855",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "die Post",
+  "target": "la posta",
+  "example": "Devo andare in posta.",
+  "exampleDe": "Ich muss zur Post."
+ },
+ {
+  "id": "it-v856",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "der Supermarkt",
+  "target": "il supermercato",
+  "example": "Il supermercato è aperto anche la domenica.",
+  "exampleDe": "Der Supermarkt hat auch sonntags offen."
+ },
+ {
+  "id": "it-v857",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "die Bäckerei",
+  "target": "il forno, la panetteria",
+  "example": "Compro il pane al forno.",
+  "exampleDe": "Ich kaufe das Brot beim Bäcker."
+ },
+ {
+  "id": "it-v858",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "die Metzgerei",
+  "target": "la macelleria",
+  "example": "In macelleria c'è la fila.",
+  "exampleDe": "In der Metzgerei ist eine Schlange."
+ },
+ {
+  "id": "it-v859",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "der Kiosk (Zeitungen)",
+  "target": "l'edicola",
+  "example": "Compro il giornale all'edicola.",
+  "exampleDe": "Ich kaufe die Zeitung am Kiosk."
+ },
+ {
+  "id": "it-v860",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "der Tabakladen",
+  "target": "il tabaccaio",
+  "example": "I biglietti dell'autobus si comprano dal tabaccaio.",
+  "exampleDe": "Busfahrkarten kauft man im Tabakladen."
+ },
+ {
+  "id": "it-v861",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "das Polizeirevier",
+  "target": "la questura, la polizia",
+  "example": "Devo andare alla polizia.",
+  "exampleDe": "Ich muss zur Polizei."
+ },
+ {
+  "id": "it-v862",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "der Markt",
+  "target": "il mercato",
+  "example": "Il mercato è il sabato mattina.",
+  "exampleDe": "Der Markt ist samstagvormittags."
+ },
+ {
+  "id": "it-v863",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "die Ecke",
+  "target": "l'angolo",
+  "example": "Il bar è all'angolo.",
+  "exampleDe": "Die Bar ist an der Ecke."
+ },
+ {
+  "id": "it-v864",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "der Bürgersteig",
+  "target": "il marciapiede",
+  "example": "Cammina sul marciapiede!",
+  "exampleDe": "Geh auf dem Gehweg!"
+ },
+ {
+  "id": "it-v865",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "gegenüber",
+  "target": "di fronte a",
+  "example": "La farmacia è di fronte alla chiesa.",
+  "exampleDe": "Die Apotheke ist gegenüber der Kirche."
+ },
+ {
+  "id": "it-v866",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "neben",
+  "target": "accanto a",
+  "example": "Abito accanto al parco.",
+  "exampleDe": "Ich wohne neben dem Park."
+ },
+ {
+  "id": "it-v867",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "hinter",
+  "target": "dietro",
+  "example": "Il parcheggio è dietro l'albergo.",
+  "exampleDe": "Der Parkplatz ist hinter dem Hotel."
+ },
+ {
+  "id": "it-v868",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "vor (Ort)",
+  "target": "davanti a",
+  "example": "Ci vediamo davanti al cinema.",
+  "exampleDe": "Wir treffen uns vor dem Kino."
+ },
+ {
+  "id": "it-v869",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "zwischen",
+  "target": "tra",
+  "example": "Tra la banca e la posta.",
+  "exampleDe": "Zwischen der Bank und der Post."
+ },
+ {
+  "id": "it-v870",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "oben – unten",
+  "target": "sopra – sotto",
+  "example": "Il gatto è sotto il letto.",
+  "exampleDe": "Die Katze ist unter dem Bett."
+ },
+ {
+  "id": "it-v871",
+  "topic": "Stadt & Orte",
+  "level": "A2",
+  "de": "drinnen – draußen",
+  "target": "dentro – fuori",
+  "example": "Mangiamo fuori?",
+  "exampleDe": "Essen wir draußen?"
+ },
+ {
+  "id": "it-v872",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Kellner, die Kellnerin",
+  "target": "il cameriere, la cameriera",
+  "example": "Il cameriere è molto gentile.",
+  "exampleDe": "Der Kellner ist sehr freundlich."
+ },
+ {
+  "id": "it-v873",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Koch, die Köchin",
+  "target": "il cuoco, la cuoca",
+  "example": "Mio fratello fa il cuoco.",
+  "exampleDe": "Mein Bruder ist Koch."
+ },
+ {
+  "id": "it-v874",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Verkäufer, die Verkäuferin",
+  "target": "il commesso, la commessa",
+  "example": "Chiedi alla commessa.",
+  "exampleDe": "Frag die Verkäuferin."
+ },
+ {
+  "id": "it-v875",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Krankenpfleger, die Krankenschwester",
+  "target": "l'infermiere, l'infermiera",
+  "example": "Fa l'infermiera in ospedale.",
+  "exampleDe": "Sie ist Krankenschwester im Krankenhaus."
+ },
+ {
+  "id": "it-v876",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Anwalt, die Anwältin",
+  "target": "l'avvocato, l'avvocata",
+  "example": "Ho parlato con l'avvocato.",
+  "exampleDe": "Ich habe mit dem Anwalt gesprochen."
+ },
+ {
+  "id": "it-v877",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Angestellte",
+  "target": "l'impiegato, l'impiegata",
+  "example": "Fa l'impiegato in banca.",
+  "exampleDe": "Er ist Bankangestellter."
+ },
+ {
+  "id": "it-v878",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Arbeiter",
+  "target": "l'operaio",
+  "example": "Lavora come operaio in fabbrica.",
+  "exampleDe": "Er arbeitet als Arbeiter in der Fabrik."
+ },
+ {
+  "id": "it-v879",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Fahrer",
+  "target": "l'autista",
+  "example": "L'autista dell'autobus.",
+  "exampleDe": "Der Busfahrer."
+ },
+ {
+  "id": "it-v880",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Student, die Studentin",
+  "target": "lo studente, la studentessa",
+  "example": "Sono studenti Erasmus.",
+  "exampleDe": "Sie sind Erasmus-Studenten."
+ },
+ {
+  "id": "it-v881",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Rentner",
+  "target": "il pensionato",
+  "example": "Mio padre è pensionato.",
+  "exampleDe": "Mein Vater ist Rentner."
+ },
+ {
+  "id": "it-v882",
+  "topic": "Berufe",
+  "level": "A2",
+  "de": "der Chef, Inhaber",
+  "target": "il titolare",
+  "example": "Vorrei parlare con il titolare.",
+  "exampleDe": "Ich würde gern mit dem Inhaber sprechen."
+ },
+ {
+  "id": "it-v883",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "warm, heiß",
+  "target": "caldo",
+  "example": "Un piatto caldo.",
+  "exampleDe": "Ein warmes Gericht."
+ },
+ {
+  "id": "it-v884",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "kalt",
+  "target": "freddo",
+  "example": "Una birra fredda.",
+  "exampleDe": "Ein kaltes Bier."
+ },
+ {
+  "id": "it-v885",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "schwer (Gewicht)",
+  "target": "pesante",
+  "example": "La valigia è pesante.",
+  "exampleDe": "Der Koffer ist schwer."
+ },
+ {
+  "id": "it-v886",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "leicht (Gewicht)",
+  "target": "leggero",
+  "example": "Una giacca leggera.",
+  "exampleDe": "Eine leichte Jacke."
+ },
+ {
+  "id": "it-v887",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "breit – eng",
+  "target": "largo – stretto",
+  "example": "Una strada stretta.",
+  "exampleDe": "Eine enge Straße."
+ },
+ {
+  "id": "it-v888",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "dick – dünn",
+  "target": "grasso – magro",
+  "example": "È molto magro.",
+  "exampleDe": "Er ist sehr dünn."
+ },
+ {
+  "id": "it-v889",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "hübsch",
+  "target": "carino",
+  "example": "Che carino!",
+  "exampleDe": "Wie süß!"
+ },
+ {
+  "id": "it-v890",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "hässlich",
+  "target": "brutto",
+  "example": "Che tempo brutto!",
+  "exampleDe": "Was für ein schlechtes Wetter!"
+ },
+ {
+  "id": "it-v891",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "laut",
+  "target": "rumoroso",
+  "example": "La strada è rumorosa.",
+  "exampleDe": "Die Straße ist laut."
+ },
+ {
+  "id": "it-v892",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "still, leise",
+  "target": "silenzioso",
+  "example": "Una camera silenziosa.",
+  "exampleDe": "Ein ruhiges Zimmer."
+ },
+ {
+  "id": "it-v893",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "kostenlos",
+  "target": "gratis, gratuito",
+  "example": "L'ingresso è gratis.",
+  "exampleDe": "Der Eintritt ist frei."
+ },
+ {
+  "id": "it-v894",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "bekannt",
+  "target": "noto, conosciuto",
+  "example": "È un attore molto conosciuto.",
+  "exampleDe": "Er ist ein sehr bekannter Schauspieler."
+ },
+ {
+  "id": "it-v895",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "nah – fern",
+  "target": "vicino – lontano",
+  "example": "È lontano da qui?",
+  "exampleDe": "Ist es weit von hier?"
+ },
+ {
+  "id": "it-v896",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "letzter (vorheriger)",
+  "target": "scorso",
+  "example": "L'anno scorso.",
+  "exampleDe": "Letztes Jahr."
+ },
+ {
+  "id": "it-v897",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "nächster",
+  "target": "prossimo",
+  "example": "La settimana prossima.",
+  "exampleDe": "Nächste Woche."
+ },
+ {
+  "id": "it-v898",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "ganz",
+  "target": "intero",
+  "example": "Ho mangiato una pizza intera.",
+  "exampleDe": "Ich habe eine ganze Pizza gegessen."
+ },
+ {
+  "id": "it-v899",
+  "topic": "Häufige Adjektive A2",
+  "level": "A2",
+  "de": "allein",
+  "target": "da solo",
+  "example": "Vivo da solo.",
+  "exampleDe": "Ich wohne allein."
+ },
+ {
+  "id": "it-v900",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "gut – schlecht",
+  "target": "bene – male",
+  "example": "Ho dormito male.",
+  "exampleDe": "Ich habe schlecht geschlafen."
+ },
+ {
+  "id": "it-v901",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "so",
+  "target": "così",
+  "example": "Non fare così!",
+  "exampleDe": "Mach nicht so!"
+ },
+ {
+  "id": "it-v902",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "oft",
+  "target": "spesso",
+  "example": "Vado spesso al mare.",
+  "exampleDe": "Ich fahre oft ans Meer."
+ },
+ {
+  "id": "it-v903",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "selten",
+  "target": "raramente",
+  "example": "Esco raramente la sera.",
+  "exampleDe": "Abends gehe ich selten aus."
+ },
+ {
+  "id": "it-v904",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "normalerweise",
+  "target": "di solito",
+  "example": "Di solito ceno alle otto.",
+  "exampleDe": "Normalerweise esse ich um acht zu Abend."
+ },
+ {
+  "id": "it-v905",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "gleich, sofort",
+  "target": "tra poco",
+  "example": "Il film comincia tra poco.",
+  "exampleDe": "Der Film fängt gleich an."
+ },
+ {
+  "id": "it-v906",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "plötzlich",
+  "target": "all'improvviso",
+  "example": "All'improvviso è andata via la luce.",
+  "exampleDe": "Plötzlich ging das Licht aus."
+ },
+ {
+  "id": "it-v907",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "überall",
+  "target": "dappertutto",
+  "example": "Ti ho cercato dappertutto.",
+  "exampleDe": "Ich habe dich überall gesucht."
+ },
+ {
+  "id": "it-v908",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "nirgendwo",
+  "target": "da nessuna parte",
+  "example": "Non lo trovo da nessuna parte.",
+  "exampleDe": "Ich finde es nirgends."
+ },
+ {
+  "id": "it-v909",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "niemand",
+  "target": "nessuno",
+  "example": "Non c'è nessuno.",
+  "exampleDe": "Es ist niemand da."
+ },
+ {
+  "id": "it-v910",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "zu Fuß",
+  "target": "a piedi",
+  "example": "Andiamo a piedi.",
+  "exampleDe": "Wir gehen zu Fuß."
+ },
+ {
+  "id": "it-v911",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "langsam",
+  "target": "piano",
+  "example": "Parla piano, per favore.",
+  "exampleDe": "Sprich bitte langsam."
+ },
+ {
+  "id": "it-v912",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "zum Glück",
+  "target": "per fortuna",
+  "example": "Per fortuna non pioveva.",
+  "exampleDe": "Zum Glück regnete es nicht."
+ },
+ {
+  "id": "it-v913",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "leider",
+  "target": "purtroppo",
+  "example": "Purtroppo non posso venire.",
+  "exampleDe": "Leider kann ich nicht kommen."
+ },
+ {
+  "id": "it-v914",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "besonders",
+  "target": "soprattutto",
+  "example": "Mi piace soprattutto il mare.",
+  "exampleDe": "Ich mag vor allem das Meer."
+ },
+ {
+  "id": "it-v915",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "wirklich",
+  "target": "veramente",
+  "example": "È veramente bello.",
+  "exampleDe": "Das ist wirklich schön."
+ },
+ {
+  "id": "it-v916",
+  "topic": "Häufige Adverbien A2",
+  "level": "A2",
+  "de": "natürlich",
+  "target": "certo",
+  "example": "Certo che vengo!",
+  "exampleDe": "Natürlich komme ich!"
+ },
+ {
+  "id": "it-v917",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "reisen",
+  "target": "viaggiare",
+  "example": "Mi piace viaggiare.",
+  "exampleDe": "Ich reise gern."
+ },
+ {
+  "id": "it-v918",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "schwimmen",
+  "target": "nuotare",
+  "example": "Sai nuotare?",
+  "exampleDe": "Kannst du schwimmen?"
+ },
+ {
+  "id": "it-v919",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "tanzen",
+  "target": "ballare",
+  "example": "Andiamo a ballare?",
+  "exampleDe": "Gehen wir tanzen?"
+ },
+ {
+  "id": "it-v920",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "singen",
+  "target": "cantare",
+  "example": "Canta benissimo.",
+  "exampleDe": "Sie singt wunderbar."
+ },
+ {
+  "id": "it-v921",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "lachen",
+  "target": "ridere",
+  "example": "Perché ridi?",
+  "exampleDe": "Warum lachst du?"
+ },
+ {
+  "id": "it-v922",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "weinen",
+  "target": "piangere",
+  "example": "Il bambino piange.",
+  "exampleDe": "Das Kind weint."
+ },
+ {
+  "id": "it-v923",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "laufen, gehen",
+  "target": "camminare",
+  "example": "Camminiamo un po'.",
+  "exampleDe": "Lass uns ein bisschen gehen."
+ },
+ {
+  "id": "it-v924",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "fahren (Auto)",
+  "target": "guidare",
+  "example": "Guidi tu?",
+  "exampleDe": "Fährst du?"
+ },
+ {
+  "id": "it-v925",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "fliegen",
+  "target": "volare",
+  "example": "Voliamo a Palermo.",
+  "exampleDe": "Wir fliegen nach Palermo."
+ },
+ {
+  "id": "it-v926",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "vorbereiten",
+  "target": "preparare",
+  "example": "Preparo la cena.",
+  "exampleDe": "Ich mache das Abendessen."
+ },
+ {
+  "id": "it-v927",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "waschen",
+  "target": "lavare",
+  "example": "Devo lavare la macchina.",
+  "exampleDe": "Ich muss das Auto waschen."
+ },
+ {
+  "id": "it-v928",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "aufräumen",
+  "target": "mettere in ordine",
+  "example": "Metti in ordine la camera!",
+  "exampleDe": "Räum dein Zimmer auf!"
+ },
+ {
+  "id": "it-v929",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "aufwachen",
+  "target": "svegliarsi",
+  "example": "Mi sveglio alle sette.",
+  "exampleDe": "Ich wache um sieben auf."
+ },
+ {
+  "id": "it-v930",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "aufstehen",
+  "target": "alzarsi",
+  "example": "A che ora ti alzi?",
+  "exampleDe": "Wann stehst du auf?"
+ },
+ {
+  "id": "it-v931",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "einschlafen",
+  "target": "addormentarsi",
+  "example": "Mi sono addormentato sul divano.",
+  "exampleDe": "Ich bin auf dem Sofa eingeschlafen."
+ },
+ {
+  "id": "it-v932",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "duschen",
+  "target": "fare la doccia",
+  "example": "Faccio la doccia e arrivo.",
+  "exampleDe": "Ich dusche und komme."
+ },
+ {
+  "id": "it-v933",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "anrufen",
+  "target": "telefonare",
+  "example": "Telefono a mia madre.",
+  "exampleDe": "Ich rufe meine Mutter an."
+ },
+ {
+  "id": "it-v934",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "treffen",
+  "target": "incontrare",
+  "example": "Ho incontrato Marco in centro.",
+  "exampleDe": "Ich habe Marco in der Stadt getroffen."
+ },
+ {
+  "id": "it-v935",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "mögen, lieben",
+  "target": "amare",
+  "example": "Amo l'Italia.",
+  "exampleDe": "Ich liebe Italien."
+ },
+ {
+  "id": "it-v936",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "hassen",
+  "target": "odiare",
+  "example": "Odio il traffico.",
+  "exampleDe": "Ich hasse den Verkehr."
+ },
+ {
+  "id": "it-v937",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "vorziehen",
+  "target": "preferire",
+  "example": "Preferisco il mare.",
+  "exampleDe": "Ich mag lieber das Meer."
+ },
+ {
+  "id": "it-v938",
+  "topic": "Häufige Verben A2",
+  "level": "A2",
+  "de": "abholen",
+  "target": "andare a prendere",
+  "example": "Ti vengo a prendere alla stazione.",
+  "exampleDe": "Ich hole dich am Bahnhof ab."
  }
 ]
