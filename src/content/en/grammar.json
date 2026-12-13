@@ -118,6 +118,142 @@
     ],
     "answer": "did you arrive",
     "explain": "Frage nach dem Zeitpunkt (When?) → Simple Past: did you arrive."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "I ___ to Italy three times in my life.",
+    "options": [
+     "have been",
+     "went",
+     "was going"
+    ],
+    "answer": "have been",
+    "explain": "Wie oft bis jetzt, ohne Zeitpunkt → Present Perfect."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "We ___ to Italy in 2019.",
+    "options": [
+     "went",
+     "have gone",
+     "have been"
+    ],
+    "answer": "went",
+    "explain": "Fester Zeitpunkt in der Vergangenheit (in 2019) → Simple Past."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Have you finished your homework ___?",
+    "options": [
+     "yet",
+     "already",
+     "ago"
+    ],
+    "answer": "yet",
+    "explain": "In Fragen und Verneinungen steht am Satzende „yet“."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "I've ___ had lunch, thanks.",
+    "options": [
+     "already",
+     "yet",
+     "since"
+    ],
+    "answer": "already",
+    "explain": "„schon“ in positiven Sätzen → already, zwischen have und Partizip."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "She ___ her leg last winter.",
+    "options": [
+     "broke",
+     "has broken",
+     "has broke"
+    ],
+    "answer": "broke",
+    "explain": "„last winter“ ist ein abgeschlossener Zeitpunkt → Simple Past."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "How long ___ each other?",
+    "options": [
+     "have you known",
+     "do you know",
+     "did you know"
+    ],
+    "answer": "have you known",
+    "explain": "Seit wann bis jetzt → Present Perfect. Deutsch sagt „Wie lange kennt ihr euch?“, Englisch nicht."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "I ___ (never / see) such a beautiful beach.",
+    "answer": [
+     "have never seen",
+     "'ve never seen",
+     "I've never seen"
+    ],
+    "explain": "never steht zwischen have und der 3. Form: have never seen."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "He ___ (just / leave). You can still catch him outside.",
+    "answer": [
+     "has just left",
+     "'s just left"
+    ],
+    "explain": "just = gerade eben → has just + 3. Form."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "We ___ (meet) at a party in 2015.",
+    "answer": [
+     "met"
+    ],
+    "explain": "„in 2015“ → Simple Past. meet – met – met."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "This is the best pizza I ___.",
+    "options": [
+     "have ever eaten",
+     "ever ate",
+     "have ever ate"
+    ],
+    "answer": "have ever eaten",
+    "explain": "Nach einem Superlativ (the best …) steht oft Present Perfect + ever."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Ten minutes ___, it started to rain.",
+    "options": [
+     "ago",
+     "since",
+     "before now"
+    ],
+    "answer": "ago",
+    "explain": "„vor zehn Minuten“ → ten minutes ago (mit Simple Past)."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "I'm hungry. I ___ (not eat) anything since breakfast.",
+    "answer": [
+     "haven't eaten",
+     "have not eaten"
+    ],
+    "explain": "since + Zeitpunkt bis jetzt → Present Perfect, verneint: haven't eaten."
    }
   ]
  },
@@ -239,6 +375,141 @@
     ],
     "answer": "get",
     "explain": "Typ 1: if-Teil im Present."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "If you mix red and blue, you ___ purple.",
+    "options": [
+     "get",
+     "will get",
+     "would get"
+    ],
+    "answer": "get",
+    "explain": "Allgemeine Tatsache → Zero Conditional: if + Präsens, Präsens."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "If she calls, I ___ you.",
+    "options": [
+     "will tell",
+     "would tell",
+     "tell"
+    ],
+    "answer": "will tell",
+    "explain": "Realistische Zukunft → First Conditional: if + Präsens, will."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "If I ___ you, I wouldn't buy that car.",
+    "options": [
+     "were",
+     "am",
+     "would be"
+    ],
+    "answer": "were",
+    "explain": "Ratschlag mit „Wenn ich du wäre“ → If I were you."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "What would you do if you ___ the lottery?",
+    "options": [
+     "won",
+     "win",
+     "would win"
+    ],
+    "answer": "won",
+    "explain": "Unwahrscheinlich, hypothetisch → Second Conditional: if + Past Simple."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "If it ___ (rain) tomorrow, we'll stay at home.",
+    "answer": [
+     "rains"
+    ],
+    "explain": "Im if-Teil steht beim First Conditional Präsens, nicht will."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "If I ___ (have) a garden, I would grow tomatoes.",
+    "answer": [
+     "had"
+    ],
+    "explain": "Ich habe keinen Garten → Second Conditional: if + Past Simple."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "We'll miss the bus ___ we hurry.",
+    "options": [
+     "unless",
+     "if",
+     "when"
+    ],
+    "answer": "unless",
+    "explain": "unless = wenn … nicht. We'll miss the bus if we don't hurry."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "If you had told me earlier, I ___ you.",
+    "options": [
+     "could have helped",
+     "can help",
+     "could help"
+    ],
+    "answer": "could have helped",
+    "explain": "Vergangenheit, nicht passiert → Third Conditional: could/would have + 3. Form."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "She would travel more if she ___ (not be) so busy.",
+    "answer": [
+     "weren't",
+     "wasn't",
+     "were not",
+     "was not"
+    ],
+    "explain": "Second Conditional, verneint: if she weren't / wasn't."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "If I see Tom, I ___ him your message.",
+    "options": [
+     "'ll give",
+     "'d give",
+     "gave"
+    ],
+    "answer": "'ll give",
+    "explain": "Realistisch möglich → First Conditional mit will ('ll)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "If you press this button, the machine ___ (stop).",
+    "answer": [
+     "stops"
+    ],
+    "explain": "Immer gültig → Zero Conditional mit Präsens."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "If I ___ more money, I'd move to a bigger flat.",
+    "options": [
+     "earned",
+     "earn",
+     "would earn"
+    ],
+    "answer": "earned",
+    "explain": "Second Conditional: if + Past Simple, would + Grundform."
    }
   ]
  },
@@ -333,6 +604,163 @@
      "used to"
     ],
     "explain": "„früher“ → used to."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "I ___ like coffee, but now I love it.",
+    "options": [
+     "didn't use to",
+     "wasn't used to",
+     "don't use to"
+    ],
+    "answer": "didn't use to",
+    "explain": "Früher nicht, jetzt schon → didn't use to + Grundform."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "She's a nurse, so she ___ working at night.",
+    "options": [
+     "is used to",
+     "used to",
+     "uses to"
+    ],
+    "answer": "is used to",
+    "explain": "Etwas gewohnt sein → be used to + -ing."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "There ___ be a cinema here, but now it's a supermarket.",
+    "options": [
+     "used to",
+     "is used to",
+     "uses to"
+    ],
+    "answer": "used to",
+    "explain": "Früherer Zustand, der vorbei ist → used to + Grundform."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "I'm not used to ___ (drive) on the left.",
+    "answer": [
+     "driving"
+    ],
+    "explain": "Nach be used to kommt die -ing-Form."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "He ___ live in Paris when he was a student.",
+    "options": [
+     "used to",
+     "was used to",
+     "is used to"
+    ],
+    "answer": "used to",
+    "explain": "Gewohnheit/Zustand in der Vergangenheit → used to + Grundform."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "At first the noise was terrible, but we ___ it.",
+    "options": [
+     "got used to",
+     "used to",
+     "were used"
+    ],
+    "answer": "got used to",
+    "explain": "sich an etwas gewöhnen (Prozess) → get used to."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "Did you ___ (früher) play an instrument?",
+    "answer": [
+     "use to"
+    ],
+    "explain": "In Fragen mit did: use to (ohne d)."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "I can't ___ getting up at 5 a.m. It's too early!",
+    "options": [
+     "get used to",
+     "use to",
+     "used to"
+    ],
+    "answer": "get used to",
+    "explain": "Nach can't steht die Grundform: get used to."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "My grandparents ___ (früher) have a farm.",
+    "answer": [
+     "used to"
+    ],
+    "explain": "Früherer Zustand → used to + Grundform."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Are you ___ the cold weather yet?",
+    "options": [
+     "used to",
+     "use to",
+     "using to"
+    ],
+    "answer": "used to",
+    "explain": "Bist du schon daran gewöhnt? → be used to + Nomen."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "It's hard to get used to ___ (live) alone.",
+    "answer": [
+     "living"
+    ],
+    "explain": "get used to + -ing."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "We ___ go out a lot, but now we have kids.",
+    "options": [
+     "used to",
+     "are used to",
+     "get used to"
+    ],
+    "answer": "used to",
+    "explain": "Früher oft, jetzt nicht mehr → used to."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "I ___ (nicht gewohnt sein) spicy food, so I asked for something mild.",
+    "answer": [
+     "wasn't used to",
+     "was not used to",
+     "am not used to",
+     "'m not used to",
+     "I'm not used to"
+    ],
+    "explain": "nicht gewohnt sein → be not used to."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "When I was young, I ___ be afraid of the dark.",
+    "options": [
+     "used to",
+     "was used to",
+     "got used to"
+    ],
+    "answer": "used to",
+    "explain": "Früherer Zustand → used to + Grundform."
    }
   ]
  },
@@ -432,6 +860,165 @@
      "should not"
     ],
     "explain": "Negativer Ratschlag → shouldn't."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "You ___ smoke here. It's forbidden.",
+    "options": [
+     "mustn't",
+     "don't have to",
+     "needn't"
+    ],
+    "answer": "mustn't",
+    "explain": "Verbot → mustn't. „don't have to“ heißt „muss nicht“."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "You ___ bring anything. We have plenty of food.",
+    "options": [
+     "don't have to",
+     "mustn't",
+     "shouldn't to"
+    ],
+    "answer": "don't have to",
+    "explain": "Nicht nötig → don't have to (= muss nicht)."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "I ___ remember to call my mum tonight.",
+    "options": [
+     "must",
+     "mustn't",
+     "don't have to"
+    ],
+    "answer": "must",
+    "explain": "Eigene starke Pflicht → must."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "Will we ___ (müssen) pay for parking?",
+    "answer": [
+     "have to"
+    ],
+    "explain": "Zukunft von must → will have to."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "___ I open the window? It's very warm.",
+    "options": [
+     "Shall",
+     "Must",
+     "Have"
+    ],
+    "answer": "Shall",
+    "explain": "Angebot/Vorschlag → Shall I …?"
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "You ___ see a doctor about that cough.",
+    "options": [
+     "ought to",
+     "ought",
+     "must to"
+    ],
+    "answer": "ought to",
+    "explain": "ought to = should, Ratschlag."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "We ___ (nicht müssen) wear a tie at work. It's very relaxed.",
+    "answer": [
+     "don't have to",
+     "do not have to"
+    ],
+    "explain": "Keine Pflicht → don't have to."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Did you ___ wait long at the doctor's?",
+    "options": [
+     "have to",
+     "must",
+     "had to"
+    ],
+    "answer": "have to",
+    "explain": "Frage in der Vergangenheit → Did you have to …?"
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "You ___ have told me! I'd have helped.",
+    "options": [
+     "should",
+     "must",
+     "have to"
+    ],
+    "answer": "should",
+    "explain": "Vorwurf über Vergangenes → should have + 3. Form."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "Passengers ___ (müssen) show their tickets.",
+    "answer": [
+     "must",
+     "have to"
+    ],
+    "explain": "Regel/Pflicht → must oder have to."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "It's a free museum. You ___ pay.",
+    "options": [
+     "don't need to",
+     "mustn't",
+     "need to"
+    ],
+    "answer": "don't need to",
+    "explain": "Nicht nötig → don't need to / don't have to."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "I think you ___ apologise to her.",
+    "options": [
+     "should",
+     "must to",
+     "have"
+    ],
+    "answer": "should",
+    "explain": "Ratschlag → should + Grundform (ohne to)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "You ___ (solltest) try the local food when you're in Naples.",
+    "answer": [
+     "should",
+     "ought to"
+    ],
+    "explain": "Empfehlung → should."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Children ___ play near the river. It's dangerous.",
+    "options": [
+     "mustn't",
+     "don't have to",
+     "needn't"
+    ],
+    "answer": "mustn't",
+    "explain": "Verbot → mustn't."
    }
   ]
  },
@@ -535,6 +1122,150 @@
      "cooking"
     ],
     "explain": "Nach Präposition (at) → -ing."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "I can't afford ___ a new car.",
+    "options": [
+     "to buy",
+     "buying",
+     "buy"
+    ],
+    "answer": "to buy",
+    "explain": "afford + to-Infinitiv."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "She suggested ___ a taxi.",
+    "options": [
+     "taking",
+     "to take",
+     "take"
+    ],
+    "answer": "taking",
+    "explain": "suggest + -ing."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "They hope ___ next year.",
+    "options": [
+     "to visit us",
+     "visiting us",
+     "visit us"
+    ],
+    "answer": "to visit us",
+    "explain": "hope + to-Infinitiv."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "I'm tired of ___ (wait).",
+    "answer": [
+     "waiting"
+    ],
+    "explain": "Nach einer Präposition (of) immer -ing."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "He keeps ___ the same mistake.",
+    "options": [
+     "making",
+     "to make",
+     "make"
+    ],
+    "answer": "making",
+    "explain": "keep (immer wieder tun) + -ing."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Remember ___ the door when you leave!",
+    "options": [
+     "to lock",
+     "locking",
+     "lock"
+    ],
+    "answer": "to lock",
+    "explain": "remember to = daran denken, etwas zu tun (Zukunft)."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "I remember ___ him at a party years ago.",
+    "options": [
+     "meeting",
+     "to meet",
+     "meet"
+    ],
+    "answer": "meeting",
+    "explain": "remember + -ing = sich erinnern, etwas getan zu haben."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "We agreed ___ (meet) at eight.",
+    "answer": [
+     "to meet"
+    ],
+    "explain": "agree + to-Infinitiv."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ is good for your health.",
+    "options": [
+     "Swimming",
+     "To swim",
+     "Swim"
+    ],
+    "answer": "Swimming",
+    "explain": "Tätigkeit als Subjekt am Satzanfang → -ing."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "I don't mind ___ (help) you.",
+    "answer": [
+     "helping"
+    ],
+    "explain": "mind + -ing."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "She stopped ___ because she was tired.",
+    "options": [
+     "running",
+     "to run",
+     "run"
+    ],
+    "answer": "running",
+    "explain": "stop + -ing = mit etwas aufhören."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "He stopped ___ a coffee on the way.",
+    "options": [
+     "to buy",
+     "buying",
+     "buy"
+    ],
+    "answer": "to buy",
+    "explain": "stop + to = anhalten, um etwas zu tun."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "Would you like ___ (come) with us?",
+    "answer": [
+     "to come"
+    ],
+    "explain": "would like + to-Infinitiv."
    }
   ]
  },
@@ -626,6 +1357,159 @@
      "are cleaned"
     ],
     "explain": "Plural, Präsens: are + 3. Form."
+   },
+   {
+    "id": "7",
+    "type": "choice",
+    "prompt": "This bridge ___ in 1890.",
+    "options": [
+     "was built",
+     "built",
+     "has built"
+    ],
+    "answer": "was built",
+    "explain": "Passiv Vergangenheit: was + 3. Form."
+   },
+   {
+    "id": "8",
+    "type": "choice",
+    "prompt": "English ___ all over the world.",
+    "options": [
+     "is spoken",
+     "speaks",
+     "is speaking"
+    ],
+    "answer": "is spoken",
+    "explain": "Passiv Präsens: is + 3. Form."
+   },
+   {
+    "id": "9",
+    "type": "input",
+    "prompt": "The letter ___ (send) yesterday.",
+    "answer": [
+     "was sent"
+    ],
+    "explain": "Vergangenheit, Passiv: was sent."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "The room ___ right now, so please wait.",
+    "options": [
+     "is being cleaned",
+     "is cleaned",
+     "is cleaning"
+    ],
+    "answer": "is being cleaned",
+    "explain": "Gerade im Gange → is being + 3. Form."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Our flight ___ . We'll have to wait.",
+    "options": [
+     "has been cancelled",
+     "has cancelled",
+     "is cancelling"
+    ],
+    "answer": "has been cancelled",
+    "explain": "Ergebnis jetzt → has been + 3. Form."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "Your order ___ (deliver) tomorrow.",
+    "answer": [
+     "will be delivered"
+    ],
+    "explain": "Zukunft Passiv: will be + 3. Form."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "The thieves ___ by the police last night.",
+    "options": [
+     "were caught",
+     "was caught",
+     "caught"
+    ],
+    "answer": "were caught",
+    "explain": "Mehrzahl (thieves) → were + 3. Form."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Many houses ___ by the storm.",
+    "options": [
+     "were damaged",
+     "damaged",
+     "were damage"
+    ],
+    "answer": "were damaged",
+    "explain": "Passiv Vergangenheit: were + 3. Form."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Breakfast ___ (serve) from 7 to 10.",
+    "answer": [
+     "is served"
+    ],
+    "explain": "Regel/Routine → is served."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "This problem must ___ soon.",
+    "options": [
+     "be solved",
+     "solved",
+     "be solve"
+    ],
+    "answer": "be solved",
+    "explain": "Nach Modalverb: be + 3. Form."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Where ___ these shoes made?",
+    "options": [
+     "were",
+     "did",
+     "have"
+    ],
+    "answer": "were",
+    "explain": "Frage im Passiv Vergangenheit: Where were … made?"
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "The museum ___ (visit) by thousands of people every year.",
+    "answer": [
+     "is visited"
+    ],
+    "explain": "Passiv Präsens: is + 3. Form."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "I ___ to the party. Nobody told me about it.",
+    "options": [
+     "wasn't invited",
+     "didn't invite",
+     "wasn't invite"
+    ],
+    "answer": "wasn't invited",
+    "explain": "Mir ist etwas nicht passiert → Passiv: wasn't invited."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "The car ___ (repair) at the moment.",
+    "answer": [
+     "is being repaired"
+    ],
+    "explain": "Gerade im Gange → is being repaired."
    }
   ]
  },
@@ -750,6 +1634,143 @@
     ],
     "answer": "hadn't gone",
     "explain": "Mixed: Ursache in der Vergangenheit (Past Perfect), Folge jetzt."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "If they had booked earlier, they ___ a cheaper flight.",
+    "options": [
+     "would have got",
+     "would get",
+     "had got"
+    ],
+    "answer": "would have got",
+    "explain": "Third Conditional: would have + 3. Form."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "If I ___ (know) you were ill, I would have visited you.",
+    "answer": [
+     "had known",
+     "'d known"
+    ],
+    "explain": "if-Teil: Past Perfect."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "If you hadn't reminded me, I ___ her birthday.",
+    "options": [
+     "would have forgotten",
+     "would forget",
+     "will have forgotten"
+    ],
+    "answer": "would have forgotten",
+    "explain": "Vergangene Folge, die nicht eingetreten ist → would have + 3. Form."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "If I had saved more money, I ___ worried now.",
+    "options": [
+     "wouldn't be",
+     "wouldn't have been",
+     "won't be"
+    ],
+    "answer": "wouldn't be",
+    "explain": "Mixed: Vergangenheit → Folge jetzt (now) → would + Grundform."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "We ___ (not get) lost if we had taken the map.",
+    "answer": [
+     "wouldn't have got",
+     "would not have got",
+     "wouldn't have gotten",
+     "would not have gotten"
+    ],
+    "explain": "Verneinte Folge: wouldn't have + 3. Form."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ I known, I would have said something.",
+    "options": [
+     "Had",
+     "If",
+     "Would"
+    ],
+    "answer": "Had",
+    "explain": "Ohne if, mit Umstellung: Had I known … (formell)."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "If she weren't so shy, she ___ to him at the party yesterday.",
+    "options": [
+     "would have spoken",
+     "would speak",
+     "had spoken"
+    ],
+    "answer": "would have spoken",
+    "explain": "Mixed andersrum: Eigenschaft jetzt → Folge in der Vergangenheit."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "If you ___ (not shout), the baby wouldn't have woken up.",
+    "answer": [
+     "hadn't shouted",
+     "had not shouted"
+    ],
+    "explain": "if-Teil verneint: hadn't + 3. Form."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "He might have passed if he ___ more.",
+    "options": [
+     "had revised",
+     "would revise",
+     "revised"
+    ],
+    "answer": "had revised",
+    "explain": "if-Teil im Third Conditional: Past Perfect. Statt would geht auch might/could."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "If I had gone to bed earlier, I ___ so tired today.",
+    "options": [
+     "wouldn't feel",
+     "wouldn't have felt",
+     "didn't feel"
+    ],
+    "answer": "wouldn't feel",
+    "explain": "Folge heute (today) → would + Grundform (Mixed)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "If the weather had been better, we ___ (could / go) sailing.",
+    "answer": [
+     "could have gone"
+    ],
+    "explain": "could have + 3. Form = hätten … können."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "What would you have done if you ___ your passport?",
+    "options": [
+     "had lost",
+     "lost",
+     "would lose"
+    ],
+    "answer": "had lost",
+    "explain": "Third Conditional, Frage: if + Past Perfect."
    }
   ]
  },
@@ -873,6 +1894,139 @@
     ],
     "answer": "the next day",
     "explain": "Erzählst du es später, wird aus tomorrow meist the next day."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "\"I'm tired.\" → She said she ___ tired.",
+    "options": [
+     "was",
+     "is being",
+     "has been"
+    ],
+    "answer": "was",
+    "explain": "Präsens wird eine Zeit zurückgesetzt: am → was."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "\"We went to Spain.\" → They said they ___ to Spain.",
+    "options": [
+     "had gone",
+     "have gone",
+     "go"
+    ],
+    "answer": "had gone",
+    "explain": "Past Simple → Past Perfect."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "\"I can swim.\" → He said he ___ swim.",
+    "answer": [
+     "could"
+    ],
+    "explain": "can → could."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "\"Don't touch it!\" → She told me ___ it.",
+    "options": [
+     "not to touch",
+     "don't touch",
+     "to not touching"
+    ],
+    "answer": "not to touch",
+    "explain": "Verbotene Aufforderung → tell sb not to + Grundform."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "\"What time is it?\" → He asked me what time ___.",
+    "options": [
+     "it was",
+     "was it",
+     "is it"
+    ],
+    "answer": "it was",
+    "explain": "In indirekten Fragen keine Frage-Wortstellung: what time it was."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "\"I'm working today.\" → She said she was working ___ (an dem Tag).",
+    "answer": [
+     "that day"
+    ],
+    "explain": "today → that day."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "\"I'll call you.\" → He promised ___ me.",
+    "options": [
+     "to call",
+     "calling",
+     "that call"
+    ],
+    "answer": "to call",
+    "explain": "promise + to-Infinitiv."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "\"Have you seen my keys?\" → She asked if I ___ her keys.",
+    "options": [
+     "had seen",
+     "have seen",
+     "saw"
+    ],
+    "answer": "had seen",
+    "explain": "Present Perfect → Past Perfect."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "\"I must leave.\" → He said he ___ leave.",
+    "answer": [
+     "had to",
+     "must"
+    ],
+    "explain": "must → had to (must darf auch bleiben)."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "He ___ that the meeting was cancelled.",
+    "options": [
+     "said",
+     "told",
+     "told to"
+    ],
+    "answer": "said",
+    "explain": "say ohne Person, tell mit Person (told me)."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "\"Let's go out.\" → She suggested ___ out.",
+    "options": [
+     "going",
+     "to go",
+     "go"
+    ],
+    "answer": "going",
+    "explain": "suggest + -ing."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "\"Where did you park?\" → She asked me where I ___ (park).",
+    "answer": [
+     "had parked"
+    ],
+    "explain": "Past Simple in der Frage → Past Perfect."
    }
   ]
  },
@@ -999,6 +2153,143 @@
     ],
     "answer": "which",
     "explain": "which kann sich auf den ganzen Satz davor beziehen (was sehr nett war)."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "The man ___ car was stolen called the police.",
+    "options": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": "whose",
+    "explain": "Besitz (dessen Auto) → whose."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "This is the restaurant ___ I told you about.",
+    "options": [
+     "that",
+     "what",
+     "where"
+    ],
+    "answer": "that",
+    "explain": "Pronomen für eine Sache → that/which (about steht am Ende)."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "Do you remember the day ___ we first met?",
+    "options": [
+     "when",
+     "which",
+     "where"
+    ],
+    "answer": "when",
+    "explain": "Zeitangabe → when."
+   },
+   {
+    "id": "12",
+    "type": "input",
+    "prompt": "The woman ___ helped me was very kind. (Person, ohne Komma)",
+    "answer": [
+     "who",
+     "that"
+    ],
+    "explain": "Person → who oder that."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "My car, ___ I bought last year, has already broken down.",
+    "options": [
+     "which",
+     "that",
+     "what"
+    ],
+    "answer": "which",
+    "explain": "Mit Kommas (Zusatzinfo) kein that, sondern which."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "The book ___ is on the table is mine.",
+    "options": [
+     "that",
+     "what",
+     "who"
+    ],
+    "answer": "that",
+    "explain": "Sache → that/which. „what“ ist kein Relativpronomen."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "She didn't call me back, ___ annoyed me.",
+    "options": [
+     "which",
+     "that",
+     "what"
+    ],
+    "answer": "which",
+    "explain": "Bezug auf den ganzen Satz → , which."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "That's the town ___ I grew up. (Ort)",
+    "answer": [
+     "where",
+     "in which"
+    ],
+    "explain": "Ort → where."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "The people ___ I work with are great.",
+    "options": [
+     "I work with",
+     "who I work with them",
+     "which I work with"
+    ],
+    "answer": "I work with",
+    "explain": "Objekt-Relativsatz: Pronomen kann wegfallen, keine Wiederholung (them)."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "He's the only person ___ really understands me.",
+    "options": [
+     "who",
+     "which",
+     "whose"
+    ],
+    "answer": "who",
+    "explain": "Person, Subjekt → who."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "The reason ___ I called is to invite you.",
+    "options": [
+     "why",
+     "which",
+     "what"
+    ],
+    "answer": "why",
+    "explain": "the reason why = der Grund, warum."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "I have a friend ___ father is a pilot.",
+    "answer": [
+     "whose"
+    ],
+    "explain": "dessen Vater → whose."
    }
   ]
  },
@@ -1122,6 +2413,139 @@
     ],
     "answer": "were you doing",
     "explain": "Was lief gerade in dem Moment → Past Continuous."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "We ___ dinner when the lights went out.",
+    "options": [
+     "were having",
+     "had",
+     "have had"
+    ],
+    "answer": "were having",
+    "explain": "Hintergrundhandlung, unterbrochen → Past Continuous."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "By the time we arrived, the film ___.",
+    "options": [
+     "had started",
+     "started",
+     "was starting"
+    ],
+    "answer": "had started",
+    "explain": "Vorher abgeschlossen → Past Perfect."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "I ___ (walk) home when I saw the accident.",
+    "answer": [
+     "was walking"
+    ],
+    "explain": "Laufende Handlung → was + -ing."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "She ___ the letter, put it in an envelope and posted it.",
+    "options": [
+     "wrote",
+     "was writing",
+     "had been writing"
+    ],
+    "answer": "wrote",
+    "explain": "Handlungen nacheinander → Past Simple."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "He was nervous because he ___ before.",
+    "options": [
+     "had never flown",
+     "never flew",
+     "has never flown"
+    ],
+    "answer": "had never flown",
+    "explain": "Erfahrung vor einem Zeitpunkt in der Vergangenheit → Past Perfect."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "When I woke up, it ___ (snow) and everything was white.",
+    "answer": [
+     "was snowing"
+    ],
+    "explain": "Szene beschreiben → Past Continuous."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "They ___ for two hours when the bus finally came.",
+    "options": [
+     "had been waiting",
+     "were waiting",
+     "have been waiting"
+    ],
+    "answer": "had been waiting",
+    "explain": "Dauer bis zu einem Punkt in der Vergangenheit → Past Perfect Continuous."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "As soon as I got home, I ___ a hot bath.",
+    "options": [
+     "had",
+     "was having",
+     "had had"
+    ],
+    "answer": "had",
+    "explain": "Direkte Folge → Past Simple."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "She was crying because she ___ (lose) her wallet.",
+    "answer": [
+     "had lost"
+    ],
+    "explain": "Ursache liegt davor → Past Perfect."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "While I ___, my phone rang three times.",
+    "options": [
+     "was driving",
+     "drove",
+     "had driven"
+    ],
+    "answer": "was driving",
+    "explain": "while + laufende Handlung → Past Continuous."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Suddenly, someone ___ on the door.",
+    "options": [
+     "knocked",
+     "was knocking",
+     "had knocked"
+    ],
+    "answer": "knocked",
+    "explain": "Plötzliches Ereignis → Past Simple."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "The streets were wet because it ___ (rain) all night.",
+    "answer": [
+     "had been raining",
+     "had rained"
+    ],
+    "explain": "Dauer vorher mit sichtbarer Folge → Past Perfect Continuous."
    }
   ]
  },
@@ -1246,6 +2670,143 @@
     ],
     "answer": "can't",
     "explain": "Feste Wendung: You can't be serious! = Das ist nicht dein Ernst!"
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "You ___ be hungry already – you've just eaten!",
+    "options": [
+     "can't",
+     "mustn't",
+     "might"
+    ],
+    "answer": "can't",
+    "explain": "Logisch unmöglich → can't (nicht mustn't)."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "The lights are off. They ___ be out.",
+    "options": [
+     "must",
+     "can't",
+     "should"
+    ],
+    "answer": "must",
+    "explain": "Logischer Schluss (sicher) → must."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Take an umbrella. It ___ (vielleicht) rain later.",
+    "answer": [
+     "might",
+     "may",
+     "could"
+    ],
+    "explain": "Möglichkeit → might / may / could."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "She ___ have forgotten – I reminded her twice.",
+    "options": [
+     "can't",
+     "must",
+     "mustn't"
+    ],
+    "answer": "can't",
+    "explain": "Unmöglich in der Vergangenheit → can't have + 3. Form."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "The road is wet. It ___ have rained.",
+    "options": [
+     "must",
+     "can't",
+     "should"
+    ],
+    "answer": "must",
+    "explain": "Sicherer Schluss über Vergangenes → must have."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "I can't find my wallet. I ___ (might / leave) it in the taxi.",
+    "answer": [
+     "might have left",
+     "may have left",
+     "could have left"
+    ],
+    "explain": "Vermutung Vergangenheit → might have + 3. Form."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "He ___ be at home. I just saw him in town.",
+    "options": [
+     "can't",
+     "must",
+     "might"
+    ],
+    "answer": "can't",
+    "explain": "Ausgeschlossen → can't."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "They ___ have got lost. They've never been here before.",
+    "options": [
+     "might",
+     "can't",
+     "mustn't"
+    ],
+    "answer": "might",
+    "explain": "Möglich, aber nicht sicher → might have."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "That ___ (can't / be) Tom. He's in Australia this month.",
+    "answer": [
+     "can't be",
+     "cannot be"
+    ],
+    "explain": "Unmöglich jetzt → can't be."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "She looks very happy. She ___ have passed her exam.",
+    "options": [
+     "must",
+     "can't",
+     "should"
+    ],
+    "answer": "must",
+    "explain": "Sicherer Schluss → must have."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Is that a wolf? – It ___ be. Wolves don't live here.",
+    "options": [
+     "can't",
+     "must",
+     "might"
+    ],
+    "answer": "can't",
+    "explain": "Ausgeschlossen → can't."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "He's not answering. He ___ (must / be) asleep.",
+    "answer": [
+     "must be"
+    ],
+    "explain": "Logischer Schluss jetzt → must be."
    }
   ]
  },
@@ -1370,6 +2931,140 @@
     ],
     "answer": "wasn't",
     "explain": "Heute, jetzt → Past Simple: wasn't (oder weren't)."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "I wish I ___ taller.",
+    "options": [
+     "were",
+     "am",
+     "would be"
+    ],
+    "answer": "were",
+    "explain": "Wunsch über die Gegenwart → wish + Past (were)."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "I wish I ___ so much cake last night.",
+    "options": [
+     "hadn't eaten",
+     "didn't eat",
+     "wouldn't eat"
+    ],
+    "answer": "hadn't eaten",
+    "explain": "Bedauern über Vergangenes → wish + Past Perfect."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "I wish I ___ (can) sing.",
+    "answer": [
+     "could"
+    ],
+    "explain": "Fähigkeit jetzt → wish + could."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "I wish you ___ interrupting me! It's so annoying.",
+    "options": [
+     "would stop",
+     "stopped",
+     "had stopped"
+    ],
+    "answer": "would stop",
+    "explain": "Ärger über das Verhalten anderer → wish + would."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "If only I ___ more time!",
+    "options": [
+     "had",
+     "have",
+     "would have"
+    ],
+    "answer": "had",
+    "explain": "If only = I wish, Gegenwart → Past."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "I wish I ___ (not say) that to her yesterday.",
+    "answer": [
+     "hadn't said",
+     "had not said"
+    ],
+    "explain": "Vergangenheit → hadn't + 3. Form."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "She wishes she ___ in a bigger city.",
+    "options": [
+     "lived",
+     "lives",
+     "would live"
+    ],
+    "answer": "lived",
+    "explain": "Wunsch über die Gegenwart → Past Simple."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "I wish it ___ raining. I want to go out.",
+    "options": [
+     "would stop",
+     "stops",
+     "had stopped"
+    ],
+    "answer": "would stop",
+    "explain": "Wunsch nach Veränderung, die man nicht steuern kann → would."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "If only we ___ (leave) earlier! Now we've missed the train.",
+    "answer": [
+     "had left",
+     "'d left"
+    ],
+    "explain": "Bedauern über Vergangenes → Past Perfect."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "It's time we ___ home.",
+    "options": [
+     "went",
+     "go",
+     "will go"
+    ],
+    "answer": "went",
+    "explain": "It's time + Past Simple (= sollten jetzt)."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "I'd rather you ___ smoke in here.",
+    "options": [
+     "didn't",
+     "don't",
+     "won't"
+    ],
+    "answer": "didn't",
+    "explain": "I'd rather + Person + Past = Wunsch an jemanden."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "I wish I ___ (know) the answer. Then I could help you.",
+    "answer": [
+     "knew"
+    ],
+    "explain": "Gegenwart → wish + Past Simple."
    }
   ]
  },
@@ -1494,6 +3189,142 @@
      "did I realize"
     ],
     "explain": "Only then + did + Subjekt + Grundform."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "Seldom ___ such dedication in a young player.",
+    "options": [
+     "have we seen",
+     "we have seen",
+     "we saw"
+    ],
+    "answer": "have we seen",
+    "explain": "Negatives Adverb am Anfang (Seldom) → Hilfsverb vor Subjekt."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Not until the next morning ___ what had happened.",
+    "options": [
+     "did she realise",
+     "she realised",
+     "she did realise"
+    ],
+    "answer": "did she realise",
+    "explain": "Not until … am Anfang → did + Subjekt + Grundform."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Never before ___ (I / feel) so welcome. (Present Perfect)",
+    "answer": [
+     "have I felt",
+     "have i felt"
+    ],
+    "explain": "Inversion mit Present Perfect: have + Subjekt + 3. Form."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Only after the meeting ___ the real problem.",
+    "options": [
+     "did we understand",
+     "we understood",
+     "we did understand"
+    ],
+    "answer": "did we understand",
+    "explain": "Only after … am Satzanfang → Inversion mit did."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "On no account ___ leave the building during the test.",
+    "options": [
+     "must you",
+     "you must",
+     "you mustn't"
+    ],
+    "answer": "must you",
+    "explain": "On no account = auf keinen Fall → Modalverb vor Subjekt, ohne zweite Verneinung."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "Scarcely ___ the house when it began to pour.",
+    "options": [
+     "had we left",
+     "we had left",
+     "did we leave"
+    ],
+    "answer": "had we left",
+    "explain": "Scarcely had … when (kaum … als) – Past Perfect mit Inversion."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Not once ___ (he / say) thank you. (Past Simple)",
+    "answer": [
+     "did he say"
+    ],
+    "explain": "Not once → did + Subjekt + Grundform."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "So tired ___ that she fell asleep at her desk.",
+    "options": [
+     "was she",
+     "she was",
+     "did she"
+    ],
+    "answer": "was she",
+    "explain": "So + Adjektiv am Anfang → Inversion mit be."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Such ___ the demand that tickets sold out in minutes.",
+    "options": [
+     "was",
+     "were",
+     "did"
+    ],
+    "answer": "was",
+    "explain": "Such was … that = So groß war …, dass."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Only by working together ___ this problem.",
+    "options": [
+     "can we solve",
+     "we can solve",
+     "we solve"
+    ],
+    "answer": "can we solve",
+    "explain": "Only by + -ing am Anfang → Modalverb vor Subjekt."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Little ___ (he / know) what was waiting for him. (Past Simple)",
+    "answer": [
+     "did he know"
+    ],
+    "explain": "Little did he know = Er ahnte nicht."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "In no way ___ responsible for the delay.",
+    "options": [
+     "are we",
+     "we are",
+     "do we"
+    ],
+    "answer": "are we",
+    "explain": "In no way (keineswegs) → are + Subjekt."
    }
   ]
  },
@@ -1616,6 +3447,141 @@
     ],
     "answer": "that",
     "explain": "The thing that … (nicht „the thing what“)."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "It was in Rome ___ they first met.",
+    "options": [
+     "that",
+     "where it",
+     "which"
+    ],
+    "answer": "that",
+    "explain": "It was + Ort + that … betont den Ort."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "What I really love about Italy ___ the food.",
+    "options": [
+     "is",
+     "are",
+     "it is"
+    ],
+    "answer": "is",
+    "explain": "What-Satz als Subjekt → Verb im Singular (is)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "It was only when I got home ___ I noticed the mistake.",
+    "answer": [
+     "that"
+    ],
+    "explain": "It was only when … that = Erst als … merkte ich."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "___ I did was ask a simple question!",
+    "options": [
+     "All",
+     "What all",
+     "Everything that"
+    ],
+    "answer": "All",
+    "explain": "All I did was … = Ich habe doch nur …"
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "The reason ___ I'm calling is to apologise.",
+    "options": [
+     "why",
+     "what",
+     "which"
+    ],
+    "answer": "why",
+    "explain": "The reason why … is … – Hervorhebung des Grundes."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "What happened ___ that the train broke down.",
+    "options": [
+     "was",
+     "did",
+     "had"
+    ],
+    "answer": "was",
+    "explain": "What happened was (that) … = Folgendes passierte: …"
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "It ___ you who suggested it, not me! (Vergangenheit)",
+    "answer": [
+     "was"
+    ],
+    "explain": "Vergangene Handlung → It was you who …"
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "Where I grew up ___ a tiny village in the hills.",
+    "options": [
+     "was",
+     "it was",
+     "were"
+    ],
+    "answer": "was",
+    "explain": "Where-Satz als Subjekt → was."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "It's not that I don't like him; ___ just that I don't trust him.",
+    "options": [
+     "it's",
+     "is",
+     "what's"
+    ],
+    "answer": "it's",
+    "explain": "It's not that …, it's just that … = Nicht dass …, sondern …"
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "The person ___ you should talk to is the manager.",
+    "options": [
+     "who",
+     "which",
+     "what"
+    ],
+    "answer": "who",
+    "explain": "The person who … is … – Person betonen."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "What we need ___ more time, not more money.",
+    "answer": [
+     "is"
+    ],
+    "explain": "What + Satz als Subjekt → is."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "It was ___ that convinced me, not the price.",
+    "options": [
+     "the quality",
+     "for the quality",
+     "what the quality"
+    ],
+    "answer": "the quality",
+    "explain": "It was + Nomen + that … betont das Nomen."
    }
   ]
  },
@@ -1739,6 +3705,141 @@
     ],
     "answer": "Walking",
     "explain": "Gleichzeitig, ich bin gegangen → Walking. Das Subjekt danach (I) muss passen."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ by the noise, the dog started barking.",
+    "options": [
+     "Frightened",
+     "Frightening",
+     "Having frightened"
+    ],
+    "answer": "Frightened",
+    "explain": "Passive Bedeutung (der Hund wurde erschreckt) → 3. Form."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ the door, he found a letter on the floor.",
+    "options": [
+     "Opening",
+     "Opened",
+     "Having been opened"
+    ],
+    "answer": "Opening",
+    "explain": "Gleichzeitig, aktiv → -ing-Form."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "___ (lose) his keys, he had to wait outside. (vorher, aktiv)",
+    "answer": [
+     "Having lost"
+    ],
+    "explain": "Vorzeitigkeit, aktiv → Having + 3. Form."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Anyone ___ to join should contact the office.",
+    "options": [
+     "wishing",
+     "wished",
+     "who wishing"
+    ],
+    "answer": "wishing",
+    "explain": "Aktiver Relativsatz verkürzt: who wishes → wishing."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "The car ___ outside belongs to my neighbour.",
+    "options": [
+     "parked",
+     "parking",
+     "having parked"
+    ],
+    "answer": "parked",
+    "explain": "Das Auto wurde geparkt (passiv) → parked."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ the work, she went home.",
+    "options": [
+     "Having finished",
+     "Finished",
+     "Having been finished"
+    ],
+    "answer": "Having finished",
+    "explain": "Aktiv und vorher abgeschlossen → Having + 3. Form."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "___ (be) a vegetarian, she didn't eat the stew.",
+    "answer": [
+     "Being"
+    ],
+    "explain": "Grund → Being + Adjektiv/Nomen."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "___ in simple English, the book is easy to read.",
+    "options": [
+     "Written",
+     "Writing",
+     "Having written"
+    ],
+    "answer": "Written",
+    "explain": "Das Buch wurde geschrieben (passiv) → Written."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "___ been warned, they decided to go anyway.",
+    "options": [
+     "Having",
+     "Being",
+     "Had"
+    ],
+    "answer": "Having",
+    "explain": "Passiv + vorzeitig → Having been + 3. Form."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Not ___ what to say, I just smiled.",
+    "options": [
+     "knowing",
+     "known",
+     "to know"
+    ],
+    "answer": "knowing",
+    "explain": "Not + -ing = da ich nicht wusste."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "The man ___ (stand) by the window is my boss.",
+    "answer": [
+     "standing"
+    ],
+    "explain": "who is standing → standing."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "When ___ about the accident, he refused to comment.",
+    "options": [
+     "asked",
+     "asking",
+     "having asking"
+    ],
+    "answer": "asked",
+    "explain": "When he was asked → When asked (passiv)."
    }
   ]
  },
@@ -1861,6 +3962,138 @@
     ],
     "answer": "to have got",
     "explain": "Vergangenheit → to have got (married)."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "It ___ that the minister will resign.",
+    "options": [
+     "is rumoured",
+     "rumours",
+     "is rumouring"
+    ],
+    "answer": "is rumoured",
+    "explain": "Unpersönlich: It is rumoured that …"
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "The castle is said ___ (build) in the 12th century.",
+    "answer": [
+     "to have been built"
+    ],
+    "explain": "Passiv + Vergangenheit → to have been + 3. Form."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "The fire is thought ___ by a cigarette.",
+    "options": [
+     "to have been caused",
+     "to be caused",
+     "to have caused"
+    ],
+    "answer": "to have been caused",
+    "explain": "Vergangenheit und Passiv → to have been caused."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "I'm going to have my hair ___ tomorrow.",
+    "options": [
+     "cut",
+     "cutting",
+     "to cut"
+    ],
+    "answer": "cut",
+    "explain": "have something done → have + Objekt + 3. Form."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "She got her phone ___ on the train.",
+    "options": [
+     "stolen",
+     "steal",
+     "stealing"
+    ],
+    "answer": "stolen",
+    "explain": "get something done für etwas Unangenehmes: got her phone stolen."
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "It ___ (believe) that the painting is a fake. (Präsens)",
+    "answer": [
+     "is believed"
+    ],
+    "explain": "It is believed that …"
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "The suspect is known ___ abroad several times.",
+    "options": [
+     "to have travelled",
+     "to travel",
+     "travelling"
+    ],
+    "answer": "to have travelled",
+    "explain": "Frühere Handlungen → to have + 3. Form."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "There are said ___ over 200 species of birds here.",
+    "options": [
+     "to be",
+     "being",
+     "to have"
+    ],
+    "answer": "to be",
+    "explain": "There are said to be … = Es soll … geben."
+   },
+   {
+    "id": "17",
+    "type": "input",
+    "prompt": "We had our kitchen ___ (paint) last month.",
+    "answer": [
+     "painted"
+    ],
+    "explain": "have + Objekt + 3. Form."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "The company ___ to be planning job cuts.",
+    "options": [
+     "is reported",
+     "reports",
+     "is reporting"
+    ],
+    "answer": "is reported",
+    "explain": "Person/Firma + is reported to … = soll angeblich …"
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "Can you get this document ___ by Friday?",
+    "options": [
+     "translated",
+     "translate",
+     "to translate"
+    ],
+    "answer": "translated",
+    "explain": "get + Objekt + 3. Form = machen lassen."
+   },
+   {
+    "id": "20",
+    "type": "input",
+    "prompt": "The prisoners are believed ___ (escape) through a tunnel.",
+    "answer": [
+     "to have escaped"
+    ],
+    "explain": "Vergangene Handlung → to have + 3. Form."
    }
   ]
  },
@@ -1984,6 +4217,144 @@
     ],
     "answer": "were",
     "explain": "Unwirklich → were."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "If only he ___ here now.",
+    "options": [
+     "were",
+     "is",
+     "would be"
+    ],
+    "answer": "were",
+    "explain": "Unrealer Wunsch, Gegenwart → were."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "It is essential that every member ___ informed.",
+    "options": [
+     "be",
+     "is being",
+     "will be"
+    ],
+    "answer": "be",
+    "explain": "Nach essential/vital that → Konjunktiv: be (ohne -s)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "She behaves as if she ___ (own) the place.",
+    "answer": [
+     "owned"
+    ],
+    "explain": "as if + Past = als ob (unreal)."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "I'd rather we ___ the meeting until next week.",
+    "options": [
+     "postponed",
+     "postpone",
+     "will postpone"
+    ],
+    "answer": "postponed",
+    "explain": "I'd rather + Subjekt + Past."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Suppose you ___ the job – would you take it?",
+    "options": [
+     "were offered",
+     "are offering",
+     "would be offered"
+    ],
+    "answer": "were offered",
+    "explain": "Suppose + Past = angenommen …"
+   },
+   {
+    "id": "14",
+    "type": "input",
+    "prompt": "The doctor recommended that he ___ (stop) smoking. (Konjunktiv)",
+    "answer": [
+     "stop",
+     "should stop"
+    ],
+    "explain": "recommend that + Grundform (oder should)."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "I'd rather ___ the train than drive.",
+    "options": [
+     "take",
+     "to take",
+     "took"
+    ],
+    "answer": "take",
+    "explain": "Gleiche Person: I'd rather + Grundform (ohne to)."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "It's about time you ___ a proper job.",
+    "options": [
+     "got",
+     "get",
+     "will get"
+    ],
+    "answer": "got",
+    "explain": "It's about time + Past = höchste Zeit."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Long ___ the king!",
+    "options": [
+     "live",
+     "lives",
+     "living"
+    ],
+    "answer": "live",
+    "explain": "Feste Wendung mit Konjunktiv: Long live …"
+   },
+   {
+    "id": "18",
+    "type": "input",
+    "prompt": "It looks as though it ___ (rain) – everything is wet. (gerade eben passiert)",
+    "answer": [
+     "has rained",
+     "has been raining",
+     "'s been raining"
+    ],
+    "explain": "Reale Vermutung → as though + normale Zeit."
+   },
+   {
+    "id": "19",
+    "type": "choice",
+    "prompt": "She demanded that the manager ___ immediately.",
+    "options": [
+     "apologise",
+     "apologises",
+     "apologised"
+    ],
+    "answer": "apologise",
+    "explain": "demand that + Grundform (Konjunktiv)."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ be it from me to criticise, but …",
+    "options": [
+     "Far",
+     "Away",
+     "Long"
+    ],
+    "answer": "Far",
+    "explain": "Far be it from me to … = Ich will ja nicht kritisieren, aber …"
    }
   ]
  },
@@ -2108,6 +4479,143 @@
     ],
     "answer": "brave",
     "explain": "„brave“ klingt nach Lob, ist aber oft Kritik. Hör auf den Ton!"
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "It ___ that the plan hasn't been fully thought through.",
+    "options": [
+     "would seem",
+     "seems to be that",
+     "is seeming"
+    ],
+    "answer": "would seem",
+    "explain": "It would seem that … = vorsichtige Feststellung."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "I'm not ___ sure that's a good idea.",
+    "options": [
+     "entirely",
+     "totally not",
+     "absolute"
+    ],
+    "answer": "entirely",
+    "explain": "not entirely sure = höfliches Nein."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "The results ___ (scheinen) to suggest a link.",
+    "answer": [
+     "seem",
+     "appear"
+    ],
+    "explain": "seem/appear to = scheinbar, vorsichtig."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "This is, ___ speaking, a very good result.",
+    "options": [
+     "relatively",
+     "relative",
+     "related"
+    ],
+    "answer": "relatively",
+    "explain": "relatively speaking = vergleichsweise."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Could you ___ send me the file again?",
+    "options": [
+     "possibly",
+     "possible",
+     "probably"
+    ],
+    "answer": "possibly",
+    "explain": "Could you possibly …? = sehr höfliche Bitte."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "It's ___ that the deadline is a bit tight.",
+    "options": [
+     "fair to say",
+     "fairly say",
+     "fair saying"
+    ],
+    "answer": "fair to say",
+    "explain": "It's fair to say that … = Man kann wohl sagen …"
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "I was ___ if we could discuss my salary. (Höflich: wondering)",
+    "answer": [
+     "wondering"
+    ],
+    "explain": "I was wondering if … = sehr höflich."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "To some ___, I agree with you.",
+    "options": [
+     "extent",
+     "degree of",
+     "part"
+    ],
+    "answer": "extent",
+    "explain": "To some extent = bis zu einem gewissen Grad."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "In British English, „quite good“ often just means ___.",
+    "options": [
+     "okay, not great",
+     "excellent",
+     "terrible"
+    ],
+    "answer": "okay, not great",
+    "explain": "Britisches Understatement: quite good = ganz ok, nicht begeistert."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "We might want to ___ the budget.",
+    "options": [
+     "reconsider",
+     "reconsidering",
+     "reconsidered"
+    ],
+    "answer": "reconsider",
+    "explain": "We might want to … = Wir sollten vielleicht … (vorsichtiger Vorschlag)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "There ___ (appear) to be a mistake in the bill.",
+    "answer": [
+     "appears",
+     "seems"
+    ],
+    "explain": "There appears to be … = Da scheint … zu sein."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "With all due ___, I think you're wrong.",
+    "options": [
+     "respect",
+     "respects",
+     "respectful"
+    ],
+    "answer": "respect",
+    "explain": "With all due respect = Bei allem Respekt (oft vor Kritik)."
    }
   ]
  },
@@ -2230,6 +4738,144 @@
     ],
     "answer": "But for",
     "explain": "But for + Nomen = ohne."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ we to lose this contract, we would be in serious trouble.",
+    "options": [
+     "Were",
+     "Should",
+     "Had"
+    ],
+    "answer": "Were",
+    "explain": "Were + Subjekt + to + Grundform = Falls wir … sollten (hypothetisch)."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "___ anyone call, please take a message.",
+    "options": [
+     "Should",
+     "Were",
+     "Had"
+    ],
+    "answer": "Should",
+    "explain": "Should + Subjekt + Grundform = Falls jemand anruft (formell)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "___ (we / leave) on time, we wouldn't have missed the ceremony.",
+    "answer": [
+     "Had we left"
+    ],
+    "explain": "Third Conditional ohne if: Had + Subjekt + 3. Form."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "You can borrow it ___ that you return it by Monday.",
+    "options": [
+     "on condition",
+     "in case",
+     "as long"
+    ],
+    "answer": "on condition",
+    "explain": "on condition that = unter der Bedingung, dass."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Take a jacket ___ it gets cold.",
+    "options": [
+     "in case",
+     "provided",
+     "unless"
+    ],
+    "answer": "in case",
+    "explain": "in case = für den Fall, dass (Vorsorge)."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ it not been for your help, I would have failed.",
+    "options": [
+     "Had",
+     "Were",
+     "Should"
+    ],
+    "answer": "Had",
+    "explain": "Had it not been for … = Wäre … nicht gewesen."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "___ (it / not / be) for the rain, we'd be outside now. (Gegenwart, Inversion)",
+    "answer": [
+     "Were it not"
+    ],
+    "explain": "Gegenwart: Were it not for … = Wenn … nicht wäre."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "We'll go ahead ___ nobody objects.",
+    "options": [
+     "as long as",
+     "unless",
+     "in case"
+    ],
+    "answer": "as long as",
+    "explain": "as long as = solange."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "___ you change your mind, the offer still stands.",
+    "options": [
+     "Should",
+     "Had",
+     "Were"
+    ],
+    "answer": "Should",
+    "explain": "Should you … = Falls Sie …"
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "___ he to apologise, would you forgive him?",
+    "options": [
+     "Were",
+     "Had",
+     "Did"
+    ],
+    "answer": "Were",
+    "explain": "Were he to … = Sollte er …"
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "I'll do it, ___ (vorausgesetzt) I get paid.",
+    "answer": [
+     "provided",
+     "providing",
+     "provided that",
+     "providing that"
+    ],
+    "explain": "provided (that) = vorausgesetzt."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ you happen to see her, give her my regards.",
+    "options": [
+     "If",
+     "Had",
+     "Were"
+    ],
+    "answer": "If",
+    "explain": "If you happen to … = Falls du zufällig … (hier keine Inversion)."
    }
   ]
  },
@@ -2353,6 +4999,141 @@
     ],
     "answer": "The noise",
     "explain": "Fronting des Objekts für Kontrast."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___ though it may sound, I actually enjoy ironing.",
+    "options": [
+     "Strange",
+     "Strangely",
+     "Stranger"
+    ],
+    "answer": "Strange",
+    "explain": "Adjektiv + though/as + Subjekt + Verb = So seltsam es klingt …"
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "Never ___ I imagined I would live abroad.",
+    "options": [
+     "had",
+     "have",
+     "did"
+    ],
+    "answer": "had",
+    "explain": "Inversion nach Never, Vergangenheit vor Vergangenheit → had."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "___ as it was, the hotel was very comfortable. (klein)",
+    "answer": [
+     "Small"
+    ],
+    "explain": "Small as it was = So klein es war."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Here ___ the bus!",
+    "options": [
+     "comes",
+     "come",
+     "is coming"
+    ],
+    "answer": "comes",
+    "explain": "Here comes … – Inversion nach Here mit Vollverb."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Gone ___ the days of cheap flights.",
+    "options": [
+     "are",
+     "is",
+     "have"
+    ],
+    "answer": "are",
+    "explain": "Gone are the days = Vorbei sind die Zeiten."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "What she lacks in experience, she ___ up for in enthusiasm.",
+    "options": [
+     "makes",
+     "does",
+     "takes"
+    ],
+    "answer": "makes",
+    "explain": "make up for = ausgleichen."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "Down ___ the rain, and we all got soaked.",
+    "answer": [
+     "came"
+    ],
+    "explain": "Ortsangabe vorne + Bewegungsverb → Inversion: Down came the rain."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "So ___ was the storm that the ferry was cancelled.",
+    "options": [
+     "severe",
+     "severely",
+     "severity"
+    ],
+    "answer": "severe",
+    "explain": "So + Adjektiv + was … that …"
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "This kind of behaviour I simply ___ accept.",
+    "options": [
+     "cannot",
+     "can't not",
+     "don't can"
+    ],
+    "answer": "cannot",
+    "explain": "Objekt vorgestellt zur Betonung, Rest bleibt normal: I cannot accept."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "Try ___ he might, he couldn't open the jar.",
+    "options": [
+     "as",
+     "though",
+     "so"
+    ],
+    "answer": "as",
+    "explain": "Feste Form: Try as he might = So sehr er es auch versuchte."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Much ___ I'd like to help, I can't. (so gern)",
+    "answer": [
+     "as"
+    ],
+    "explain": "Much as I'd like to … = So gern ich …"
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "On the table ___ a vase of fresh flowers.",
+    "options": [
+     "stood",
+     "it stood",
+     "did stand"
+    ],
+    "answer": "stood",
+    "explain": "Ortsangabe vorne → Verb vor Subjekt (literarisch)."
    }
   ]
  },
@@ -2476,6 +5257,145 @@
     ],
     "answer": "ought to",
     "explain": "Erwartung → ought to / should."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "You ___ have bought milk – there's plenty in the fridge.",
+    "options": [
+     "needn't",
+     "mustn't",
+     "couldn't"
+    ],
+    "answer": "needn't",
+    "explain": "needn't have = war unnötig, wurde aber getan."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "We ___ have caught the train if we had run.",
+    "options": [
+     "could",
+     "must",
+     "should"
+    ],
+    "answer": "could",
+    "explain": "could have = hätten … können."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "You ___ (sollst angeblich) be the best cook in the family!",
+    "answer": [
+     "are supposed to",
+     "'re supposed to"
+    ],
+    "explain": "be supposed to = angeblich / es heißt, du …"
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "He ___ have known about it – he was in the meeting.",
+    "options": [
+     "must",
+     "can't",
+     "needn't"
+    ],
+    "answer": "must",
+    "explain": "Sicherer Schluss über Vergangenes → must have."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "I ___ say I'm surprised.",
+    "options": [
+     "must",
+     "should",
+     "might"
+    ],
+    "answer": "must",
+    "explain": "I must say = Ich muss schon sagen."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "You ___ as well tell her the truth now.",
+    "options": [
+     "may",
+     "must",
+     "should"
+    ],
+    "answer": "may",
+    "explain": "may/might as well = kannst genauso gut."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "I ___ (hätte nicht … sollen) eaten that last slice of cake.",
+    "answer": [
+     "shouldn't have",
+     "should not have"
+    ],
+    "explain": "Bedauern → shouldn't have + 3. Form."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "She ___ well be right, but I still disagree.",
+    "options": [
+     "may",
+     "must",
+     "should"
+    ],
+    "answer": "may",
+    "explain": "may well = könnte durchaus."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "They ___ to have arrived by now. I'm getting worried.",
+    "options": [
+     "ought",
+     "should",
+     "must"
+    ],
+    "answer": "ought",
+    "explain": "ought to have + 3. Form = hätten sollen (Erwartung)."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "You ___ have warned me! I nearly fell.",
+    "options": [
+     "might",
+     "needn't",
+     "must"
+    ],
+    "answer": "might",
+    "explain": "might have = vorwurfsvoll: Du hättest mich ruhig warnen können."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "We ___ (didn't need to / wait) – the doctor saw us immediately.",
+    "answer": [
+     "didn't need to wait",
+     "did not need to wait",
+     "didn't have to wait"
+    ],
+    "explain": "didn't need to = war nicht nötig und wurde nicht getan."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Considering the traffic, he ___ be late.",
+    "options": [
+     "is bound to",
+     "is bound",
+     "bounds to"
+    ],
+    "answer": "is bound to",
+    "explain": "be bound to = wird sicher."
    }
   ]
  },
@@ -2600,6 +5520,144 @@
     ],
     "answer": "that",
     "explain": "Feste Wendung: not that I know of = nicht dass ich wüsste."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "She loves jazz and so ___ I.",
+    "options": [
+     "do",
+     "am",
+     "love"
+    ],
+    "answer": "do",
+    "explain": "so + Hilfsverb + Subjekt = ich auch."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "I haven't been to Japan. – Neither ___ I.",
+    "options": [
+     "have",
+     "do",
+     "am"
+    ],
+    "answer": "have",
+    "explain": "Hilfsverb aus dem ersten Satz wiederholen: have."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "Are you coming tonight? – I might ___. (vielleicht)",
+    "answer": [
+     "be"
+    ],
+    "explain": "Bei be bleibt be stehen: I might be."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Do you need help? – If ___, just call me.",
+    "options": [
+     "so",
+     "yes",
+     "it"
+    ],
+    "answer": "so",
+    "explain": "If so = falls ja."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "Will they win? – Probably ___.",
+    "options": [
+     "not",
+     "no",
+     "don't"
+    ],
+    "answer": "not",
+    "explain": "Probably not = wahrscheinlich nicht."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "He wanted to leave early, but I asked him not ___.",
+    "options": [
+     "to",
+     "leave",
+     "do"
+    ],
+    "answer": "to",
+    "explain": "Nach Verben wie ask/want reicht to: not to."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "I don't eat meat, and ___ does my wife. (auch nicht)",
+    "answer": [
+     "neither",
+     "nor"
+    ],
+    "explain": "neither/nor + does = auch nicht."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "You said you'd fix it, and you ___!",
+    "options": [
+     "did",
+     "made",
+     "fixed it did"
+    ],
+    "answer": "did",
+    "explain": "Betont: and you did! = und das hast du auch."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "Is it going to rain? – I suppose ___.",
+    "options": [
+     "so",
+     "it",
+     "yes"
+    ],
+    "answer": "so",
+    "explain": "I suppose so = Ich nehme es an."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "She can play the piano better than I ___.",
+    "options": [
+     "can",
+     "do",
+     "play"
+    ],
+    "answer": "can",
+    "explain": "Vergleich: Hilfsverb wiederholen (can)."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "Anyone want more coffee? – I ___. (gerne, Hilfsverb)",
+    "answer": [
+     "do",
+     "would",
+     "will"
+    ],
+    "explain": "Kurze Antwort mit Hilfsverb: I do / I would."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Not ___ I know of.",
+    "options": [
+     "that",
+     "what",
+     "as"
+    ],
+    "answer": "that",
+    "explain": "Not that I know of = Nicht, dass ich wüsste."
    }
   ]
  },
@@ -2719,6 +5777,138 @@
     ],
     "answer": "analysis",
     "explain": "analyse → analysis."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "We decided to postpone. → The ___ to postpone was unanimous.",
+    "options": [
+     "decision",
+     "deciding",
+     "decide"
+    ],
+    "answer": "decision",
+    "explain": "decide → decision."
+   },
+   {
+    "id": "10",
+    "type": "input",
+    "prompt": "The prices increased. → The ___ in prices surprised everyone.",
+    "answer": [
+     "increase"
+    ],
+    "explain": "increase (Verb) → increase (Nomen)."
+   },
+   {
+    "id": "11",
+    "type": "choice",
+    "prompt": "They responded quickly. → Their quick ___ impressed us.",
+    "options": [
+     "response",
+     "responding",
+     "respond"
+    ],
+    "answer": "response",
+    "explain": "respond → response."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "Because the train was late … → Owing to the late ___ of the train …",
+    "options": [
+     "arrival",
+     "arriving",
+     "arrive"
+    ],
+    "answer": "arrival",
+    "explain": "arrive → arrival."
+   },
+   {
+    "id": "13",
+    "type": "input",
+    "prompt": "The company expanded rapidly. → The company's rapid ___ …",
+    "answer": [
+     "expansion"
+    ],
+    "explain": "expand → expansion."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "If we don't act … → A ___ of action will …",
+    "options": [
+     "lack",
+     "lacking",
+     "missing"
+    ],
+    "answer": "lack",
+    "explain": "lack of = Mangel an."
+   },
+   {
+    "id": "15",
+    "type": "choice",
+    "prompt": "The staff were reduced. → A ___ in staff …",
+    "options": [
+     "reduction",
+     "reducing",
+     "reduce"
+    ],
+    "answer": "reduction",
+    "explain": "reduce → reduction."
+   },
+   {
+    "id": "16",
+    "type": "input",
+    "prompt": "They refused to cooperate. → Their ___ to cooperate …",
+    "answer": [
+     "refusal"
+    ],
+    "explain": "refuse → refusal."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "The government intervened. → The government's ___ was criticised.",
+    "options": [
+     "intervention",
+     "intervene",
+     "intervened"
+    ],
+    "answer": "intervention",
+    "explain": "intervene → intervention."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "When the contract ends … → On ___ of the contract …",
+    "options": [
+     "expiry",
+     "expiring",
+     "expire"
+    ],
+    "answer": "expiry",
+    "explain": "expire → expiry (britisch) / expiration."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "They will close the factory. → The ___ of the factory is planned.",
+    "answer": [
+     "closure"
+    ],
+    "explain": "close → closure."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "Customers were satisfied. → Customer ___ was high.",
+    "options": [
+     "satisfaction",
+     "satisfying",
+     "satisfy"
+    ],
+    "answer": "satisfaction",
+    "explain": "satisfy → satisfaction."
    }
   ]
  },
@@ -2841,6 +6031,141 @@
     ],
     "answer": "Frankly",
     "explain": "Offen gesagt → frankly."
+   },
+   {
+    "id": "9",
+    "type": "choice",
+    "prompt": "___, I'd never thought about it that way.",
+    "options": [
+     "Funnily enough",
+     "Funny enough of",
+     "Funnily"
+    ],
+    "answer": "Funnily enough",
+    "explain": "Funnily enough = Komischerweise."
+   },
+   {
+    "id": "10",
+    "type": "choice",
+    "prompt": "He's rich. ___, he's not happy.",
+    "options": [
+     "Even so",
+     "Even though",
+     "Even if"
+    ],
+    "answer": "Even so",
+    "explain": "Even so = Trotzdem (am Satzanfang)."
+   },
+   {
+    "id": "11",
+    "type": "input",
+    "prompt": "It was, ___ to say, a disaster. (selbstverständlich)",
+    "answer": [
+     "needless"
+    ],
+    "explain": "needless to say = selbstverständlich / natürlich."
+   },
+   {
+    "id": "12",
+    "type": "choice",
+    "prompt": "The weather was bad, but ___, the trip was a success.",
+    "options": [
+     "All things considered",
+     "All in all considering",
+     "Considering all"
+    ],
+    "answer": "All things considered",
+    "explain": "All things considered = alles in allem."
+   },
+   {
+    "id": "13",
+    "type": "choice",
+    "prompt": "The hotel was expensive – ___ worth every penny.",
+    "options": [
+     "albeit",
+     "although it",
+     "despite"
+    ],
+    "answer": "albeit",
+    "explain": "albeit = wenn auch (gehoben, ohne Verb)."
+   },
+   {
+    "id": "14",
+    "type": "choice",
+    "prompt": "___ speaking, it's not my decision.",
+    "options": [
+     "Strictly",
+     "Strict",
+     "Strictness"
+    ],
+    "answer": "Strictly",
+    "explain": "Strictly speaking = genau genommen."
+   },
+   {
+    "id": "15",
+    "type": "input",
+    "prompt": "___ the way, have you seen Anna lately? (übrigens)",
+    "answer": [
+     "By"
+    ],
+    "explain": "By the way = übrigens."
+   },
+   {
+    "id": "16",
+    "type": "choice",
+    "prompt": "I'm not angry. ___, I'm actually relieved.",
+    "options": [
+     "On the contrary",
+     "On the other hand",
+     "In contrast to"
+    ],
+    "answer": "On the contrary",
+    "explain": "On the contrary = im Gegenteil."
+   },
+   {
+    "id": "17",
+    "type": "choice",
+    "prompt": "We could take the bus. ___, we could walk.",
+    "options": [
+     "Alternatively",
+     "Otherwise to",
+     "Instead of"
+    ],
+    "answer": "Alternatively",
+    "explain": "Alternatively = alternativ."
+   },
+   {
+    "id": "18",
+    "type": "choice",
+    "prompt": "She's clever. ___, she isn't very organised.",
+    "options": [
+     "That said",
+     "That saying",
+     "Saying that it"
+    ],
+    "answer": "That said",
+    "explain": "That said = andererseits / allerdings."
+   },
+   {
+    "id": "19",
+    "type": "input",
+    "prompt": "To cut a long story ___, we missed the flight.",
+    "answer": [
+     "short"
+    ],
+    "explain": "To cut a long story short = kurz gesagt."
+   },
+   {
+    "id": "20",
+    "type": "choice",
+    "prompt": "___ enough, nobody noticed the mistake.",
+    "options": [
+     "Oddly",
+     "Odd",
+     "Oddness"
+    ],
+    "answer": "Oddly",
+    "explain": "Oddly enough = seltsamerweise."
    }
   ]
  }
