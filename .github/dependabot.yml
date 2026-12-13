@@ -1,0 +1,30 @@
+# Automatische Update-Vorschläge (Pull Requests) von Dependabot.
+# Monatlich, gebündelt, Ziel-Branch dev. Die CI prüft jeden Vorschlag.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: dev
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      # Kleine Updates (Minor/Patch) in einem einzigen PR bündeln
+      npm-klein:
+        update-types: [minor, patch]
+      # Große Versionssprünge (Major) separat, da sie Anpassungen brauchen können
+      npm-gross:
+        update-types: [major]
+    ignore:
+      # @types/node passend zur Node-Version (22) im Build halten
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: dev
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
