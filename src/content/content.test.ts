@@ -7,7 +7,7 @@ describe.each(LANGS)('Inhalte %s', (lang) => {
   it('Vokabel-IDs sind eindeutig und vollständig', () => {
     const ids = new Set<string>();
     for (const v of c.vocab) {
-      expect(v.id).toMatch(new RegExp(`^${lang}-v\\d{3}$`));
+      expect(v.id).toMatch(new RegExp(`^${lang}-v\\d{3,}$`));
       expect(ids.has(v.id)).toBe(false);
       ids.add(v.id);
       expect(v.de.trim()).not.toBe('');

@@ -127,3 +127,22 @@ export function previousLevel(lang: Lang, level: Level): Level | undefined {
   const i = ls.indexOf(level);
   return i > 0 ? ls[i - 1] : undefined;
 }
+
+/**
+ * Erreichte Niveaus merken: Kommen später neue Wörter zu einem Niveau dazu, sinkt dessen Anteil.
+ * Ein einmal geöffnetes Niveau soll dadurch nicht wieder zugehen. Gibt die neuen Einstellungen zurück,
+ * wenn sich etwas geändert hat, sonst undefined.
+ */
+export function rememberUnlocked(content: Record<Lang, LangContent>, p: Progress): Partial<Record<Lang, Level>> | undefined {
+  const stored = { ...p.settings.unlocked };
+  let changed = false;
+  for (const lang of Object.keys(content) as Lang[]) {
+    const now = unlockedLevel(content[lang], p);
+    const before = stored[lang];
+    if (before === undefined ? now !== COURSE[lang].start : rank(now) > rank(before)) {
+      stored[lang] = now;
+      changed = true;
+    }
+  }
+  return changed ? stored : undefined;
+}

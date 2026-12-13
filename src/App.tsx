@@ -1,10 +1,10 @@
-import { useCallback } from 'react';
+import { useCallback, useEffect } from 'react';
 import { CONTENT, LANGS } from './content';
 import { href, useRoute, type Tab } from './lib/route';
 import { useProgress } from './lib/useProgress';
 import type { Settings } from './lib/progress';
 import type { Lang } from './types';
-import type { Level } from './lib/levels';
+import { rememberUnlocked, type Level } from './lib/levels';
 import { Today } from './views/Today';
 import { Vocab } from './views/Vocab';
 import { Grammar } from './views/Grammar';
@@ -28,6 +28,12 @@ export default function App() {
     (patch: Partial<Settings>) => update((p) => ({ ...p, settings: { ...p.settings, ...patch } })),
     [update],
   );
+
+  // Erreichte Niveaus festhalten, damit neue Inhalte ein offenes Niveau nicht wieder sperren
+  const remembered = progress ? rememberUnlocked(CONTENT, progress) : undefined;
+  useEffect(() => {
+    if (remembered) setSettings({ unlocked: remembered });
+  }, [remembered?.en, remembered?.it, setSettings]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!progress) return <div className="loading">Lädt …</div>;
 
