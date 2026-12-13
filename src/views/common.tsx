@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { canListen, canSpeak, listen, speak } from '../lib/speech';
+import { canListen, canSpeak, listen, MicError, speak } from '../lib/speech';
 import { similarity } from '../lib/answer';
 
 export function SpeakButton({ text, lang, rate, label }: { text: string; lang: string; rate: number; label?: string }) {
@@ -26,6 +26,7 @@ export function RepeatButton({ text, lang }: { text: string; lang: string }) {
   const [heard, setHeard] = useState('');
   const [score, setScore] = useState(0);
   const [err, setErr] = useState('');
+  const [help, setHelp] = useState('');
   if (!canListen) return null;
 
   const start = async (e: React.MouseEvent) => {
@@ -38,6 +39,7 @@ export function RepeatButton({ text, lang }: { text: string; lang: string }) {
       setState('result');
     } catch (ex) {
       setErr((ex as Error).message);
+      setHelp(ex instanceof MicError ? (ex.help ?? '') : '');
       setState('error');
     }
   };
@@ -52,7 +54,13 @@ export function RepeatButton({ text, lang }: { text: string; lang: string }) {
           {score >= 0.8 ? 'Super!' : score >= 0.5 ? 'Fast!' : 'Nochmal?'} „{heard}“
         </span>
       )}
-      {state === 'error' && <span className="heard bad">{err}</span>}
+      {state === 'listening' && <span className="heard">Ich höre zu … sprich jetzt.</span>}
+      {state === 'error' && (
+        <span className="heard bad" onClick={(e) => e.stopPropagation()}>
+          🎤 {err}
+          {help && <span className="heard-help">{help}</span>}
+        </span>
+      )}
     </span>
   );
 }
