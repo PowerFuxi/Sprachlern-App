@@ -3130,5 +3130,905 @@
   "target": "gradually",
   "example": "Things are gradually getting better.",
   "exampleDe": "Es wird allmählich besser."
+ },
+ {
+  "id": "en-v349",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "seinen Lebensunterhalt verdienen",
+  "target": "to make a living",
+  "example": "It's hard to make a living as an artist.",
+  "exampleDe": "Es ist schwer, als Künstler seinen Lebensunterhalt zu verdienen."
+ },
+ {
+  "id": "en-v350",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "die Lebenshaltungskosten",
+  "target": "cost of living",
+  "example": "The cost of living keeps rising.",
+  "exampleDe": "Die Lebenshaltungskosten steigen immer weiter."
+ },
+ {
+  "id": "en-v351",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "der Wohlstand",
+  "target": "wealth",
+  "example": "Wealth isn't everything.",
+  "exampleDe": "Wohlstand ist nicht alles."
+ },
+ {
+  "id": "en-v352",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "die Armut",
+  "target": "poverty",
+  "example": "Millions live in poverty.",
+  "exampleDe": "Millionen leben in Armut."
+ },
+ {
+  "id": "en-v353",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "die Bevölkerung",
+  "target": "population",
+  "example": "The population is getting older.",
+  "exampleDe": "Die Bevölkerung wird älter."
+ },
+ {
+  "id": "en-v354",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "die Gemeinschaft",
+  "target": "community",
+  "example": "There's a strong sense of community here.",
+  "exampleDe": "Hier gibt es ein starkes Gemeinschaftsgefühl."
+ },
+ {
+  "id": "en-v355",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "der Wohltätigkeitsverein",
+  "target": "charity",
+  "example": "She works for a children's charity.",
+  "exampleDe": "Sie arbeitet für eine Kinderhilfsorganisation."
+ },
+ {
+  "id": "en-v356",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "ehrenamtlich arbeiten",
+  "target": "to volunteer",
+  "example": "I volunteer at a food bank on Saturdays.",
+  "exampleDe": "Samstags helfe ich ehrenamtlich bei einer Tafel."
+ },
+ {
+  "id": "en-v357",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "die Wahl (politisch)",
+  "target": "election",
+  "example": "Who will win the election?",
+  "exampleDe": "Wer gewinnt die Wahl?"
+ },
+ {
+  "id": "en-v358",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "der Klimawandel",
+  "target": "climate change",
+  "example": "Climate change affects us all.",
+  "exampleDe": "Der Klimawandel betrifft uns alle."
+ },
+ {
+  "id": "en-v359",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "nachhaltig",
+  "target": "sustainable",
+  "example": "We need more sustainable transport.",
+  "exampleDe": "Wir brauchen nachhaltigeren Verkehr."
+ },
+ {
+  "id": "en-v360",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "der Abfall",
+  "target": "waste",
+  "example": "We produce too much plastic waste.",
+  "exampleDe": "Wir produzieren zu viel Plastikmüll."
+ },
+ {
+  "id": "en-v361",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "erneuerbare Energie",
+  "target": "renewable energy",
+  "example": "The town runs on renewable energy.",
+  "exampleDe": "Die Stadt läuft mit erneuerbarer Energie."
+ },
+ {
+  "id": "en-v362",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "der öffentliche Nahverkehr",
+  "target": "public transport",
+  "example": "Public transport here is excellent.",
+  "exampleDe": "Der Nahverkehr hier ist hervorragend."
+ },
+ {
+  "id": "en-v363",
+  "topic": "Alltag & Gesellschaft",
+  "level": "B2",
+  "de": "die Hauptverkehrszeit",
+  "target": "rush hour",
+  "example": "Avoid the Tube during rush hour.",
+  "exampleDe": "Meide die U-Bahn zur Hauptverkehrszeit."
+ },
+ {
+  "id": "en-v364",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "das Wohlbefinden",
+  "target": "wellbeing",
+  "example": "Exercise improves your wellbeing.",
+  "exampleDe": "Bewegung verbessert dein Wohlbefinden."
+ },
+ {
+  "id": "en-v365",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "die Verletzung",
+  "target": "injury",
+  "example": "It's only a minor injury.",
+  "exampleDe": "Es ist nur eine leichte Verletzung."
+ },
+ {
+  "id": "en-v366",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "die Nebenwirkung",
+  "target": "side effect",
+  "example": "Are there any side effects?",
+  "exampleDe": "Gibt es Nebenwirkungen?"
+ },
+ {
+  "id": "en-v367",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "außer Atem",
+  "target": "out of breath",
+  "example": "I was out of breath after the stairs.",
+  "exampleDe": "Nach der Treppe war ich außer Atem."
+ },
+ {
+  "id": "en-v368",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "in Form bleiben",
+  "target": "to keep fit",
+  "example": "How do you keep fit?",
+  "exampleDe": "Wie hältst du dich fit?"
+ },
+ {
+  "id": "en-v369",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "erschöpft",
+  "target": "exhausted",
+  "example": "I'm absolutely exhausted.",
+  "exampleDe": "Ich bin völlig erschöpft."
+ },
+ {
+  "id": "en-v370",
+  "topic": "Gesundheit & Körper",
+  "level": "B2",
+  "de": "ausgeglichen",
+  "target": "balanced",
+  "example": "Try to eat a balanced diet.",
+  "exampleDe": "Versuch, dich ausgewogen zu ernähren."
+ },
+ {
+  "id": "en-v371",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "das Einkommen",
+  "target": "income",
+  "example": "Rent takes half my income.",
+  "exampleDe": "Die Miete frisst mein halbes Einkommen."
+ },
+ {
+  "id": "en-v372",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "die Ausgaben",
+  "target": "expenses",
+  "example": "Keep track of your expenses.",
+  "exampleDe": "Behalte deine Ausgaben im Blick."
+ },
+ {
+  "id": "en-v373",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Kredit, das Darlehen",
+  "target": "loan",
+  "example": "We took out a loan for the house.",
+  "exampleDe": "Wir haben einen Kredit fürs Haus aufgenommen."
+ },
+ {
+  "id": "en-v374",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "die Schulden",
+  "target": "debt",
+  "example": "He's in debt.",
+  "exampleDe": "Er hat Schulden."
+ },
+ {
+  "id": "en-v375",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "investieren",
+  "target": "to invest",
+  "example": "They invested in renewable energy.",
+  "exampleDe": "Sie haben in erneuerbare Energie investiert."
+ },
+ {
+  "id": "en-v376",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Umsatz",
+  "target": "turnover / sales",
+  "example": "Sales went up by ten percent.",
+  "exampleDe": "Der Umsatz stieg um zehn Prozent."
+ },
+ {
+  "id": "en-v377",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Gewinn – der Verlust",
+  "target": "profit – loss",
+  "example": "The company made a loss this year.",
+  "exampleDe": "Die Firma hat dieses Jahr Verlust gemacht."
+ },
+ {
+  "id": "en-v378",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Kunde (Dienstleistung)",
+  "target": "client",
+  "example": "We have clients all over Europe.",
+  "exampleDe": "Wir haben Kunden in ganz Europa."
+ },
+ {
+  "id": "en-v379",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Kunde (Geschäft)",
+  "target": "customer",
+  "example": "The customer is always right.",
+  "exampleDe": "Der Kunde ist König."
+ },
+ {
+  "id": "en-v380",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Lieferant",
+  "target": "supplier",
+  "example": "We've changed suppliers.",
+  "exampleDe": "Wir haben den Lieferanten gewechselt."
+ },
+ {
+  "id": "en-v381",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "der Vertrag",
+  "target": "contract",
+  "example": "Read the contract carefully.",
+  "exampleDe": "Lies den Vertrag sorgfältig."
+ },
+ {
+  "id": "en-v382",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "unterschreiben",
+  "target": "to sign",
+  "example": "Please sign here.",
+  "exampleDe": "Bitte hier unterschreiben."
+ },
+ {
+  "id": "en-v383",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "die Kündigungsfrist",
+  "target": "notice period",
+  "example": "My notice period is three months.",
+  "exampleDe": "Meine Kündigungsfrist beträgt drei Monate."
+ },
+ {
+  "id": "en-v384",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "die Teilzeit – Vollzeit",
+  "target": "part-time – full-time",
+  "example": "She works part-time.",
+  "exampleDe": "Sie arbeitet Teilzeit."
+ },
+ {
+  "id": "en-v385",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "selbstständig",
+  "target": "self-employed",
+  "example": "He's been self-employed for years.",
+  "exampleDe": "Er ist seit Jahren selbstständig."
+ },
+ {
+  "id": "en-v386",
+  "topic": "Arbeit & Geld",
+  "level": "B2",
+  "de": "die Überstunden",
+  "target": "overtime",
+  "example": "I did five hours' overtime this week.",
+  "exampleDe": "Ich habe diese Woche fünf Überstunden gemacht."
+ },
+ {
+  "id": "en-v387",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "klarstellen",
+  "target": "to clarify",
+  "example": "Could you clarify what you mean?",
+  "exampleDe": "Könntest du klarstellen, was du meinst?"
+ },
+ {
+  "id": "en-v388",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "missverstehen",
+  "target": "to misunderstand",
+  "example": "I think you misunderstood me.",
+  "exampleDe": "Ich glaube, du hast mich missverstanden."
+ },
+ {
+  "id": "en-v389",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "das Missverständnis",
+  "target": "misunderstanding",
+  "example": "It was just a misunderstanding.",
+  "exampleDe": "Es war nur ein Missverständnis."
+ },
+ {
+  "id": "en-v390",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "sich entschuldigen",
+  "target": "to apologise",
+  "example": "I apologise for the delay.",
+  "exampleDe": "Ich entschuldige mich für die Verspätung."
+ },
+ {
+  "id": "en-v391",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "übertreiben",
+  "target": "to exaggerate",
+  "example": "Don't exaggerate!",
+  "exampleDe": "Übertreib nicht!"
+ },
+ {
+  "id": "en-v392",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "plaudern",
+  "target": "to chat",
+  "example": "We chatted for hours.",
+  "exampleDe": "Wir haben stundenlang geplaudert."
+ },
+ {
+  "id": "en-v393",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "streiten",
+  "target": "to argue",
+  "example": "They argue about money all the time.",
+  "exampleDe": "Sie streiten ständig über Geld."
+ },
+ {
+  "id": "en-v394",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "der Streit",
+  "target": "argument",
+  "example": "We had a big argument.",
+  "exampleDe": "Wir hatten einen großen Streit."
+ },
+ {
+  "id": "en-v395",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "ankündigen",
+  "target": "to announce",
+  "example": "They announced their engagement.",
+  "exampleDe": "Sie haben ihre Verlobung bekannt gegeben."
+ },
+ {
+  "id": "en-v396",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "warnen",
+  "target": "to warn",
+  "example": "I warned you!",
+  "exampleDe": "Ich hab dich gewarnt!"
+ },
+ {
+  "id": "en-v397",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "loben",
+  "target": "to praise",
+  "example": "The boss praised our work.",
+  "exampleDe": "Die Chefin hat unsere Arbeit gelobt."
+ },
+ {
+  "id": "en-v398",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "kritisieren",
+  "target": "to criticise",
+  "example": "He's always criticising me.",
+  "exampleDe": "Er kritisiert mich ständig."
+ },
+ {
+  "id": "en-v399",
+  "topic": "Kommunikation",
+  "level": "B2",
+  "de": "beruhigen",
+  "target": "to reassure",
+  "example": "The doctor reassured me.",
+  "exampleDe": "Der Arzt hat mich beruhigt."
+ },
+ {
+  "id": "en-v400",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "beschleunigen",
+  "target": "to accelerate",
+  "example": "We need to accelerate the process.",
+  "exampleDe": "Wir müssen den Prozess beschleunigen."
+ },
+ {
+  "id": "en-v401",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "bewerten",
+  "target": "to assess",
+  "example": "We need to assess the risks.",
+  "exampleDe": "Wir müssen die Risiken bewerten."
+ },
+ {
+  "id": "en-v402",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "zuweisen, verteilen",
+  "target": "to allocate",
+  "example": "How should we allocate the budget?",
+  "exampleDe": "Wie sollen wir das Budget verteilen?"
+ },
+ {
+  "id": "en-v403",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "nachweisen, zeigen",
+  "target": "to demonstrate",
+  "example": "The study demonstrates a clear link.",
+  "exampleDe": "Die Studie zeigt einen klaren Zusammenhang."
+ },
+ {
+  "id": "en-v404",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "herausfinden, feststellen",
+  "target": "to determine",
+  "example": "We need to determine the cause.",
+  "exampleDe": "Wir müssen die Ursache feststellen."
+ },
+ {
+  "id": "en-v405",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "sicherstellen",
+  "target": "to ensure",
+  "example": "Please ensure the door is locked.",
+  "exampleDe": "Bitte stell sicher, dass die Tür abgeschlossen ist."
+ },
+ {
+  "id": "en-v406",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "erleichtern",
+  "target": "to facilitate",
+  "example": "The new software facilitates teamwork.",
+  "exampleDe": "Die neue Software erleichtert die Teamarbeit."
+ },
+ {
+  "id": "en-v407",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "ermitteln, erkennen",
+  "target": "to identify",
+  "example": "We've identified the problem.",
+  "exampleDe": "Wir haben das Problem erkannt."
+ },
+ {
+  "id": "en-v408",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "andeuten, implizieren",
+  "target": "to imply",
+  "example": "Are you implying I'm lying?",
+  "exampleDe": "Willst du andeuten, dass ich lüge?"
+ },
+ {
+  "id": "en-v409",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "schließen (folgern)",
+  "target": "to infer",
+  "example": "What can we infer from this?",
+  "exampleDe": "Was können wir daraus schließen?"
+ },
+ {
+  "id": "en-v410",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "beibehalten, aufrechterhalten",
+  "target": "to maintain",
+  "example": "It's hard to maintain motivation.",
+  "exampleDe": "Es ist schwer, die Motivation aufrechtzuerhalten."
+ },
+ {
+  "id": "en-v411",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "erhalten (formell)",
+  "target": "to obtain",
+  "example": "You can obtain a visa online.",
+  "exampleDe": "Ein Visum kann man online bekommen."
+ },
+ {
+  "id": "en-v412",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "verfolgen (Ziel)",
+  "target": "to pursue",
+  "example": "She's pursuing a career in law.",
+  "exampleDe": "Sie strebt eine Karriere als Juristin an."
+ },
+ {
+  "id": "en-v413",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "beseitigen",
+  "target": "to eliminate",
+  "example": "We want to eliminate unnecessary costs.",
+  "exampleDe": "Wir wollen unnötige Kosten beseitigen."
+ },
+ {
+  "id": "en-v414",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "übertreffen",
+  "target": "to exceed",
+  "example": "The results exceeded our expectations.",
+  "exampleDe": "Die Ergebnisse übertrafen unsere Erwartungen."
+ },
+ {
+  "id": "en-v415",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "hervorheben",
+  "target": "to highlight",
+  "example": "I'd like to highlight three points.",
+  "exampleDe": "Ich möchte drei Punkte hervorheben."
+ },
+ {
+  "id": "en-v416",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "betreffen, berühren",
+  "target": "to affect",
+  "example": "The strike affected thousands of travellers.",
+  "exampleDe": "Der Streik betraf Tausende Reisende."
+ },
+ {
+  "id": "en-v417",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "bewirken",
+  "target": "to bring about",
+  "example": "The internet brought about huge changes.",
+  "exampleDe": "Das Internet hat riesige Veränderungen bewirkt."
+ },
+ {
+  "id": "en-v418",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "zurückführen auf",
+  "target": "to attribute to",
+  "example": "He attributes his success to hard work.",
+  "exampleDe": "Er führt seinen Erfolg auf harte Arbeit zurück."
+ },
+ {
+  "id": "en-v419",
+  "topic": "Gehobene Verben",
+  "level": "C1",
+  "de": "einschränken",
+  "target": "to restrict",
+  "example": "Access is restricted to staff.",
+  "exampleDe": "Der Zugang ist auf Mitarbeiter beschränkt."
+ },
+ {
+  "id": "en-v420",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Herangehensweise",
+  "target": "approach",
+  "example": "We need a different approach.",
+  "exampleDe": "Wir brauchen eine andere Herangehensweise."
+ },
+ {
+  "id": "en-v421",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "der Aspekt",
+  "target": "aspect",
+  "example": "That's an important aspect.",
+  "exampleDe": "Das ist ein wichtiger Aspekt."
+ },
+ {
+  "id": "en-v422",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Annahme",
+  "target": "assumption",
+  "example": "That's a dangerous assumption.",
+  "exampleDe": "Das ist eine gefährliche Annahme."
+ },
+ {
+  "id": "en-v423",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Einschränkung",
+  "target": "limitation",
+  "example": "Every study has its limitations.",
+  "exampleDe": "Jede Studie hat ihre Grenzen."
+ },
+ {
+  "id": "en-v424",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "der Ansatz, Rahmen",
+  "target": "framework",
+  "example": "We need a clear legal framework.",
+  "exampleDe": "Wir brauchen einen klaren rechtlichen Rahmen."
+ },
+ {
+  "id": "en-v425",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Wahrnehmung",
+  "target": "perception",
+  "example": "Public perception is changing.",
+  "exampleDe": "Die öffentliche Wahrnehmung ändert sich."
+ },
+ {
+  "id": "en-v426",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Tendenz, der Trend",
+  "target": "trend",
+  "example": "It's a worrying trend.",
+  "exampleDe": "Das ist ein beunruhigender Trend."
+ },
+ {
+  "id": "en-v427",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "der Widerspruch",
+  "target": "contradiction",
+  "example": "That's a contradiction in terms.",
+  "exampleDe": "Das ist ein Widerspruch in sich."
+ },
+ {
+  "id": "en-v428",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Voraussetzung",
+  "target": "prerequisite",
+  "example": "Experience is a prerequisite.",
+  "exampleDe": "Erfahrung ist Voraussetzung."
+ },
+ {
+  "id": "en-v429",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "das Ergebnis, die Folge",
+  "target": "outcome",
+  "example": "We're happy with the outcome.",
+  "exampleDe": "Wir sind mit dem Ergebnis zufrieden."
+ },
+ {
+  "id": "en-v430",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "der Engpass",
+  "target": "bottleneck",
+  "example": "Testing is our main bottleneck.",
+  "exampleDe": "Das Testen ist unser größter Engpass."
+ },
+ {
+  "id": "en-v431",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Nachhaltigkeit",
+  "target": "sustainability",
+  "example": "Sustainability is a priority for us.",
+  "exampleDe": "Nachhaltigkeit hat für uns Priorität."
+ },
+ {
+  "id": "en-v432",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "die Rechenschaft, Verantwortlichkeit",
+  "target": "accountability",
+  "example": "There's no accountability.",
+  "exampleDe": "Niemand übernimmt Verantwortung."
+ },
+ {
+  "id": "en-v433",
+  "topic": "Gehobene Nomen",
+  "level": "C1",
+  "de": "das Dilemma",
+  "target": "dilemma",
+  "example": "I'm in a real dilemma.",
+  "exampleDe": "Ich stecke in einem echten Dilemma."
+ },
+ {
+  "id": "en-v434",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "umfassend",
+  "target": "comprehensive",
+  "example": "We offer a comprehensive service.",
+  "exampleDe": "Wir bieten einen umfassenden Service."
+ },
+ {
+  "id": "en-v435",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "entscheidend",
+  "target": "crucial",
+  "example": "Timing is crucial.",
+  "exampleDe": "Das Timing ist entscheidend."
+ },
+ {
+  "id": "en-v436",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "wesentlich",
+  "target": "essential",
+  "example": "Water is essential for life.",
+  "exampleDe": "Wasser ist lebensnotwendig."
+ },
+ {
+  "id": "en-v437",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "beträchtlich",
+  "target": "considerable",
+  "example": "It cost a considerable amount.",
+  "exampleDe": "Es hat eine beträchtliche Summe gekostet."
+ },
+ {
+  "id": "en-v438",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "zuverlässig, glaubwürdig",
+  "target": "credible",
+  "example": "Is the source credible?",
+  "exampleDe": "Ist die Quelle glaubwürdig?"
+ },
+ {
+  "id": "en-v439",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "umstritten",
+  "target": "controversial",
+  "example": "It's a controversial decision.",
+  "exampleDe": "Das ist eine umstrittene Entscheidung."
+ },
+ {
+  "id": "en-v440",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "machbar",
+  "target": "feasible",
+  "example": "Is the plan financially feasible?",
+  "exampleDe": "Ist der Plan finanziell machbar?"
+ },
+ {
+  "id": "en-v441",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "anfällig",
+  "target": "vulnerable",
+  "example": "Older people are more vulnerable.",
+  "exampleDe": "Ältere Menschen sind anfälliger."
+ },
+ {
+  "id": "en-v442",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "vorübergehend",
+  "target": "temporary",
+  "example": "It's only a temporary solution.",
+  "exampleDe": "Das ist nur eine vorübergehende Lösung."
+ },
+ {
+  "id": "en-v443",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "ausreichend",
+  "target": "sufficient",
+  "example": "Is there sufficient evidence?",
+  "exampleDe": "Gibt es ausreichend Beweise?"
+ },
+ {
+  "id": "en-v444",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "offensichtlich, deutlich",
+  "target": "apparent",
+  "example": "It soon became apparent that …",
+  "exampleDe": "Es wurde bald deutlich, dass …"
+ },
+ {
+  "id": "en-v445",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "anspruchsvoll",
+  "target": "demanding",
+  "example": "It's a very demanding job.",
+  "exampleDe": "Das ist ein sehr anspruchsvoller Job."
+ },
+ {
+  "id": "en-v446",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "widerwillig, zögerlich",
+  "target": "hesitant",
+  "example": "She seemed hesitant to agree.",
+  "exampleDe": "Sie schien zögerlich zuzustimmen."
+ },
+ {
+  "id": "en-v447",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "gründlich",
+  "target": "thorough",
+  "example": "Thanks for the thorough feedback.",
+  "exampleDe": "Danke für das gründliche Feedback."
+ },
+ {
+  "id": "en-v448",
+  "topic": "Gehobene Adjektive",
+  "level": "C1",
+  "de": "nicht zu unterschätzen",
+  "target": "not to be underestimated",
+  "example": "The risk is not to be underestimated.",
+  "exampleDe": "Das Risiko ist nicht zu unterschätzen."
  }
 ]
