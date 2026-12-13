@@ -9727,5 +9727,2291 @@
   "target": "rifare il letto",
   "example": "Rifai il letto!",
   "exampleDe": "Mach dein Bett!"
+ },
+ {
+  "id": "it-v1082",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "ansioso, ängstlich",
+  "target": "ansioso",
+  "example": "È ansioso prima degli esami.",
+  "exampleDe": "Er ist vor Prüfungen ängstlich."
+ },
+ {
+  "id": "it-v1083",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "ruhig, gelassen",
+  "target": "calmo",
+  "example": "Resta calmo!",
+  "exampleDe": "Bleib ruhig!"
+ },
+ {
+  "id": "it-v1084",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "schüchtern",
+  "target": "timido",
+  "example": "Da bambino ero molto timido.",
+  "exampleDe": "Als Kind war ich sehr schüchtern."
+ },
+ {
+  "id": "it-v1085",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "großzügig",
+  "target": "generoso",
+  "example": "Sei troppo generoso.",
+  "exampleDe": "Du bist zu großzügig."
+ },
+ {
+  "id": "it-v1086",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "geizig",
+  "target": "avaro",
+  "example": "Non essere avaro!",
+  "exampleDe": "Sei nicht geizig!"
+ },
+ {
+  "id": "it-v1087",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "faul",
+  "target": "pigro",
+  "example": "Oggi mi sento pigro.",
+  "exampleDe": "Heute fühle ich mich faul."
+ },
+ {
+  "id": "it-v1088",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "fleißig",
+  "target": "diligente",
+  "example": "È uno studente diligente.",
+  "exampleDe": "Er ist ein fleißiger Student."
+ },
+ {
+  "id": "it-v1089",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "stur",
+  "target": "testardo",
+  "example": "Mio padre è testardo.",
+  "exampleDe": "Mein Vater ist stur."
+ },
+ {
+  "id": "it-v1090",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "geduldig",
+  "target": "paziente",
+  "example": "Devi essere paziente.",
+  "exampleDe": "Du musst geduldig sein."
+ },
+ {
+  "id": "it-v1091",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "ungeduldig",
+  "target": "impaziente",
+  "example": "Non essere impaziente.",
+  "exampleDe": "Sei nicht ungeduldig."
+ },
+ {
+  "id": "it-v1092",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "höflich",
+  "target": "educato",
+  "example": "È un ragazzo molto educato.",
+  "exampleDe": "Er ist ein sehr höflicher Junge."
+ },
+ {
+  "id": "it-v1093",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "unhöflich",
+  "target": "maleducato",
+  "example": "Che maleducato!",
+  "exampleDe": "Wie unhöflich!"
+ },
+ {
+  "id": "it-v1094",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "lustig, witzig",
+  "target": "spiritoso",
+  "example": "Il tuo amico è spiritoso.",
+  "exampleDe": "Dein Freund ist witzig."
+ },
+ {
+  "id": "it-v1095",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "ernst",
+  "target": "serio",
+  "example": "Parlo sul serio.",
+  "exampleDe": "Ich meine es ernst."
+ },
+ {
+  "id": "it-v1096",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "neugierig",
+  "target": "curioso",
+  "example": "Sono curioso di sapere com'è andata.",
+  "exampleDe": "Ich bin gespannt, wie es lief."
+ },
+ {
+  "id": "it-v1097",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "ehrgeizig",
+  "target": "ambizioso",
+  "example": "È una donna ambiziosa.",
+  "exampleDe": "Sie ist eine ehrgeizige Frau."
+ },
+ {
+  "id": "it-v1098",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "zuverlässig",
+  "target": "affidabile",
+  "example": "È una persona affidabile.",
+  "exampleDe": "Sie ist eine zuverlässige Person."
+ },
+ {
+  "id": "it-v1099",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "egoistisch",
+  "target": "egoista",
+  "example": "Non essere egoista.",
+  "exampleDe": "Sei nicht egoistisch."
+ },
+ {
+  "id": "it-v1100",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "erleichtert",
+  "target": "sollevato",
+  "example": "Sono sollevato che sia finita.",
+  "exampleDe": "Ich bin erleichtert, dass es vorbei ist."
+ },
+ {
+  "id": "it-v1101",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "überrascht",
+  "target": "sorpreso",
+  "example": "Sono rimasto sorpreso.",
+  "exampleDe": "Ich war überrascht."
+ },
+ {
+  "id": "it-v1102",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "verwirrt",
+  "target": "confuso",
+  "example": "Sono un po' confuso.",
+  "exampleDe": "Ich bin etwas verwirrt."
+ },
+ {
+  "id": "it-v1103",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "einsam",
+  "target": "solo, solitario",
+  "example": "Si sente solo.",
+  "exampleDe": "Er fühlt sich einsam."
+ },
+ {
+  "id": "it-v1104",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "besorgt",
+  "target": "preoccupato",
+  "example": "Sono preoccupato per te.",
+  "exampleDe": "Ich mache mir Sorgen um dich."
+ },
+ {
+  "id": "it-v1105",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "wütend",
+  "target": "arrabbiato",
+  "example": "Perché sei arrabbiato?",
+  "exampleDe": "Warum bist du wütend?"
+ },
+ {
+  "id": "it-v1106",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "gelangweilt",
+  "target": "annoiato",
+  "example": "I bambini sono annoiati.",
+  "exampleDe": "Die Kinder langweilen sich."
+ },
+ {
+  "id": "it-v1107",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "aufgeregt, gespannt",
+  "target": "emozionato",
+  "example": "Sono emozionato per il viaggio.",
+  "exampleDe": "Ich bin aufgeregt wegen der Reise."
+ },
+ {
+  "id": "it-v1108",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Angst",
+  "target": "la paura",
+  "example": "Ho paura del buio.",
+  "exampleDe": "Ich habe Angst vor der Dunkelheit."
+ },
+ {
+  "id": "it-v1109",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Freude",
+  "target": "la gioia",
+  "example": "Che gioia vederti!",
+  "exampleDe": "Was für eine Freude, dich zu sehen!"
+ },
+ {
+  "id": "it-v1110",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Traurigkeit",
+  "target": "la tristezza",
+  "example": "Non riesce a nascondere la tristezza.",
+  "exampleDe": "Er kann seine Traurigkeit nicht verbergen."
+ },
+ {
+  "id": "it-v1111",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Wut",
+  "target": "la rabbia",
+  "example": "Ho provato tanta rabbia.",
+  "exampleDe": "Ich habe große Wut gespürt."
+ },
+ {
+  "id": "it-v1112",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Geduld",
+  "target": "la pazienza",
+  "example": "Ci vuole pazienza.",
+  "exampleDe": "Dafür braucht man Geduld."
+ },
+ {
+  "id": "it-v1113",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "das Gefühl",
+  "target": "il sentimento",
+  "example": "È un sentimento strano.",
+  "exampleDe": "Das ist ein seltsames Gefühl."
+ },
+ {
+  "id": "it-v1114",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "der Charakter",
+  "target": "il carattere",
+  "example": "Ha un buon carattere.",
+  "exampleDe": "Er hat einen guten Charakter."
+ },
+ {
+  "id": "it-v1115",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Laune",
+  "target": "l'umore",
+  "example": "Oggi sono di buon umore.",
+  "exampleDe": "Heute bin ich gut gelaunt."
+ },
+ {
+  "id": "it-v1116",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "die Freundschaft",
+  "target": "l'amicizia",
+  "example": "La nostra amicizia è importante.",
+  "exampleDe": "Unsere Freundschaft ist wichtig."
+ },
+ {
+  "id": "it-v1117",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "vermissen",
+  "target": "sentire la mancanza di",
+  "example": "Sento la mancanza di casa.",
+  "exampleDe": "Ich vermisse mein Zuhause."
+ },
+ {
+  "id": "it-v1118",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "sich verlieben in",
+  "target": "innamorarsi di",
+  "example": "Si è innamorato di lei.",
+  "exampleDe": "Er hat sich in sie verliebt."
+ },
+ {
+  "id": "it-v1119",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "sich beruhigen",
+  "target": "tranquillizzarsi",
+  "example": "Tranquillizzati, va tutto bene.",
+  "exampleDe": "Beruhig dich, alles ist gut."
+ },
+ {
+  "id": "it-v1120",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "sich freuen über",
+  "target": "rallegrarsi di",
+  "example": "Mi rallegro del tuo successo.",
+  "exampleDe": "Ich freue mich über deinen Erfolg."
+ },
+ {
+  "id": "it-v1121",
+  "topic": "Gefühle & Charakter",
+  "level": "B1",
+  "de": "lächeln",
+  "target": "sorridere",
+  "example": "Sorridi sempre.",
+  "exampleDe": "Er lächelt immer."
+ },
+ {
+  "id": "it-v1122",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Grippe",
+  "target": "l'influenza",
+  "example": "Ho preso l'influenza.",
+  "exampleDe": "Ich habe die Grippe bekommen."
+ },
+ {
+  "id": "it-v1123",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Sirup, Hustensaft",
+  "target": "lo sciroppo",
+  "example": "Prendi lo sciroppo per la tosse.",
+  "exampleDe": "Nimm den Hustensaft."
+ },
+ {
+  "id": "it-v1124",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "das Rezept (Arzt)",
+  "target": "la ricetta medica",
+  "example": "Serve la ricetta medica.",
+  "exampleDe": "Man braucht ein Rezept."
+ },
+ {
+  "id": "it-v1125",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Spritze",
+  "target": "l'iniezione",
+  "example": "Mi hanno fatto un'iniezione.",
+  "exampleDe": "Ich habe eine Spritze bekommen."
+ },
+ {
+  "id": "it-v1126",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Impfung",
+  "target": "il vaccino",
+  "example": "Hai fatto il vaccino?",
+  "exampleDe": "Hast du dich impfen lassen?"
+ },
+ {
+  "id": "it-v1127",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Verletzung",
+  "target": "la ferita",
+  "example": "È una piccola ferita.",
+  "exampleDe": "Es ist eine kleine Verletzung."
+ },
+ {
+  "id": "it-v1128",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "brechen (Knochen)",
+  "target": "rompersi",
+  "example": "Si è rotto una gamba.",
+  "exampleDe": "Er hat sich ein Bein gebrochen."
+ },
+ {
+  "id": "it-v1129",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "verstauchen",
+  "target": "slogarsi",
+  "example": "Mi sono slogato la caviglia.",
+  "exampleDe": "Ich habe mir den Knöchel verstaucht."
+ },
+ {
+  "id": "it-v1130",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Knöchel",
+  "target": "la caviglia",
+  "example": "Mi fa male la caviglia.",
+  "exampleDe": "Mir tut der Knöchel weh."
+ },
+ {
+  "id": "it-v1131",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "das Handgelenk",
+  "target": "il polso",
+  "example": "Ha il polso fasciato.",
+  "exampleDe": "Er hat das Handgelenk verbunden."
+ },
+ {
+  "id": "it-v1132",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Ellbogen",
+  "target": "il gomito",
+  "example": "Ho battuto il gomito.",
+  "exampleDe": "Ich habe mir den Ellbogen gestoßen."
+ },
+ {
+  "id": "it-v1133",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Hals (Kehle)",
+  "target": "la gola",
+  "example": "Ho la gola secca.",
+  "exampleDe": "Ich habe einen trockenen Hals."
+ },
+ {
+  "id": "it-v1134",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Brust",
+  "target": "il petto",
+  "example": "Ho un dolore al petto.",
+  "exampleDe": "Ich habe Schmerzen in der Brust."
+ },
+ {
+  "id": "it-v1135",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Lunge",
+  "target": "i polmoni",
+  "example": "Il fumo fa male ai polmoni.",
+  "exampleDe": "Rauchen schadet der Lunge."
+ },
+ {
+  "id": "it-v1136",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Knochen",
+  "target": "l'osso (Pl. le ossa)",
+  "example": "Mi fanno male le ossa.",
+  "exampleDe": "Mir tun die Knochen weh."
+ },
+ {
+  "id": "it-v1137",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Muskel",
+  "target": "il muscolo",
+  "example": "Ho i muscoli stanchi.",
+  "exampleDe": "Meine Muskeln sind müde."
+ },
+ {
+  "id": "it-v1138",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Haut (Ausschlag)",
+  "target": "l'eruzione cutanea",
+  "example": "Ho un'eruzione cutanea.",
+  "exampleDe": "Ich habe einen Hautausschlag."
+ },
+ {
+  "id": "it-v1139",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "jucken",
+  "target": "prudere",
+  "example": "Mi prude il braccio.",
+  "exampleDe": "Mein Arm juckt."
+ },
+ {
+  "id": "it-v1140",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "bluten",
+  "target": "sanguinare",
+  "example": "Ti sanguina il naso.",
+  "exampleDe": "Deine Nase blutet."
+ },
+ {
+  "id": "it-v1141",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "sich übergeben",
+  "target": "vomitare",
+  "example": "Ho vomitato tutta la notte.",
+  "exampleDe": "Ich habe mich die ganze Nacht übergeben."
+ },
+ {
+  "id": "it-v1142",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Schwindel",
+  "target": "il capogiro",
+  "example": "Ho un capogiro.",
+  "exampleDe": "Mir ist schwindelig."
+ },
+ {
+  "id": "it-v1143",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Übelkeit",
+  "target": "la nausea",
+  "example": "Ho la nausea.",
+  "exampleDe": "Mir ist übel."
+ },
+ {
+  "id": "it-v1144",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Durchfall",
+  "target": "la diarrea",
+  "example": "Ha la diarrea da due giorni.",
+  "exampleDe": "Er hat seit zwei Tagen Durchfall."
+ },
+ {
+  "id": "it-v1145",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Blutdruck",
+  "target": "la pressione",
+  "example": "Ho la pressione alta.",
+  "exampleDe": "Ich habe hohen Blutdruck."
+ },
+ {
+  "id": "it-v1146",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Diät",
+  "target": "la dieta",
+  "example": "Sono a dieta.",
+  "exampleDe": "Ich mache eine Diät."
+ },
+ {
+  "id": "it-v1147",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "das Gewicht",
+  "target": "il peso",
+  "example": "Ho perso peso.",
+  "exampleDe": "Ich habe abgenommen."
+ },
+ {
+  "id": "it-v1148",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Krankenwagen",
+  "target": "l'ambulanza",
+  "example": "Chiamate un'ambulanza!",
+  "exampleDe": "Ruft einen Krankenwagen!"
+ },
+ {
+  "id": "it-v1149",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "der Patient",
+  "target": "il paziente",
+  "example": "Il paziente sta meglio.",
+  "exampleDe": "Dem Patienten geht es besser."
+ },
+ {
+  "id": "it-v1150",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Sprechstunde",
+  "target": "l'orario di visita",
+  "example": "Qual è l'orario di visita?",
+  "exampleDe": "Wann ist Sprechstunde?"
+ },
+ {
+  "id": "it-v1151",
+  "topic": "Gesundheit",
+  "level": "B1",
+  "de": "die Krankenversicherung",
+  "target": "l'assicurazione sanitaria",
+  "example": "Hai l'assicurazione sanitaria?",
+  "exampleDe": "Hast du eine Krankenversicherung?"
+ },
+ {
+  "id": "it-v1152",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Natur",
+  "target": "la natura",
+  "example": "Amo la natura.",
+  "exampleDe": "Ich liebe die Natur."
+ },
+ {
+  "id": "it-v1153",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Tal",
+  "target": "la valle",
+  "example": "La valle è molto verde.",
+  "exampleDe": "Das Tal ist sehr grün."
+ },
+ {
+  "id": "it-v1154",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Gipfel",
+  "target": "la cima",
+  "example": "Siamo arrivati in cima.",
+  "exampleDe": "Wir sind auf dem Gipfel angekommen."
+ },
+ {
+  "id": "it-v1155",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der (große) Wald",
+  "target": "la foresta",
+  "example": "Ci siamo persi nella foresta.",
+  "exampleDe": "Wir haben uns im Wald verirrt."
+ },
+ {
+  "id": "it-v1156",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Küste",
+  "target": "la costa",
+  "example": "La costa ligure è bellissima.",
+  "exampleDe": "Die ligurische Küste ist wunderschön."
+ },
+ {
+  "id": "it-v1157",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Welle",
+  "target": "l'onda",
+  "example": "Oggi ci sono onde alte.",
+  "exampleDe": "Heute gibt es hohe Wellen."
+ },
+ {
+  "id": "it-v1158",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Stein",
+  "target": "la pietra",
+  "example": "La casa è di pietra.",
+  "exampleDe": "Das Haus ist aus Stein."
+ },
+ {
+  "id": "it-v1159",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Erde (Boden)",
+  "target": "la terra",
+  "example": "La terra è bagnata.",
+  "exampleDe": "Die Erde ist nass."
+ },
+ {
+  "id": "it-v1160",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Gras",
+  "target": "l'erba",
+  "example": "Non calpestare l'erba.",
+  "exampleDe": "Nicht den Rasen betreten."
+ },
+ {
+  "id": "it-v1161",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Blatt",
+  "target": "la foglia",
+  "example": "In autunno cadono le foglie.",
+  "exampleDe": "Im Herbst fallen die Blätter."
+ },
+ {
+  "id": "it-v1162",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Stern",
+  "target": "la stella",
+  "example": "Stanotte si vedono le stelle.",
+  "exampleDe": "Heute Nacht sieht man die Sterne."
+ },
+ {
+  "id": "it-v1163",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Mond",
+  "target": "la luna",
+  "example": "C'è la luna piena.",
+  "exampleDe": "Es ist Vollmond."
+ },
+ {
+  "id": "it-v1164",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Sonnenaufgang",
+  "target": "l'alba",
+  "example": "Ci siamo alzati all'alba.",
+  "exampleDe": "Wir sind bei Sonnenaufgang aufgestanden."
+ },
+ {
+  "id": "it-v1165",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Regen",
+  "target": "la pioggia",
+  "example": "Che pioggia oggi!",
+  "exampleDe": "Was für ein Regen heute!"
+ },
+ {
+  "id": "it-v1166",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Blitz",
+  "target": "il fulmine",
+  "example": "È caduto un fulmine.",
+  "exampleDe": "Ein Blitz hat eingeschlagen."
+ },
+ {
+  "id": "it-v1167",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Donner",
+  "target": "il tuono",
+  "example": "Hai sentito il tuono?",
+  "exampleDe": "Hast du den Donner gehört?"
+ },
+ {
+  "id": "it-v1168",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Eis",
+  "target": "il ghiaccio",
+  "example": "Attenzione al ghiaccio sulla strada.",
+  "exampleDe": "Vorsicht, Glatteis auf der Straße."
+ },
+ {
+  "id": "it-v1169",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Wettervorhersage",
+  "target": "le previsioni del tempo",
+  "example": "Hai visto le previsioni del tempo?",
+  "exampleDe": "Hast du die Wettervorhersage gesehen?"
+ },
+ {
+  "id": "it-v1170",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "sonnig",
+  "target": "soleggiato",
+  "example": "Domani sarà soleggiato.",
+  "exampleDe": "Morgen wird es sonnig."
+ },
+ {
+  "id": "it-v1171",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "windig",
+  "target": "ventoso",
+  "example": "È una giornata ventosa.",
+  "exampleDe": "Es ist ein windiger Tag."
+ },
+ {
+  "id": "it-v1172",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Klima",
+  "target": "il clima",
+  "example": "Il clima è mite.",
+  "exampleDe": "Das Klima ist mild."
+ },
+ {
+  "id": "it-v1173",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Tier",
+  "target": "l'animale",
+  "example": "Ami gli animali?",
+  "exampleDe": "Magst du Tiere?"
+ },
+ {
+  "id": "it-v1174",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Goldfisch",
+  "target": "il pesce rosso",
+  "example": "Ho un pesce rosso.",
+  "exampleDe": "Ich habe einen Goldfisch."
+ },
+ {
+  "id": "it-v1175",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Biene",
+  "target": "l'ape",
+  "example": "Un'ape mi ha punto.",
+  "exampleDe": "Eine Biene hat mich gestochen."
+ },
+ {
+  "id": "it-v1176",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Ameise",
+  "target": "la formica",
+  "example": "Ci sono formiche in cucina.",
+  "exampleDe": "In der Küche sind Ameisen."
+ },
+ {
+  "id": "it-v1177",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Schmetterling",
+  "target": "la farfalla",
+  "example": "Che bella farfalla!",
+  "exampleDe": "Was für ein schöner Schmetterling!"
+ },
+ {
+  "id": "it-v1178",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Schlange",
+  "target": "il serpente",
+  "example": "Hai paura dei serpenti?",
+  "exampleDe": "Hast du Angst vor Schlangen?"
+ },
+ {
+  "id": "it-v1179",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "der Wolf",
+  "target": "il lupo",
+  "example": "Nei boschi ci sono i lupi.",
+  "exampleDe": "In den Wäldern gibt es Wölfe."
+ },
+ {
+  "id": "it-v1180",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "die Ente",
+  "target": "l'anatra",
+  "example": "Le anatre nuotano nel lago.",
+  "exampleDe": "Die Enten schwimmen im See."
+ },
+ {
+  "id": "it-v1181",
+  "topic": "Natur & Wetter",
+  "level": "B1",
+  "de": "das Huhn",
+  "target": "la gallina",
+  "example": "Le galline fanno le uova.",
+  "exampleDe": "Die Hühner legen Eier."
+ },
+ {
+  "id": "it-v1182",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Wirtschaft",
+  "target": "l'economia",
+  "example": "L'economia sta crescendo.",
+  "exampleDe": "Die Wirtschaft wächst."
+ },
+ {
+  "id": "it-v1183",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "das Unternehmen",
+  "target": "l'impresa",
+  "example": "Ha fondato un'impresa.",
+  "exampleDe": "Er hat ein Unternehmen gegründet."
+ },
+ {
+  "id": "it-v1184",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Unternehmer",
+  "target": "l'imprenditore",
+  "example": "È un imprenditore di successo.",
+  "exampleDe": "Er ist ein erfolgreicher Unternehmer."
+ },
+ {
+  "id": "it-v1185",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Arbeitgeber",
+  "target": "il datore di lavoro",
+  "example": "Il mio datore di lavoro è comprensivo.",
+  "exampleDe": "Mein Arbeitgeber ist verständnisvoll."
+ },
+ {
+  "id": "it-v1186",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Arbeitnehmer",
+  "target": "il dipendente",
+  "example": "L'azienda ha cento dipendenti.",
+  "exampleDe": "Die Firma hat hundert Angestellte."
+ },
+ {
+  "id": "it-v1187",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Beförderung",
+  "target": "la promozione",
+  "example": "Ha ottenuto una promozione.",
+  "exampleDe": "Sie wurde befördert."
+ },
+ {
+  "id": "it-v1188",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Gehaltserhöhung",
+  "target": "l'aumento di stipendio",
+  "example": "Ho chiesto un aumento di stipendio.",
+  "exampleDe": "Ich habe um eine Gehaltserhöhung gebeten."
+ },
+ {
+  "id": "it-v1189",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Überstunden",
+  "target": "gli straordinari",
+  "example": "Faccio molti straordinari.",
+  "exampleDe": "Ich mache viele Überstunden."
+ },
+ {
+  "id": "it-v1190",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Schicht",
+  "target": "il turno",
+  "example": "Lavoro il turno di notte.",
+  "exampleDe": "Ich arbeite in der Nachtschicht."
+ },
+ {
+  "id": "it-v1191",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Probezeit",
+  "target": "il periodo di prova",
+  "example": "Sono ancora in periodo di prova.",
+  "exampleDe": "Ich bin noch in der Probezeit."
+ },
+ {
+  "id": "it-v1192",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "befristet",
+  "target": "a tempo determinato",
+  "example": "Ho un contratto a tempo determinato.",
+  "exampleDe": "Ich habe einen befristeten Vertrag."
+ },
+ {
+  "id": "it-v1193",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "unbefristet",
+  "target": "a tempo indeterminato",
+  "example": "Finalmente un posto a tempo indeterminato.",
+  "exampleDe": "Endlich eine unbefristete Stelle."
+ },
+ {
+  "id": "it-v1194",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Selbstständige",
+  "target": "il libero professionista",
+  "example": "Lavoro come libero professionista.",
+  "exampleDe": "Ich arbeite freiberuflich."
+ },
+ {
+  "id": "it-v1195",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "kündigen (entlassen)",
+  "target": "licenziare",
+  "example": "L'hanno licenziato.",
+  "exampleDe": "Man hat ihn entlassen."
+ },
+ {
+  "id": "it-v1196",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "einstellen (Personal)",
+  "target": "assumere",
+  "example": "Stanno assumendo personale.",
+  "exampleDe": "Sie stellen Personal ein."
+ },
+ {
+  "id": "it-v1197",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Bewerbung",
+  "target": "la candidatura",
+  "example": "Ho inviato la mia candidatura.",
+  "exampleDe": "Ich habe meine Bewerbung geschickt."
+ },
+ {
+  "id": "it-v1198",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Fähigkeit",
+  "target": "la competenza",
+  "example": "Servono competenze digitali.",
+  "exampleDe": "Man braucht digitale Kompetenzen."
+ },
+ {
+  "id": "it-v1199",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Erfahrung (Berufs-)",
+  "target": "l'esperienza lavorativa",
+  "example": "Ho dieci anni di esperienza lavorativa.",
+  "exampleDe": "Ich habe zehn Jahre Berufserfahrung."
+ },
+ {
+  "id": "it-v1200",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Kunde",
+  "target": "il cliente",
+  "example": "Il cliente ha sempre ragione.",
+  "exampleDe": "Der Kunde hat immer recht."
+ },
+ {
+  "id": "it-v1201",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Lieferant",
+  "target": "il fornitore",
+  "example": "Abbiamo cambiato fornitore.",
+  "exampleDe": "Wir haben den Lieferanten gewechselt."
+ },
+ {
+  "id": "it-v1202",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Umsatz",
+  "target": "il fatturato",
+  "example": "Il fatturato è aumentato.",
+  "exampleDe": "Der Umsatz ist gestiegen."
+ },
+ {
+  "id": "it-v1203",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Gewinn",
+  "target": "il guadagno",
+  "example": "Il guadagno è stato basso.",
+  "exampleDe": "Der Gewinn war niedrig."
+ },
+ {
+  "id": "it-v1204",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Verlust",
+  "target": "la perdita",
+  "example": "L'azienda è in perdita.",
+  "exampleDe": "Die Firma macht Verlust."
+ },
+ {
+  "id": "it-v1205",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Investition",
+  "target": "l'investimento",
+  "example": "È un buon investimento.",
+  "exampleDe": "Das ist eine gute Investition."
+ },
+ {
+  "id": "it-v1206",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Arbeitsmarkt",
+  "target": "il mercato del lavoro",
+  "example": "Il mercato del lavoro è difficile.",
+  "exampleDe": "Der Arbeitsmarkt ist schwierig."
+ },
+ {
+  "id": "it-v1207",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Konkurrenz",
+  "target": "la concorrenza",
+  "example": "La concorrenza è forte.",
+  "exampleDe": "Die Konkurrenz ist stark."
+ },
+ {
+  "id": "it-v1208",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Preis",
+  "target": "il prezzo",
+  "example": "I prezzi sono saliti.",
+  "exampleDe": "Die Preise sind gestiegen."
+ },
+ {
+  "id": "it-v1209",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Inflation",
+  "target": "l'inflazione",
+  "example": "L'inflazione è al 3%.",
+  "exampleDe": "Die Inflation liegt bei 3 %."
+ },
+ {
+  "id": "it-v1210",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "das Darlehen",
+  "target": "il prestito",
+  "example": "Ho chiesto un prestito alla banca.",
+  "exampleDe": "Ich habe die Bank um einen Kredit gebeten."
+ },
+ {
+  "id": "it-v1211",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Hypothek",
+  "target": "il mutuo",
+  "example": "Stiamo pagando il mutuo.",
+  "exampleDe": "Wir zahlen die Hypothek ab."
+ },
+ {
+  "id": "it-v1212",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Schulden",
+  "target": "i debiti",
+  "example": "Ha molti debiti.",
+  "exampleDe": "Er hat viele Schulden."
+ },
+ {
+  "id": "it-v1213",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "das Girokonto",
+  "target": "il conto corrente",
+  "example": "Ho aperto un conto corrente.",
+  "exampleDe": "Ich habe ein Girokonto eröffnet."
+ },
+ {
+  "id": "it-v1214",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "überweisen",
+  "target": "fare un bonifico",
+  "example": "Ti faccio un bonifico domani.",
+  "exampleDe": "Ich überweise dir morgen das Geld."
+ },
+ {
+  "id": "it-v1215",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "abheben (Geld)",
+  "target": "prelevare",
+  "example": "Devo prelevare al bancomat.",
+  "exampleDe": "Ich muss am Automaten Geld abheben."
+ },
+ {
+  "id": "it-v1216",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Geldautomat",
+  "target": "il bancomat",
+  "example": "Dov'è un bancomat?",
+  "exampleDe": "Wo ist ein Geldautomat?"
+ },
+ {
+  "id": "it-v1217",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Quittung, der Kassenbon",
+  "target": "lo scontrino",
+  "example": "Mi dà lo scontrino?",
+  "exampleDe": "Geben Sie mir den Kassenbon?"
+ },
+ {
+  "id": "it-v1218",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Versicherung",
+  "target": "l'assicurazione",
+  "example": "L'assicurazione copre i danni.",
+  "exampleDe": "Die Versicherung deckt die Schäden."
+ },
+ {
+  "id": "it-v1219",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "der Schaden",
+  "target": "il danno",
+  "example": "Il danno è grave.",
+  "exampleDe": "Der Schaden ist groß."
+ },
+ {
+  "id": "it-v1220",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "die Tagesordnung",
+  "target": "l'ordine del giorno",
+  "example": "Cosa c'è all'ordine del giorno?",
+  "exampleDe": "Was steht auf der Tagesordnung?"
+ },
+ {
+  "id": "it-v1221",
+  "topic": "Arbeit & Wirtschaft",
+  "level": "B2",
+  "de": "das Projekt",
+  "target": "il progetto",
+  "example": "Il progetto è in ritardo.",
+  "exampleDe": "Das Projekt ist im Verzug."
+ },
+ {
+  "id": "it-v1222",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Bürger (Staat)",
+  "target": "la cittadinanza",
+  "example": "Ha la cittadinanza italiana.",
+  "exampleDe": "Er hat die italienische Staatsbürgerschaft."
+ },
+ {
+  "id": "it-v1223",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Staat",
+  "target": "lo Stato",
+  "example": "Lo Stato deve aiutare.",
+  "exampleDe": "Der Staat muss helfen."
+ },
+ {
+  "id": "it-v1224",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Demokratie",
+  "target": "la democrazia",
+  "example": "La democrazia è fragile.",
+  "exampleDe": "Die Demokratie ist zerbrechlich."
+ },
+ {
+  "id": "it-v1225",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "das Parlament",
+  "target": "il Parlamento",
+  "example": "Il Parlamento ha approvato la legge.",
+  "exampleDe": "Das Parlament hat das Gesetz verabschiedet."
+ },
+ {
+  "id": "it-v1226",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Minister",
+  "target": "il ministro",
+  "example": "Il ministro ha parlato oggi.",
+  "exampleDe": "Der Minister hat heute gesprochen."
+ },
+ {
+  "id": "it-v1227",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Ministerpräsident",
+  "target": "il presidente del Consiglio",
+  "example": "Il presidente del Consiglio è in visita.",
+  "exampleDe": "Der Ministerpräsident ist zu Besuch."
+ },
+ {
+  "id": "it-v1228",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Wahl (Stimme)",
+  "target": "il voto",
+  "example": "Ogni voto conta.",
+  "exampleDe": "Jede Stimme zählt."
+ },
+ {
+  "id": "it-v1229",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Kandidat",
+  "target": "il candidato",
+  "example": "Quale candidato preferisci?",
+  "exampleDe": "Welchen Kandidaten bevorzugst du?"
+ },
+ {
+  "id": "it-v1230",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Mehrheit",
+  "target": "la maggioranza",
+  "example": "La maggioranza è d'accordo.",
+  "exampleDe": "Die Mehrheit ist einverstanden."
+ },
+ {
+  "id": "it-v1231",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Minderheit",
+  "target": "la minoranza",
+  "example": "È una minoranza linguistica.",
+  "exampleDe": "Es ist eine sprachliche Minderheit."
+ },
+ {
+  "id": "it-v1232",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Reform",
+  "target": "la riforma",
+  "example": "Serve una riforma della scuola.",
+  "exampleDe": "Es braucht eine Schulreform."
+ },
+ {
+  "id": "it-v1233",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "das Recht",
+  "target": "il diritto",
+  "example": "È un tuo diritto.",
+  "exampleDe": "Das ist dein Recht."
+ },
+ {
+  "id": "it-v1234",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Pflicht",
+  "target": "il dovere",
+  "example": "Votare è un dovere.",
+  "exampleDe": "Wählen ist eine Pflicht."
+ },
+ {
+  "id": "it-v1235",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Freiheit",
+  "target": "la libertà",
+  "example": "La libertà di stampa è importante.",
+  "exampleDe": "Die Pressefreiheit ist wichtig."
+ },
+ {
+  "id": "it-v1236",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Gerechtigkeit",
+  "target": "la giustizia",
+  "example": "Chiedono giustizia.",
+  "exampleDe": "Sie fordern Gerechtigkeit."
+ },
+ {
+  "id": "it-v1237",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "das Gericht",
+  "target": "il tribunale",
+  "example": "Il caso va in tribunale.",
+  "exampleDe": "Der Fall geht vor Gericht."
+ },
+ {
+  "id": "it-v1238",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Richter",
+  "target": "il giudice",
+  "example": "Il giudice ha deciso.",
+  "exampleDe": "Der Richter hat entschieden."
+ },
+ {
+  "id": "it-v1239",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "das Verbrechen",
+  "target": "il crimine",
+  "example": "Il crimine è in calo.",
+  "exampleDe": "Die Kriminalität geht zurück."
+ },
+ {
+  "id": "it-v1240",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Dieb",
+  "target": "il ladro",
+  "example": "Hanno preso il ladro.",
+  "exampleDe": "Sie haben den Dieb gefasst."
+ },
+ {
+  "id": "it-v1241",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Strafe",
+  "target": "la multa",
+  "example": "Ho preso una multa.",
+  "exampleDe": "Ich habe einen Strafzettel bekommen."
+ },
+ {
+  "id": "it-v1242",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Zeuge",
+  "target": "il testimone",
+  "example": "C'erano testimoni?",
+  "exampleDe": "Gab es Zeugen?"
+ },
+ {
+  "id": "it-v1243",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Armut",
+  "target": "la povertà",
+  "example": "La povertà è aumentata.",
+  "exampleDe": "Die Armut hat zugenommen."
+ },
+ {
+  "id": "it-v1244",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Reichtum",
+  "target": "la ricchezza",
+  "example": "La ricchezza è mal distribuita.",
+  "exampleDe": "Der Reichtum ist ungleich verteilt."
+ },
+ {
+  "id": "it-v1245",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Bevölkerung",
+  "target": "la popolazione",
+  "example": "La popolazione invecchia.",
+  "exampleDe": "Die Bevölkerung altert."
+ },
+ {
+  "id": "it-v1246",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Gemeinschaft",
+  "target": "la comunità",
+  "example": "Siamo una piccola comunità.",
+  "exampleDe": "Wir sind eine kleine Gemeinschaft."
+ },
+ {
+  "id": "it-v1247",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Generation",
+  "target": "la generazione",
+  "example": "La mia generazione è diversa.",
+  "exampleDe": "Meine Generation ist anders."
+ },
+ {
+  "id": "it-v1248",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "das Vorurteil",
+  "target": "il pregiudizio",
+  "example": "Dobbiamo superare i pregiudizi.",
+  "exampleDe": "Wir müssen Vorurteile überwinden."
+ },
+ {
+  "id": "it-v1249",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Integration",
+  "target": "l'integrazione",
+  "example": "L'integrazione richiede tempo.",
+  "exampleDe": "Integration braucht Zeit."
+ },
+ {
+  "id": "it-v1250",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "der Flüchtling",
+  "target": "il rifugiato",
+  "example": "Hanno accolto molti rifugiati.",
+  "exampleDe": "Sie haben viele Flüchtlinge aufgenommen."
+ },
+ {
+  "id": "it-v1251",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Demonstration",
+  "target": "la manifestazione",
+  "example": "C'è una manifestazione in centro.",
+  "exampleDe": "Im Zentrum gibt es eine Demonstration."
+ },
+ {
+  "id": "it-v1252",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "protestieren",
+  "target": "protestare",
+  "example": "Gli studenti protestano.",
+  "exampleDe": "Die Studenten protestieren."
+ },
+ {
+  "id": "it-v1253",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Freiwilligenarbeit",
+  "target": "il volontariato",
+  "example": "Fa volontariato in ospedale.",
+  "exampleDe": "Er macht Freiwilligenarbeit im Krankenhaus."
+ },
+ {
+  "id": "it-v1254",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Bildung",
+  "target": "l'istruzione",
+  "example": "L'istruzione è gratuita.",
+  "exampleDe": "Die Bildung ist kostenlos."
+ },
+ {
+  "id": "it-v1255",
+  "topic": "Gesellschaft & Politik",
+  "level": "B2",
+  "de": "die Gesundheitsversorgung",
+  "target": "la sanità",
+  "example": "La sanità pubblica è importante.",
+  "exampleDe": "Das öffentliche Gesundheitswesen ist wichtig."
+ },
+ {
+  "id": "it-v1256",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "der Klimawandel",
+  "target": "il cambiamento climatico",
+  "example": "Il cambiamento climatico è reale.",
+  "exampleDe": "Der Klimawandel ist real."
+ },
+ {
+  "id": "it-v1257",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Erderwärmung",
+  "target": "il riscaldamento globale",
+  "example": "Il riscaldamento globale preoccupa.",
+  "exampleDe": "Die Erderwärmung beunruhigt."
+ },
+ {
+  "id": "it-v1258",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "erneuerbar",
+  "target": "rinnovabile",
+  "example": "Usiamo energia rinnovabile.",
+  "exampleDe": "Wir nutzen erneuerbare Energie."
+ },
+ {
+  "id": "it-v1259",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Sonnenenergie",
+  "target": "l'energia solare",
+  "example": "Abbiamo i pannelli per l'energia solare.",
+  "exampleDe": "Wir haben Solarpanels."
+ },
+ {
+  "id": "it-v1260",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "der Abfall (Müll)",
+  "target": "i rifiuti",
+  "example": "Bisogna ridurre i rifiuti.",
+  "exampleDe": "Man muss den Müll reduzieren."
+ },
+ {
+  "id": "it-v1261",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "recyceln",
+  "target": "riciclare",
+  "example": "Ricicliamo la plastica.",
+  "exampleDe": "Wir recyceln Plastik."
+ },
+ {
+  "id": "it-v1262",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Plastik",
+  "target": "la plastica",
+  "example": "Basta con la plastica!",
+  "exampleDe": "Schluss mit Plastik!"
+ },
+ {
+  "id": "it-v1263",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "verschmutzen",
+  "target": "inquinare",
+  "example": "Le auto inquinano l'aria.",
+  "exampleDe": "Autos verschmutzen die Luft."
+ },
+ {
+  "id": "it-v1264",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "schützen (Umwelt)",
+  "target": "tutelare",
+  "example": "Bisogna tutelare il paesaggio.",
+  "exampleDe": "Man muss die Landschaft schützen."
+ },
+ {
+  "id": "it-v1265",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Dürre",
+  "target": "la siccità",
+  "example": "La siccità ha colpito il Sud.",
+  "exampleDe": "Die Dürre hat den Süden getroffen."
+ },
+ {
+  "id": "it-v1266",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Überschwemmung",
+  "target": "l'alluvione",
+  "example": "L'alluvione ha distrutto case.",
+  "exampleDe": "Die Überschwemmung hat Häuser zerstört."
+ },
+ {
+  "id": "it-v1267",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "das Erdbeben",
+  "target": "il terremoto",
+  "example": "C'è stato un terremoto.",
+  "exampleDe": "Es gab ein Erdbeben."
+ },
+ {
+  "id": "it-v1268",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "der Vulkan",
+  "target": "il vulcano",
+  "example": "L'Etna è un vulcano attivo.",
+  "exampleDe": "Der Ätna ist ein aktiver Vulkan."
+ },
+ {
+  "id": "it-v1269",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Tierart",
+  "target": "la specie",
+  "example": "È una specie protetta.",
+  "exampleDe": "Es ist eine geschützte Art."
+ },
+ {
+  "id": "it-v1270",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "aussterben",
+  "target": "estinguersi",
+  "example": "Molte specie si stanno estinguendo.",
+  "exampleDe": "Viele Arten sterben aus."
+ },
+ {
+  "id": "it-v1271",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "nachhaltig",
+  "target": "sostenibile",
+  "example": "Il turismo deve essere sostenibile.",
+  "exampleDe": "Tourismus muss nachhaltig sein."
+ },
+ {
+  "id": "it-v1272",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Ressource",
+  "target": "la risorsa",
+  "example": "L'acqua è una risorsa preziosa.",
+  "exampleDe": "Wasser ist eine wertvolle Ressource."
+ },
+ {
+  "id": "it-v1273",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "verschwenden",
+  "target": "sprecare",
+  "example": "Non sprecare l'acqua.",
+  "exampleDe": "Verschwende kein Wasser."
+ },
+ {
+  "id": "it-v1274",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "die Verschwendung",
+  "target": "lo spreco",
+  "example": "Che spreco di cibo!",
+  "exampleDe": "Was für eine Lebensmittelverschwendung!"
+ },
+ {
+  "id": "it-v1275",
+  "topic": "Umwelt",
+  "level": "B2",
+  "de": "der Verbrauch",
+  "target": "il consumo",
+  "example": "Il consumo di energia è alto.",
+  "exampleDe": "Der Energieverbrauch ist hoch."
+ },
+ {
+  "id": "it-v1276",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "ermöglichen",
+  "target": "permettere di, consentire",
+  "example": "Questo ci consente di risparmiare.",
+  "exampleDe": "Das ermöglicht uns zu sparen."
+ },
+ {
+  "id": "it-v1277",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "erreichen (Ziel)",
+  "target": "ottenere",
+  "example": "Ha ottenuto ottimi risultati.",
+  "exampleDe": "Er hat sehr gute Ergebnisse erzielt."
+ },
+ {
+  "id": "it-v1278",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "beeinflussen",
+  "target": "influenzare",
+  "example": "La pubblicità ci influenza.",
+  "exampleDe": "Werbung beeinflusst uns."
+ },
+ {
+  "id": "it-v1279",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "beitragen zu",
+  "target": "contribuire a",
+  "example": "Tutti possono contribuire.",
+  "exampleDe": "Alle können beitragen."
+ },
+ {
+  "id": "it-v1280",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "darstellen",
+  "target": "rappresentare",
+  "example": "Questo rappresenta un problema.",
+  "exampleDe": "Das stellt ein Problem dar."
+ },
+ {
+  "id": "it-v1281",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "feststellen",
+  "target": "constatare",
+  "example": "Abbiamo constatato un errore.",
+  "exampleDe": "Wir haben einen Fehler festgestellt."
+ },
+ {
+  "id": "it-v1282",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "nachdenken über",
+  "target": "riflettere su",
+  "example": "Devo riflettere su questa proposta.",
+  "exampleDe": "Ich muss über diesen Vorschlag nachdenken."
+ },
+ {
+  "id": "it-v1283",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "behaupten",
+  "target": "sostenere che",
+  "example": "Sostiene che sia vero.",
+  "exampleDe": "Er behauptet, dass es wahr ist."
+ },
+ {
+  "id": "it-v1284",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "dementieren",
+  "target": "smentire",
+  "example": "Il ministro ha smentito la notizia.",
+  "exampleDe": "Der Minister hat die Nachricht dementiert."
+ },
+ {
+  "id": "it-v1285",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "ablehnen (Vorschlag)",
+  "target": "respingere",
+  "example": "Hanno respinto la proposta.",
+  "exampleDe": "Sie haben den Vorschlag abgelehnt."
+ },
+ {
+  "id": "it-v1286",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "dulden",
+  "target": "tollerare",
+  "example": "Non tollero i ritardi.",
+  "exampleDe": "Ich dulde keine Verspätungen."
+ },
+ {
+  "id": "it-v1287",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "verhindern",
+  "target": "impedire",
+  "example": "La pioggia ci ha impedito di uscire.",
+  "exampleDe": "Der Regen hat uns am Rausgehen gehindert."
+ },
+ {
+  "id": "it-v1288",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "sich verhalten",
+  "target": "comportarsi",
+  "example": "Si è comportato male.",
+  "exampleDe": "Er hat sich schlecht benommen."
+ },
+ {
+  "id": "it-v1289",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "sich anpassen",
+  "target": "adattarsi",
+  "example": "Mi sono adattato in fretta.",
+  "exampleDe": "Ich habe mich schnell angepasst."
+ },
+ {
+  "id": "it-v1290",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "angehen, sich stellen",
+  "target": "affrontare",
+  "example": "Dobbiamo affrontare il problema.",
+  "exampleDe": "Wir müssen das Problem angehen."
+ },
+ {
+  "id": "it-v1291",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "sich beziehen auf",
+  "target": "riferirsi a",
+  "example": "A cosa ti riferisci?",
+  "exampleDe": "Worauf beziehst du dich?"
+ },
+ {
+  "id": "it-v1292",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "verzichten auf",
+  "target": "rinunciare a",
+  "example": "Ho rinunciato al dolce.",
+  "exampleDe": "Ich habe auf den Nachtisch verzichtet."
+ },
+ {
+  "id": "it-v1293",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "sich erholen",
+  "target": "riprendersi",
+  "example": "Si sta riprendendo bene.",
+  "exampleDe": "Er erholt sich gut."
+ },
+ {
+  "id": "it-v1294",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "sich verlassen auf",
+  "target": "fare affidamento su",
+  "example": "Puoi fare affidamento su di me.",
+  "exampleDe": "Du kannst dich auf mich verlassen."
+ },
+ {
+  "id": "it-v1295",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "zögern",
+  "target": "esitare",
+  "example": "Non esitare a chiamarmi.",
+  "exampleDe": "Zögere nicht, mich anzurufen."
+ },
+ {
+  "id": "it-v1296",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "verbessern (korrigieren)",
+  "target": "perfezionare",
+  "example": "Vorrei perfezionare il mio italiano.",
+  "exampleDe": "Ich möchte mein Italienisch verbessern."
+ },
+ {
+  "id": "it-v1297",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "erhöhen",
+  "target": "aumentare",
+  "example": "Hanno aumentato i prezzi.",
+  "exampleDe": "Sie haben die Preise erhöht."
+ },
+ {
+  "id": "it-v1298",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "senken, verringern",
+  "target": "ridurre",
+  "example": "Bisogna ridurre i costi.",
+  "exampleDe": "Man muss die Kosten senken."
+ },
+ {
+  "id": "it-v1299",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "zunehmen",
+  "target": "essere in aumento",
+  "example": "Il traffico è in aumento.",
+  "exampleDe": "Der Verkehr nimmt zu."
+ },
+ {
+  "id": "it-v1300",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "abnehmen, sinken",
+  "target": "diminuire",
+  "example": "La disoccupazione diminuisce.",
+  "exampleDe": "Die Arbeitslosigkeit sinkt."
+ },
+ {
+  "id": "it-v1301",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "teilnehmen an",
+  "target": "prendere parte a",
+  "example": "Ha preso parte alla riunione.",
+  "exampleDe": "Er hat an der Besprechung teilgenommen."
+ },
+ {
+  "id": "it-v1302",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "garantieren",
+  "target": "garantire",
+  "example": "Garantisco io.",
+  "exampleDe": "Ich garantiere dafür."
+ },
+ {
+  "id": "it-v1303",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "ersetzen",
+  "target": "sostituire",
+  "example": "Chi sostituisce la collega?",
+  "exampleDe": "Wer vertritt die Kollegin?"
+ },
+ {
+  "id": "it-v1304",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "verwalten",
+  "target": "gestire",
+  "example": "Gestisce un ristorante.",
+  "exampleDe": "Er führt ein Restaurant."
+ },
+ {
+  "id": "it-v1305",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "vorsehen",
+  "target": "prevedere",
+  "example": "Il contratto prevede un mese di prova.",
+  "exampleDe": "Der Vertrag sieht einen Probemonat vor."
+ },
+ {
+  "id": "it-v1306",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "verlangen",
+  "target": "richiedere",
+  "example": "Il lavoro richiede pazienza.",
+  "exampleDe": "Die Arbeit erfordert Geduld."
+ },
+ {
+  "id": "it-v1307",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "überzeugen (sich)",
+  "target": "convincersi",
+  "example": "Alla fine si è convinto.",
+  "exampleDe": "Am Ende hat er sich überzeugen lassen."
+ },
+ {
+  "id": "it-v1308",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "beweisen",
+  "target": "dimostrare",
+  "example": "Puoi dimostrarlo?",
+  "exampleDe": "Kannst du es beweisen?"
+ },
+ {
+  "id": "it-v1309",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "erwähnen",
+  "target": "menzionare",
+  "example": "Non l'ha menzionato.",
+  "exampleDe": "Er hat es nicht erwähnt."
+ },
+ {
+  "id": "it-v1310",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "unterstreichen, betonen",
+  "target": "sottolineare",
+  "example": "Vorrei sottolineare un punto.",
+  "exampleDe": "Ich möchte einen Punkt betonen."
+ },
+ {
+  "id": "it-v1311",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "überprüfen",
+  "target": "verificare",
+  "example": "Verifica i dati, per favore.",
+  "exampleDe": "Prüf bitte die Daten."
+ },
+ {
+  "id": "it-v1312",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "sich verbreiten",
+  "target": "diffondersi",
+  "example": "La notizia si è diffusa subito.",
+  "exampleDe": "Die Nachricht hat sich sofort verbreitet."
+ },
+ {
+  "id": "it-v1313",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "scheitern",
+  "target": "non andare in porto",
+  "example": "Il progetto non è andato in porto.",
+  "exampleDe": "Das Projekt ist gescheitert."
+ },
+ {
+  "id": "it-v1314",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "gelingen",
+  "target": "riuscire bene",
+  "example": "La torta è riuscita bene.",
+  "exampleDe": "Der Kuchen ist gut gelungen."
+ },
+ {
+  "id": "it-v1315",
+  "topic": "Verben B2",
+  "level": "B2",
+  "de": "aufgeben",
+  "target": "arrendersi",
+  "example": "Non arrenderti mai!",
+  "exampleDe": "Gib niemals auf!"
+ },
+ {
+  "id": "it-v1316",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "plötzlich",
+  "target": "improvvisamente",
+  "example": "Improvvisamente ha cominciato a piovere.",
+  "exampleDe": "Plötzlich hat es angefangen zu regnen."
+ },
+ {
+  "id": "it-v1317",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "langsam (allmählich)",
+  "target": "pian piano",
+  "example": "Pian piano sto imparando.",
+  "exampleDe": "Nach und nach lerne ich."
+ },
+ {
+  "id": "it-v1318",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "sofort",
+  "target": "immediatamente",
+  "example": "Vieni immediatamente!",
+  "exampleDe": "Komm sofort!"
+ },
+ {
+  "id": "it-v1319",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "endlich, schließlich",
+  "target": "alla fine",
+  "example": "Alla fine abbiamo deciso di restare.",
+  "exampleDe": "Am Ende haben wir beschlossen zu bleiben."
+ },
+ {
+  "id": "it-v1320",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "zuerst",
+  "target": "prima di tutto",
+  "example": "Prima di tutto, grazie.",
+  "exampleDe": "Zuallererst: danke."
+ },
+ {
+  "id": "it-v1321",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "außerdem",
+  "target": "in più",
+  "example": "In più, è economico.",
+  "exampleDe": "Außerdem ist es günstig."
+ },
+ {
+  "id": "it-v1322",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "trotzdem",
+  "target": "lo stesso",
+  "example": "Piove, ma esco lo stesso.",
+  "exampleDe": "Es regnet, aber ich gehe trotzdem raus."
+ },
+ {
+  "id": "it-v1323",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "deshalb",
+  "target": "per questo",
+  "example": "Ero stanco, per questo sono rimasto a casa.",
+  "exampleDe": "Ich war müde, deshalb bin ich zu Hause geblieben."
+ },
+ {
+  "id": "it-v1324",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "zum Glück (dafür)",
+  "target": "meno male",
+  "example": "Meno male che sei arrivato!",
+  "exampleDe": "Zum Glück bist du gekommen!"
+ },
+ {
+  "id": "it-v1325",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "eigentlich",
+  "target": "in realtà",
+  "example": "In realtà non lo so.",
+  "exampleDe": "Eigentlich weiß ich es nicht."
+ },
+ {
+  "id": "it-v1326",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "genau",
+  "target": "esattamente",
+  "example": "È esattamente quello che volevo.",
+  "exampleDe": "Das ist genau das, was ich wollte."
+ },
+ {
+  "id": "it-v1327",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "ungefähr",
+  "target": "più o meno",
+  "example": "Ci vogliono più o meno due ore.",
+  "exampleDe": "Es dauert ungefähr zwei Stunden."
+ },
+ {
+  "id": "it-v1328",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "wenigstens",
+  "target": "almeno",
+  "example": "Almeno hai provato.",
+  "exampleDe": "Wenigstens hast du es versucht."
+ },
+ {
+  "id": "it-v1329",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "vor allem",
+  "target": "specialmente",
+  "example": "Mi piace il mare, specialmente d'estate.",
+  "exampleDe": "Ich mag das Meer, vor allem im Sommer."
+ },
+ {
+  "id": "it-v1330",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "kaum",
+  "target": "a malapena",
+  "example": "Lo vedo a malapena.",
+  "exampleDe": "Ich sehe es kaum."
+ },
+ {
+  "id": "it-v1331",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "irgendwann",
+  "target": "prima o poi",
+  "example": "Prima o poi ci andrò.",
+  "exampleDe": "Irgendwann gehe ich hin."
+ },
+ {
+  "id": "it-v1332",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "ab und zu",
+  "target": "ogni tanto",
+  "example": "Ogni tanto vado in palestra.",
+  "exampleDe": "Ab und zu gehe ich ins Fitnessstudio."
+ },
+ {
+  "id": "it-v1333",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "nie mehr",
+  "target": "mai più",
+  "example": "Non lo farò mai più.",
+  "exampleDe": "Ich werde es nie wieder tun."
+ },
+ {
+  "id": "it-v1334",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "wieder",
+  "target": "di nuovo",
+  "example": "Sei di nuovo in ritardo!",
+  "exampleDe": "Du bist schon wieder zu spät!"
+ },
+ {
+  "id": "it-v1335",
+  "topic": "Adverbien & Verbindungen",
+  "level": "B1",
+  "de": "sowieso",
+  "target": "tanto",
+  "example": "Tanto non cambia niente.",
+  "exampleDe": "Es ändert sich sowieso nichts."
  }
 ]
