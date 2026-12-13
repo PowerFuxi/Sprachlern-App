@@ -19780,5 +19780,896 @@
   "target": "to lose interest",
   "example": "I lost interest in the book.",
   "exampleDe": "Ich habe das Interesse am Buch verloren."
+ },
+ {
+  "id": "en-v2199",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fahrrad",
+  "target": "bike",
+  "example": "I go to work by bike.",
+  "exampleDe": "Ich fahre mit dem Rad zur Arbeit."
+ },
+ {
+  "id": "en-v2200",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Motorrad",
+  "target": "motorbike",
+  "example": "He rides a motorbike.",
+  "exampleDe": "Er fährt Motorrad."
+ },
+ {
+  "id": "en-v2201",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Lastwagen",
+  "target": "lorry (UK) / truck (US)",
+  "example": "A lorry blocked the road.",
+  "exampleDe": "Ein Lkw blockierte die Straße."
+ },
+ {
+  "id": "en-v2202",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fähre",
+  "target": "ferry",
+  "example": "We took the ferry to France.",
+  "exampleDe": "Wir nahmen die Fähre nach Frankreich."
+ },
+ {
+  "id": "en-v2203",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Straßenbahn",
+  "target": "tram",
+  "example": "Take the tram to the centre.",
+  "exampleDe": "Nimm die Straßenbahn ins Zentrum."
+ },
+ {
+  "id": "en-v2204",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Taxi",
+  "target": "taxi / cab",
+  "example": "Let's get a taxi.",
+  "exampleDe": "Lass uns ein Taxi nehmen."
+ },
+ {
+  "id": "en-v2205",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fahrer(in)",
+  "target": "driver",
+  "example": "The driver was very friendly.",
+  "exampleDe": "Der Fahrer war sehr freundlich."
+ },
+ {
+  "id": "en-v2206",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fahrgast",
+  "target": "passenger",
+  "example": "The passengers got off.",
+  "exampleDe": "Die Fahrgäste stiegen aus."
+ },
+ {
+  "id": "en-v2207",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fußgänger(in)",
+  "target": "pedestrian",
+  "example": "Watch out for pedestrians.",
+  "exampleDe": "Achte auf Fußgänger."
+ },
+ {
+  "id": "en-v2208",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Radfahrer(in)",
+  "target": "cyclist",
+  "example": "There are many cyclists in Oxford.",
+  "exampleDe": "In Oxford gibt es viele Radfahrer."
+ },
+ {
+  "id": "en-v2209",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fahrradweg",
+  "target": "cycle lane",
+  "example": "Use the cycle lane.",
+  "exampleDe": "Benutz den Radweg."
+ },
+ {
+  "id": "en-v2210",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Geschwindigkeitsbegrenzung",
+  "target": "speed limit",
+  "example": "The speed limit is 30.",
+  "exampleDe": "Die Geschwindigkeitsbegrenzung ist 30."
+ },
+ {
+  "id": "en-v2211",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "parken",
+  "target": "to park",
+  "example": "Where can I park?",
+  "exampleDe": "Wo kann ich parken?"
+ },
+ {
+  "id": "en-v2212",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Strafzettel",
+  "target": "parking ticket",
+  "example": "I got a parking ticket.",
+  "exampleDe": "Ich habe einen Strafzettel bekommen."
+ },
+ {
+  "id": "en-v2213",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "überholen",
+  "target": "to overtake",
+  "example": "Don't overtake on a bend.",
+  "exampleDe": "Nicht in der Kurve überholen."
+ },
+ {
+  "id": "en-v2214",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "bremsen",
+  "target": "to brake",
+  "example": "Brake gently.",
+  "exampleDe": "Brems sanft."
+ },
+ {
+  "id": "en-v2215",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Sicherheitsgurt",
+  "target": "seat belt",
+  "example": "Fasten your seat belt.",
+  "exampleDe": "Schnall dich an."
+ },
+ {
+  "id": "en-v2216",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Führerschein machen",
+  "target": "to learn to drive",
+  "example": "I'm learning to drive.",
+  "exampleDe": "Ich mache gerade den Führerschein."
+ },
+ {
+  "id": "en-v2217",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fahrprüfung",
+  "target": "driving test",
+  "example": "She passed her driving test.",
+  "exampleDe": "Sie hat die Fahrprüfung bestanden."
+ },
+ {
+  "id": "en-v2218",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "links fahren",
+  "target": "to drive on the left",
+  "example": "In the UK you drive on the left.",
+  "exampleDe": "In Großbritannien fährt man links."
+ },
+ {
+  "id": "en-v2219",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Kreuzung (Ampel)",
+  "target": "junction",
+  "example": "Turn left at the next junction.",
+  "exampleDe": "Bieg an der nächsten Kreuzung links ab."
+ },
+ {
+  "id": "en-v2220",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Sackgasse",
+  "target": "dead end",
+  "example": "This road is a dead end.",
+  "exampleDe": "Diese Straße ist eine Sackgasse."
+ },
+ {
+  "id": "en-v2221",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Einbahnstraße",
+  "target": "one-way street",
+  "example": "It's a one-way street.",
+  "exampleDe": "Es ist eine Einbahnstraße."
+ },
+ {
+  "id": "en-v2222",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Baustelle (Straße)",
+  "target": "roadworks",
+  "example": "There are roadworks on the A1.",
+  "exampleDe": "Auf der A1 gibt es Bauarbeiten."
+ },
+ {
+  "id": "en-v2223",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Unfall bauen",
+  "target": "to have an accident",
+  "example": "He had an accident on the way home.",
+  "exampleDe": "Er hatte auf dem Heimweg einen Unfall."
+ },
+ {
+  "id": "en-v2224",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "mitnehmen (im Auto)",
+  "target": "to give someone a lift",
+  "example": "Can you give me a lift?",
+  "exampleDe": "Kannst du mich mitnehmen?"
+ },
+ {
+  "id": "en-v2225",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "absetzen",
+  "target": "to drop off",
+  "example": "Drop me off at the station.",
+  "exampleDe": "Setz mich am Bahnhof ab."
+ },
+ {
+  "id": "en-v2226",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Fahrgemeinschaft",
+  "target": "car share",
+  "example": "We car share to work.",
+  "exampleDe": "Wir bilden eine Fahrgemeinschaft zur Arbeit."
+ },
+ {
+  "id": "en-v2227",
+  "topic": "Verkehr & Unterwegs (B1)",
+  "level": "B1",
+  "de": "Monatskarte",
+  "target": "monthly pass",
+  "example": "I have a monthly pass.",
+  "exampleDe": "Ich habe eine Monatskarte."
+ },
+ {
+  "id": "en-v2228",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Notaufnahme",
+  "target": "emergency department",
+  "example": "We went to the emergency department.",
+  "exampleDe": "Wir gingen in die Notaufnahme."
+ },
+ {
+  "id": "en-v2229",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Wartezimmer",
+  "target": "waiting room",
+  "example": "Please take a seat in the waiting room.",
+  "exampleDe": "Bitte nehmen Sie im Wartezimmer Platz."
+ },
+ {
+  "id": "en-v2230",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Facharzt",
+  "target": "specialist",
+  "example": "I was referred to a specialist.",
+  "exampleDe": "Ich wurde an einen Facharzt überwiesen."
+ },
+ {
+  "id": "en-v2231",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Chirurg(in)",
+  "target": "surgeon",
+  "example": "The surgeon was excellent.",
+  "exampleDe": "Der Chirurg war hervorragend."
+ },
+ {
+  "id": "en-v2232",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Narkose",
+  "target": "anaesthetic",
+  "example": "The operation is under general anaesthetic.",
+  "exampleDe": "Die Operation ist unter Vollnarkose."
+ },
+ {
+  "id": "en-v2233",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Blutprobe",
+  "target": "blood test",
+  "example": "I need a blood test.",
+  "exampleDe": "Ich brauche eine Blutuntersuchung."
+ },
+ {
+  "id": "en-v2234",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Röntgenbild",
+  "target": "X-ray",
+  "example": "The X-ray showed a fracture.",
+  "exampleDe": "Das Röntgenbild zeigte einen Bruch."
+ },
+ {
+  "id": "en-v2235",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Bruch (Knochen)",
+  "target": "fracture",
+  "example": "It's a small fracture.",
+  "exampleDe": "Es ist ein kleiner Bruch."
+ },
+ {
+  "id": "en-v2236",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Verband",
+  "target": "bandage",
+  "example": "The nurse put on a bandage.",
+  "exampleDe": "Die Krankenschwester legte einen Verband an."
+ },
+ {
+  "id": "en-v2237",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Pflaster",
+  "target": "plaster",
+  "example": "Have you got a plaster?",
+  "exampleDe": "Hast du ein Pflaster?"
+ },
+ {
+  "id": "en-v2238",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Antibiotikum",
+  "target": "antibiotics",
+  "example": "The doctor prescribed antibiotics.",
+  "exampleDe": "Der Arzt verschrieb Antibiotika."
+ },
+ {
+  "id": "en-v2239",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Dosis",
+  "target": "dose",
+  "example": "Don't exceed the dose.",
+  "exampleDe": "Überschreite die Dosis nicht."
+ },
+ {
+  "id": "en-v2240",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Nebenwirkungen",
+  "target": "side effects",
+  "example": "Are there any side effects?",
+  "exampleDe": "Gibt es Nebenwirkungen?"
+ },
+ {
+  "id": "en-v2241",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "rezeptfrei",
+  "target": "over the counter",
+  "example": "You can buy it over the counter.",
+  "exampleDe": "Das gibt es rezeptfrei."
+ },
+ {
+  "id": "en-v2242",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Kontrolluntersuchung",
+  "target": "check-up",
+  "example": "I go for a check-up every year.",
+  "exampleDe": "Ich gehe jedes Jahr zur Vorsorge."
+ },
+ {
+  "id": "en-v2243",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "ins Krankenhaus eingeliefert werden",
+  "target": "to be admitted to hospital",
+  "example": "She was admitted to hospital.",
+  "exampleDe": "Sie wurde ins Krankenhaus eingeliefert."
+ },
+ {
+  "id": "en-v2244",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "entlassen werden",
+  "target": "to be discharged",
+  "example": "He was discharged yesterday.",
+  "exampleDe": "Er wurde gestern entlassen."
+ },
+ {
+  "id": "en-v2245",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "sich erholen von",
+  "target": "to get over",
+  "example": "She's getting over the flu.",
+  "exampleDe": "Sie erholt sich von der Grippe."
+ },
+ {
+  "id": "en-v2246",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Herzinfarkt",
+  "target": "heart attack",
+  "example": "He had a heart attack.",
+  "exampleDe": "Er hatte einen Herzinfarkt."
+ },
+ {
+  "id": "en-v2247",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Schlaganfall",
+  "target": "stroke",
+  "example": "She had a stroke.",
+  "exampleDe": "Sie hatte einen Schlaganfall."
+ },
+ {
+  "id": "en-v2248",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Diabetes",
+  "target": "diabetes",
+  "example": "He has diabetes.",
+  "exampleDe": "Er hat Diabetes."
+ },
+ {
+  "id": "en-v2249",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Asthma",
+  "target": "asthma",
+  "example": "My son has asthma.",
+  "exampleDe": "Mein Sohn hat Asthma."
+ },
+ {
+  "id": "en-v2250",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Lebensmittelvergiftung",
+  "target": "food poisoning",
+  "example": "I got food poisoning.",
+  "exampleDe": "Ich hatte eine Lebensmittelvergiftung."
+ },
+ {
+  "id": "en-v2251",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Infektion",
+  "target": "infection",
+  "example": "It's a minor infection.",
+  "exampleDe": "Es ist eine leichte Infektion."
+ },
+ {
+  "id": "en-v2252",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "geschwollen sein",
+  "target": "to swell up",
+  "example": "My ankle swelled up.",
+  "exampleDe": "Mein Knöchel schwoll an."
+ },
+ {
+  "id": "en-v2253",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Erste Hilfe",
+  "target": "first aid",
+  "example": "Do you know first aid?",
+  "exampleDe": "Kannst du Erste Hilfe?"
+ },
+ {
+  "id": "en-v2254",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Krankmeldung",
+  "target": "sick note",
+  "example": "I need a sick note.",
+  "exampleDe": "Ich brauche eine Krankmeldung."
+ },
+ {
+  "id": "en-v2255",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Pflegeheim",
+  "target": "care home",
+  "example": "My grandmother lives in a care home.",
+  "exampleDe": "Meine Großmutter lebt im Pflegeheim."
+ },
+ {
+  "id": "en-v2256",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Pflegekraft",
+  "target": "carer",
+  "example": "She works as a carer.",
+  "exampleDe": "Sie arbeitet als Pflegekraft."
+ },
+ {
+  "id": "en-v2257",
+  "topic": "Gesundheitswesen (B2)",
+  "level": "B2",
+  "de": "Wartezeit",
+  "target": "waiting list",
+  "example": "The waiting list is six months.",
+  "exampleDe": "Die Wartezeit beträgt sechs Monate."
+ },
+ {
+  "id": "en-v2258",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Kumpel",
+  "target": "buddy",
+  "example": "He's my buddy.",
+  "exampleDe": "Er ist mein Kumpel."
+ },
+ {
+  "id": "en-v2259",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Typ",
+  "target": "bloke",
+  "example": "He's a nice bloke.",
+  "exampleDe": "Er ist ein netter Typ."
+ },
+ {
+  "id": "en-v2260",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "super, toll",
+  "target": "brilliant (UK, ugs.)",
+  "example": "That's brilliant!",
+  "exampleDe": "Das ist super!"
+ },
+ {
+  "id": "en-v2261",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "cool",
+  "target": "cool",
+  "example": "That's so cool!",
+  "exampleDe": "Das ist so cool!"
+ },
+ {
+  "id": "en-v2262",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "beeindruckt sein",
+  "target": "to be blown away",
+  "example": "I was blown away by the show.",
+  "exampleDe": "Die Show hat mich umgehauen."
+ },
+ {
+  "id": "en-v2263",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Quatsch",
+  "target": "rubbish (nonsense)",
+  "example": "That's rubbish!",
+  "exampleDe": "Das ist Quatsch!"
+ },
+ {
+  "id": "en-v2264",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "kaputt (ugs.)",
+  "target": "bust",
+  "example": "My phone's bust.",
+  "exampleDe": "Mein Handy ist kaputt."
+ },
+ {
+  "id": "en-v2265",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "abhängen",
+  "target": "to chill out",
+  "example": "We just chilled out at home.",
+  "exampleDe": "Wir haben einfach zu Hause abgehangen."
+ },
+ {
+  "id": "en-v2266",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "lecker (ugs.)",
+  "target": "yummy",
+  "example": "This cake is yummy!",
+  "exampleDe": "Der Kuchen ist lecker!"
+ },
+ {
+  "id": "en-v2267",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "sehr (ugs., UK)",
+  "target": "dead (very)",
+  "example": "It was dead easy.",
+  "exampleDe": "Es war total einfach."
+ },
+ {
+  "id": "en-v2268",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "ziemlich (UK)",
+  "target": "pretty (quite)",
+  "example": "It's pretty good.",
+  "exampleDe": "Es ist ziemlich gut."
+ },
+ {
+  "id": "en-v2269",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Pech gehabt",
+  "target": "tough luck",
+  "example": "Tough luck!",
+  "exampleDe": "Pech gehabt!"
+ },
+ {
+  "id": "en-v2270",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Schon gut.",
+  "target": "Fair enough.",
+  "example": "Fair enough, you're right.",
+  "exampleDe": "Schon gut, du hast recht."
+ },
+ {
+  "id": "en-v2271",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Echt jetzt?",
+  "target": "Seriously?",
+  "example": "Seriously? You quit?",
+  "exampleDe": "Echt jetzt? Du hast gekündigt?"
+ },
+ {
+  "id": "en-v2272",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Na klar!",
+  "target": "Sure thing!",
+  "example": "Can you help? – Sure thing!",
+  "exampleDe": "Kannst du helfen? – Na klar!"
+ },
+ {
+  "id": "en-v2273",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Keine Chance!",
+  "target": "No way!",
+  "example": "No way! I'm not doing that.",
+  "exampleDe": "Keine Chance! Das mache ich nicht."
+ },
+ {
+  "id": "en-v2274",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Ach so!",
+  "target": "Oh, I see!",
+  "example": "Oh, I see! That makes sense.",
+  "exampleDe": "Ach so! Das ergibt Sinn."
+ },
+ {
+  "id": "en-v2275",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Was soll's.",
+  "target": "Oh well.",
+  "example": "Oh well, never mind.",
+  "exampleDe": "Was soll's, egal."
+ },
+ {
+  "id": "en-v2276",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Mal sehen.",
+  "target": "We'll see.",
+  "example": "Will you come? – We'll see.",
+  "exampleDe": "Kommst du? – Mal sehen."
+ },
+ {
+  "id": "en-v2277",
+  "topic": "Umgangssprache B2",
+  "level": "B2",
+  "de": "Ganz meine Meinung!",
+  "target": "Tell me about it!",
+  "example": "It's so cold! – Tell me about it!",
+  "exampleDe": "Es ist so kalt! – Wem sagst du das!"
+ },
+ {
+  "id": "en-v2278",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Emissionen",
+  "target": "emissions",
+  "example": "We need to cut emissions.",
+  "exampleDe": "Wir müssen die Emissionen senken."
+ },
+ {
+  "id": "en-v2279",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "klimaneutral",
+  "target": "carbon neutral",
+  "example": "The company aims to be carbon neutral.",
+  "exampleDe": "Die Firma will klimaneutral werden."
+ },
+ {
+  "id": "en-v2280",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "fossile Brennstoffe",
+  "target": "fossil fuels",
+  "example": "We still rely on fossil fuels.",
+  "exampleDe": "Wir sind noch auf fossile Brennstoffe angewiesen."
+ },
+ {
+  "id": "en-v2281",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Abholzung",
+  "target": "deforestation",
+  "example": "Deforestation is a major problem.",
+  "exampleDe": "Abholzung ist ein großes Problem."
+ },
+ {
+  "id": "en-v2282",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Artenvielfalt",
+  "target": "biodiversity",
+  "example": "We must protect biodiversity.",
+  "exampleDe": "Wir müssen die Artenvielfalt schützen."
+ },
+ {
+  "id": "en-v2283",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Ökosystem",
+  "target": "ecosystem",
+  "example": "The ecosystem is fragile.",
+  "exampleDe": "Das Ökosystem ist empfindlich."
+ },
+ {
+  "id": "en-v2284",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Meeresspiegel",
+  "target": "sea level",
+  "example": "Sea levels are rising.",
+  "exampleDe": "Der Meeresspiegel steigt."
+ },
+ {
+  "id": "en-v2285",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Extremwetter",
+  "target": "extreme weather",
+  "example": "Extreme weather is becoming more common.",
+  "exampleDe": "Extremwetter wird häufiger."
+ },
+ {
+  "id": "en-v2286",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Hitzewelle",
+  "target": "heatwave",
+  "example": "There's a heatwave in Europe.",
+  "exampleDe": "In Europa herrscht eine Hitzewelle."
+ },
+ {
+  "id": "en-v2287",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Waldbrand",
+  "target": "wildfire",
+  "example": "Wildfires destroyed the area.",
+  "exampleDe": "Waldbrände zerstörten die Gegend."
+ },
+ {
+  "id": "en-v2288",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Mikroplastik",
+  "target": "microplastics",
+  "example": "Microplastics are everywhere.",
+  "exampleDe": "Mikroplastik ist überall."
+ },
+ {
+  "id": "en-v2289",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Einwegplastik",
+  "target": "single-use plastic",
+  "example": "Ban single-use plastic!",
+  "exampleDe": "Verbietet Einwegplastik!"
+ },
+ {
+  "id": "en-v2290",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "kompostieren",
+  "target": "to compost",
+  "example": "We compost our food waste.",
+  "exampleDe": "Wir kompostieren unsere Essensreste."
+ },
+ {
+  "id": "en-v2291",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "ausgleichen (CO₂)",
+  "target": "to offset (carbon)",
+  "example": "You can offset your flight.",
+  "exampleDe": "Man kann seinen Flug kompensieren."
+ },
+ {
+  "id": "en-v2292",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Energiewende",
+  "target": "energy transition",
+  "example": "The energy transition is expensive.",
+  "exampleDe": "Die Energiewende ist teuer."
+ },
+ {
+  "id": "en-v2293",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Klimaaktivist(in)",
+  "target": "climate activist",
+  "example": "She's a climate activist.",
+  "exampleDe": "Sie ist Klimaaktivistin."
+ },
+ {
+  "id": "en-v2294",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Grünfärberei",
+  "target": "greenwashing",
+  "example": "That's just greenwashing.",
+  "exampleDe": "Das ist reines Greenwashing."
+ },
+ {
+  "id": "en-v2295",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "umweltfreundlich",
+  "target": "eco-friendly",
+  "example": "eco-friendly products",
+  "exampleDe": "umweltfreundliche Produkte"
+ },
+ {
+  "id": "en-v2296",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "biologisch abbaubar",
+  "target": "biodegradable",
+  "example": "Is the packaging biodegradable?",
+  "exampleDe": "Ist die Verpackung biologisch abbaubar?"
+ },
+ {
+  "id": "en-v2297",
+  "topic": "Umwelt & Klima C1",
+  "level": "C1",
+  "de": "Wegwerfgesellschaft",
+  "target": "throwaway society",
+  "example": "We live in a throwaway society.",
+  "exampleDe": "Wir leben in einer Wegwerfgesellschaft."
  }
 ]
