@@ -22120,5 +22120,1040 @@
   "target": "la gestualità",
   "example": "La gestualità italiana è famosa.",
   "exampleDe": "Die italienische Gestik ist berühmt."
+ },
+ {
+  "id": "it-v2459",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "Hallo (formell)",
+  "target": "salve",
+  "example": "Salve, posso aiutarla?",
+  "exampleDe": "Hallo, kann ich Ihnen helfen?"
+ },
+ {
+  "id": "it-v2460",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "Entschuldigung (Weg)",
+  "target": "permesso",
+  "example": "Permesso, devo scendere.",
+  "exampleDe": "Entschuldigung, ich muss aussteigen."
+ },
+ {
+  "id": "it-v2461",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "vielen Dank",
+  "target": "grazie mille",
+  "example": "Grazie mille per l'aiuto!",
+  "exampleDe": "Vielen Dank für die Hilfe!"
+ },
+ {
+  "id": "it-v2462",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "bitte (Antwort)",
+  "target": "di niente",
+  "example": "Grazie! – Di niente.",
+  "exampleDe": "Danke! – Gern geschehen."
+ },
+ {
+  "id": "it-v2463",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "okay, in Ordnung",
+  "target": "va bene",
+  "example": "Alle otto? – Va bene.",
+  "exampleDe": "Um acht? – In Ordnung."
+ },
+ {
+  "id": "it-v2464",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "natürlich",
+  "target": "certo che sì",
+  "example": "Vieni? – Certo che sì!",
+  "exampleDe": "Kommst du? – Natürlich!"
+ },
+ {
+  "id": "it-v2465",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "wer weiß",
+  "target": "chissà",
+  "example": "Chissà se viene.",
+  "exampleDe": "Wer weiß, ob er kommt."
+ },
+ {
+  "id": "it-v2466",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "der Herr",
+  "target": "il signore",
+  "example": "Il signore desidera?",
+  "exampleDe": "Was wünscht der Herr?"
+ },
+ {
+  "id": "it-v2467",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "die Frau (Anrede)",
+  "target": "la signora",
+  "example": "Buongiorno, signora!",
+  "exampleDe": "Guten Tag, gnädige Frau!"
+ },
+ {
+  "id": "it-v2468",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "das Fräulein",
+  "target": "la signorina",
+  "example": "Grazie, signorina.",
+  "exampleDe": "Danke, Fräulein."
+ },
+ {
+  "id": "it-v2469",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "ich",
+  "target": "io",
+  "example": "Io sono Alex.",
+  "exampleDe": "Ich bin Alex."
+ },
+ {
+  "id": "it-v2470",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "du",
+  "target": "tu",
+  "example": "Tu sei italiano?",
+  "exampleDe": "Bist du Italiener?"
+ },
+ {
+  "id": "it-v2471",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "er",
+  "target": "lui",
+  "example": "Lui è mio fratello.",
+  "exampleDe": "Er ist mein Bruder."
+ },
+ {
+  "id": "it-v2472",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "sie (eine Frau); Lei = Sie (höflich)",
+  "target": "lei",
+  "example": "Lei è mia sorella.",
+  "exampleDe": "Sie ist meine Schwester."
+ },
+ {
+  "id": "it-v2473",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "wir",
+  "target": "noi",
+  "example": "Noi siamo tedeschi.",
+  "exampleDe": "Wir sind Deutsche."
+ },
+ {
+  "id": "it-v2474",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "ihr",
+  "target": "voi",
+  "example": "Voi di dove siete?",
+  "exampleDe": "Woher kommt ihr?"
+ },
+ {
+  "id": "it-v2475",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "sie (Plural)",
+  "target": "loro",
+  "example": "Loro abitano a Roma.",
+  "exampleDe": "Sie wohnen in Rom."
+ },
+ {
+  "id": "it-v2476",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "mein",
+  "target": "mio",
+  "example": "È il mio libro.",
+  "exampleDe": "Das ist mein Buch."
+ },
+ {
+  "id": "it-v2477",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "dein",
+  "target": "tuo",
+  "example": "È la tua borsa?",
+  "exampleDe": "Ist das deine Tasche?"
+ },
+ {
+  "id": "it-v2478",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "sein, ihr",
+  "target": "suo",
+  "example": "È la sua macchina.",
+  "exampleDe": "Das ist sein Auto."
+ },
+ {
+  "id": "it-v2479",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "unser",
+  "target": "nostro",
+  "example": "È la nostra casa.",
+  "exampleDe": "Das ist unser Haus."
+ },
+ {
+  "id": "it-v2480",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "dieser",
+  "target": "questo",
+  "example": "Questo è buono.",
+  "exampleDe": "Das hier ist gut."
+ },
+ {
+  "id": "it-v2481",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "jener",
+  "target": "quello",
+  "example": "Quello lì è mio.",
+  "exampleDe": "Der da ist meiner."
+ },
+ {
+  "id": "it-v2482",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "hier (genau)",
+  "target": "qua",
+  "example": "Vieni qua!",
+  "exampleDe": "Komm her!"
+ },
+ {
+  "id": "it-v2483",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "dort",
+  "target": "là",
+  "example": "È là, vicino alla porta.",
+  "exampleDe": "Es ist dort, neben der Tür."
+ },
+ {
+  "id": "it-v2484",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "warum?",
+  "target": "perché?",
+  "example": "Perché ridi?",
+  "exampleDe": "Warum lachst du?"
+ },
+ {
+  "id": "it-v2485",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "wie viele?",
+  "target": "quanti?",
+  "example": "Quanti anni hai?",
+  "exampleDe": "Wie alt bist du?"
+ },
+ {
+  "id": "it-v2486",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "was?",
+  "target": "cosa?",
+  "example": "Cosa vuoi?",
+  "exampleDe": "Was willst du?"
+ },
+ {
+  "id": "it-v2487",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "wohin?",
+  "target": "dove vai?",
+  "example": "Dove vai?",
+  "exampleDe": "Wohin gehst du?"
+ },
+ {
+  "id": "it-v2488",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "woher?",
+  "target": "da dove?",
+  "example": "Da dove vieni?",
+  "exampleDe": "Woher kommst du?"
+ },
+ {
+  "id": "it-v2489",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "null",
+  "target": "zero",
+  "example": "Due a zero.",
+  "exampleDe": "Zwei zu null."
+ },
+ {
+  "id": "it-v2490",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "dreizehn",
+  "target": "tredici",
+  "example": "Ho tredici euro.",
+  "exampleDe": "Ich habe dreizehn Euro."
+ },
+ {
+  "id": "it-v2491",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "vierzehn",
+  "target": "quattordici",
+  "example": "Il quattordici luglio.",
+  "exampleDe": "Der vierzehnte Juli."
+ },
+ {
+  "id": "it-v2492",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "sechzehn",
+  "target": "sedici",
+  "example": "Ha sedici anni.",
+  "exampleDe": "Sie ist sechzehn."
+ },
+ {
+  "id": "it-v2493",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "siebzehn",
+  "target": "diciassette",
+  "example": "Il diciassette porta sfortuna.",
+  "exampleDe": "Die Siebzehn bringt Unglück."
+ },
+ {
+  "id": "it-v2494",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "achtzehn",
+  "target": "diciotto",
+  "example": "Ho diciotto anni.",
+  "exampleDe": "Ich bin achtzehn."
+ },
+ {
+  "id": "it-v2495",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "neunzehn",
+  "target": "diciannove",
+  "example": "Alle diciannove.",
+  "exampleDe": "Um neunzehn Uhr."
+ },
+ {
+  "id": "it-v2496",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "sechzig",
+  "target": "sessanta",
+  "example": "Mio padre ha sessant'anni.",
+  "exampleDe": "Mein Vater ist sechzig."
+ },
+ {
+  "id": "it-v2497",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "siebzig",
+  "target": "settanta",
+  "example": "Costa settanta euro.",
+  "exampleDe": "Es kostet siebzig Euro."
+ },
+ {
+  "id": "it-v2498",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "achtzig",
+  "target": "ottanta",
+  "example": "La nonna ha ottant'anni.",
+  "exampleDe": "Oma ist achtzig."
+ },
+ {
+  "id": "it-v2499",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "neunzig",
+  "target": "novanta",
+  "example": "Novanta minuti di partita.",
+  "exampleDe": "Neunzig Minuten Spiel."
+ },
+ {
+  "id": "it-v2500",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "zweihundert",
+  "target": "duecento",
+  "example": "Duecento grammi.",
+  "exampleDe": "Zweihundert Gramm."
+ },
+ {
+  "id": "it-v2501",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "tausend (zwei)",
+  "target": "duemila",
+  "example": "Duemila euro.",
+  "exampleDe": "Zweitausend Euro."
+ },
+ {
+  "id": "it-v2502",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "die Million",
+  "target": "il milione",
+  "example": "Un milione di abitanti.",
+  "exampleDe": "Eine Million Einwohner."
+ },
+ {
+  "id": "it-v2503",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "erste(r)",
+  "target": "primo (numero)",
+  "example": "Il primo giorno.",
+  "exampleDe": "Der erste Tag."
+ },
+ {
+  "id": "it-v2504",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "zweite(r)",
+  "target": "secondo (numero)",
+  "example": "Il secondo piano.",
+  "exampleDe": "Der zweite Stock."
+ },
+ {
+  "id": "it-v2505",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "dritte(r)",
+  "target": "terzo",
+  "example": "La terza volta.",
+  "exampleDe": "Das dritte Mal."
+ },
+ {
+  "id": "it-v2506",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "wenig",
+  "target": "poco (quantità)",
+  "example": "Ho poco tempo.",
+  "exampleDe": "Ich habe wenig Zeit."
+ },
+ {
+  "id": "it-v2507",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "mehr",
+  "target": "di più",
+  "example": "Voglio di più.",
+  "exampleDe": "Ich will mehr."
+ },
+ {
+  "id": "it-v2508",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "weniger",
+  "target": "di meno",
+  "example": "Mangia di meno.",
+  "exampleDe": "Iss weniger."
+ },
+ {
+  "id": "it-v2509",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "genug!, Schluss!",
+  "target": "basta!",
+  "example": "Basta! Non ne posso più.",
+  "exampleDe": "Schluss! Ich kann nicht mehr."
+ },
+ {
+  "id": "it-v2510",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "alle (Leute)",
+  "target": "tutti",
+  "example": "Ciao a tutti!",
+  "exampleDe": "Hallo zusammen!"
+ },
+ {
+  "id": "it-v2511",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "Es ist niemand da.",
+  "target": "non c'è nessuno",
+  "example": "Non c'è nessuno in ufficio.",
+  "exampleDe": "Im Büro ist niemand."
+ },
+ {
+  "id": "it-v2512",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "alles",
+  "target": "tutto quanto",
+  "example": "Ho capito tutto quanto.",
+  "exampleDe": "Ich habe alles verstanden."
+ },
+ {
+  "id": "it-v2513",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "nichts",
+  "target": "nulla",
+  "example": "Non ho detto nulla.",
+  "exampleDe": "Ich habe nichts gesagt."
+ },
+ {
+  "id": "it-v2514",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "auch nicht",
+  "target": "neanche",
+  "example": "Neanch'io.",
+  "exampleDe": "Ich auch nicht."
+ },
+ {
+  "id": "it-v2515",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "nur",
+  "target": "soltanto",
+  "example": "Soltanto un caffè.",
+  "exampleDe": "Nur einen Kaffee."
+ },
+ {
+  "id": "it-v2516",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "total gern, sehr viel",
+  "target": "tantissimo",
+  "example": "Mi piace tantissimo.",
+  "exampleDe": "Es gefällt mir total."
+ },
+ {
+  "id": "it-v2517",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "ein bisschen",
+  "target": "un po'",
+  "example": "Parlo un po' d'inglese.",
+  "exampleDe": "Ich spreche ein bisschen Englisch."
+ },
+ {
+  "id": "it-v2518",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "sehr gut, super",
+  "target": "benissimo",
+  "example": "Sto benissimo!",
+  "exampleDe": "Mir geht's super!"
+ },
+ {
+  "id": "it-v2519",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "schlecht (Adverb)",
+  "target": "male",
+  "example": "Ho dormito male.",
+  "exampleDe": "Ich habe schlecht geschlafen."
+ },
+ {
+  "id": "it-v2520",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "besser",
+  "target": "meglio",
+  "example": "Sto meglio, grazie.",
+  "exampleDe": "Mir geht es besser, danke."
+ },
+ {
+  "id": "it-v2521",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "schlechter",
+  "target": "peggio",
+  "example": "Oggi va peggio.",
+  "exampleDe": "Heute geht es schlechter."
+ },
+ {
+  "id": "it-v2522",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "in (Stadt)",
+  "target": "a (città)",
+  "example": "Abito a Milano.",
+  "exampleDe": "Ich wohne in Mailand."
+ },
+ {
+  "id": "it-v2523",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "in (Land)",
+  "target": "in (paese)",
+  "example": "Vivo in Germania.",
+  "exampleDe": "Ich lebe in Deutschland."
+ },
+ {
+  "id": "it-v2524",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "von, aus",
+  "target": "di (provenienza)",
+  "example": "Sono di Berlino.",
+  "exampleDe": "Ich bin aus Berlin."
+ },
+ {
+  "id": "it-v2525",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "bei, zu (Person)",
+  "target": "da (persona)",
+  "example": "Vado da Marco.",
+  "exampleDe": "Ich gehe zu Marco."
+ },
+ {
+  "id": "it-v2526",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "auf",
+  "target": "su",
+  "example": "Il libro è sul tavolo.",
+  "exampleDe": "Das Buch liegt auf dem Tisch."
+ },
+ {
+  "id": "it-v2527",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "unter",
+  "target": "sotto",
+  "example": "Il gatto è sotto il letto.",
+  "exampleDe": "Die Katze ist unter dem Bett."
+ },
+ {
+  "id": "it-v2528",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "gegen (Uhrzeit), in Richtung",
+  "target": "verso",
+  "example": "Arrivo verso le otto.",
+  "exampleDe": "Ich komme gegen acht."
+ },
+ {
+  "id": "it-v2529",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "während",
+  "target": "durante",
+  "example": "Durante il viaggio ho dormito.",
+  "exampleDe": "Während der Reise habe ich geschlafen."
+ },
+ {
+  "id": "it-v2530",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "zusammen mit",
+  "target": "insieme a",
+  "example": "Vivo insieme a due amici.",
+  "exampleDe": "Ich wohne mit zwei Freunden zusammen."
+ },
+ {
+  "id": "it-v2531",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "bis",
+  "target": "fino a",
+  "example": "Lavoro fino alle sei.",
+  "exampleDe": "Ich arbeite bis sechs."
+ },
+ {
+  "id": "it-v2532",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "seit",
+  "target": "da (tempo)",
+  "example": "Abito qui da due anni.",
+  "exampleDe": "Ich wohne seit zwei Jahren hier."
+ },
+ {
+  "id": "it-v2533",
+  "topic": "Grundwortschatz A1",
+  "level": "A1",
+  "de": "vor (Zeit)",
+  "target": "fa (tempo)",
+  "example": "Due giorni fa.",
+  "exampleDe": "Vor zwei Tagen."
+ },
+ {
+  "id": "it-v2534",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "aufstehen",
+  "target": "alzarsi dal letto",
+  "example": "Mi alzo alle sette.",
+  "exampleDe": "Ich stehe um sieben auf."
+ },
+ {
+  "id": "it-v2535",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "frühstücken",
+  "target": "fare colazione al bar",
+  "example": "Faccio colazione al bar.",
+  "exampleDe": "Ich frühstücke in der Bar."
+ },
+ {
+  "id": "it-v2536",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "zur Arbeit gehen",
+  "target": "andare al lavoro",
+  "example": "Vado al lavoro in autobus.",
+  "exampleDe": "Ich fahre mit dem Bus zur Arbeit."
+ },
+ {
+  "id": "it-v2537",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "nach Hause gehen",
+  "target": "andare a casa",
+  "example": "Vado a casa.",
+  "exampleDe": "Ich gehe nach Hause."
+ },
+ {
+  "id": "it-v2538",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "zu Hause sein",
+  "target": "essere a casa",
+  "example": "Sono a casa.",
+  "exampleDe": "Ich bin zu Hause."
+ },
+ {
+  "id": "it-v2539",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "zu Mittag essen",
+  "target": "pranzare",
+  "example": "Pranziamo insieme?",
+  "exampleDe": "Essen wir zusammen zu Mittag?"
+ },
+ {
+  "id": "it-v2540",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "zu Abend essen",
+  "target": "cenare",
+  "example": "Ceniamo alle otto.",
+  "exampleDe": "Wir essen um acht zu Abend."
+ },
+ {
+  "id": "it-v2541",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "schlafen gehen",
+  "target": "andare a letto",
+  "example": "Vado a letto presto.",
+  "exampleDe": "Ich gehe früh ins Bett."
+ },
+ {
+  "id": "it-v2542",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "fernsehen",
+  "target": "guardare la TV",
+  "example": "Stasera guardo la TV.",
+  "exampleDe": "Heute Abend sehe ich fern."
+ },
+ {
+  "id": "it-v2543",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Musik hören",
+  "target": "ascoltare musica",
+  "example": "Ascolto musica in macchina.",
+  "exampleDe": "Ich höre im Auto Musik."
+ },
+ {
+  "id": "it-v2544",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "ein Buch lesen",
+  "target": "leggere un libro",
+  "example": "Leggo un libro al mese.",
+  "exampleDe": "Ich lese ein Buch im Monat."
+ },
+ {
+  "id": "it-v2545",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "spazieren gehen",
+  "target": "passeggiare",
+  "example": "Passeggiamo in centro.",
+  "exampleDe": "Wir spazieren im Zentrum."
+ },
+ {
+  "id": "it-v2546",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "einkaufen gehen",
+  "target": "fare compere",
+  "example": "Vado a fare compere.",
+  "exampleDe": "Ich gehe einkaufen."
+ },
+ {
+  "id": "it-v2547",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "kochen (Essen machen)",
+  "target": "preparare la cena",
+  "example": "Preparo la cena.",
+  "exampleDe": "Ich mache das Abendessen."
+ },
+ {
+  "id": "it-v2548",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Freunde treffen",
+  "target": "vedere gli amici",
+  "example": "Il sabato vedo gli amici.",
+  "exampleDe": "Samstags treffe ich Freunde."
+ },
+ {
+  "id": "it-v2549",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "telefonieren mit",
+  "target": "sentire (al telefono)",
+  "example": "Ci sentiamo domani.",
+  "exampleDe": "Wir hören uns morgen."
+ },
+ {
+  "id": "it-v2550",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "wie alt",
+  "target": "quanti anni",
+  "example": "Quanti anni hai?",
+  "exampleDe": "Wie alt bist du?"
+ },
+ {
+  "id": "it-v2551",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Ich bin … Jahre alt.",
+  "target": "Ho … anni.",
+  "example": "Ho trent'anni.",
+  "exampleDe": "Ich bin dreißig."
+ },
+ {
+  "id": "it-v2552",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Ich wohne in …",
+  "target": "Abito a …",
+  "example": "Abito a Monaco.",
+  "exampleDe": "Ich wohne in München."
+ },
+ {
+  "id": "it-v2553",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Ich arbeite als …",
+  "target": "Faccio il / la …",
+  "example": "Faccio l'ingegnere.",
+  "exampleDe": "Ich arbeite als Ingenieur."
+ },
+ {
+  "id": "it-v2554",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "verheiratet",
+  "target": "sposato",
+  "example": "Sei sposato?",
+  "exampleDe": "Bist du verheiratet?"
+ },
+ {
+  "id": "it-v2555",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Kinder haben",
+  "target": "avere figli",
+  "example": "Hai figli?",
+  "exampleDe": "Hast du Kinder?"
+ },
+ {
+  "id": "it-v2556",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Wie geht's?",
+  "target": "Come va?",
+  "example": "Ciao, come va?",
+  "exampleDe": "Hallo, wie geht's?"
+ },
+ {
+  "id": "it-v2557",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Gut, und dir?",
+  "target": "Bene, e tu?",
+  "example": "Bene, e tu?",
+  "exampleDe": "Gut, und dir?"
+ },
+ {
+  "id": "it-v2558",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "So lala.",
+  "target": "Così così.",
+  "example": "Come stai? – Così così.",
+  "exampleDe": "Wie geht's? – So lala."
+ },
+ {
+  "id": "it-v2559",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Bis bald!",
+  "target": "A presto!",
+  "example": "Ciao, a presto!",
+  "exampleDe": "Tschüss, bis bald!"
+ },
+ {
+  "id": "it-v2560",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Bis morgen!",
+  "target": "A domani!",
+  "example": "A domani!",
+  "exampleDe": "Bis morgen!"
+ },
+ {
+  "id": "it-v2561",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Schönen Tag!",
+  "target": "Buona giornata!",
+  "example": "Grazie, buona giornata!",
+  "exampleDe": "Danke, schönen Tag!"
+ },
+ {
+  "id": "it-v2562",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Schönen Abend!",
+  "target": "Buona serata!",
+  "example": "Buona serata a tutti!",
+  "exampleDe": "Schönen Abend euch allen!"
+ },
+ {
+  "id": "it-v2563",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Wie schade!",
+  "target": "Che peccato!",
+  "example": "Non puoi venire? Che peccato!",
+  "exampleDe": "Du kannst nicht kommen? Wie schade!"
+ },
+ {
+  "id": "it-v2564",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Wie schön!",
+  "target": "Che bello!",
+  "example": "Che bello vederti!",
+  "exampleDe": "Wie schön, dich zu sehen!"
+ },
+ {
+  "id": "it-v2565",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Ich weiß nicht.",
+  "target": "Non lo so.",
+  "example": "Dov'è? – Non lo so.",
+  "exampleDe": "Wo ist es? – Ich weiß nicht."
+ },
+ {
+  "id": "it-v2566",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Ich verstehe.",
+  "target": "Capisco.",
+  "example": "Ah, capisco.",
+  "exampleDe": "Ah, ich verstehe."
+ },
+ {
+  "id": "it-v2567",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Langsamer, bitte.",
+  "target": "Più lentamente, per favore.",
+  "example": "Più lentamente, per favore.",
+  "exampleDe": "Langsamer, bitte."
+ },
+ {
+  "id": "it-v2568",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Wie sagt man …?",
+  "target": "Come si dice …?",
+  "example": "Come si dice „Danke“ in italiano?",
+  "exampleDe": "Wie sagt man „Danke“ auf Italienisch?"
+ },
+ {
+  "id": "it-v2569",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Was ist das?",
+  "target": "Che cos'è?",
+  "example": "Che cos'è questo?",
+  "exampleDe": "Was ist das?"
+ },
+ {
+  "id": "it-v2570",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Ich hätte gern …",
+  "target": "Prendo …",
+  "example": "Prendo un caffè.",
+  "exampleDe": "Ich nehme einen Kaffee."
+ },
+ {
+  "id": "it-v2571",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Hilfe!",
+  "target": "Aiuto!",
+  "example": "Aiuto! Chiamate la polizia!",
+  "exampleDe": "Hilfe! Ruft die Polizei!"
+ },
+ {
+  "id": "it-v2572",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Achtung!",
+  "target": "Attenzione!",
+  "example": "Attenzione, gradino!",
+  "exampleDe": "Achtung, Stufe!"
+ },
+ {
+  "id": "it-v2573",
+  "topic": "Alltag A1",
+  "level": "A1",
+  "de": "Wo ist die Toilette?",
+  "target": "Dov'è il bagno?",
+  "example": "Scusi, dov'è il bagno?",
+  "exampleDe": "Entschuldigung, wo ist die Toilette?"
  }
 ]
