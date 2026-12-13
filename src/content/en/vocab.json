@@ -20671,5 +20671,878 @@
   "target": "throwaway society",
   "example": "We live in a throwaway society.",
   "exampleDe": "Wir leben in einer Wegwerfgesellschaft."
+ },
+ {
+  "id": "en-v2298",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "anfangen",
+  "target": "to start",
+  "example": "What time does it start?",
+  "exampleDe": "Wann fängt es an?"
+ },
+ {
+  "id": "en-v2299",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "beenden",
+  "target": "to finish",
+  "example": "I'll finish it tomorrow.",
+  "exampleDe": "Ich mache es morgen fertig."
+ },
+ {
+  "id": "en-v2300",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "öffnen",
+  "target": "to open",
+  "example": "Open the window, please.",
+  "exampleDe": "Mach bitte das Fenster auf."
+ },
+ {
+  "id": "en-v2301",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "schließen",
+  "target": "to close",
+  "example": "The shop closes at six.",
+  "exampleDe": "Der Laden schließt um sechs."
+ },
+ {
+  "id": "en-v2302",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "abschließen",
+  "target": "to lock",
+  "example": "Did you lock the door?",
+  "exampleDe": "Hast du die Tür abgeschlossen?"
+ },
+ {
+  "id": "en-v2303",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "aufschließen",
+  "target": "to unlock",
+  "example": "I can't unlock the door.",
+  "exampleDe": "Ich kann die Tür nicht aufschließen."
+ },
+ {
+  "id": "en-v2304",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "klopfen",
+  "target": "to knock",
+  "example": "Someone is knocking.",
+  "exampleDe": "Jemand klopft."
+ },
+ {
+  "id": "en-v2305",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "klingeln",
+  "target": "to ring",
+  "example": "Your phone is ringing.",
+  "exampleDe": "Dein Handy klingelt."
+ },
+ {
+  "id": "en-v2306",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "antworten",
+  "target": "to answer",
+  "example": "Answer the phone!",
+  "exampleDe": "Geh ans Telefon!"
+ },
+ {
+  "id": "en-v2307",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "fragen",
+  "target": "to ask",
+  "example": "Can I ask something?",
+  "exampleDe": "Darf ich etwas fragen?"
+ },
+ {
+  "id": "en-v2308",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "sagen",
+  "target": "to say",
+  "example": "What did she say?",
+  "exampleDe": "Was hat sie gesagt?"
+ },
+ {
+  "id": "en-v2309",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "erzählen",
+  "target": "to tell",
+  "example": "Tell me a story.",
+  "exampleDe": "Erzähl mir eine Geschichte."
+ },
+ {
+  "id": "en-v2310",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "sprechen",
+  "target": "to speak",
+  "example": "Do you speak German?",
+  "exampleDe": "Sprichst du Deutsch?"
+ },
+ {
+  "id": "en-v2311",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "reden",
+  "target": "to talk",
+  "example": "We talked for hours.",
+  "exampleDe": "Wir haben stundenlang geredet."
+ },
+ {
+  "id": "en-v2312",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "zuhören",
+  "target": "to listen",
+  "example": "Listen to me!",
+  "exampleDe": "Hör mir zu!"
+ },
+ {
+  "id": "en-v2313",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "hören",
+  "target": "to hear",
+  "example": "Can you hear me?",
+  "exampleDe": "Kannst du mich hören?"
+ },
+ {
+  "id": "en-v2314",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "sehen",
+  "target": "to see",
+  "example": "I can't see anything.",
+  "exampleDe": "Ich kann nichts sehen."
+ },
+ {
+  "id": "en-v2315",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "ansehen",
+  "target": "to look at",
+  "example": "Look at this!",
+  "exampleDe": "Schau dir das an!"
+ },
+ {
+  "id": "en-v2316",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "anschauen (TV)",
+  "target": "to watch",
+  "example": "We watched a film.",
+  "exampleDe": "Wir haben einen Film angeschaut."
+ },
+ {
+  "id": "en-v2317",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "suchen",
+  "target": "to look for",
+  "example": "I'm looking for my keys.",
+  "exampleDe": "Ich suche meine Schlüssel."
+ },
+ {
+  "id": "en-v2318",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "finden",
+  "target": "to find",
+  "example": "I can't find it.",
+  "exampleDe": "Ich finde es nicht."
+ },
+ {
+  "id": "en-v2319",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "verlieren",
+  "target": "to lose (an object)",
+  "example": "I lost my wallet.",
+  "exampleDe": "Ich habe meine Geldbörse verloren."
+ },
+ {
+  "id": "en-v2320",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "geben",
+  "target": "to give",
+  "example": "Give me a minute.",
+  "exampleDe": "Gib mir eine Minute."
+ },
+ {
+  "id": "en-v2321",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "nehmen",
+  "target": "to take",
+  "example": "Take a seat.",
+  "exampleDe": "Nimm Platz."
+ },
+ {
+  "id": "en-v2322",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "bringen",
+  "target": "to bring",
+  "example": "Bring a friend.",
+  "exampleDe": "Bring einen Freund mit."
+ },
+ {
+  "id": "en-v2323",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "holen",
+  "target": "to fetch",
+  "example": "Can you fetch my bag?",
+  "exampleDe": "Kannst du meine Tasche holen?"
+ },
+ {
+  "id": "en-v2324",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "legen, stellen",
+  "target": "to put",
+  "example": "Put it on the table.",
+  "exampleDe": "Leg es auf den Tisch."
+ },
+ {
+  "id": "en-v2325",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "benutzen",
+  "target": "to use",
+  "example": "Can I use your phone?",
+  "exampleDe": "Kann ich dein Handy benutzen?"
+ },
+ {
+  "id": "en-v2326",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "brauchen",
+  "target": "to need",
+  "example": "I need help.",
+  "exampleDe": "Ich brauche Hilfe."
+ },
+ {
+  "id": "en-v2327",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "wollen",
+  "target": "to want",
+  "example": "What do you want?",
+  "exampleDe": "Was willst du?"
+ },
+ {
+  "id": "en-v2328",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "mögen",
+  "target": "to like",
+  "example": "I like your shoes.",
+  "exampleDe": "Mir gefallen deine Schuhe."
+ },
+ {
+  "id": "en-v2329",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "lieben",
+  "target": "to love",
+  "example": "I love this song.",
+  "exampleDe": "Ich liebe dieses Lied."
+ },
+ {
+  "id": "en-v2330",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "denken",
+  "target": "to think",
+  "example": "What do you think?",
+  "exampleDe": "Was denkst du?"
+ },
+ {
+  "id": "en-v2331",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "meinen",
+  "target": "to mean",
+  "example": "What do you mean?",
+  "exampleDe": "Was meinst du?"
+ },
+ {
+  "id": "en-v2332",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "helfen",
+  "target": "to help",
+  "example": "Can I help you?",
+  "exampleDe": "Kann ich dir helfen?"
+ },
+ {
+  "id": "en-v2333",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "zeigen",
+  "target": "to show",
+  "example": "Show me the photos.",
+  "exampleDe": "Zeig mir die Fotos."
+ },
+ {
+  "id": "en-v2334",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "lernen",
+  "target": "to learn",
+  "example": "I'm learning English.",
+  "exampleDe": "Ich lerne Englisch."
+ },
+ {
+  "id": "en-v2335",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "unterrichten",
+  "target": "to teach",
+  "example": "She teaches maths.",
+  "exampleDe": "Sie unterrichtet Mathe."
+ },
+ {
+  "id": "en-v2336",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "studieren",
+  "target": "to study",
+  "example": "He studies law.",
+  "exampleDe": "Er studiert Jura."
+ },
+ {
+  "id": "en-v2337",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "arbeiten",
+  "target": "to work",
+  "example": "Where do you work?",
+  "exampleDe": "Wo arbeitest du?"
+ },
+ {
+  "id": "en-v2338",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "wohnen, leben",
+  "target": "to live",
+  "example": "I live in Munich.",
+  "exampleDe": "Ich wohne in München."
+ },
+ {
+  "id": "en-v2339",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "schlafen",
+  "target": "to sleep",
+  "example": "Did you sleep well?",
+  "exampleDe": "Hast du gut geschlafen?"
+ },
+ {
+  "id": "en-v2340",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "essen",
+  "target": "to eat",
+  "example": "Let's eat!",
+  "exampleDe": "Lass uns essen!"
+ },
+ {
+  "id": "en-v2341",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "trinken",
+  "target": "to drink",
+  "example": "What would you like to drink?",
+  "exampleDe": "Was möchtest du trinken?"
+ },
+ {
+  "id": "en-v2342",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "kochen",
+  "target": "to cook",
+  "example": "I love cooking.",
+  "exampleDe": "Ich koche gern."
+ },
+ {
+  "id": "en-v2343",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "kaufen",
+  "target": "to buy",
+  "example": "I bought a new phone.",
+  "exampleDe": "Ich habe ein neues Handy gekauft."
+ },
+ {
+  "id": "en-v2344",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "bezahlen",
+  "target": "to pay",
+  "example": "I'll pay.",
+  "exampleDe": "Ich zahle."
+ },
+ {
+  "id": "en-v2345",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "kosten",
+  "target": "to cost",
+  "example": "How much does it cost?",
+  "exampleDe": "Wie viel kostet es?"
+ },
+ {
+  "id": "en-v2346",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "fahren (Auto)",
+  "target": "to drive",
+  "example": "Can you drive?",
+  "exampleDe": "Kannst du Auto fahren?"
+ },
+ {
+  "id": "en-v2347",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "fahren (Rad)",
+  "target": "to ride",
+  "example": "I ride my bike to work.",
+  "exampleDe": "Ich fahre mit dem Rad zur Arbeit."
+ },
+ {
+  "id": "en-v2348",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "fliegen",
+  "target": "to fly",
+  "example": "We're flying to Rome.",
+  "exampleDe": "Wir fliegen nach Rom."
+ },
+ {
+  "id": "en-v2349",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "gehen (zu Fuß)",
+  "target": "to walk",
+  "example": "Let's walk.",
+  "exampleDe": "Lass uns zu Fuß gehen."
+ },
+ {
+  "id": "en-v2350",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "schwimmen",
+  "target": "to swim",
+  "example": "Can you swim?",
+  "exampleDe": "Kannst du schwimmen?"
+ },
+ {
+  "id": "en-v2351",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "tanzen",
+  "target": "to dance",
+  "example": "Let's dance!",
+  "exampleDe": "Lass uns tanzen!"
+ },
+ {
+  "id": "en-v2352",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "singen",
+  "target": "to sing",
+  "example": "She sings beautifully.",
+  "exampleDe": "Sie singt wunderschön."
+ },
+ {
+  "id": "en-v2353",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "spielen",
+  "target": "to play",
+  "example": "The kids are playing outside.",
+  "exampleDe": "Die Kinder spielen draußen."
+ },
+ {
+  "id": "en-v2354",
+  "topic": "Häufige Verben (4)",
+  "level": "B1",
+  "de": "anrufen",
+  "target": "to call",
+  "example": "I'll call you tonight.",
+  "exampleDe": "Ich rufe dich heute Abend an."
+ },
+ {
+  "id": "en-v2355",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "offensichtlich",
+  "target": "obvious (clear)",
+  "example": "It's obvious that he's lying.",
+  "exampleDe": "Es ist offensichtlich, dass er lügt."
+ },
+ {
+  "id": "en-v2356",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "eindeutig",
+  "target": "definite",
+  "example": "We need a definite answer.",
+  "exampleDe": "Wir brauchen eine eindeutige Antwort."
+ },
+ {
+  "id": "en-v2357",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "vage",
+  "target": "vague",
+  "example": "His answer was vague.",
+  "exampleDe": "Seine Antwort war vage."
+ },
+ {
+  "id": "en-v2358",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "genau",
+  "target": "accurate",
+  "example": "The figures are accurate.",
+  "exampleDe": "Die Zahlen sind genau."
+ },
+ {
+  "id": "en-v2359",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "ungenau",
+  "target": "inaccurate",
+  "example": "The report was inaccurate.",
+  "exampleDe": "Der Bericht war ungenau."
+ },
+ {
+  "id": "en-v2360",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "präzise",
+  "target": "precise",
+  "example": "Be more precise.",
+  "exampleDe": "Sei genauer."
+ },
+ {
+  "id": "en-v2361",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "grob, ungefähr",
+  "target": "rough",
+  "example": "It's just a rough estimate.",
+  "exampleDe": "Es ist nur eine grobe Schätzung."
+ },
+ {
+  "id": "en-v2362",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "realistisch",
+  "target": "realistic",
+  "example": "Be realistic.",
+  "exampleDe": "Sei realistisch."
+ },
+ {
+  "id": "en-v2363",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "unrealistisch",
+  "target": "unrealistic",
+  "example": "That's an unrealistic goal.",
+  "exampleDe": "Das ist ein unrealistisches Ziel."
+ },
+ {
+  "id": "en-v2364",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "praktisch",
+  "target": "practical",
+  "example": "It's a practical solution.",
+  "exampleDe": "Es ist eine praktische Lösung."
+ },
+ {
+  "id": "en-v2365",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "bequem (Lösung)",
+  "target": "convenient",
+  "example": "Is Monday convenient for you?",
+  "exampleDe": "Passt dir Montag?"
+ },
+ {
+  "id": "en-v2366",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "unpraktisch",
+  "target": "inconvenient",
+  "example": "It's a bit inconvenient.",
+  "exampleDe": "Es ist etwas ungünstig."
+ },
+ {
+  "id": "en-v2367",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "wirksam",
+  "target": "effective",
+  "example": "It's a very effective treatment.",
+  "exampleDe": "Es ist eine sehr wirksame Behandlung."
+ },
+ {
+  "id": "en-v2368",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "effizient",
+  "target": "efficient",
+  "example": "It's an efficient system.",
+  "exampleDe": "Es ist ein effizientes System."
+ },
+ {
+  "id": "en-v2369",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "zuverlässig (Sache)",
+  "target": "reliable (thing)",
+  "example": "My car isn't very reliable.",
+  "exampleDe": "Mein Auto ist nicht sehr zuverlässig."
+ },
+ {
+  "id": "en-v2370",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "angemessen",
+  "target": "appropriate",
+  "example": "That's not appropriate.",
+  "exampleDe": "Das ist nicht angemessen."
+ },
+ {
+  "id": "en-v2371",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "unangemessen",
+  "target": "inappropriate",
+  "example": "His joke was inappropriate.",
+  "exampleDe": "Sein Witz war unangemessen."
+ },
+ {
+  "id": "en-v2372",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "relevant",
+  "target": "relevant",
+  "example": "That's not relevant.",
+  "exampleDe": "Das ist nicht relevant."
+ },
+ {
+  "id": "en-v2373",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "aktuell",
+  "target": "current",
+  "example": "What's the current situation?",
+  "exampleDe": "Wie ist die aktuelle Lage?"
+ },
+ {
+  "id": "en-v2374",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "ehemalig",
+  "target": "former",
+  "example": "my former boss",
+  "exampleDe": "mein ehemaliger Chef"
+ },
+ {
+  "id": "en-v2375",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "vorherig",
+  "target": "previous",
+  "example": "in my previous job",
+  "exampleDe": "in meinem vorherigen Job"
+ },
+ {
+  "id": "en-v2376",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "folgend",
+  "target": "following",
+  "example": "the following day",
+  "exampleDe": "am folgenden Tag"
+ },
+ {
+  "id": "en-v2377",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "endgültig",
+  "target": "final",
+  "example": "That's my final offer.",
+  "exampleDe": "Das ist mein letztes Angebot."
+ },
+ {
+  "id": "en-v2378",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "wesentlich, Haupt-",
+  "target": "main",
+  "example": "What's the main problem?",
+  "exampleDe": "Was ist das Hauptproblem?"
+ },
+ {
+  "id": "en-v2379",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "gering, klein",
+  "target": "minor",
+  "example": "It's only a minor problem.",
+  "exampleDe": "Es ist nur ein kleines Problem."
+ },
+ {
+  "id": "en-v2380",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "bedeutend, wichtig",
+  "target": "major",
+  "example": "It's a major problem.",
+  "exampleDe": "Es ist ein großes Problem."
+ },
+ {
+  "id": "en-v2381",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "ernsthaft",
+  "target": "serious",
+  "example": "Are you serious?",
+  "exampleDe": "Meinst du das ernst?"
+ },
+ {
+  "id": "en-v2382",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "gewöhnlich",
+  "target": "ordinary",
+  "example": "It was an ordinary day.",
+  "exampleDe": "Es war ein gewöhnlicher Tag."
+ },
+ {
+  "id": "en-v2383",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "außergewöhnlich",
+  "target": "extraordinary",
+  "example": "She's an extraordinary woman.",
+  "exampleDe": "Sie ist eine außergewöhnliche Frau."
+ },
+ {
+  "id": "en-v2384",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "einzigartig",
+  "target": "unique",
+  "example": "It's a unique opportunity.",
+  "exampleDe": "Es ist eine einmalige Gelegenheit."
+ },
+ {
+  "id": "en-v2385",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "selten",
+  "target": "rare",
+  "example": "It's a rare bird.",
+  "exampleDe": "Es ist ein seltener Vogel."
+ },
+ {
+  "id": "en-v2386",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "üblich",
+  "target": "usual",
+  "example": "It's the usual problem.",
+  "exampleDe": "Es ist das übliche Problem."
+ },
+ {
+  "id": "en-v2387",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "ungewöhnlich",
+  "target": "unusual",
+  "example": "That's unusual.",
+  "exampleDe": "Das ist ungewöhnlich."
+ },
+ {
+  "id": "en-v2388",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "merkwürdig",
+  "target": "odd",
+  "example": "That's odd.",
+  "exampleDe": "Das ist merkwürdig."
+ },
+ {
+  "id": "en-v2389",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "verdächtig",
+  "target": "suspicious",
+  "example": "That looks suspicious.",
+  "exampleDe": "Das sieht verdächtig aus."
+ },
+ {
+  "id": "en-v2390",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "harmlos",
+  "target": "harmless",
+  "example": "It's completely harmless.",
+  "exampleDe": "Es ist völlig harmlos."
+ },
+ {
+  "id": "en-v2391",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "schädlich",
+  "target": "harmful",
+  "example": "Smoking is harmful.",
+  "exampleDe": "Rauchen ist schädlich."
+ },
+ {
+  "id": "en-v2392",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "nützlich (hilfreich)",
+  "target": "helpful",
+  "example": "That's very helpful.",
+  "exampleDe": "Das ist sehr hilfreich."
+ },
+ {
+  "id": "en-v2393",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "wertvoll",
+  "target": "valuable",
+  "example": "It's a valuable lesson.",
+  "exampleDe": "Es ist eine wertvolle Lektion."
+ },
+ {
+  "id": "en-v2394",
+  "topic": "Adjektive B2",
+  "level": "B2",
+  "de": "wertlos",
+  "target": "worthless",
+  "example": "It's worthless.",
+  "exampleDe": "Es ist wertlos."
  }
 ]
