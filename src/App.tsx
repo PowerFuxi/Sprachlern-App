@@ -59,7 +59,7 @@ export default function App() {
       </header>
 
       <main>
-        {route.tab === 'today' && <Today content={content} progress={progress} />}
+        {route.tab === 'today' && <Today content={content} progress={progress} setLang={(l) => setSettings({ activeLang: l })} />}
         {route.tab === 'vocab' && (
           <Vocab key={lang + (route.sub ?? '') + (route.param ?? '')} content={content} progress={progress} updateLang={updateLang} sub={route.sub} param={route.param} />
         )}
